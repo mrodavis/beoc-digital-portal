@@ -40,153 +40,87 @@ export const powerpointModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Pictures Matter",
+        heading: "Choose pictures that carry meaning",
         blocks: [
           {
             type: "paragraph",
-            text: "Pictures play a critical role in making presentations more engaging and easier to understand. Instead of relying only on text, visuals help communicate ideas faster and more clearly."
-          },
-          {
-            type: "paragraph",
-            text: "In professional presentations, images are used to reinforce key points, illustrate concepts, and maintain audience attention."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "A strong presentation doesn’t just tell—it shows. Use visuals to support your message, not replace it."
+            text: "A picture earns its place when it shows something words cannot: the product, the place, the problem, the person. A decorative stock photo on every slide costs the audience attention and adds nothing. Ask what the picture tells the viewer before you insert it."
           }
         ]
       },
       {
-        heading: "Inserting a Picture from Your Computer",
+        heading: "Insert a picture into a placeholder",
         blocks: [
           {
             type: "paragraph",
-            text: "To insert a picture saved on your computer, go to the Insert tab, select Pictures in the Images group, and then select This Device."
-          },
-          {
-            type: "paragraph",
-            text: "This opens a file browser where you can locate and select your image."
-          },
-          {
-            type: "paragraph",
-            text: "Once inserted, the image will appear directly on your slide and can be adjusted as needed."
+            text: "Content placeholders show a Pictures icon. Click it, find the picture on your computer and click Insert. The picture fills the placeholder's position, so it lines up with the same spot on other slides."
           }
         ]
       },
       {
-        heading: "Using Content Placeholders",
+        heading: "Insert from the Ribbon",
         blocks: [
           {
             type: "paragraph",
-            text: "Many slide layouts include content placeholders that allow you to insert images quickly without using the Ribbon."
+            text: "Go to Insert › Pictures and choose:"
+          },
+          {
+            type: "list",
+            items: [
+              "**This Device** for a picture saved on your computer.",
+              "**Stock Images** for photos, icons, illustrations and cutout people that Microsoft 365 subscribers may use in their presentations.",
+              "**Online Pictures** for a Bing web search. Turn on Creative Commons only, then check each picture's license, credit the creator if the license asks, and avoid anything without clear permission."
+            ]
           },
           {
             type: "paragraph",
-            text: "Clicking the picture icon inside the placeholder lets you insert an image while keeping it aligned with the slide layout. The other icons in the same placeholder insert other kinds of content, such as a table, a chart, or a video."
+            text: "In Microsoft 365, Designer may open beside the slide with layout ideas for the picture. Click one to apply it, or close the pane."
           }
         ]
       },
       {
-        heading: "Inserting Online Pictures",
+        heading: "Capture a screenshot",
         blocks: [
           {
             type: "paragraph",
-            text: "If you don’t already have an image saved, PowerPoint allows you to search for pictures online directly within the application."
+            text: "To show a website or another program on a slide:"
           },
           {
-            type: "paragraph",
-            text: "Go to the Insert tab, select Pictures in the Images group, and then select Online Pictures to begin searching. Stock Images, on the same menu, offers PowerPoint's own licensed stock photos, which are the safer choice for work you will share."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Online Pictures needs PowerPoint's connected experiences turned on. If you see a message that the service is turned off (common on managed school or work computers), use Stock Images or a picture saved on the computer instead."
-          },
-          {
-            type: "paragraph",
-            text: "A search window will appear where you can browse categories or type keywords to find specific images."
-          },
-          {
-            type: "paragraph",
-            text: "For example, searching for a topic like 'exercise' or 'healthy food' will return relevant images."
-          },
-          {
-            type: "paragraph",
-            text: "Select the image you want and click Insert. PowerPoint will automatically place it on your slide."
-          },
-          {
-            type: "tip",
-            text: "The more specific your search term, the better your results."
-          }
-        ]
-      },
-      {
-        heading: "Resizing, Moving, and Rotating Pictures",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Once a picture is inserted, you can adjust it to fit your slide layout."
-          },
-          {
-            type: "paragraph",
-            text: "To move an image, click and drag it to a new position."
-          },
-          {
-            type: "paragraph",
-            text: "To resize an image, drag one of the corner handles. This keeps the image proportional."
-          },
-          {
-            type: "paragraph",
-            text: "To rotate an image, drag the circular rotation handle above the picture."
+            type: "list",
+            ordered: true,
+            items: [
+              "Open the window you want to capture, then go back to PowerPoint.",
+              "Go to Insert › Screenshot. Thumbnails of your open windows appear under Available Windows.",
+              "Click a window to insert a picture of it, or choose Screen Clipping, then drag a rectangle around just the part of the screen you need."
+            ]
           },
           {
             type: "callout",
             variant: "warning",
-            text: "Avoid stretching images using side handles—this will distort the picture."
+            text: "Screenshots capture everything visible, including names, email addresses and account details. Check every screenshot for private information before it goes on a slide, and crop or blur what should not be shared."
           }
         ]
       },
       {
-        heading: "Inserting Screenshots",
+        heading: "Resize, move and rotate",
         blocks: [
           {
-            type: "paragraph",
-            text: "PowerPoint allows you to capture screenshots of open windows directly into your slide."
-          },
-          {
-            type: "paragraph",
-            text: "Go to Insert → Screenshot and choose from available windows."
-          },
-          {
-            type: "paragraph",
-            text: "The selected window will be inserted onto your slide."
+            type: "list",
+            items: [
+              "Drag a corner handle to resize without distorting. Side handles stretch the picture.",
+              "Type an exact Height or Width in the Size group on the Picture Format tab; the other dimension follows to keep the proportions.",
+              "Drag the picture to move it. Red smart guides appear when it lines up with the slide's center or edges.",
+              "Drag the curved arrow to rotate; hold Shift for 15-degree steps."
+            ]
           }
         ]
       },
       {
-        heading: "Using Screen Clipping",
+        heading: "Add alt text",
         blocks: [
           {
             type: "paragraph",
-            text: "Screen Clipping allows you to capture a specific portion of your screen instead of an entire window."
-          },
-          {
-            type: "paragraph",
-            text: "Select Screen Clipping, then click and drag to capture only the area you need."
-          },
-          {
-            type: "paragraph",
-            text: "This is especially useful when you want to highlight a specific part of a website or application."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slide Examples",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "By combining images, layout positioning, and resizing, you can create visually appealing slides."
+            text: "Right-click the picture and choose View Alt Text, then describe what it shows and why it matters, or check Mark as decorative. PowerPoint may suggest a description automatically; read it and correct it, since automatic descriptions are often vague or wrong."
           }
         ]
       },
@@ -212,6 +146,34 @@ export const powerpointModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation and the picture file."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "On slide 2, insert the picture file into the content placeholder using the placeholder's Pictures icon.",
+          "On slide 3, insert a stock image that shows the topic of the slide. If Stock Images is not available, use an online picture filtered to Creative Commons only, and write down its license.",
+          "Open a web browser to any page about healthy living. Use Screen Clipping to capture just the page's heading area onto slide 4.",
+          "Resize the slide 2 picture to exactly 4 inches high without distorting it, then center it on the slide with smart guides.",
+          "Rotate the slide 3 picture slightly, then reset it to 0 degrees with the Size pane.",
+          "Add alt text to every picture, and replace any automatic description with a better one."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Healthy Living Class.pptx",
+        url: "/practice/powerpoint/inserting-pictures/Lakeside%20Healthy%20Living%20Class.pptx"
+      },
+      {
+        name: "Lakeside Health Fair Photo.png",
+        url: "/practice/powerpoint/inserting-pictures/Lakeside%20Health%20Fair%20Photo.png"
       }
     ]
   },
@@ -257,149 +219,116 @@ export const powerpointModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Introduction to Formatting Pictures",
+        heading: "Crop",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint provides a wide range of tools that allow you to enhance and customize your images. These tools help you improve clarity, adjust colors, apply styles, and make your visuals more professional."
+            text: "Select the picture and click Picture Format › Crop. Drag the black crop handles inward to trim the edges, and drag the picture inside the frame to choose what shows. Click Crop again or press Esc to finish."
           },
           {
             type: "paragraph",
-            text: "All picture formatting tools are located on the Picture Format tab, which appears when you select an image. (Older versions of PowerPoint labeled it Format, under a Picture Tools heading.)"
+            text: "The arrow under Crop adds:"
           },
           {
-            type: "callout",
-            variant: "info",
-            text: "Think of formatting as polishing your image—this is where your presentation starts to look professional instead of basic."
+            type: "list",
+            items: [
+              "**Crop to Shape** to trim the picture to any shape, such as a circle.",
+              "**Aspect Ratio** to crop to a set shape such as 1:1 or 16:9, so a set of pictures matches.",
+              "**Fill** and **Fit** to make a cropped picture fill its frame or fit entirely inside it."
+            ]
           }
         ]
       },
       {
-        heading: "Cropping Pictures",
+        heading: "Fix and adjust",
         blocks: [
           {
-            type: "paragraph",
-            text: "Cropping allows you to remove unwanted parts of an image so you can focus on the most important content."
+            type: "table",
+            columns: [
+              "Command (Picture Format tab)",
+              "Use it to"
+            ],
+            rows: [
+              [
+                "Remove Background",
+                "Cut a subject out of a plain background"
+              ],
+              [
+                "Corrections",
+                "Sharpen or soften, and adjust brightness and contrast"
+              ],
+              [
+                "Color",
+                "Change saturation and tone, or recolor to match the theme"
+              ],
+              [
+                "Artistic Effects",
+                "Apply filters like pencil sketch (sparingly)"
+              ],
+              [
+                "Transparency",
+                "Fade a picture, for example behind text"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Select your image, go to the Format tab, and click Crop. Drag the black handles to trim the image."
-          },
-          {
-            type: "paragraph",
-            text: "Once you’re done adjusting, click Crop again to apply the changes."
+            text: "Point at any option to preview it."
           }
         ]
       },
       {
-        heading: "Cropping to a Shape",
+        heading: "Borders, styles and effects",
         blocks: [
           {
             type: "paragraph",
-            text: "You can also crop images into shapes to better match your slide design."
-          },
-          {
-            type: "paragraph",
-            text: "Click the Crop dropdown, choose Crop to Shape, and select a shape like a rounded rectangle or circle."
-          },
-          {
-            type: "paragraph",
-            text: "This instantly transforms your image into the selected shape."
+            text: "Picture Styles applies frames, shadows and shapes in one click. Picture Border sets an outline's color, weight and dashes. Picture Effects adds shadow, reflection, glow, soft edges, bevel or 3-D rotation. Use one consistent treatment for every photo in a deck."
           }
         ]
       },
       {
-        heading: "Adding Picture Borders",
+        heading: "Swap a picture and keep its formatting",
         blocks: [
           {
             type: "paragraph",
-            text: "Borders help your images stand out and match your presentation’s theme."
+            text: "Picture Format › Change Picture replaces the image while keeping the size, position, crop shape and style. It is the fastest way to update a photo in a finished layout."
           },
           {
             type: "paragraph",
-            text: "Select your image, click Picture Border, then choose a color, thickness, or style."
-          },
-          {
-            type: "paragraph",
-            text: "You can customize the border to match your slide’s color scheme."
+            text: "Reset Picture removes every adjustment; Reset Picture & Size also undoes resizing and cropping."
           }
         ]
       },
       {
-        heading: "Image Corrections",
+        heading: "Turn several pictures into a layout",
         blocks: [
           {
             type: "paragraph",
-            text: "Corrections allow you to adjust brightness, contrast, and sharpness to improve image clarity."
-          },
-          {
-            type: "paragraph",
-            text: "Use this when your image looks too dark, too bright, or slightly blurry."
+            text: "Select two or more pictures and click Picture Format › Picture Layout. Choose a SmartArt layout and the pictures are arranged neatly, often with a caption box for each."
           }
         ]
       },
       {
-        heading: "Adjusting Image Color",
+        heading: "Compress pictures",
         blocks: [
           {
             type: "paragraph",
-            text: "The Color tool allows you to modify saturation, tone, and recolor your image."
+            text: "Photos from phones are large, and a deck full of them can be too big to email or slow to open."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select a picture and click Picture Format › Compress Pictures.",
+              "Clear Apply only to this picture to compress them all.",
+              "Check Delete cropped areas of pictures.",
+              "Choose a resolution: Print (220 ppi) for printing, Web (150 ppi) for screens and projectors, E-mail (96 ppi) for the smallest file.",
+              "Click OK."
+            ]
           },
           {
             type: "paragraph",
-            text: "This is useful when you want to match your image with your presentation’s theme or create a specific mood."
-          }
-        ]
-      },
-      {
-        heading: "Applying Artistic Effects",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Artistic Effects allow you to transform your image into stylized versions like sketches, paintings, or blur effects."
-          },
-          {
-            type: "paragraph",
-            text: "These are best used sparingly to enhance visual storytelling without distracting your audience."
-          }
-        ]
-      },
-      {
-        heading: "Using Picture Styles",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Picture Styles provide quick, pre-designed visual enhancements like frames, shadows, and reflections."
-          },
-          {
-            type: "paragraph",
-            text: "These styles can instantly upgrade the appearance of your image with just one click."
-          }
-        ]
-      },
-      {
-        heading: "Compressing Pictures",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Large images can make your presentation file size too big, especially when sharing via email."
-          },
-          {
-            type: "paragraph",
-            text: "PowerPoint allows you to compress images to reduce file size by lowering resolution and removing cropped areas."
-          },
-          {
-            type: "paragraph",
-            text: "For sharing presentations, choosing Email resolution creates the smallest file size."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slide Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "By combining cropping, styles, borders, and adjustments, you can transform basic images into polished, professional visuals."
+            text: "Compression cannot be undone once the file is saved, so keep an uncompressed copy if the deck might be printed large."
           }
         ]
       },
@@ -425,6 +354,32 @@ export const powerpointModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation, which has several large photos."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Note the file size of the presentation.",
+          "On slide 2, crop the first photo to a 16:9 aspect ratio, then crop the second to a circle.",
+          "Remove the background from the picture on slide 3.",
+          "Brighten the dark photo on slide 4 and lower its saturation slightly.",
+          "Apply the same picture style to every photo on slides 2 and 4.",
+          "Use Change Picture to swap one photo on slide 2 for the picture on slide 3, and check that its crop and style stayed.",
+          "Select the three photos on slide 5 and arrange them with a Picture Layout that adds captions. Type a caption for each.",
+          "Compress all pictures to Web (150 ppi), deleting cropped areas. Save and compare the file size."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Office Photos.pptx",
+        url: "/practice/powerpoint/formatting-pictures/Lakeside%20Office%20Photos.pptx"
       }
     ]
   },
@@ -492,199 +447,115 @@ export const powerpointModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Shapes Matter",
+        heading: "Insert and size a shape",
         blocks: [
           {
-            type: "paragraph",
-            text: "Shapes are more than decorative objects. In PowerPoint, they can be used to highlight important ideas, create visual emphasis, build diagrams, and make slides feel more polished and intentional."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Insert › Shapes and choose a shape.",
+              "Click the slide to drop a shape at its default size, or drag to draw it. Hold Shift for a perfect circle or square, or a straight line.",
+              "Drag the sizing handles to resize and the curved arrow to rotate. For an exact angle, right-click, choose Format Shape, and set Rotation under Size & Properties."
+            ]
           },
           {
             type: "paragraph",
-            text: "A simple shape can help direct attention to key content or add personality to a slide. In this lesson, shapes are used to support a wellness presentation by turning plain slides into more visually appealing ones."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Shapes are one of the fastest ways to add structure and visual interest to a slide without needing outside graphics."
+            text: "Hold Ctrl and drag a shape to make a copy. Select a shape and start typing to put text in it."
           }
         ]
       },
       {
-        heading: "Inserting a Shape",
+        heading: "Adjust a shape's form",
         blocks: [
           {
             type: "paragraph",
-            text: "To insert a shape, go to the Insert tab and click Shapes. PowerPoint includes lines, rectangles, arrows, stars, banners, callouts, and many other built-in shape options."
+            text: "Many shapes have yellow handles. Drag one to change the shape's proportions: how round a rounded rectangle's corners are, how long an arrow's head is, how deep a callout's pointer reaches."
           },
           {
             type: "paragraph",
-            text: "After selecting a shape, click and drag on the slide to draw it. The size and proportions of the shape will depend on how far you drag."
-          },
-          {
-            type: "paragraph",
-            text: "In this example, a sun shape is inserted onto the slide as a starting point for a visual callout."
+            text: "To swap a shape for another while keeping its text and formatting, go to Shape Format › Edit Shape › Change Shape. Edit Points, under the same button, lets you drag the corner points of a shape to make a custom outline."
           }
         ]
       },
       {
-        heading: "Resizing and Rotating Shapes",
+        heading: "Style a shape",
         blocks: [
           {
             type: "paragraph",
-            text: "Once a shape is inserted, you can resize it using the sizing handles around the border. Drag a corner handle to scale the shape larger or smaller."
+            text: "On the Shape Format tab:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Shape Styles** applies a fill, outline and effect that follow the theme.",
+              "**Shape Fill** chooses a color, picture, gradient or texture, or No Fill.",
+              "**Shape Outline** chooses the border's color, weight and dashes, or No Outline.",
+              "**Shape Effects** adds shadow, glow, soft edges, bevel and 3-D rotation."
+            ]
           },
           {
             type: "paragraph",
-            text: "To rotate a shape, drag the circular rotation handle above it. This allows you to angle the shape to better fit your design."
-          },
-          {
-            type: "paragraph",
-            text: "Resizing and rotating are basic but important adjustments. Even a simple angle change can make a shape look more dynamic and eye-catching."
+            text: "Right-click a finished shape and choose Set as Default Shape so every new shape in this deck starts the same way."
           }
         ]
       },
       {
-        heading: "Using the Yellow Adjustment Handle",
+        heading: "Connect shapes into a diagram",
         blocks: [
           {
             type: "paragraph",
-            text: "Some shapes include one or more yellow adjustment handles. These allow you to modify the appearance of the shape itself."
-          },
-          {
-            type: "paragraph",
-            text: "For example, with the sun shape, the yellow handle changes the length and spacing of the rays. Other shapes may use this handle to alter corners, arrowheads, banner folds, or other design details."
-          },
-          {
-            type: "tip",
-            text: "If a shape looks close to what you want but not quite right, check for a yellow handle before replacing it with a different shape."
+            text: "Lines and arrows from the Shapes gallery snap to connection points on a shape's edges. A connected line follows the shape when you move it, which keeps a process diagram tidy as you rearrange it. Elbow connectors route around other shapes with right-angle bends."
           }
         ]
       },
       {
-        heading: "Applying Shape Styles",
+        heading: "Combine shapes with Merge Shapes",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint includes built-in Shape Styles that instantly apply combinations of fill colors, outlines, and effects."
+            text: "Select two or more overlapping shapes and choose Shape Format › Merge Shapes:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Command",
+              "Result"
+            ],
+            rows: [
+              [
+                "Union",
+                "One shape that covers both outlines"
+              ],
+              [
+                "Combine",
+                "One shape with the overlap cut out"
+              ],
+              [
+                "Fragment",
+                "Separate pieces wherever outlines cross"
+              ],
+              [
+                "Intersect",
+                "Only the overlapping area"
+              ],
+              [
+                "Subtract",
+                "The first shape you selected, minus the others"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "To use them, select the shape and go to the Shape Format tab. In the Shape Styles group, choose a preset style from the gallery."
-          },
-          {
-            type: "paragraph",
-            text: "Applying a style is a quick way to improve the appearance of a shape without manually adjusting every setting."
+            text: "Merge Shapes is a quick way to build simple custom icons out of circles, rectangles and triangles."
           }
         ]
       },
       {
-        heading: "Changing Shape Fill",
+        heading: "Keep diagrams simple",
         blocks: [
           {
             type: "paragraph",
-            text: "Shape Fill controls the interior color or appearance of a shape. You can apply a solid fill, gradient, texture, picture fill, or choose No Fill."
-          },
-          {
-            type: "paragraph",
-            text: "To change the fill, select the shape, go to the Format tab, and click Shape Fill."
-          },
-          {
-            type: "paragraph",
-            text: "You can use one of the theme colors for consistency, or choose More Fill Colors for additional customization."
-          },
-          {
-            type: "paragraph",
-            text: "In this example, changing the fill color helps transform the sun from a simple green shape into a brighter, more attention-grabbing graphic."
-          }
-        ]
-      },
-      {
-        heading: "Changing Shape Outline",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Shape Outline controls the border around a shape. You can change its color, thickness, dashes, or remove it entirely."
-          },
-          {
-            type: "paragraph",
-            text: "To change the outline, select the shape and click Shape Outline on the Format tab."
-          },
-          {
-            type: "paragraph",
-            text: "Increasing the outline weight makes the border thicker and more visible. Removing the outline creates a cleaner, flatter look."
-          },
-          {
-            type: "paragraph",
-            text: "In this lesson, outline changes help define the shape and make it coordinate more effectively with the slide theme."
-          }
-        ]
-      },
-      {
-        heading: "Applying Shape Effects",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Shape Effects add visual enhancements such as shadows, glows, reflections, bevels, and 3-D rotation."
-          },
-          {
-            type: "paragraph",
-            text: "To apply an effect, select the shape, go to Shape Effects, and choose the effect you want to use."
-          },
-          {
-            type: "paragraph",
-            text: "Glow effects are especially useful when you want a shape to stand out from the background."
-          },
-          {
-            type: "callout",
-            variant: "warning",
-            text: "Effects can make a shape pop, but too many effects at once can make a slide feel cluttered or dated. Use them on purpose."
-          }
-        ]
-      },
-      {
-        heading: "Editing and Changing a Shape",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You are not locked into the original shape you insert. PowerPoint allows you to change a shape into a different one while keeping much of its formatting."
-          },
-          {
-            type: "paragraph",
-            text: "Select the shape, go to Edit Shape, and choose Change Shape. Then select a new shape from the gallery."
-          },
-          {
-            type: "paragraph",
-            text: "This is useful when you like the color, size, and effects you already applied, but want the object to take on a different form."
-          }
-        ]
-      },
-      {
-        heading: "Adding Text to a Shape",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can type directly inside most shapes. Simply select the shape and start typing, or right-click and choose Edit Text."
-          },
-          {
-            type: "paragraph",
-            text: "Once text is added, you can format it using the usual font, color, size, alignment, and WordArt options."
-          },
-          {
-            type: "paragraph",
-            text: "Adding text makes shapes especially useful for labels, callouts, banners, and highlighted messages on a slide."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slide Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After inserting a shape, adjusting its size, rotating it, changing its fill and outline, applying effects, and adding text, the slide becomes much more visually dynamic."
-          },
-          {
-            type: "paragraph",
-            text: "In this example, a plain shape evolves into a bold visual element that reinforces the message of the slide."
+            text: "A diagram should make a process clearer than words would: a box for each step, a diamond for each decision, arrows showing the order. Use one shape style for steps and one for decisions, and keep the text in each shape short."
           }
         ]
       },
@@ -729,6 +600,25 @@ export const powerpointModule5Lessons: Lesson[] = [
           }
         ]
       }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Start a new blank presentation with a Title Only slide titled \"How a Refill Request Moves\"."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Draw four rounded rectangles for the steps and one diamond for the decision \"Approved?\". Hold Shift while drawing the first rectangle.",
+          "Type a short label in each shape, and style the first rectangle with a fill, outline and shadow. Set it as the default shape and restyle the others to match.",
+          "Connect the shapes with elbow connectors that snap to connection points. Move the diamond and confirm the connectors follow.",
+          "Use the yellow handle to make the corners of the rectangles rounder.",
+          "Change the last rectangle to an oval with Change Shape, keeping its text and formatting.",
+          "Build a simple icon by overlapping a circle and a small rectangle and using Merge Shapes › Union. Then try Subtract on a copy and keep whichever you like.",
+          "Rotate the icon to exactly 15 degrees using Format Shape."
+        ]
+      }
     ]
   },
   {
@@ -769,206 +659,74 @@ export const powerpointModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Object Arrangement Matters",
+        heading: "Select several objects",
         blocks: [
           {
             type: "paragraph",
-            text: "A slide can have great colors, strong images, and useful content, but still look messy if the objects are poorly arranged. In PowerPoint, pictures, shapes, and text boxes can be aligned, spaced, layered, grouped, and rotated so the slide looks intentional instead of random."
-          },
-          {
-            type: "paragraph",
-            text: "This lesson focuses on the arrangement tools that help you clean up your layouts. These tools are especially useful when working with multiple pictures or overlapping objects."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Design is not only about what you place on a slide. It is also about where you place it and how each object relates to the others."
+            text: "Click the first object, then Shift+click or Ctrl+click the others. To select objects that are behind other objects, use the Selection Pane. Placeholders behave differently from free shapes and pictures: they cannot be grouped with them, which is the usual reason the Group command is grayed out."
           }
         ]
       },
       {
-        heading: "Aligning Objects",
+        heading: "Align and distribute",
         blocks: [
           {
-            type: "paragraph",
-            text: "When you move objects manually, PowerPoint displays alignment guides and spacing guides to help you line them up. These guides are useful, but they are not always enough when several objects need to line up perfectly."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the objects.",
+              "Go to Shape Format (or Picture Format) › Align.",
+              "At the bottom of the menu, choose Align to Slide to line objects up with the slide's edges or center, or Align Selected Objects to line them up with each other.",
+              "Choose Align Left, Center or Right, or Align Top, Middle or Bottom.",
+              "To make the gaps equal, choose Distribute Horizontally or Distribute Vertically."
+            ]
           },
           {
             type: "paragraph",
-            text: "To align two or more objects, first select them together. Hold the Shift key while clicking each object so PowerPoint knows they should be treated as a set."
-          },
-          {
-            type: "paragraph",
-            text: "Once the objects are selected, open the Format tab and click the Align command. Then choose Align Selected Objects so PowerPoint aligns the objects relative to one another instead of to the slide itself."
-          },
-          {
-            type: "paragraph",
-            text: "After that, open the Align menu again and choose one of the six alignment options. These include Align Left, Align Center, Align Right, Align Top, Align Middle, and Align Bottom."
-          },
-          {
-            type: "paragraph",
-            text: "In this example, the pictures are aligned so they share a consistent position. This immediately makes the slide feel cleaner and easier to read."
+            text: "Smart guides help when you drag a single object, and View › Guides adds lines you can position yourself."
           }
         ]
       },
       {
-        heading: "Aligning Objects to the Slide",
+        heading: "Group and ungroup",
         blocks: [
           {
             type: "paragraph",
-            text: "Sometimes you do not want objects aligned to each other. Instead, you want them aligned to a specific area of the slide, such as the top, middle, or bottom."
-          },
-          {
-            type: "paragraph",
-            text: "To do this, open the Align menu and switch from Align Selected Objects to Align to Slide."
-          },
-          {
-            type: "paragraph",
-            text: "Once Align to Slide is selected, choose an alignment command such as Align Middle or Align Bottom. PowerPoint will position the selected objects relative to the slide itself."
-          },
-          {
-            type: "paragraph",
-            text: "This is especially helpful when you want several objects to sit neatly across a slide without guessing at their vertical position."
-          },
-          {
-            type: "tip",
-            text: "Use Align Selected Objects when objects should line up with each other. Use Align to Slide when objects should line up with the slide."
+            text: "Select the objects and choose Arrange › Group › Group, or press Ctrl+G. The group moves, resizes and copies as one object; click again inside it to select one member. Ctrl+Shift+G, or Group › Ungroup, separates it. Regroup puts the last ungrouped objects back together."
           }
         ]
       },
       {
-        heading: "Distributing Objects Evenly",
+        heading: "Layers and the Selection Pane",
         blocks: [
           {
             type: "paragraph",
-            text: "Even after objects are aligned, they may still have uneven spacing between them. Distribution commands solve that problem by placing equal distance between each selected object."
+            text: "Objects stack in the order they were added. Bring Forward, Bring to Front, Send Backward and Send to Back in the Arrange group change an object's layer."
           },
           {
             type: "paragraph",
-            text: "If your objects are arranged in a row, use Distribute Horizontally. If they are arranged in a column, use Distribute Vertically."
+            text: "Open the Selection Pane with Arrange › Selection Pane, or Alt+F10:"
+          },
+          {
+            type: "list",
+            items: [
+              "The list runs from the top layer down. Drag names to restack.",
+              "Click the eye icon to hide an object while you work.",
+              "Double-click a name to rename it, so \"Step 1\" replaces \"Rectangle 12\"."
+            ]
           },
           {
             type: "paragraph",
-            text: "You can use distribution with either Align to Slide or Align Selected Objects, depending on whether the spacing should be based on the full slide or just the selected items."
-          },
-          {
-            type: "paragraph",
-            text: "This is one of the fastest ways to make a row of pictures or icons look professionally arranged."
+            text: "Screen readers read objects in their layer order, starting from the bottom of this list, so meaningful names and a sensible order matter. Review › Check Accessibility › Reading Order Pane shows that order directly."
           }
         ]
       },
       {
-        heading: "Grouping Objects",
+        heading: "Rotate and flip",
         blocks: [
           {
             type: "paragraph",
-            text: "Grouping lets you combine multiple objects into one object. After grouping, the objects can be moved or resized together instead of one at a time."
-          },
-          {
-            type: "paragraph",
-            text: "This is useful when you have finished arranging several objects and want them to stay together as a unit."
-          },
-          {
-            type: "paragraph",
-            text: "Select the objects you want to group, then go to Format and choose Group. PowerPoint will place a single selection box around the entire set."
-          },
-          {
-            type: "paragraph",
-            text: "Once grouped, the pictures behave like one larger object. You can move them together, resize them together, and rotate them together."
-          },
-          {
-            type: "callout",
-            variant: "warning",
-            text: "Placeholders cannot be grouped. If the Group command is disabled, one or more of the selected items may still be inside a placeholder."
-          },
-          {
-            type: "paragraph",
-            text: "If that happens, reinsert the images using the Pictures command on the Insert tab instead of the placeholder picture icon."
-          }
-        ]
-      },
-      {
-        heading: "Ungrouping Objects",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you need to edit one object inside a group, you can ungroup the set. This separates the objects so each item can be selected individually again."
-          },
-          {
-            type: "paragraph",
-            text: "After ungrouping, the objects return to individual items and can be moved, resized, or reformatted independently."
-          }
-        ]
-      },
-      {
-        heading: "Ordering Objects and Understanding Layers",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When objects overlap on a slide, their order determines what appears in front and what appears behind. PowerPoint stacks objects in levels based on the order in which they were inserted."
-          },
-          {
-            type: "paragraph",
-            text: "In this example, a large arrow shape sits on top of the pictures. That means it is currently on a higher layer than the images behind it."
-          },
-          {
-            type: "paragraph",
-            text: "To change the order by one level, select the object and use Bring Forward or Send Backward on the Format tab."
-          },
-          {
-            type: "paragraph",
-            text: "This is useful when you want gradual control over layering and only need to move the object one step."
-          }
-        ]
-      },
-      {
-        heading: "Sending Objects to the Back and Using the Selection Pane",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If an object needs to move behind several other objects, it is usually faster to use the drop-down menu and select Send to Back instead of clicking Send Backward multiple times."
-          },
-          {
-            type: "paragraph",
-            text: "After sending the arrow backward, the pictures become more visible and the design begins to make more sense visually."
-          },
-          {
-            type: "paragraph",
-            text: "When several objects overlap, selecting the right one can become difficult. The Selection Pane gives you a list of all objects on the slide so you can select and reorder them more precisely."
-          },
-          {
-            type: "paragraph",
-            text: "This is especially helpful in layered slides where clicking directly on the object is difficult."
-          }
-        ]
-      },
-      {
-        heading: "Rotating Objects",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "In addition to aligning and ordering objects, PowerPoint also allows you to rotate them. Rotation is useful when an image or shape needs to face a different direction or better match the design of the slide."
-          },
-          {
-            type: "paragraph",
-            text: "Select the object, go to the Format tab, click Rotate, and choose the option you want. You can rotate left, rotate right, or flip the object horizontally or vertically."
-          },
-          {
-            type: "paragraph",
-            text: "In this lesson, the food image is rotated so it better fits the final slide layout and makes the arrangement feel more dynamic."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slide Examples",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Once alignment, distribution, grouping, ordering, and rotation are all working together, the slide becomes much cleaner and easier to follow."
-          },
-          {
-            type: "paragraph",
-            text: "This example shows how orderly spacing and correct layering make the design feel more intentional and professional."
+            text: "Arrange › Rotate turns an object 90 degrees left or right, or flips it horizontally or vertically. Flipping turns an arrow around without redrawing it."
           }
         ]
       },
@@ -1012,6 +770,31 @@ export const powerpointModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation. Slide 2 has a process diagram whose pieces were placed by eye, and slide 3 has a set of pictures and labels."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "On slide 2, align the four step boxes to their middles and distribute them horizontally.",
+          "The arrows point the wrong way. Flip them horizontally.",
+          "Open the Selection Pane and rename the boxes Step 1 to Step 4 and the background panel Background. Send the background to the back.",
+          "Group the boxes and arrows with the keyboard shortcut, then center the group on the slide with Align to Slide.",
+          "On slide 3, select the three pictures and align their tops, then distribute them across the slide.",
+          "Hide the extra label you do not need with the eye icon in the Selection Pane, then delete it.",
+          "Try to group a picture with the title placeholder, and explain in one sentence why it does not work."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Process Diagram.pptx",
+        url: "/practice/powerpoint/aligning-grouping-objects/Lakeside%20Process%20Diagram.pptx"
       }
     ]
   }

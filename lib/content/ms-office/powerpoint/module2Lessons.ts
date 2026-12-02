@@ -65,108 +65,103 @@ export const powerpointModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Selecting Text",
+        heading: "Select and edit text",
         blocks: [
           {
             type: "paragraph",
-            text: "Before you can edit or move text in PowerPoint, you first need to select it. Selecting text allows you to copy it, delete it, format it, or move it to another location on the slide."
+            text: "Click inside a placeholder or text box to place the insertion point, then type. The selection shortcuts from Word work here too: double-click a word, triple-click a paragraph, Shift+click to extend, Ctrl+A to select all the text in the box."
           },
           {
             type: "paragraph",
-            text: "Dragging works, and there are faster ways worth knowing: double-click selects a word, triple-click selects a paragraph, and Ctrl+A selects everything in the placeholder. Precise selection matters because PowerPoint applies formatting to exactly what is highlighted — a stray trailing space picked up in the selection is how one word ends up a different size."
+            text: "There are two ways to select a placeholder, and they act differently:"
           },
           {
-            type: "paragraph",
-            text: "Once the text is highlighted, PowerPoint knows that any commands you choose will apply to that selection."
+            type: "list",
+            items: [
+              "**Click inside it.** The border is dashed and commands apply to the text you select.",
+              "**Click its border.** The border turns solid and commands apply to all the text in the box at once. Pressing Delete now removes the whole box."
+            ]
           }
         ]
       },
       {
-        heading: "Copying and Pasting Text",
+        heading: "Cut, copy, paste and drag",
         blocks: [
           {
             type: "paragraph",
-            text: "Copy leaves the original in place; cut removes it. The keyboard versions are worth using — Ctrl+C, Ctrl+X, Ctrl+V — because they work identically in Word, Excel, and your browser."
+            text: "Ctrl+X, Ctrl+C and Ctrl+V cut, copy and paste as in any Office app. After pasting, the Paste Options button offers:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Use Destination Theme** to make the text match this presentation.",
+              "**Keep Source Formatting** to keep the look it had where you copied it.",
+              "**Picture** to paste the text as an image (avoid this; it cannot be edited or read aloud).",
+              "**Keep Text Only** to bring just the words."
+            ]
           },
           {
             type: "paragraph",
-            text: "First select the text you want to copy. Then click the Copy command in the Clipboard group on the Home tab."
-          },
-          {
-            type: "paragraph",
-            text: "Pasting normally brings the source formatting with it, which is why text copied from a web page arrives in the wrong font on a colored background. Paste Options > Keep Text Only (on the Home tab's Paste arrow, on the right-click menu, or on the Paste Options button that appears after pasting) brings the words and leaves the formatting behind. Unlike in Word, Ctrl+Shift+V does not do this in PowerPoint: it pastes formatting you copied with Ctrl+Shift+C. On a slide, where consistency is most of what looks professional, that is almost always what you want."
-          },
-          {
-            type: "paragraph",
-            text: "The copied text will appear in the new location while the original text remains unchanged."
+            text: "To move text, select it and drag it to a new spot, in the same placeholder or another one. Hold Ctrl as you drop to copy instead."
           }
         ]
       },
       {
-        heading: "Cutting and Pasting Text",
+        heading: "Format text",
         blocks: [
           {
             type: "paragraph",
-            text: "If you want to move text instead of copying it, you can use the Cut command. Cutting removes the selected text and places it on the clipboard."
+            text: "The Font group on the Home tab sets font, size, bold, italic, underline, shadow, strikethrough, character spacing, change case and font color. Increase and Decrease Font Size step the size up and down, and Clear All Formatting returns text to the placeholder's style. Format Painter copies formatting from one piece of text to another, just as in Word."
           },
           {
             type: "paragraph",
-            text: "Select the text you want to move, then click the Cut command on the Home tab."
-          },
-          {
-            type: "paragraph",
-            text: "Place the insertion point where the text should appear, then click Paste."
-          },
-          {
-            type: "paragraph",
-            text: "The text will appear in its new location and will be removed from its original position."
+            text: "Formatting placeholder text by hand on one slide makes it inconsistent with the rest of the deck. When the same change should apply everywhere, such as a different title font, change it once in Slide Master view (Module 3) instead."
           }
         ]
       },
       {
-        heading: "Dragging and Dropping Text",
+        heading: "When text does not fit",
         blocks: [
           {
             type: "paragraph",
-            text: "Another quick way to move text is by dragging and dropping it. This allows you to move text directly without using the Ribbon commands."
+            text: "As text overflows a placeholder, PowerPoint shrinks it to fit, and the AutoFit Options button appears at the box's bottom-left. Click it to choose:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Option",
+              "Result"
+            ],
+            rows: [
+              [
+                "AutoFit Text to Placeholder",
+                "Keep shrinking the text (the default)"
+              ],
+              [
+                "Stop Fitting Text to This Placeholder",
+                "Let the text run past the edge"
+              ],
+              [
+                "Split Text Between Two Slides",
+                "Move the second half to a new slide with the same title"
+              ],
+              [
+                "Continue on a New Slide",
+                "Start a new slide for the extra text"
+              ],
+              [
+                "Change to Two Columns",
+                "Arrange the text in two columns"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "First select the text you want to move. Then click and drag the selected text to a new location within the text box."
+            text: "Shrinking text is a warning sign. Text small enough to fit too many bullets is too small to read from the back of a room. Split the slide or cut words instead."
           },
           {
-            type: "paragraph",
-            text: "When you release the mouse, the text will move to the new location."
-          }
-        ]
-      },
-      {
-        heading: "Formatting Text",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Emphasis works by contrast, which makes it a budget. Bold one phrase on a slide and the eye goes there; bold six and you have emphasized nothing. Before formatting anything, decide which single thing the audience should see first."
-          },
-          {
-            type: "paragraph",
-            text: "Prefer the placeholder's own styling to manual formatting wherever you can. Text typed into a layout placeholder inherits size, font, and position from the Slide Master, so it matches every other slide automatically. Formatting applied by hand has to be repeated, and it drifts."
-          },
-          {
-            type: "paragraph",
-            text: "Bold for emphasis, and use it sparingly. Avoid underline entirely on a slide: readers read underlined text as a hyperlink and some will wait for it to do something. Italic is harder to read when projected, so keep italic runs short."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slide Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After editing and formatting the text, the slide will appear more organized and easier to read."
-          },
-          {
-            type: "paragraph",
-            text: "The example below shows how the slide should look after rearranging the list and formatting the text."
+            type: "tip",
+            text: "A good slide supports what you say rather than repeating it. Aim for a few words per line and no more than about six lines; put the rest in your speaker notes."
           }
         ]
       },
@@ -192,6 +187,31 @@ export const powerpointModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Slide 3 has far too much text and PowerPoint has shrunk it. Use the AutoFit Options button to split the text between two slides, then shorten each bullet to eight words or fewer.",
+          "Move the bullet that is in the wrong place on slide 2 by dragging it.",
+          "Copy the paragraph from the Word document text on slide 5 (it was pasted with its own font and color). Paste it again on the same slide using Keep Text Only, then delete the original.",
+          "Change the title on slide 4 to Capitalize Each Word with Change Case, and fix any short words that should stay lowercase.",
+          "Use Format Painter to make the highlighted phrase on slide 2 match the one on slide 4.",
+          "Slide 6's title was formatted by hand. Clear its formatting so it matches the other titles.",
+          "Move the extra sentences you cut in step 1 into the speaker notes."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Patient Class.pptx",
+        url: "/practice/powerpoint/powerpoint-text-basics/Lakeside%20Patient%20Class.pptx"
       }
     ]
   },
@@ -232,88 +252,70 @@ export const powerpointModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Bulleted Lists",
+        heading: "Bullets and numbers on slides",
         blocks: [
           {
             type: "paragraph",
-            text: "Bulleted lists are commonly used in PowerPoint to organize information into clear and easy-to-read points."
+            text: "Content placeholders start with bullets already on. Each time you press Enter, a new bullet starts. To change or remove bullets, select the list and use Bullets or Numbering in the Paragraph group on the Home tab."
           },
           {
             type: "paragraph",
-            text: "To add bullets, select the text you want to format and click the Bullets command in the Paragraph group on the Home tab."
-          },
-          {
-            type: "paragraph",
-            text: "You can also click the drop-down arrow next to the Bullets command to choose from different bullet styles."
+            text: "Use numbers when the order matters, such as steps in a procedure. Use bullets when it does not."
           }
         ]
       },
       {
-        heading: "Choosing a Bullet Style",
+        heading: "Change the bullet or number style",
         blocks: [
           {
-            type: "paragraph",
-            text: "PowerPoint includes several built-in bullet styles such as circles, squares, arrows, and checkmarks."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the list (click its placeholder's border to select all of it).",
+              "Click the arrow beside Bullets or Numbering and pick a style from the gallery.",
+              "For more control, choose Bullets and Numbering at the bottom of the gallery (see below)."
+            ]
           },
           {
-            type: "paragraph",
-            text: "Selecting a style immediately updates the appearance of the list."
+            type: "list",
+            items: [
+              "**Size** sets the bullet's size as a percentage of the text.",
+              "**Color** sets its color; theme colors follow the theme.",
+              "**Customize** picks any symbol from any font.",
+              "**Picture** uses an image as the bullet.",
+              "**Start at**, on the Numbered tab, sets the first number."
+            ]
           }
         ]
       },
       {
-        heading: "Customizing Bullets",
+        heading: "Change list levels",
         blocks: [
           {
             type: "paragraph",
-            text: "If you want more control over the appearance of your bullets, you can open the Bullets and Numbering dialog box."
+            text: "Press Tab at the start of an item to demote it one level (indented, smaller, often a different bullet), and Shift+Tab to promote it. Alt+Shift+Right Arrow and Alt+Shift+Left Arrow do the same from anywhere in the line. The Increase List Level and Decrease List Level buttons in the Paragraph group work too."
           },
           {
             type: "paragraph",
-            text: "From here you can change the bullet style, adjust the size, or select a different color."
-          },
-          {
-            type: "paragraph",
-            text: "You can also click Customize to choose symbols or other bullet characters."
+            text: "Two levels are usually the most an audience can follow on a slide."
           }
         ]
       },
       {
-        heading: "Numbered Lists",
+        heading: "Continue numbering across slides",
         blocks: [
           {
             type: "paragraph",
-            text: "Numbered lists are useful when presenting steps, instructions, or information that should appear in a specific order."
-          },
-          {
-            type: "paragraph",
-            text: "To apply numbering, select the text and click the Numbering command on the Home tab."
-          },
-          {
-            type: "paragraph",
-            text: "Click the drop-down arrow next to the Numbering button to choose from different numbering formats."
+            text: "Each placeholder numbers from 1. When a list continues from an earlier slide, open Bullets and Numbering, go to the Numbered tab, and set Start at to the next number."
           }
         ]
       },
       {
-        heading: "Continuing Numbering",
+        heading: "Turn a list into a diagram",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint does not continue numbering from one slide to the next; each slide's list starts at 1."
-          },
-          {
-            type: "paragraph",
-            text: "To continue a list on a new slide, open the Bullets and Numbering dialog box and set Start At to the next number."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slide Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After applying bullets or numbering and customizing the formatting, your slide will look more organized and easier for your audience to read."
+            text: "A list of steps, a cycle or a hierarchy often reads better as a diagram. Select the list and click Convert to SmartArt in the Paragraph group, then point at the designs to preview them. Each first-level item becomes a shape; second-level items go inside or beside it. The Using SmartArt lesson covers SmartArt in detail."
           }
         ]
       },
@@ -339,6 +341,31 @@ export const powerpointModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "The steps on slide 2 are in order. Change them to a numbered list with the A. B. C. style.",
+          "The steps on slide 3 continue from slide 2. Number them so they start where slide 2 left off.",
+          "Change the bullets on slide 4 to a symbol of your choice from the Wingdings font, at 90% of the text size, in a theme color.",
+          "On slide 5, demote the details under each heading with Alt+Shift+Right Arrow, so the list has two levels.",
+          "Promote one item on slide 5 that should be a heading.",
+          "Convert the list on slide 6 to a SmartArt process diagram and choose a design that shows the order clearly.",
+          "Remove the bullets from the closing slide's single sentence."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Check-In Steps.pptx",
+        url: "/practice/powerpoint/powerpoint-lists/Lakeside%20Check-In%20Steps.pptx"
       }
     ]
   },
@@ -376,119 +403,78 @@ export const powerpointModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Indents and Spacing Matter",
+        heading: "Show the ruler and read the markers",
         blocks: [
           {
             type: "paragraph",
-            text: "Indentation and line spacing help organize text so information is easier for your audience to read."
-          },
-          {
-            type: "paragraph",
-            text: "Indentation creates hierarchy within lists and paragraphs, while line spacing controls the vertical distance between lines of text."
+            text: "View › Ruler shows a ruler above the slide. Click in a list, and the ruler shows indent markers for each list level: the top triangle for where the bullet sits, the bottom triangle for where the text starts, and the small rectangle to move both together. Dragging the bottom triangle changes the space between bullet and text."
           }
         ]
       },
       {
-        heading: "Showing the Ruler",
+        heading: "Set indents exactly",
         blocks: [
           {
-            type: "paragraph",
-            text: "The ruler provides visual controls that allow you to adjust indentation precisely."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the paragraphs.",
+              "Click the small arrow at the bottom-right of the Paragraph group to open the Paragraph dialog box.",
+              "Under Indentation, set Before text (the distance from the placeholder's edge) and choose Special: Hanging or First line, with a distance in By.",
+              "Click OK."
+            ]
           },
           {
             type: "paragraph",
-            text: "If the ruler is not visible, go to the View tab and check the Ruler option."
+            text: "A hanging indent is what keeps the second line of a bullet lined up with the text above it, rather than under the bullet."
           }
         ]
       },
       {
-        heading: "Understanding Indent Markers",
+        heading: "Line spacing",
         blocks: [
           {
             type: "paragraph",
-            text: "The ruler contains several markers that control how text is indented."
-          },
-          {
-            type: "paragraph",
-            text: "The first-line indent marker controls where the first line of a paragraph begins."
-          },
-          {
-            type: "paragraph",
-            text: "The hanging indent marker controls the indentation of every line except the first."
-          },
-          {
-            type: "paragraph",
-            text: "The left indent marker moves the entire paragraph inward."
+            text: "Click Line Spacing in the Paragraph group and choose 1.0, 1.5, 2.0, 2.5 or 3.0. Line Spacing Options opens the Paragraph dialog box, where Line Spacing offers Single, 1.5 lines, Double, Exactly (a fixed height in points) and Multiple (any value, such as 1.2)."
           }
         ]
       },
       {
-        heading: "Adjusting Indentation",
+        heading: "Space between paragraphs",
         blocks: [
           {
             type: "paragraph",
-            text: "You can adjust bullet alignment by dragging the indent markers on the ruler."
+            text: "In the same dialog box, Spacing Before and After add space above or below each paragraph, in points. A few points after each bullet separates items without making the lines inside a bullet drift apart."
+          }
+        ]
+      },
+      {
+        heading: "Use space to make slides readable",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "White space is what lets an audience read a slide from across a room. If you have to squeeze line spacing below single or shrink the text to fit, the slide has too much on it; split it or cut words rather than spacing it tighter."
           },
           {
-            type: "paragraph",
-            text: "This allows you to control how far bullet points and text appear from the left side of the slide."
-          }
-        ]
-      },
-      {
-        heading: "Using Hanging Indents",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The hanging indent marker controls how lines wrap after the first line of text."
-          }
-        ]
-      },
-      {
-        heading: "Creating Multilevel Lists",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Indentation can also be used to create multilevel lists that organize information into main topics and subtopics."
-          }
-        ]
-      },
-      {
-        heading: "Adjusting Line Spacing",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Line spacing controls how much vertical space appears between lines of text."
-          },
-          {
-            type: "paragraph",
-            text: "To change line spacing, select the text and click the Line Spacing button in the Paragraph group on the Home tab."
-          },
-          {
-            type: "paragraph",
-            text: "You can select common spacing options such as 1.0, 1.5, or 2.0."
-          }
-        ]
-      },
-      {
-        heading: "Using Line Spacing Options",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "For more precise control, open Line Spacing Options from the dropdown menu."
-          },
-          {
-            type: "paragraph",
-            text: "You can adjust spacing before and after paragraphs to improve readability."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slide Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After adjusting indentation and line spacing, the slide will appear more organized and easier to read."
+            type: "table",
+            columns: [
+              "Setting",
+              "Comfortable starting point"
+            ],
+            rows: [
+              [
+                "Line spacing inside a bullet",
+                "1.0 to 1.2"
+              ],
+              [
+                "Space after each bullet",
+                "6 to 12 points"
+              ],
+              [
+                "Bullet levels",
+                "One or two"
+              ]
+            ]
           }
         ]
       },
@@ -514,6 +500,30 @@ export const powerpointModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Turn on the ruler. On slide 2, the second lines of the bullets wrap under the bullet. Fix them with a hanging indent of 0.3 inch using the Paragraph dialog box.",
+          "On slide 3, set the list's line spacing to 1.2 using Multiple, and add 10 points after each paragraph.",
+          "Slide 4 was squeezed to fit with line spacing of 0.8. Set it back to single spacing, then fix the overcrowding by moving two items to a new slide.",
+          "On slide 5, move the whole list 0.5 inch in from the left edge with Before text, keeping the hanging indent.",
+          "Drag the bottom indent marker on slide 6 to increase the gap between bullets and text, then use Undo and set the same change exactly in the dialog box.",
+          "Compare slide 3 before and after your changes in Slide Show view, and write one sentence about the difference from the back of a room."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Infection Control Talk.pptx",
+        url: "/practice/powerpoint/indents-and-line-spacing/Lakeside%20Infection%20Control%20Talk.pptx"
       }
     ]
   },
@@ -555,83 +565,58 @@ export const powerpointModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Finding Text",
+        heading: "Find text in a presentation",
         blocks: [
           {
-            type: "paragraph",
-            text: "The Find tool allows you to search for specific words or phrases within your presentation."
-          },
-          {
-            type: "paragraph",
-            text: "This is useful when working with presentations that contain many slides or repeated information."
-          },
-          {
-            type: "paragraph",
-            text: "To use Find, go to the Home tab and click the Find command in the Editing group."
-          },
-          {
-            type: "paragraph",
-            text: "The Find dialog box will appear where you can enter the word or phrase you want to locate."
+            type: "list",
+            ordered: true,
+            items: [
+              "Press Ctrl+F, or click Find at the right end of the Home tab.",
+              "Type the word or phrase.",
+              "Click Find Next to jump to each match. PowerPoint searches the text on every slide, in placeholders, text boxes, tables and shapes.",
+              "Check Match case or Find whole words only to narrow the search."
+            ]
           }
         ]
       },
       {
-        heading: "Locating Text",
+        heading: "Replace text",
         blocks: [
           {
-            type: "paragraph",
-            text: "After entering the search text, click Find Next to move through the presentation and locate each occurrence."
+            type: "list",
+            ordered: true,
+            items: [
+              "Press Ctrl+H, or click Replace.",
+              "Type the old text in Find what and the new text in Replace with.",
+              "Click Replace to change one match at a time, or Replace All to change every match. PowerPoint reports how many it replaced."
+            ]
           },
           {
             type: "paragraph",
-            text: "When PowerPoint finds the text, it will highlight the matching word or phrase on the slide."
+            text: "Match case and Find whole words only matter as much here as in Word: replacing \"Bell\" without whole words also changes \"Campbell\" and \"doorbell\"."
           }
         ]
       },
       {
-        heading: "Using Replace",
+        heading: "Replace a font everywhere",
         blocks: [
           {
             type: "paragraph",
-            text: "The Replace feature allows you to search for text and replace it with different text automatically."
-          },
-          {
-            type: "paragraph",
-            text: "This tool is especially useful when you need to update names, dates, or repeated information across multiple slides."
-          },
-          {
-            type: "paragraph",
-            text: "To open Replace, click the Replace command in the Editing group on the Home tab."
-          },
-          {
-            type: "paragraph",
-            text: "The Replace dialog box allows you to enter both the text you want to find and the text you want to replace it with."
+            text: "Click the arrow beside Replace and choose Replace Fonts. Pick the font to replace and the new font, then click Replace. Every piece of text in that font changes, on every slide. It is a quick fix for a deck someone built in a font your organization does not use, though changing the theme fonts is the better long-term fix."
           }
         ]
       },
       {
-        heading: "Replacing Text",
+        heading: "Check that nothing was missed or broken",
         blocks: [
           {
-            type: "paragraph",
-            text: "Once the text is found, you can click Replace to change the highlighted occurrence."
-          },
-          {
-            type: "paragraph",
-            text: "If you want PowerPoint to replace every occurrence of the text in the presentation, click Replace All."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slide Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After replacing the text, the updated content will appear throughout the presentation."
-          },
-          {
-            type: "paragraph",
-            text: "This allows you to quickly update repeated information without manually editing each slide."
+            type: "list",
+            items: [
+              "Find cannot read words that are part of a picture, such as a screenshot or a logo. Look through the slides for pictures that show the old text.",
+              "Replacing a word can make a line longer and push text out of its placeholder. Look at every slide that changed.",
+              "Outline View shows the text of every title and content placeholder in one list, which is a fast way to check a replacement.",
+              "Check the speaker notes too, since presenters read them aloud."
+            ]
           }
         ]
       },
@@ -657,6 +642,30 @@ export const powerpointModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation, which was made before the office moved."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Use Find to count how many slides mention the old street name.",
+          "Replace the old street name with the new one, using Find whole words only, and write down how many replacements PowerPoint made.",
+          "The old phone extension appears in several places. Replace it, but only where it is the whole number, not part of a longer number.",
+          "Replace the font Times New Roman with the theme's body font everywhere.",
+          "One slide shows the old address in a picture. Find it and add a note to yourself in the speaker notes that the picture needs replacing.",
+          "Use Outline View to confirm the old street name is gone from all slide text, then check the speaker notes for it too."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Welcome Deck.pptx",
+        url: "/practice/powerpoint/using-find-and-replace/Lakeside%20Welcome%20Deck.pptx"
       }
     ]
   }

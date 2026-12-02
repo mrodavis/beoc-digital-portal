@@ -99,149 +99,149 @@ export const powerpointModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "PowerPoint Start Screen",
+        heading: "A tour of the PowerPoint window",
         blocks: [
           {
             type: "paragraph",
-            text: "When you open PowerPoint, the Start Screen appears. From here you can create a new presentation, choose from templates, or open recent files."
+            text: "Open PowerPoint and choose Blank Presentation. In Normal view, the window has these parts:"
           },
           {
-            type: "paragraph",
-            text: "Select Blank Presentation to open the PowerPoint editing environment and begin building your slides."
+            type: "table",
+            columns: [
+              "Part",
+              "Where it sits",
+              "What it does"
+            ],
+            rows: [
+              [
+                "Ribbon",
+                "Top of the window",
+                "Tabs of commands: Home for text and slides, Insert for pictures, tables and charts, Design for themes, Transitions and Animations for movement, Slide Show for presenting"
+              ],
+              [
+                "Thumbnail pane",
+                "Left side",
+                "A small picture of every slide. Click one to edit it; drag to reorder."
+              ],
+              [
+                "Slide pane",
+                "Center",
+                "The slide you are editing"
+              ],
+              [
+                "Notes pane",
+                "Below the slide",
+                "Speaker notes that you see while presenting and the audience does not. Click Notes on the status bar to show or hide it."
+              ],
+              [
+                "Status bar",
+                "Bottom edge",
+                "Slide number, Notes and Comments buttons, view buttons and zoom"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Understanding the PowerPoint Interface",
+        heading: "Placeholders",
         blocks: [
           {
             type: "paragraph",
-            text: "Once a presentation opens, you will see the PowerPoint interface. The main workspace includes the Ribbon, slide navigation pane, slide editing area, and status bar."
+            text: "New slides arrive with dotted boxes that say \"Click to add title\" or \"Click to add text\". These are placeholders, set by the slide's layout. Click inside one and type. A content placeholder also shows small icons for inserting a table, chart, SmartArt graphic, picture, video or icon."
           },
           {
             type: "paragraph",
-            text: "The slide pane is where you build your presentation, while the navigation pane on the left allows you to organize and switch between slides."
+            text: "Text in placeholders stays in the same position and style from slide to slide, follows the theme, and appears in Outline View and to screen readers. Text boxes you draw yourself do none of that, so use placeholders whenever the layout offers one."
           }
         ]
       },
       {
-        heading: "The Ribbon",
+        heading: "The Ribbon, Quick Access Toolbar and Search",
         blocks: [
           {
             type: "paragraph",
-            text: "The Ribbon contains the commands you use to create and edit presentations. It is organized into tabs such as Home, Insert, Design, Transitions, Animations, Slide Show, Review, and View."
-          },
-          {
-            type: "paragraph",
-            text: "Each tab contains groups of related commands. For example, the Font group contains tools for formatting text."
+            text: "These work the same way as in Word and Excel. Double-click a tab to collapse the Ribbon, use the arrow at its bottom-right for display options, add your own commands to the Quick Access Toolbar, and press Alt+Q to search for a command by name."
           }
         ]
       },
       {
-        heading: "Showing and Hiding the Ribbon",
+        heading: "Ruler, gridlines and guides",
         blocks: [
           {
             type: "paragraph",
-            text: "You can control how much of the Ribbon is visible with Ribbon Display Options, the small arrow in the lower-right corner of the Ribbon."
+            text: "On the View tab, in the Show group:"
           },
           {
             type: "list",
             items: [
-              "Full-screen mode hides the Ribbon so the slide gets as much room as possible.",
-              "Show tabs only keeps just the tab names on screen. Click a tab to see its commands.",
-              "Always show Ribbon keeps the tabs and their commands on screen all the time. This is the setting to come back to."
+              "**Ruler** shows measurements and indent markers for the text you are editing.",
+              "**Gridlines** show a grid of dots to line objects up against.",
+              "**Guides** show a horizontal and a vertical line through the center of the slide. Drag them to move them; hold Ctrl and drag to add another."
             ]
           },
           {
-            type: "tip",
-            text: "To hide the commands quickly, double-click any tab name, or right-click a tab and choose Collapse the ribbon. Double-click a tab again to bring them back."
+            type: "paragraph",
+            text: "PowerPoint also shows smart guides by itself: red dashed lines that appear while you drag an object, when it lines up with the center or edge of the slide or another object."
           }
         ]
       },
       {
-        heading: "Quick Access Toolbar",
+        heading: "Views",
         blocks: [
           {
-            type: "paragraph",
-            text: "The Quick Access Toolbar sits above the Ribbon in the title bar (you can move it below the Ribbon) and holds commonly used commands such as Save, Undo, Redo, and Start From Beginning."
+            type: "table",
+            columns: [
+              "View",
+              "Use it for"
+            ],
+            rows: [
+              [
+                "Normal",
+                "Building slides. The default."
+              ],
+              [
+                "Outline View",
+                "Reading and editing all the slide text as an outline in the left pane"
+              ],
+              [
+                "Slide Sorter",
+                "Seeing every slide as a thumbnail, reordering and organizing sections"
+              ],
+              [
+                "Notes Page",
+                "Editing speaker notes on a full-page layout, as they will print"
+              ],
+              [
+                "Reading View",
+                "Watching the slide show in a window, with the taskbar still available"
+              ],
+              [
+                "Slide Show",
+                "Presenting full screen. F5 starts from the first slide; Shift+F5 from the current one. Esc ends it."
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "You can customize the Quick Access Toolbar by clicking its Customize Quick Access Toolbar arrow and selecting additional commands. To add any Ribbon command, right-click it and choose Add to Quick Access Toolbar."
-          },
-          {
-            type: "tip",
-            text: "If you do not see the Quick Access Toolbar, it is hidden. Right-click the Ribbon and choose Show Quick Access Toolbar."
+            text: "Find them on the View tab, and Normal, Slide Sorter, Reading View and Slide Show on the status bar."
           }
         ]
       },
       {
-        heading: "Using the Search Box",
+        heading: "Zoom",
         blocks: [
           {
             type: "paragraph",
-            text: "The Search box at the top of the PowerPoint window finds commands for you. Click it (or press Alt+Q), type the name of a command or feature, and choose it from the list. It can also find help and recent files."
-          },
-          {
-            type: "paragraph",
-            text: "This is especially useful when you are learning PowerPoint and do not know where certain tools are located."
-          },
-          {
-            type: "callout",
-            variant: "version",
-            text: "Older versions of PowerPoint called this the Tell Me box (\"Tell me what you want to do\") and placed it beside the Ribbon tabs. It works the same way."
+            text: "Use the zoom slider on the status bar or View › Zoom. The Fit Slide to Current Window button, at the far right of the status bar, sizes the slide to fill the space you have."
           }
         ]
       },
       {
-        heading: "Ruler, Guides, and Gridlines",
+        heading: "Backstage view",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint includes layout tools to help align objects on your slides. These include the ruler, guides, and gridlines."
-          },
-          {
-            type: "paragraph",
-            text: "You can enable these tools from the View tab in the Ribbon under the Show group."
-          }
-        ]
-      },
-      {
-        heading: "Slide Views",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PowerPoint includes multiple slide views that change how your presentation is displayed. These include Normal view, Slide Sorter view, Reading view, and Slide Show view."
-          },
-          {
-            type: "paragraph",
-            text: "You can switch between these views using the view buttons in the bottom-right corner of the PowerPoint window."
-          }
-        ]
-      },
-      {
-        heading: "Zoom Controls",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Zoom slider located in the bottom-right corner allows you to zoom in or out of your slide."
-          },
-          {
-            type: "paragraph",
-            text: "This helps you adjust your workspace when working on detailed slide content."
-          }
-        ]
-      },
-      {
-        heading: "Backstage View",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Backstage view is accessed by clicking the File tab. It contains options for saving, printing, sharing, exporting, and managing your presentation."
-          },
-          {
-            type: "paragraph",
-            text: "This area also shows presentation information such as file size, slide count, and document properties."
+            text: "File opens Backstage view: Info, New, Open, Save, Save As, Print, Share, Export, Close and Options. Press Esc or click the back arrow to return to your slides."
           }
         ]
       },
@@ -267,6 +267,31 @@ export const powerpointModule1Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation, a short all-staff briefing."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Use Outline View to read every slide's text, and write down the one slide whose title is not in a title placeholder (it does not appear in the outline as a title).",
+          "Use Slide Sorter to count the slides, then return to Normal view.",
+          "Open the Notes pane and add a speaker note to slide 3 reminding you of one thing to say.",
+          "Turn on the guides. Add a second vertical guide and move it to the left third of the slide.",
+          "Zoom to 150%, then use Fit Slide to Current Window.",
+          "Start the slide show from slide 2 with the keyboard, move through two slides, and end it with Esc.",
+          "Use the Search box to find the command that hides a slide during the show, and hide the last slide."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside All-Staff Briefing.pptx",
+        url: "/practice/powerpoint/getting-started-with-powerpoint/Lakeside%20All-Staff%20Briefing.pptx"
       }
     ]
   },
@@ -308,73 +333,70 @@ export const powerpointModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What is OneDrive?",
+        heading: "Why a presentation belongs in the cloud",
         blocks: [
           {
             type: "paragraph",
-            text: "OneDrive is Microsoft's cloud storage service. It allows you to store presentations and other files online so you can access them from any computer, tablet, or smartphone with an internet connection."
-          },
-          {
-            type: "paragraph",
-            text: "Using OneDrive makes it easy to save, edit, and share PowerPoint presentations while keeping your files protected and backed up."
+            text: "A deck saved on your desk computer is no use when you are presenting from the conference room computer, a laptop or a borrowed machine. Saved in OneDrive, the same file opens anywhere you sign in, and coworkers can review or edit it without email attachments."
           }
         ]
       },
       {
-        heading: "Signing in to PowerPoint",
+        heading: "Sign in and save",
         blocks: [
-          {
-            type: "paragraph",
-            text: "To use OneDrive features, you need to sign in with a Microsoft account. Click the Sign in button in the upper-right corner of the PowerPoint window."
-          },
-          {
-            type: "paragraph",
-            text: "After signing in, PowerPoint connects to your OneDrive storage so you can save presentations online and access them across devices."
-          }
-        ]
-      },
-      {
-        heading: "Benefits of Using OneDrive",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Once you sign in, OneDrive provides several powerful advantages for managing presentations."
-          },
           {
             type: "list",
-            ordered: false,
+            ordered: true,
             items: [
-              "Access files anywhere from any device connected to the internet.",
-              "Back up presentations safely in the cloud.",
-              "Share files with coworkers or classmates.",
-              "Collaborate on presentations with multiple people at the same time."
+              "Check that PowerPoint is signed in: your name or picture should appear at the top-right. File › Account shows which account.",
+              "Press Ctrl+S or go to File › Save As.",
+              "Type a name, choose OneDrive as the location, and pick a folder.",
+              "Click Save. The AutoSave switch at the top-left turns on."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "AutoSave, version history and sharing work the same way they do in Word and Excel. They need the file in OneDrive or SharePoint, a signed-in account and the .pptx format."
+          }
+        ]
+      },
+      {
+        heading: "Open a presentation from another computer",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "In PowerPoint, go to File › Open › OneDrive.",
+              "In a browser, sign in at onedrive.com or office.com and click the file to open it in PowerPoint for the web, which can edit and present with no installation.",
+              "On a phone or tablet, use the PowerPoint app."
             ]
           }
         ]
       },
       {
-        heading: "Saving Presentations to OneDrive",
+        heading: "Share for review",
         blocks: [
           {
             type: "paragraph",
-            text: "When you save a presentation, you can choose OneDrive as the storage location. This allows the file to sync automatically with your Microsoft account."
-          },
-          {
-            type: "paragraph",
-            text: "Click File → Save As and choose OneDrive instead of saving directly to your computer."
+            text: "Click Share, enter names or addresses, choose Can view or Can edit, and send. Copy link gives you a link to paste into a meeting invitation. Reviewers can add comments while you keep working."
           }
         ]
       },
       {
-        heading: "Opening Files from OneDrive",
+        heading: "Plan for no network",
         blocks: [
           {
             type: "paragraph",
-            text: "Once your presentations are stored in OneDrive, you can open them from any device. Simply sign into PowerPoint and choose OneDrive when opening a file."
+            text: "Cloud files need a connection, and meeting rooms do not always have one. Before an important talk:"
           },
           {
-            type: "paragraph",
-            text: "You can still save files locally to your computer, but OneDrive provides additional convenience and protection."
+            type: "list",
+            items: [
+              "Open the presentation on the computer you will use, ahead of time, so a copy is downloaded and fonts and videos are checked.",
+              "Keep a local copy on the laptop or a USB drive: File › Save a Copy, and choose This PC.",
+              "Export a PDF (File › Export › Create PDF/XPS Document) as a fallback that opens on almost any computer, without animations or video.",
+              "If the deck uses unusual fonts, check File › Options › Save › Embed fonts in the file, so the slides look the same on a computer that does not have them."
+            ]
           }
         ]
       },
@@ -399,6 +421,20 @@ export const powerpointModule1Lessons: Lesson[] = [
               "Sharing permissions are something you set deliberately. Saving to OneDrive does not lock a file against editing."
             ]
           }
+        ]
+      }
+    ],
+    challenge: [
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Create a two-slide presentation: a title slide for a staff meeting at Lakeside Medical Associates, and a slide with three agenda items.",
+          "Save it to OneDrive as \"Lakeside Meeting Agenda\" and confirm AutoSave is on.",
+          "Open the presentation in a browser at onedrive.com and change one agenda item in PowerPoint for the web. Reopen it in desktop PowerPoint and confirm the change.",
+          "Copy a sharing link set to view only and paste it into a new email or chat message to yourself.",
+          "Make an offline backup: save a copy to This PC and export a PDF.",
+          "Turn on Embed fonts in the file, and explain in one sentence why you would do this before presenting on someone else's computer."
         ]
       }
     ]
@@ -437,80 +473,69 @@ export const powerpointModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Creating a New Presentation",
+        heading: "Start a new presentation",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint files are called presentations. When starting a new project, you will usually begin with a blank presentation."
-          },
-          {
-            type: "paragraph",
-            text: "To create a new presentation, click the File tab to open Backstage view, then select New and choose Blank Presentation."
+            text: "On the Home screen, click Blank Presentation. If PowerPoint is already open, press Ctrl+N, or go to File › New › Blank Presentation."
           }
         ]
       },
       {
-        heading: "Using Templates",
+        heading: "Start from a theme or template",
         blocks: [
           {
-            type: "paragraph",
-            text: "Templates are predesigned presentations that allow you to quickly start a slideshow with built-in formatting, layouts, and color themes."
+            type: "list",
+            items: [
+              "**Themes** supply colors, fonts and slide backgrounds but no content. Pick one on the Home screen or under File › New and choose a color variation.",
+              "**Templates** supply a design plus sample slides with suggested content, such as a training deck or project status report."
+            ]
           },
           {
             type: "paragraph",
-            text: "From the New screen in Backstage view, you can search for templates using the search bar or choose from suggested templates."
+            text: "To use one, go to File › New, browse or search (for example \"training\" or \"status report\"), click a thumbnail to preview it, and click Create."
+          },
+          {
+            type: "tip",
+            text: "Judge a template by your content, not its cover. Click through the sample slides: if most of the layouts do not fit what you need to say, a simple theme will serve you better."
           }
         ]
       },
       {
-        heading: "Opening Existing Presentations",
+        heading: "Open an existing presentation",
         blocks: [
           {
             type: "paragraph",
-            text: "You can open presentations that have already been saved on your computer or OneDrive."
-          },
-          {
-            type: "paragraph",
-            text: "Click File → Open to view recent files or browse your computer to locate a presentation."
+            text: "Press Ctrl+O or go to File › Open. Choose from the Recent list, or a location such as OneDrive or This PC, or click Browse. Point at a file in the Recent list and click its pin to keep it in the Pinned section."
           }
         ]
       },
       {
-        heading: "Pinning Presentations",
+        heading: "Compatibility Mode and converting",
         blocks: [
           {
             type: "paragraph",
-            text: "If you frequently use the same presentation, you can pin it to the Recent list so it stays easy to access."
+            text: "Presentations made in PowerPoint 2003 and earlier use the .ppt format and open in Compatibility Mode, shown in the title bar. Some newer features, such as certain transitions, are unavailable."
+          },
+          {
+            type: "list",
+            items: [
+              "**File › Info › Convert** replaces the file with a modern .pptx version.",
+              "**File › Save As**, choosing PowerPoint Presentation (*.pptx), keeps the old file and makes a converted copy."
+            ]
           },
           {
             type: "paragraph",
-            text: "Hover your mouse over a recent file and click the pushpin icon to pin the presentation."
+            text: "Check the converted deck slide by slide; fonts and layouts can shift slightly."
           }
         ]
       },
       {
-        heading: "Understanding Compatibility Mode",
+        heading: "Make your own template",
         blocks: [
           {
             type: "paragraph",
-            text: "If you open a presentation created in an older version of PowerPoint, it may open in Compatibility Mode."
-          },
-          {
-            type: "paragraph",
-            text: "Compatibility Mode disables certain newer features so the presentation remains compatible with older versions of PowerPoint."
-          }
-        ]
-      },
-      {
-        heading: "Converting a Presentation",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To access newer PowerPoint features, you can convert a presentation from Compatibility Mode to the latest file format."
-          },
-          {
-            type: "paragraph",
-            text: "Open Backstage view, click Convert, and save the presentation as the newer format."
+            text: "When your office uses the same deck structure again and again, save a finished, cleaned-up deck as a template: File › Save As, and choose PowerPoint Template (*.potx) as the type. PowerPoint saves it in your Custom Office Templates folder, and it appears under File › New › Personal. Opening it starts a new, untitled presentation based on it."
           }
         ]
       },
@@ -536,6 +561,30 @@ export const powerpointModule1Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, an old presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open it and confirm Compatibility Mode appears in the title bar.",
+          "Save a converted copy named \"Lakeside Orientation (Updated)\" as a PowerPoint Presentation, keeping the original.",
+          "Click through the converted copy and note one thing that looks out of date.",
+          "Pin the converted copy to the Recent list.",
+          "Create a new presentation from a template that fits a monthly staff update. Delete the sample slides you would not use, and write down how many were left.",
+          "Replace the title and subtitle with your own text and save the result as a PowerPoint Template named \"Lakeside Monthly Update\". Open a new presentation from it under File › New › Personal."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Orientation (old).ppt",
+        url: "/practice/powerpoint/creating-and-opening-presentations/Lakeside%20Orientation%20(old).ppt"
       }
     ]
   },
@@ -605,112 +654,112 @@ export const powerpointModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Saving a Presentation",
+        heading: "Save and Save As",
         blocks: [
           {
             type: "paragraph",
-            text: "Where you save decides what you can do later. A file on the computer's own drive is reachable only from that machine, and is gone if the drive fails. A file in OneDrive follows you to any device you sign in on, keeps a version history you can roll back, and is the only kind of file AutoSave and co-authoring work on. For a presentation you will build over several sessions, or deliver from a room's machine rather than your own, save to OneDrive from the start."
+            text: "Ctrl+S saves your changes to the open file; the first time, it asks for a name and location. F12, or File › Save As, saves a new file and leaves the original alone. When AutoSave is on in OneDrive, the menu shows Save a Copy instead."
+          }
+        ]
+      },
+      {
+        heading: "Choose a format for how the deck will be used",
+        blocks: [
+          {
+            type: "table",
+            columns: [
+              "Format",
+              "Extension",
+              "Use it when"
+            ],
+            rows: [
+              [
+                "PowerPoint Presentation",
+                ".pptx",
+                "You or others will keep editing it"
+              ],
+              [
+                "PowerPoint Show",
+                ".ppsx",
+                "It should open straight into the slide show, such as a lobby screen"
+              ],
+              [
+                "PowerPoint Template",
+                ".potx",
+                "It is a starting point for future decks"
+              ],
+              [
+                "PDF",
+                ".pdf",
+                "People need to read it, not edit it, or may not have PowerPoint"
+              ],
+              [
+                "MPEG-4 Video",
+                ".mp4",
+                "People will watch it without a presenter"
+              ],
+              [
+                "PNG or JPEG",
+                ".png, .jpg",
+                "You need one slide as a picture, for a website or social post"
+              ],
+              [
+                "PowerPoint 97-2003",
+                ".ppt",
+                "Only for very old software"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Export a PDF or handouts",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to File › Export › Create PDF/XPS Document › Create PDF/XPS.",
+              "Click Options. Under Publish what, choose Slides, or Handouts with several slides per page, or Notes pages to include speaker notes.",
+              "Choose a name and location, and click Publish."
+            ]
           },
           {
             type: "paragraph",
-            text: "Click the File tab to open Backstage view and access the Save and Save As commands."
+            text: "A PDF keeps the layout and fonts but not animations, transitions, video or audio."
           }
         ]
       },
       {
-        heading: "Using the Save Command",
+        heading: "Export a video",
         blocks: [
           {
-            type: "paragraph",
-            text: "Save writes over the file you opened. That is what you want when you are updating your own work — and it is exactly the wrong thing when you opened an existing deck to build a new one from it. Whenever a file is your starting point rather than your subject, use Save As first, before you change anything."
-          },
-          {
-            type: "paragraph",
-            text: "The first Save always opens Save As, because PowerPoint has nowhere to write to yet. After that it saves silently, which is why the Save-As-first habit matters: once the file has a name, a reflexive Ctrl+S goes straight into it with no prompt."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to File › Export › Create a Video.",
+              "Choose a quality. Higher quality means a larger file; Full HD (1080p) suits most screens.",
+              "Choose whether to use recorded timings and narrations, or set the seconds to spend on each slide.",
+              "Click Create Video, choose a name and location, and save. Larger decks can take several minutes; the status bar shows progress."
+            ]
           }
         ]
       },
       {
-        heading: "Using Save As",
+        heading: "Save a slide as a picture",
         blocks: [
           {
             type: "paragraph",
-            text: "Save As creates a new file and leaves the original untouched. Do it before you edit, not after. Renaming a file you have already changed does not restore the original, and the deck you overwrote may have been the one someone else needed."
-          },
-          {
-            type: "paragraph",
-            text: "From the Save As screen you can choose to store the presentation on OneDrive, your computer, or another location."
+            text: "File › Save As, then choose PNG Portable Network Graphics Format or JPEG File Interchange Format as the type. PowerPoint asks whether to export all slides or just this one."
           }
         ]
       },
       {
-        heading: "Entering a File Name",
+        heading: "Recover unsaved work",
         blocks: [
           {
             type: "paragraph",
-            text: "Name the file so a stranger could identify it in a folder list: subject, audience, and date in year-month order — \"2026-10-14 Staff Orientation - New Hires.pptx\". Year-first dates sort chronologically automatically. \"Presentation1 final v2 FINAL.pptx\" is the file nobody can find in March."
-          }
-        ]
-      },
-      {
-        heading: "Choosing a File Type",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Match the format to what the recipient needs to do. A .pptx is editable — right for a colleague who will revise it, and wrong for a deck you do not want altered. A PowerPoint Show (.ppsx) opens straight into the slide show, which suits handing a deck to someone who will present but not edit. A PDF opens anywhere, locks the layout, and drops animation and video."
-          }
-        ]
-      },
-      {
-        heading: "Exporting Presentations",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Export produces a copy in another format and leaves your .pptx alone. Video is the one worth knowing: it preserves animation, timing, and narration, so a deck people watch without you keeps working. It also takes minutes to render on a long deck, so do it before the day you need it."
-          }
-        ]
-      },
-      {
-        heading: "Sharing Presentations",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Sharing requires the file to be in OneDrive or SharePoint — that is what a share link points at. If the Share button offers to upload first, it is telling you the file is currently local and cannot be shared as a link."
-          },
-          {
-            type: "paragraph",
-            text: "Choose the permission deliberately. \"Can view\" is right for most recipients; \"can edit\" is for genuine co-authors. And permissions outlive the task — a link shared for one afternoon still works next year unless someone removes it. When a project ends, check who still has access to anything sensitive and remove anyone who no longer needs it."
-          }
-        ]
-      },
-      {
-        heading: "Recovering Unsaved Presentations",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "AutoRecover is a safety net, not a save. It keeps periodic snapshots so a crash costs you minutes rather than hours, and it is not a substitute for saving. Check the interval under File > Options > Save and set it to match how much work you could bear to redo."
-          },
-          {
-            type: "paragraph",
-            text: "Go to File → Info → Manage Presentation and choose Recover Unsaved Presentations."
-          }
-        ]
-      },
-      {
-        heading: "Document Recovery",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Open the recovered version and check it before you close the pane — once you dismiss it, the recovery files are cleared. Compare it against the last version you saved, since the recovered copy may be newer or older depending on when the snapshot was taken."
-          }
-        ]
-      },
-      {
-        heading: "PowerPoint Save Options",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Two settings are worth changing once. Set the AutoRecover interval to five minutes rather than the default ten. And set the default save location to OneDrive, so the safe choice is the one that happens when you are not thinking about it."
+            text: "AutoRecover saves a backup every few minutes for files not in OneDrive; set the interval in File › Options › Save. After a crash, the Document Recovery pane lists recovered versions when PowerPoint restarts. For a presentation you closed without saving, go to File › Info › Manage Presentation › Recover Unsaved Presentations."
           }
         ]
       },
@@ -736,6 +785,31 @@ export const powerpointModule1Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation, a short orientation deck."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Save your own copy named with today's date and \"Orientation\" using Save As.",
+          "Export a PDF handout with three slides per page for people who want to take notes.",
+          "Export a second PDF of the notes pages, so a substitute presenter can see what to say.",
+          "Save a copy as a PowerPoint Show for the waiting room screen. Open it from File Explorer and note how it opens.",
+          "Export the title slide alone as a PNG picture.",
+          "Create a video in HD (720p) with 4 seconds per slide. Play it and check one slide's timing.",
+          "Set AutoRecover to every 5 minutes."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Orientation Deck.pptx",
+        url: "/practice/powerpoint/saving-presentations/Lakeside%20Orientation%20Deck.pptx"
       }
     ]
   },
@@ -797,235 +871,121 @@ export const powerpointModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Understanding Slides",
+        heading: "Add slides and choose layouts",
         blocks: [
           {
-            type: "paragraph",
-            text: "PowerPoint presentations are built one slide at a time. Each slide acts like a page in your presentation, and together the slides tell your full story."
+            type: "list",
+            items: [
+              "Click Home › New Slide, or press Ctrl+M, to add a slide after the current one. It uses the same layout as the current slide, except after a title slide, when it uses Title and Content.",
+              "Click the arrow on the New Slide button to choose a layout first."
+            ]
+          },
+          {
+            type: "table",
+            columns: [
+              "Layout",
+              "Holds"
+            ],
+            rows: [
+              [
+                "Title Slide",
+                "A title and subtitle, for the opening slide"
+              ],
+              [
+                "Title and Content",
+                "A title and one content area: a list, picture, table or chart"
+              ],
+              [
+                "Section Header",
+                "A title that introduces a new part of the talk"
+              ],
+              [
+                "Two Content",
+                "A title and two side-by-side content areas"
+              ],
+              [
+                "Comparison",
+                "Like Two Content, with a heading over each side"
+              ],
+              [
+                "Title Only",
+                "A title and open space for your own objects"
+              ],
+              [
+                "Blank",
+                "Nothing at all"
+              ],
+              [
+                "Content with Caption / Picture with Caption",
+                "A content area or picture with a short caption beside it"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Most slides begin with placeholders. Placeholders are built-in boxes that make it easy to add titles, text, pictures, charts, tables, and other content without having to build the layout yourself."
-          },
-          {
-            type: "paragraph",
-            text: "Using placeholders helps keep slides organized and consistent. Instead of dragging random objects around the screen, PowerPoint gives you a structured starting point."
+            text: "To change an existing slide's layout, select it and choose Home › Layout. PowerPoint moves the content into the new layout's placeholders."
           }
         ]
       },
       {
-        heading: "Using the Slide Navigation Pane",
+        heading: "Reset a slide",
         blocks: [
           {
             type: "paragraph",
-            text: "The Slide Navigation Pane appears on the left side of the PowerPoint window. It displays thumbnails of every slide in the presentation."
-          },
-          {
-            type: "paragraph",
-            text: "This pane allows you to jump between slides quickly, see the order of your presentation, and make changes to slide arrangement without leaving the main editing view."
-          },
-          {
-            type: "paragraph",
-            text: "When a presentation begins to grow, the Navigation Pane becomes one of the most important tools for staying organized."
+            text: "If placeholders have been moved, resized or formatted by hand, Home › Reset puts them back to the position and formatting set by the layout, keeping your text. Use it to stop titles from jumping around from slide to slide."
           }
         ]
       },
       {
-        heading: "Adding a New Slide",
+        heading: "Duplicate, delete and reorder",
         blocks: [
           {
-            type: "paragraph",
-            text: "To continue building a presentation, you will usually need to insert additional slides. PowerPoint makes this easy with the New Slide command on the Home tab."
-          },
-          {
-            type: "paragraph",
-            text: "Clicking the top half of the New Slide button inserts a new slide immediately. This is the fastest way to keep moving when you are building a presentation from scratch."
-          },
-          {
-            type: "paragraph",
-            text: "New slides usually appear directly below the currently selected slide in the Navigation Pane."
+            type: "list",
+            items: [
+              "**Duplicate:** select a thumbnail and press Ctrl+D, or right-click it and choose Duplicate Slide.",
+              "**Delete:** select one or more thumbnails and press Delete.",
+              "**Reorder:** drag thumbnails up or down, or drag them in Slide Sorter view.",
+              "**Select several:** Ctrl+click thumbnails, or click the first and Shift+click the last."
+            ]
           }
         ]
       },
       {
-        heading: "Choosing the Right Slide Layout",
+        heading: "Organize with sections",
         blocks: [
           {
             type: "paragraph",
-            text: "Not every slide should look the same. Some slides only need a title, while others may need text, pictures, or two side-by-side content areas."
-          },
-          {
-            type: "paragraph",
-            text: "That is where slide layouts come in. Layouts control how placeholders are arranged on the slide."
-          },
-          {
-            type: "paragraph",
-            text: "One of the most common layouts is Title and Content. It gives you a title placeholder at the top and one large content area below."
-          },
-          {
-            type: "paragraph",
-            text: "Choosing the correct layout early makes your slides easier to build and usually saves you from unnecessary resizing later."
+            text: "In a long deck, sections group slides under names such as \"Welcome\" or \"Safety\". Right-click a thumbnail where a section should start and choose Add Section, then type a name. Click a section's arrow to collapse it, and drag the section name to move all its slides at once."
           }
         ]
       },
       {
-        heading: "Changing the Layout of an Existing Slide",
+        heading: "Hide a slide",
         blocks: [
           {
             type: "paragraph",
-            text: "Sometimes you create a slide and later realize it needs a different layout. Thankfully, you do not need to start over."
-          },
-          {
-            type: "paragraph",
-            text: "PowerPoint lets you change the layout of an existing slide using the Layout command on the Home tab."
-          },
-          {
-            type: "paragraph",
-            text: "For example, you may want to switch to a Blank slide if you want full control over where objects appear."
-          },
-          {
-            type: "paragraph",
-            text: "Changing layouts is a clean way to reshape a slide without deleting it and rebuilding everything from scratch."
+            text: "Select a slide and choose Slide Show › Hide Slide. It stays in the file, grayed out in the thumbnails, but is skipped during the show. Use it for backup slides you might need to answer a question."
           }
         ]
       },
       {
-        heading: "Adding a Text Box",
+        heading: "Text boxes, placeholders and size",
         blocks: [
           {
             type: "paragraph",
-            text: "Placeholders are useful, but sometimes you need more freedom. A text box allows you to place text exactly where you want it on the slide."
-          },
-          {
-            type: "paragraph",
-            text: "To insert one, go to the Insert tab and click Text Box."
-          },
-          {
-            type: "paragraph",
-            text: "After selecting the command, click and drag on the slide to draw the text box area."
-          },
-          {
-            type: "paragraph",
-            text: "Once the text box appears, you can type directly inside it and format it like any other text in PowerPoint."
+            text: "Insert › Text Box adds free-floating text when no placeholder fits, such as a short label beside a picture. Drag a placeholder's or text box's border to move it, and drag its handles to resize it."
           }
         ]
       },
       {
-        heading: "Moving and Resizing Placeholders",
+        heading: "Slide size and background",
         blocks: [
           {
-            type: "paragraph",
-            text: "You are not locked into PowerPoint’s default object positions. Placeholders and text boxes can be moved and resized whenever needed."
-          },
-          {
-            type: "paragraph",
-            text: "To move an object, click its border and drag it to a new location."
-          },
-          {
-            type: "paragraph",
-            text: "To resize an object, drag one of the sizing handles on the corners or sides. Corner handles adjust both height and width, while side handles adjust only one dimension."
-          },
-          {
-            type: "paragraph",
-            text: "These adjustments help you improve spacing, balance your slide, and make room for other content."
-          }
-        ]
-      },
-      {
-        heading: "Duplicating Slides",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you have a slide with a layout you want to reuse, duplicating it is much faster than rebuilding the entire slide from scratch."
-          },
-          {
-            type: "paragraph",
-            text: "To duplicate a slide, right-click the slide thumbnail in the Navigation Pane and choose Duplicate Slide."
-          },
-          {
-            type: "paragraph",
-            text: "You can also copy and paste slides. This is useful when moving content between presentations or when you want even more control over placement."
-          }
-        ]
-      },
-      {
-        heading: "Reordering Slides",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "As your presentation grows, you may decide that some slides belong earlier or later in the sequence."
-          },
-          {
-            type: "paragraph",
-            text: "To reorder slides, click and drag a slide thumbnail in the Navigation Pane. A horizontal insertion line shows where the slide will be placed."
-          },
-          {
-            type: "paragraph",
-            text: "Reordering slides is one of the easiest ways to improve the flow of your presentation without changing the content itself."
-          }
-        ]
-      },
-      {
-        heading: "Applying a Theme",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Themes give your presentation a consistent visual style by applying coordinated colors, fonts, and background styles across all slides."
-          },
-          {
-            type: "paragraph",
-            text: "To apply a theme, go to the Design tab and select one of the available theme thumbnails."
-          },
-          {
-            type: "paragraph",
-            text: "Once applied, the theme updates the appearance of your presentation instantly."
-          }
-        ]
-      },
-      {
-        heading: "Formatting the Background",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you want to customize the appearance of a slide even more, you can modify the slide background."
-          },
-          {
-            type: "paragraph",
-            text: "Use the Format Background command to choose a solid fill, gradient, texture, or picture background."
-          },
-          {
-            type: "paragraph",
-            text: "You can then select the background fill style and choose a color or other formatting option."
-          },
-          {
-            type: "paragraph",
-            text: "If you want the same background on every slide, click Apply to All."
-          }
-        ]
-      },
-      {
-        heading: "Changing Slide Size",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PowerPoint allows you to choose between Standard (4:3) and Widescreen (16:9) slide sizes."
-          },
-          {
-            type: "paragraph",
-            text: "Widescreen is the more modern format and is commonly used for classroom projectors, TVs, and online presentations."
-          }
-        ]
-      },
-      {
-        heading: "Completed Presentation Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After adding slides, choosing layouts, inserting text, duplicating content, and applying theme changes, your presentation will start to look polished and organized."
-          },
-          {
-            type: "paragraph",
-            text: "The completed practice file gives a good example of how a simple presentation can become much more visually effective once these slide basics are applied."
+            type: "list",
+            items: [
+              "**Design › Slide Size** chooses Widescreen (16:9), the default that fits modern screens, or Standard (4:3). Custom Slide Size sets any size, such as letter paper for a printed handout. When shrinking, PowerPoint asks whether to Maximize content or Ensure Fit.",
+              "**Design › Format Background** opens a pane for a solid color, gradient, picture or pattern. Click Apply to All to use it on every slide."
+            ]
           }
         ]
       },
@@ -1051,6 +1011,31 @@ export const powerpointModule1Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation. Someone built it with text boxes and the wrong layouts."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Change slide 2 to the Two Content layout, and move its two lists into the two content placeholders.",
+          "Slide 3's title was dragged and recolored by hand. Reset the slide.",
+          "Add a Section Header slide before the privacy slides, and a Comparison slide after them with headings for two options.",
+          "Add sections named Welcome, Privacy and Wrap-Up, and collapse them all.",
+          "Move the Wrap-Up section to the end by dragging the section name.",
+          "Duplicate the agenda slide and use the copy as a closing summary. Hide the slide titled \"Backup figures\".",
+          "Apply a light gradient background to all slides, then check the slide size and change it to Widescreen if it is not already."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Training Deck Draft.pptx",
+        url: "/practice/powerpoint/slide-basics/Lakeside%20Training%20Deck%20Draft.pptx"
       }
     ]
   }

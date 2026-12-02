@@ -34,132 +34,73 @@ export const powerpointModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "When to Use Tables",
+        heading: "Does this belong in a table on a slide?",
         blocks: [
           {
             type: "paragraph",
-            text: "Tables are useful whenever you need to present structured data in rows and columns — schedules, comparison charts, pricing tiers, contact lists, and similar content."
-          },
-          {
-            type: "paragraph",
-            text: "A well-formatted table helps an audience absorb organized information quickly without requiring them to read through long paragraphs."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Keep tables simple. Avoid cramming so much data into a table that it becomes difficult to read at presentation size."
+            text: "A slide table should hold only a few rows and columns that people can read from across the room, and it should support one point. If the audience needs to study dozens of numbers, give them a handout and put the two or three numbers that matter on the slide."
           }
         ]
       },
       {
-        heading: "Inserting a Table",
+        heading: "Insert a table",
         blocks: [
           {
-            type: "paragraph",
-            text: "Go to the Insert tab and click Table. A grid appears where you can drag to choose the number of columns and rows you need."
+            type: "list",
+            items: [
+              "In a content placeholder, click the Insert Table icon, set the number of columns and rows, and click OK.",
+              "Or go to Insert › Table and drag across the grid, or choose Insert Table for exact numbers."
+            ]
           },
           {
             type: "paragraph",
-            text: "Release the mouse to insert the table. PowerPoint places it on the slide and opens the Table Design and Layout tabs."
-          },
-          {
-            type: "tip",
-            text: "If you need more rows or columns than the grid allows, select Insert Table from the Table menu to enter exact numbers."
+            text: "Type in the first cell, then press Tab to move to the next cell and Shift+Tab to go back. Tab in the last cell adds a new row."
           }
         ]
       },
       {
-        heading: "Entering and Navigating Table Content",
+        heading: "Change rows and columns",
         blocks: [
           {
             type: "paragraph",
-            text: "Click inside any cell to begin typing. Press Tab to move to the next cell, or Shift+Tab to move backwards."
+            text: "Click in a cell and use the Layout tab (the one beside Table Design):"
+          },
+          {
+            type: "list",
+            items: [
+              "**Insert Above, Insert Below, Insert Left, Insert Right** add rows or columns.",
+              "**Delete** removes columns, rows or the whole table.",
+              "**Merge Cells** joins selected cells, for a heading that spans columns; **Split Cells** divides one.",
+              "**Distribute Rows** and **Distribute Columns** make sizes equal; Height and Width set exact sizes.",
+              "**Alignment** buttons place text left, center or right, and at the top, middle or bottom of each cell.",
+              "**Cell Margins** controls the space between text and borders."
+            ]
           },
           {
             type: "paragraph",
-            text: "Pressing Tab in the last cell of the last row automatically adds a new row to the table."
+            text: "Drag a column's border to resize it, or double-click it to fit the contents."
           }
         ]
       },
       {
-        heading: "Adding and Removing Rows and Columns",
+        heading: "Style the table",
         blocks: [
           {
             type: "paragraph",
-            text: "To add a row or column, click inside the table near where you want to insert. Then open the Layout tab and use the Insert Above, Insert Below, Insert Left, or Insert Right buttons."
+            text: "On the Table Design tab, point at styles in the Table Styles gallery to preview them, and click one. Styles follow the theme colors. Use Table Style Options to turn on a Header Row, Total Row, Banded Rows or a First Column that stands out. Shading, Borders and Effects change selected cells."
           },
           {
             type: "paragraph",
-            text: "To delete a row or column, click inside it, then use the Delete Rows or Delete Columns button on the Layout tab."
+            text: "For readability, use a strong header row, plenty of space, and large enough text. Bold or color only the cells you will talk about."
           }
         ]
       },
       {
-        heading: "Merging and Splitting Cells",
+        heading: "Bring a table in from Excel",
         blocks: [
           {
             type: "paragraph",
-            text: "Merging combines multiple adjacent cells into a single cell. This is commonly used for header rows that span all columns."
-          },
-          {
-            type: "paragraph",
-            text: "Select the cells you want to merge, then click Merge Cells on the Layout tab."
-          },
-          {
-            type: "paragraph",
-            text: "To reverse a merge, select the merged cell and click Split Cells. Enter the number of rows and columns you want to split it into."
-          }
-        ]
-      },
-      {
-        heading: "Resizing Columns and Rows",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can resize columns and rows by dragging the border between cells. Position your cursor over the border until it changes to a resize arrow, then drag."
-          },
-          {
-            type: "paragraph",
-            text: "For precise sizing, enter exact values in the Width and Height fields on the Layout tab."
-          },
-          {
-            type: "paragraph",
-            text: "Use Distribute Columns or Distribute Rows on the Layout tab to make all columns or rows the same size instantly."
-          }
-        ]
-      },
-      {
-        heading: "Applying Table Styles",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Table Design tab offers a gallery of pre-built styles that apply colors, shading, and borders matching your presentation's theme."
-          },
-          {
-            type: "paragraph",
-            text: "Use the Table Style Options checkboxes — such as Header Row, Banded Rows, and Total Row — to emphasize specific parts of the table."
-          }
-        ]
-      },
-      {
-        heading: "Aligning Text in Cells",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Text inside table cells can be aligned horizontally (left, center, right) and vertically (top, middle, bottom) using the alignment buttons on the Layout tab."
-          },
-          {
-            type: "tip",
-            text: "Center-aligning text both horizontally and vertically in header cells gives tables a cleaner, more polished look."
-          }
-        ]
-      },
-      {
-        heading: "Completed Table Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "A formatted table with a styled header row, banded rows, and properly aligned content is much easier to read during a presentation than raw data."
+            text: "Copy the cells in Excel and paste them on the slide. The Paste Options button offers Use Destination Styles (matches the deck), Keep Source Formatting, Embed (an Excel object you double-click to edit in Excel), Picture or Keep Text Only. Copy only the rows and columns you need; trimming a big table before you paste is easier than after."
           }
         ]
       },
@@ -203,6 +144,30 @@ export const powerpointModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Slide 2 lists four departments and their numbers as plain text. Replace it with a table: one header row and one row per department.",
+          "Add a column at the right for \"Change from last year\" and fill it in from the notes on the slide.",
+          "Apply a table style with a header row and banded rows, and center the numbers.",
+          "Add a row at the top, merge its cells, and type a one-line title that states the main point.",
+          "Slide 3 has a table with twelve months and five measures, far too much to read. Cut it down to the three rows and columns that support the slide's title, and move the full version to the speaker notes as a sentence pointing to the handout.",
+          "Highlight the one cell you would talk about with a fill color, and check the slide in Slide Show view from across the room."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Department Numbers.pptx",
+        url: "/practice/powerpoint/inserting-tables/Lakeside%20Department%20Numbers.pptx"
       }
     ]
   },
@@ -266,130 +231,87 @@ export const powerpointModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Use Charts in Presentations?",
+        heading: "Insert a chart",
         blocks: [
           {
-            type: "paragraph",
-            text: "Charts transform raw numbers into visuals that are far easier to interpret at a glance. A bar chart comparing sales figures communicates instantly what a table of numbers takes time to process."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click the Insert Chart icon in a content placeholder, or go to Insert › Chart.",
+              "Choose a type and style and click OK. A spreadsheet window titled Chart in Microsoft PowerPoint opens with sample data.",
+              "Type your labels and numbers over the sample data. Drag the corner of the blue outline to include more or fewer rows and columns, and delete sample rows you do not need.",
+              "Close the spreadsheet window."
+            ]
           },
           {
             type: "paragraph",
-            text: "In professional presentations, charts are among the most effective tools for presenting data-driven arguments and trends."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Choose your chart type based on what you want to communicate, not just what looks interesting. The wrong chart type can mislead your audience."
+            text: "To change the numbers later, select the chart and click Chart Design › Edit Data."
           }
         ]
       },
       {
-        heading: "Common Chart Types",
+        heading: "Pick the chart for the question",
+        blocks: [
+          {
+            type: "table",
+            columns: [
+              "Question",
+              "Chart"
+            ],
+            rows: [
+              [
+                "Which is biggest?",
+                "Column or bar"
+              ],
+              [
+                "How did it change over time?",
+                "Line"
+              ],
+              [
+                "What share of the whole?",
+                "Pie with five or fewer slices"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Chart Design › Change Chart Type switches types without re-entering data."
+          }
+        ]
+      },
+      {
+        heading: "Make it readable from the back of the room",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint includes many chart types. These are the most commonly used in business presentations:"
+            text: "A chart on a slide has seconds, not minutes, to make its point. Simplify it:"
           },
           {
             type: "list",
-            ordered: false,
             items: [
-              "Column and Bar — compare values across categories. Column charts are vertical; bar charts are horizontal.",
-              "Line — show trends over time. Best when data has a clear sequence like months or years.",
-              "Pie — show proportions of a whole. Use only when you have a small number of categories.",
-              "Area — similar to line charts but filled with color, emphasizing volume."
+              "Use the plus button (Chart Elements) to turn off gridlines and the legend when labels already identify the data, and turn on data labels for the few values that matter.",
+              "Make text large: select the chart and increase the font size on the Home tab.",
+              "Give the chart a title, or use the slide title, that states the finding.",
+              "Use one bright color for the item you are talking about and a neutral color for the rest; select a single column and change its fill on the Format tab."
             ]
           }
         ]
       },
       {
-        heading: "Inserting a Chart",
+        heading: "Style and layout",
         blocks: [
           {
             type: "paragraph",
-            text: "Go to the Insert tab and click Chart."
-          },
-          {
-            type: "paragraph",
-            text: "The Insert Chart dialog opens. Choose a chart type from the left panel and select a specific subtype from the top row, then click OK."
-          },
-          {
-            type: "paragraph",
-            text: "A sample chart appears on your slide alongside a small Excel-style spreadsheet where you enter your actual data."
+            text: "Chart Styles (the brush button) and Change Colors apply coordinated looks that follow the theme. Quick Layout rearranges titles, labels and legend in one click. Chart Filters (the funnel button) hides series or categories without deleting the data."
           }
         ]
       },
       {
-        heading: "Editing Chart Data",
+        heading: "Update a chart",
         blocks: [
           {
             type: "paragraph",
-            text: "Replace the placeholder data in the spreadsheet with your own numbers. The chart on the slide updates automatically as you type."
-          },
-          {
-            type: "paragraph",
-            text: "Column headers become the chart's legend labels. Row headers become the category labels along the axis."
-          },
-          {
-            type: "paragraph",
-            text: "Close the spreadsheet when you're done. To edit the data again later, right-click the chart and select Edit Data."
-          }
-        ]
-      },
-      {
-        heading: "Chart Design and Format Tabs",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When a chart is selected, the Chart Design and Format tabs appear on the ribbon. These tabs contain all chart customization tools."
-          }
-        ]
-      },
-      {
-        heading: "Applying a Chart Style",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Chart Design tab includes a Chart Styles gallery with pre-built color and shading combinations that coordinate with your theme."
-          },
-          {
-            type: "paragraph",
-            text: "Click Change Colors to select a different color palette for your chart's data series."
-          }
-        ]
-      },
-      {
-        heading: "Changing the Chart Layout",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Quick Layouts on the Chart Design tab let you change what elements appear on the chart — such as the title, legend, gridlines, and data labels."
-          },
-          {
-            type: "paragraph",
-            text: "You can also use Add Chart Element to turn individual elements on or off, such as axis titles, data labels, and the legend."
-          }
-        ]
-      },
-      {
-        heading: "Changing the Chart Type",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you decide that a different chart type would represent your data better, you don't have to start over."
-          },
-          {
-            type: "paragraph",
-            text: "Click Change Chart Type on the Chart Design tab, select the new type, and click OK. Your data transfers to the new chart format."
-          }
-        ]
-      },
-      {
-        heading: "Completed Chart Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "A well-chosen chart type with a matching style and clear labels can make even complex data easy to understand at a glance."
+            text: "If the numbers change, click Edit Data and type the new values; the chart redraws. If you paste a chart from Excel and choose a linked paste option, Chart Design › Refresh Data pulls in changes from the workbook."
           }
         ]
       },
@@ -433,6 +355,31 @@ export const powerpointModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation. Slide 3 holds the numbers you need in its notes."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "On slide 3, insert a clustered column chart and enter the numbers from the speaker notes, deleting any leftover sample data.",
+          "Change the slide title so it states the main finding the chart shows.",
+          "Remove the gridlines and legend, add data labels, and make all chart text at least 18 points.",
+          "Color the one column you will talk about in a bright theme color and the others in gray.",
+          "One number was entered wrong. The speaker notes say which. Fix it with Edit Data.",
+          "Change the chart to a bar chart, compare, and keep the one that reads better.",
+          "Make the chart build one column at a time with a Wipe animation set to By Category."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Spending Talk.pptx",
+        url: "/practice/powerpoint/inserting-charts/Lakeside%20Spending%20Talk.pptx"
       }
     ]
   },
@@ -510,141 +457,128 @@ export const powerpointModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What is SmartArt?",
+        heading: "Choose a SmartArt category",
         blocks: [
           {
             type: "paragraph",
-            text: "SmartArt lets you transform a list of items into a professional-looking diagram without any design experience."
+            text: "SmartArt turns a list into a diagram that shows how the items relate. Pick the category that matches the relationship:"
           },
           {
-            type: "paragraph",
-            text: "Instead of placing text and shapes manually, SmartArt handles the layout automatically. You just choose a structure and type your content."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "SmartArt works best when your content has a clear relationship — a sequence of steps, a hierarchy, a cycle, or a set of interconnected ideas."
-          }
-        ]
-      },
-      {
-        heading: "SmartArt Categories",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PowerPoint organizes SmartArt layouts into categories based on the type of relationship they represent."
-          },
-          {
-            type: "list",
-            ordered: false,
-            items: [
-              "List — unordered or grouped items without a directional flow.",
-              "Process — steps in a sequence or workflow.",
-              "Cycle — a repeating process with no defined start or end.",
-              "Hierarchy — org charts and tree structures.",
-              "Relationship — connections and overlapping concepts, including Venn diagrams.",
-              "Matrix — how parts relate to a whole across two axes.",
-              "Pyramid — proportional or foundational relationships."
+            type: "table",
+            columns: [
+              "Category",
+              "Shows"
+            ],
+            rows: [
+              [
+                "List",
+                "Items with no particular order"
+              ],
+              [
+                "Process",
+                "Steps in order"
+              ],
+              [
+                "Cycle",
+                "Steps that repeat"
+              ],
+              [
+                "Hierarchy",
+                "Reporting lines or levels, such as an organization chart"
+              ],
+              [
+                "Relationship",
+                "How items connect or overlap"
+              ],
+              [
+                "Matrix",
+                "Items in four quadrants"
+              ],
+              [
+                "Pyramid",
+                "Levels that build on each other"
+              ],
+              [
+                "Picture",
+                "Any of the above with pictures"
+              ]
             ]
           }
         ]
       },
       {
-        heading: "Inserting SmartArt",
+        heading: "Insert SmartArt",
         blocks: [
           {
-            type: "paragraph",
-            text: "Go to the Insert tab and click SmartArt."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click the SmartArt icon in a content placeholder, or go to Insert › SmartArt.",
+              "Choose a category on the left and a layout in the middle. A description appears on the right.",
+              "Click OK."
+            ]
           },
           {
             type: "paragraph",
-            text: "The Choose a SmartArt Graphic dialog opens. Select a category on the left, then pick a layout from the center panel. A preview and description appear on the right."
-          },
-          {
-            type: "paragraph",
-            text: "Click OK. The SmartArt graphic appears on your slide with placeholder text."
+            text: "To start from an existing list, select it and click Home › Convert to SmartArt."
           }
         ]
       },
       {
-        heading: "Adding Text to SmartArt",
+        heading: "Type in the Text Pane",
         blocks: [
           {
             type: "paragraph",
-            text: "You can type directly into the shapes, or use the Text Pane on the left side of the graphic for easier editing."
+            text: "Click the small arrow on the left edge of the graphic to open the Text Pane, which works like a bulleted list:"
+          },
+          {
+            type: "list",
+            items: [
+              "Type to fill in a shape.",
+              "Press Enter for a new shape at the same level.",
+              "Press Tab to demote an item (it becomes a sub-item or a lower box in a hierarchy) and Shift+Tab to promote it.",
+              "Delete a line to delete its shape."
+            ]
           },
           {
             type: "paragraph",
-            text: "To open the Text Pane, click the small arrow on the left edge of the SmartArt border or click Text Pane on the SmartArt Design tab."
-          },
-          {
-            type: "paragraph",
-            text: "Each bullet in the Text Pane corresponds to a shape in the graphic. Press Enter to add a new item and Tab to create a sub-level item."
+            text: "You can also click a shape and type directly in it."
           }
         ]
       },
       {
-        heading: "Adding and Removing Shapes",
+        heading: "Add, move and rearrange shapes",
         blocks: [
           {
             type: "paragraph",
-            text: "SmartArt automatically sizes its shapes based on how many items you have. To add a shape, click Add Shape on the SmartArt Design tab."
+            text: "On the SmartArt Design tab:"
           },
           {
-            type: "paragraph",
-            text: "To remove a shape, click it in the graphic and press Delete."
+            type: "list",
+            items: [
+              "**Add Shape** adds a shape after, before, above or below the selected one.",
+              "**Promote** and **Demote** change a shape's level.",
+              "**Move Up** and **Move Down** change its position in the order.",
+              "**Right to Left** flips the direction of the layout."
+            ]
           }
         ]
       },
       {
-        heading: "Changing the SmartArt Layout",
+        heading: "Change the layout, colors and style",
         blocks: [
           {
             type: "paragraph",
-            text: "If the layout you chose doesn't quite fit your content, you can switch to a different one without retyping your text."
-          },
-          {
-            type: "paragraph",
-            text: "On the SmartArt Design tab, click a different layout in the Layouts gallery. Your content transfers to the new structure automatically."
+            text: "Point at layouts in the Layouts gallery on the SmartArt Design tab to try them; your text moves into the new design. Change Colors applies a color scheme from the theme, and SmartArt Styles adds effects such as subtle shadows or 3-D. Reset Graphic removes formatting changes you made by hand."
           }
         ]
       },
       {
-        heading: "Applying SmartArt Styles and Colors",
+        heading: "When SmartArt is the wrong tool",
         blocks: [
           {
             type: "paragraph",
-            text: "The SmartArt Styles gallery offers pre-built visual treatments including flat, polished, and 3D looks that coordinate with your theme."
-          },
-          {
-            type: "paragraph",
-            text: "Click Change Colors to choose a color variation that matches your presentation's palette."
-          }
-        ]
-      },
-      {
-        heading: "Converting a Bulleted List to SmartArt",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you already have a bulleted text placeholder, you can convert it directly into SmartArt without starting over."
-          },
-          {
-            type: "paragraph",
-            text: "Select the text placeholder, right-click, and choose Convert to SmartArt. Then select a layout from the mini gallery that appears."
-          },
-          {
-            type: "tip",
-            text: "Converting a list to SmartArt is one of the fastest ways to make a plain slide look more polished."
-          }
-        ]
-      },
-      {
-        heading: "Completed SmartArt Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "A well-chosen SmartArt layout with consistent colors and readable text can replace several plain bullet-point slides."
+            text: "SmartArt shapes shrink their text to fit, so a diagram with long sentences in each box becomes unreadable. Keep the words in each shape short. If the items have no real relationship, a simple list is clearer. Convert › Convert to Text, on the SmartArt Design tab, turns a graphic back into a list."
           }
         ]
       },
@@ -688,6 +622,30 @@ export const powerpointModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Convert the list of steps on slide 2 into a Process SmartArt graphic. Try three process layouts and keep the clearest one.",
+          "Using the Text Pane, add a missing step in the right place, and move one step that is out of order with Move Up or Move Down.",
+          "On slide 3, insert a Hierarchy graphic for the people listed in the notes, with the practice manager at the top. Use Tab and Shift+Tab to set the levels.",
+          "Add one more person below a manager with Add Shape.",
+          "Apply a color scheme and a SmartArt style to both graphics so they match.",
+          "Convert the long list on slide 4 to a SmartArt graphic and watch the text shrink. Shorten each item to a few words until it reads well, or convert it back to text if a list is clearer, and explain your choice."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Onboarding Steps.pptx",
+        url: "/practice/powerpoint/using-smartart/Lakeside%20Onboarding%20Steps.pptx"
       }
     ]
   }

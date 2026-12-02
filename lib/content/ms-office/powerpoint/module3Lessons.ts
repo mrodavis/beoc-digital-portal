@@ -39,99 +39,69 @@ export const powerpointModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What is a Theme?",
+        heading: "What a theme is",
         blocks: [
           {
             type: "paragraph",
-            text: "A theme is a predefined combination of colors, fonts, layouts, and visual effects that control the overall appearance of a presentation."
-          },
-          {
-            type: "paragraph",
-            text: "PowerPoint presentations use a theme by default. Even if you never choose one manually, the Office theme is already applied when you create a new presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Applying a theme allows you to instantly change the design of every slide while keeping the presentation consistent and professional."
+            text: "A theme is the design of a whole presentation: a set of theme colors, a pair of theme fonts (one for headings, one for body text), theme effects for shapes, and slide backgrounds and layouts that use them. Changing the theme restyles every slide at once, as long as the slides use placeholders and theme colors rather than hand-picked formatting."
           }
         ]
       },
       {
-        heading: "Theme Elements",
+        heading: "Apply a theme",
         blocks: [
           {
-            type: "paragraph",
-            text: "Every PowerPoint theme includes a set of design elements that work together to control the appearance of your slides."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to the Design tab.",
+              "Point at the themes in the Themes gallery. The current slide previews each one.",
+              "Click a theme to apply it to every slide. Click the More arrow to see the whole gallery."
+            ]
           },
           {
             type: "paragraph",
-            text: "These elements ensure that colors, fonts, and design effects remain consistent throughout the entire presentation."
-          },
-          {
-            type: "paragraph",
-            text: "The three main theme elements are theme colors, theme fonts, and theme effects."
-          },
-          {
-            type: "paragraph",
-            text: "Theme colors define the color palette used throughout the presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Theme fonts determine the default fonts used for headings and body text."
-          },
-          {
-            type: "paragraph",
-            text: "Theme effects control the appearance of shapes, SmartArt graphics, and other design elements."
+            text: "To apply a theme to only some slides, select those thumbnails, right-click the theme and choose Apply to Selected Slides. Use this sparingly; one theme per deck looks more professional."
           }
         ]
       },
       {
-        heading: "Applying a Theme",
+        heading: "Theme variants",
         blocks: [
           {
             type: "paragraph",
-            text: "All themes in PowerPoint are located on the Design tab in the Themes group."
-          },
-          {
-            type: "paragraph",
-            text: "You can apply a theme at any time, and PowerPoint will automatically update every slide in the presentation."
-          },
-          {
-            type: "paragraph",
-            text: "To apply a theme, open the Design tab and locate the Themes group."
-          },
-          {
-            type: "paragraph",
-            text: "Click the More arrow to view the complete gallery of available themes."
-          },
-          {
-            type: "paragraph",
-            text: "Select the theme you want and it will immediately be applied to the entire presentation."
+            text: "The Variants group, next to the themes, offers versions of the current theme with different color schemes or backgrounds. Point and click to apply one. The arrow at the bottom-right of Variants opens menus for the theme's Colors, Fonts, Effects and Background Styles, covered in the next lesson."
           }
         ]
       },
       {
-        heading: "Using Theme Variants",
+        heading: "Designer",
         blocks: [
           {
             type: "paragraph",
-            text: "After applying a theme, you can change the appearance of that theme by choosing a variant."
-          },
-          {
-            type: "paragraph",
-            text: "Variants adjust the color scheme while keeping the same overall theme layout and design."
-          },
-          {
-            type: "paragraph",
-            text: "This allows you to quickly explore different design options without changing the entire theme."
+            text: "In Microsoft 365, Design › Designer suggests ready-made layouts for the current slide based on its content, such as arranging a title and three pictures. Click a design idea to apply it. Designer needs an internet connection, and its suggestions are a starting point to check, not a finished slide."
           }
         ]
       },
       {
-        heading: "Completed Presentation Example",
+        heading: "Judge a theme by how it projects",
         blocks: [
           {
             type: "paragraph",
-            text: "After applying a theme and selecting a variant, your slides will have a consistent design and professional appearance."
+            text: "A theme that looks elegant on your screen can fail in a room:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Contrast:** dark text on a light background, or light text on a dark one. Pale gray on white disappears on a projector in a lit room.",
+              "**Font size:** body text should stay readable at the back of the room; the theme's default sizes are usually a reasonable minimum.",
+              "**Busy backgrounds:** textures and pictures behind text make it harder to read.",
+              "**Your organization's look:** many workplaces have a required template or colors. Use it if one exists."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Run the slide show and stand back from the screen before you commit to a theme."
           }
         ]
       },
@@ -157,6 +127,30 @@ export const powerpointModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation, which uses the plain Office theme."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Point at at least six themes and choose two to try. Apply each and run the first three slides as a slide show.",
+          "Choose the one with the better contrast and apply it. Then try each of its variants and keep the most readable.",
+          "One slide still looks the same no matter which theme you choose. Find out why (hint: look at how its text was colored) and fix it so it follows the theme.",
+          "Select only the closing slide and apply a different variant to it, then decide whether it helps or distracts. Undo it if it distracts.",
+          "If Designer is available, use it on the slide with three pictures and pick a design idea. Write one sentence on whether you would keep it.",
+          "Write down the theme and variant you chose and one reason it suits a room with the lights on."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Annual Staff Briefing.pptx",
+        url: "/practice/powerpoint/applying-themes/Lakeside%20Annual%20Staff%20Briefing.pptx"
       }
     ]
   },
@@ -198,147 +192,103 @@ export const powerpointModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Modifying PowerPoint Themes",
+        heading: "Change part of a theme",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint themes control the overall appearance of your presentation, including colors, fonts, and visual effects."
+            text: "The arrow at the bottom-right of the Variants group on the Design tab opens four menus. Each changes one part of the theme and leaves the rest alone:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Menu",
+              "Changes"
+            ],
+            rows: [
+              [
+                "Colors",
+                "The 12 theme colors used by text, backgrounds, shapes, charts and tables"
+              ],
+              [
+                "Fonts",
+                "The heading font and body font"
+              ],
+              [
+                "Effects",
+                "The look of shapes and SmartArt: shadows, bevels, outlines"
+              ],
+              [
+                "Background Styles",
+                "A small set of background colors and gradients built from the theme colors"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "If you like the general design of a theme but want to adjust certain elements, you can modify the theme instead of choosing a completely different one."
-          },
-          {
-            type: "paragraph",
-            text: "You can change theme colors, fonts, effects, and background styles while keeping the overall layout of the theme."
+            text: "Point at any choice to preview it on the slide."
           }
         ]
       },
       {
-        heading: "Changing Theme Colors",
+        heading: "Create custom theme colors",
         blocks: [
           {
-            type: "paragraph",
-            text: "If you don't like the colors of a theme, you can quickly apply a different color set while keeping the rest of the theme unchanged."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Design › Variants › Colors › Customize Colors.",
+              "Click each color you want to change, such as Accent 1, and choose a new color. More Colors lets you type an exact value, such as a brand color's hex code.",
+              "Watch the sample on the right; check that Text/Background - Dark 1 is still easy to read on Light 1.",
+              "Type a name and click Save."
+            ]
           },
           {
             type: "paragraph",
-            text: "Theme colors control the color palette used for text, shapes, charts, and other design elements in your presentation."
-          },
-          {
-            type: "paragraph",
-            text: "To change theme colors, open the Design tab, click the Variants drop-down arrow, select Colors, and choose the desired color set."
+            text: "Your set appears in the Custom section of the Colors menu in PowerPoint, Word and Excel."
           }
         ]
       },
       {
-        heading: "Customizing Theme Colors",
+        heading: "Create custom theme fonts",
         blocks: [
           {
-            type: "paragraph",
-            text: "If none of the built-in color sets match your design needs, you can create your own custom theme colors."
-          },
-          {
-            type: "paragraph",
-            text: "Custom colors allow you to control the exact colors used for text backgrounds, accents, and hyperlinks."
-          },
-          {
-            type: "paragraph",
-            text: "Open Design → Variants → Colors → Customize Colors, then choose new colors and give your custom theme a name before saving it."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Design › Variants › Fonts › Customize Fonts.",
+              "Choose a Heading font and a Body font. Pairing a distinctive heading font with a plain, readable body font works well.",
+              "Name the pair and click Save."
+            ]
           }
         ]
       },
       {
-        heading: "Changing Theme Fonts",
+        heading: "Background styles and Format Background",
         blocks: [
           {
             type: "paragraph",
-            text: "Theme fonts define the default fonts used for headings and body text across the entire presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Changing theme fonts helps keep text consistent throughout all slides."
-          },
-          {
-            type: "paragraph",
-            text: "To change fonts, open the Design tab, click Variants, select Fonts, and choose a font pair from the list."
+            text: "Background Styles offers quick choices built from the theme colors. For anything else, Design › Format Background opens a pane with solid, gradient, picture and pattern fills; Apply to All uses it on every slide, and Reset Background undoes it."
           }
         ]
       },
       {
-        heading: "Customizing Theme Fonts",
+        heading: "Save a custom theme",
         blocks: [
           {
             type: "paragraph",
-            text: "If you want to use specific fonts, you can create your own custom theme font combination."
+            text: "Once colors, fonts, effects and backgrounds are set, save them together:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Design › Themes › More arrow › Save Current Theme.",
+              "Type a name and click Save. PowerPoint saves a .thmx file."
+            ]
           },
           {
             type: "paragraph",
-            text: "This allows you to choose one font for headings and another for body text."
-          },
-          {
-            type: "paragraph",
-            text: "Select Design → Variants → Fonts → Customize Fonts, choose the heading and body fonts, then save the custom font theme."
-          }
-        ]
-      },
-      {
-        heading: "Changing Theme Effects",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Theme effects control the appearance of shapes, SmartArt graphics, and other visual objects in your presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Changing theme effects can adjust elements such as shadows, glows, reflections, and shape styles."
-          },
-          {
-            type: "paragraph",
-            text: "To apply a different effect style, open the Design tab, click Variants, select Effects, and choose the desired effect."
-          }
-        ]
-      },
-      {
-        heading: "Changing Background Styles",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can also change the background style of your slides to further customize the appearance of your presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Background styles depend on the current theme and color settings."
-          },
-          {
-            type: "paragraph",
-            text: "Open Design → Variants → Background Styles and choose a new background. For additional options, select Format Background."
-          }
-        ]
-      },
-      {
-        heading: "Saving a Custom Theme",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After customizing colors, fonts, and effects, you can save your theme and reuse it in future presentations."
-          },
-          {
-            type: "paragraph",
-            text: "Open the Themes gallery on the Design tab and select Save Current Theme."
-          },
-          {
-            type: "paragraph",
-            text: "Enter a name for the theme and click Save. The theme will appear in the Custom section of the theme gallery."
-          }
-        ]
-      },
-      {
-        heading: "Completed Presentation Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After modifying theme colors, fonts, effects, and background styles, your presentation will have a customized and consistent design."
+            text: "The theme appears in the Custom section of the Themes gallery and can be applied to any presentation, or shared with coworkers so everyone's decks match."
           }
         ]
       },
@@ -364,6 +314,30 @@ export const powerpointModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation. Lakeside Medical Associates wants its decks to share one look."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Change the theme colors to three different built-in sets and note what changes on the chart and the shapes.",
+          "Create custom theme colors named \"Lakeside Colors\" with a dark blue for Accent 1 and a warm color for Accent 2. Check that text stays readable.",
+          "Create custom theme fonts named \"Lakeside Fonts\" with a heading font and a body font you choose.",
+          "Switch between two theme effects and describe what happens to the shapes on slide 3.",
+          "Apply a background style, then use Format Background to make only the title slide a gradient.",
+          "Save the current theme as \"Lakeside Brand\", open a new blank presentation, and apply your theme to it."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Branding Draft.pptx",
+        url: "/practice/powerpoint/modifying-themes/Lakeside%20Branding%20Draft.pptx"
       }
     ]
   },
@@ -452,160 +426,87 @@ export const powerpointModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Slide Master View Does",
+        heading: "What the Slide Master controls",
         blocks: [
           {
             type: "paragraph",
-            text: "Slide Master view allows you to control the overall design and layout structure of an entire presentation. Instead of editing slides one by one, you can update the master and its layouts so that design changes appear everywhere they are used."
+            text: "Every presentation has a hidden layer of design behind the slides. Go to View › Slide Master to see it. The thumbnail pane now shows:"
+          },
+          {
+            type: "list",
+            items: [
+              "**The slide master**, the large thumbnail at the top. Anything placed or formatted here appears on every slide.",
+              "**Layouts**, the smaller thumbnails under it, one for each layout such as Title Slide or Two Content. A change to a layout affects only slides that use it."
+            ]
           },
           {
             type: "paragraph",
-            text: "This is especially useful when you want consistent branding, repeated logos, matching fonts, and reusable slide layouts throughout a presentation."
+            text: "Changing the master once is faster and far more consistent than formatting forty slides by hand."
           }
         ]
       },
       {
-        heading: "Opening Slide Master View",
+        heading: "Change text and add a logo for every slide",
         blocks: [
           {
-            type: "paragraph",
-            text: "To begin working with slide masters, go to the View tab and select Slide Master. PowerPoint will switch from the normal editing view into the master editing workspace."
+            type: "list",
+            ordered: true,
+            items: [
+              "In Slide Master view, select the slide master at the top.",
+              "Click the title placeholder's border and change its font, size or color. Every slide's title follows.",
+              "Click in the body placeholder's first-level text to change bulleted text the same way.",
+              "To put a logo on every slide, go to Insert › Pictures, insert it on the master, then size it and drag it into a corner. It appears behind the content on every slide and cannot be moved by accident in Normal view."
+            ]
           },
           {
             type: "paragraph",
-            text: "Once Slide Master view opens, the left pane will display the large master slide at the top and the related layouts below it."
+            text: "To keep the logo off certain layouts, select the layout and check Hide Background Graphics on the Slide Master tab."
           }
         ]
       },
       {
-        heading: "Understanding the Master Slide and Layouts",
+        heading: "Footers and slide numbers",
         blocks: [
           {
             type: "paragraph",
-            text: "The top slide in Slide Master view is the master slide. It controls global elements such as theme fonts, background styling, and repeated objects like logos."
+            text: "Insert › Header & Footer chooses whether slides show the date, slide number and footer text, and Don't show on title slide keeps them off the first slide. Click Apply to All. Their position and formatting come from the placeholders on the slide master, so style them there."
+          }
+        ]
+      },
+      {
+        heading: "Create a custom layout",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "On the Slide Master tab, click Insert Layout. A new layout appears under the others with a title placeholder.",
+              "Click Insert Placeholder and choose a kind, such as Picture or Content, then drag on the layout to draw it. Add as many as the layout needs.",
+              "Use the Title and Footers checkboxes to show or hide those placeholders.",
+              "Right-click the layout and choose Rename Layout, and give it a name that describes its job, such as \"Photo and Caption\"."
+            ]
           },
           {
             type: "paragraph",
-            text: "The smaller slides beneath it are layouts. Each layout controls the structure of a specific slide type such as title slides, content slides, or image-based slides."
-          },
-          {
-            type: "paragraph",
-            text: "When you apply a layout to a slide, that slide inherits all formatting and structure from that layout."
+            text: "Back in Normal view, the new layout appears in the New Slide and Layout galleries."
           }
         ]
       },
       {
-        heading: "Editing Master Text and Branding",
+        heading: "Edit one layout without changing the rest",
         blocks: [
           {
             type: "paragraph",
-            text: "You can format text on the master or layouts just like regular slides, including font style, size, and alignment."
-          },
-          {
-            type: "paragraph",
-            text: "You can also insert logos or branding elements so they automatically appear on multiple slides."
+            text: "Select just that layout's thumbnail before making a change. For example, add a text box with the office phone number to the Title Only layout, and only slides using Title Only will show it."
           }
         ]
       },
       {
-        heading: "Using Theme Fonts in Slide Master",
+        heading: "Close Slide Master view",
         blocks: [
           {
             type: "paragraph",
-            text: "Slide Master view works closely with themes. Changing theme fonts will update text across all layouts instantly."
-          },
-          {
-            type: "paragraph",
-            text: "This ensures consistency and helps maintain a professional appearance."
-          }
-        ]
-      },
-      {
-        heading: "Inserting and Managing Placeholders",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Placeholders define where content such as text, images, charts, and media will appear on a slide."
-          },
-          {
-            type: "paragraph",
-            text: "Use Insert Placeholder from the Slide Master tab to add placeholders to layouts."
-          },
-          {
-            type: "paragraph",
-            text: "Once placed, you can resize and position placeholders to create structured layouts."
-          }
-        ]
-      },
-      {
-        heading: "Creating a Custom Layout",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can create your own layouts to standardize how slides are structured across a presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Custom layouts are useful for things like product slides, team slides, or image-focused content."
-          }
-        ]
-      },
-      {
-        heading: "Renaming Layouts",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Renaming layouts makes them easier to identify and reuse later."
-          },
-          {
-            type: "paragraph",
-            text: "Click Rename and assign a meaningful name such as Product Slide."
-          }
-        ]
-      },
-      {
-        heading: "Showing and Hiding Master Elements",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can control whether titles, footers, and background elements appear on specific layouts."
-          }
-        ]
-      },
-      {
-        heading: "Applying Custom Layouts to Slides",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Apply layouts from the Home tab to instantly update slide structure and formatting."
-          }
-        ]
-      },
-      {
-        heading: "Saving the Theme",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Save your customized theme to reuse it in future presentations."
-          }
-        ]
-      },
-      {
-        heading: "Closing Slide Master View",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Click Close Master View to return to the normal editing environment."
-          }
-        ]
-      },
-      {
-        heading: "Pro Tip",
-        blocks: [
-          {
-            type: "callout",
-            variant: "success",
-            text: "If you find yourself repeating the same formatting changes across multiple slides, switch to Slide Master view. One change there updates every slide automatically."
+            text: "Click Close Master View on the Slide Master tab, or choose Normal on the View tab. To keep your master changes for other presentations, save the presentation as a template (.potx) or save the theme."
           }
         ]
       },
@@ -661,6 +562,35 @@ export const powerpointModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation and the logo picture."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open Slide Master view. On the slide master, change the title font and color so every slide's title changes. Check in Normal view, then go back.",
+          "Insert the logo on the slide master, make it about 1.25 inches wide and place it in the top-right corner.",
+          "Hide the logo on the Title Slide and Section Header layouts.",
+          "Turn on slide numbers and footer text that reads \"Lakeside Medical Associates\", hidden on the title slide.",
+          "Create a custom layout named \"Photo and Caption\" with a title, a picture placeholder on the left and a text placeholder on the right.",
+          "Close Slide Master view and change slide 4 to your new layout. Insert any picture into its picture placeholder.",
+          "Save the presentation as a template named \"Lakeside Standard Deck\"."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Standard Deck.pptx",
+        url: "/practice/powerpoint/slide-master-view/Lakeside%20Standard%20Deck.pptx"
+      },
+      {
+        name: "Lakeside Logo.png",
+        url: "/practice/powerpoint/slide-master-view/Lakeside%20Logo.png"
       }
     ]
   }

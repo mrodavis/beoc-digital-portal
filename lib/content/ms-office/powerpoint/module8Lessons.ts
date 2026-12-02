@@ -36,124 +36,89 @@ export const powerpointModule8Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Review Before You Present?",
+        heading: "Run spell check",
         blocks: [
           {
             type: "paragraph",
-            text: "Spelling errors and unclear slide content can undermine your credibility with an audience. A final review ensures your presentation is polished, accurate, and ready to deliver."
+            text: "Go to Review › Spelling, or press F7. PowerPoint checks every slide and opens the Spelling pane at the first word it questions:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Change** or **Change All** to use the suggestion.",
+              "**Ignore Once** or **Ignore All** to leave the word.",
+              "**Add** to put a correct word, such as a product or family name, in your dictionary."
+            ]
           },
           {
             type: "paragraph",
-            text: "PowerPoint's Review tab contains all the tools you need to check spelling, look up synonyms, and collaborate with colleagues using comments."
+            text: "Words with red wavy underlines in Normal view are the same ones spell check will question. Right-click one for quick suggestions."
           }
         ]
       },
       {
-        heading: "Running Spell Check",
+        heading: "Find a better word with the Thesaurus",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint checks spelling as you type, marking errors with a red wavy underline. You can also run a full spell check when you're ready to review everything at once."
-          },
-          {
-            type: "paragraph",
-            text: "Go to the Review tab and click Spelling. PowerPoint will scan your entire presentation and stop at each error."
-          },
-          {
-            type: "paragraph",
-            text: "The Spelling pane shows the flagged word along with suggested corrections. You can choose to change the word, ignore it once, or ignore all occurrences."
-          },
-          {
-            type: "tip",
-            text: "Right-click any underlined word directly on the slide to see spelling suggestions without opening the full Spelling pane."
+            text: "Click in a word and choose Review › Thesaurus (Shift+F7). The Thesaurus pane lists words with similar meanings; point at one, click its arrow and choose Insert. Right-clicking a word and choosing Synonyms gives a quick short list."
           }
         ]
       },
       {
-        heading: "Using the Thesaurus",
+        heading: "What spell check cannot catch",
         blocks: [
           {
             type: "paragraph",
-            text: "The Thesaurus helps you find more precise or varied word choices for your slide content."
-          },
-          {
-            type: "paragraph",
-            text: "Select a word on your slide, then click Thesaurus on the Review tab. The Thesaurus pane opens with a list of synonyms."
-          },
-          {
-            type: "paragraph",
-            text: "Hover over a synonym and click the arrow to insert it directly as a replacement for the selected word."
+            text: "Spell check misses real words in the wrong place (\"form\" for \"from\"), wrong names and numbers, and any text that is part of a picture. Before presenting, read every slide aloud, check every number against its source, and read the speaker notes too. A typo on a projected title is three inches tall."
           }
         ]
       },
       {
-        heading: "Adding Comments",
+        heading: "Add and reply to comments",
         blocks: [
           {
             type: "paragraph",
-            text: "Comments let you add notes to specific parts of a slide without affecting the slide content itself. This is useful for your own reminders or for collaborating with a colleague."
-          },
-          {
-            type: "paragraph",
-            text: "To add a comment, select the object or text you want to comment on, go to the Review tab, and click New Comment."
-          },
-          {
-            type: "paragraph",
-            text: "A comments pane opens where you can type your note. A small comment icon appears on the slide near the object you commented on."
-          }
-        ]
-      },
-      {
-        heading: "Reviewing and Replying to Comments",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To read all comments in a presentation, open the Comments pane from the Review tab. Use the Previous and Next buttons to navigate between comments."
-          },
-          {
-            type: "paragraph",
-            text: "You can reply to any comment by clicking inside it and typing your response. This creates a threaded conversation visible to anyone who opens the file."
-          }
-        ]
-      },
-      {
-        heading: "Resolving and Deleting Comments",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Once a comment has been addressed, you can resolve it to mark it as done without deleting it, or delete it entirely."
-          },
-          {
-            type: "paragraph",
-            text: "To delete a comment, select it in the Comments pane and click Delete on the Review tab. To delete all comments in the presentation, use the Delete All Comments in Presentation option."
-          },
-          {
-            type: "callout",
-            variant: "warning",
-            text: "Always delete or resolve comments before delivering a presentation to a live audience. Comment icons visible on slides can distract your viewers."
-          }
-        ]
-      },
-      {
-        heading: "Reviewing a Colleague's Changes",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PowerPoint's old Compare command was retired in 2025 (version 2502). Today you review a colleague's work in one shared file instead of merging separate copies."
+            text: "Comments let reviewers ask questions without changing the slides."
           },
           {
             type: "list",
             ordered: true,
             items: [
-              "Share the file: select Share and invite your colleague. If the presentation isn't saved to OneDrive yet, PowerPoint asks you to save it there first.",
-              "Work together: once the file is shared, you can both edit at the same time. PowerPoint shows who else is working in the file and where each person is editing.",
-              "Discuss changes in comments: select Review > New Comment and type your note. To get a coworker's attention, type @ and the first letters of their name, then pick them from the list; with a work or school account, they get an email with a link to your comment. Anyone can reply in the same thread.",
-              "See or restore earlier versions: select the file name at the top of the window (or File > Info) and choose Version History. Select a version to open it in a separate window, and select Restore if you want that version back. Version History works only for files saved in OneDrive or SharePoint."
+              "Select a slide, or an object on it, and choose Review › New Comment (Ctrl+Alt+M).",
+              "Type the comment. Type @ and a name to notify a coworker in a file saved in OneDrive or SharePoint.",
+              "Post it with the arrow button or Ctrl+Enter."
             ]
           },
           {
-            type: "tip",
-            text: "Ask colleagues to edit the shared file rather than sending you back a copy, so every change lands in one place."
+            type: "paragraph",
+            text: "Show Comments opens the Comments pane with every thread. Type in a thread's Reply box to answer, and use the pencil icon to edit your own comment."
+          }
+        ]
+      },
+      {
+        heading: "Resolve and delete",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Resolve thread**, from the thread's More actions menu, marks it done and keeps it as a record.",
+              "**Delete thread** removes it.",
+              "**Review › Delete › Delete All Comments in This Presentation** removes every comment at once."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Comments can appear on screen during reviews and stay in the file when you share it. Delete them before a deck goes outside the company, and use File › Info › Check for Issues › Inspect Document to catch anything left behind."
+          }
+        ]
+      },
+      {
+        heading: "Review a coworker's changes",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "When several people edit a shared deck in OneDrive, Version History (click the file name in the title bar) lists earlier versions, so you can open one beside the current deck to compare, or restore it. Ask reviewers to explain larger changes in a comment so the reason stays with the slide."
           }
         ]
       },
@@ -197,6 +162,31 @@ export const powerpointModule8Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation, a deck going to people outside the practice."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Run spell check and correct every real mistake. One flagged word is a correct name; add it to the dictionary.",
+          "Find the two mistakes spell check did not catch: one wrong-but-real word and one wrong number (the speaker notes give the right number).",
+          "One slide has a typo inside a picture. Find it and add a comment saying the picture must be replaced.",
+          "Use the Thesaurus to replace a weak word in the slide 2 title with a stronger one.",
+          "Add two comments with questions, then reply to one of them as if you were the reviewer.",
+          "Resolve one thread, then delete all comments in the presentation.",
+          "Run the Document Inspector and remove comments and presentation notes from a copy you save as \"Lakeside Deck - Outgoing\"."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Partner Briefing.pptx",
+        url: "/practice/powerpoint/checking-spelling-and-comments/Lakeside%20Partner%20Briefing.pptx"
       }
     ]
   },
@@ -263,140 +253,73 @@ export const powerpointModule8Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Starting a Slide Show",
+        heading: "Rehearse before you present",
         blocks: [
           {
             type: "paragraph",
-            text: "F5 starts from the beginning and Shift+F5 starts from the slide you are on. Shift+F5 is the one to learn: restarting from slide one every time you want to check slide 30 wastes most of a rehearsal."
+            text: "**Rehearse Timings** (Slide Show tab) runs the show with a timer in the corner. Talk through each slide as you would in the room and advance normally. At the end, PowerPoint shows the total time and asks whether to keep the timings. Keep them for a self-running show; for a live talk, the total tells you whether to cut slides."
+          },
+          {
+            type: "paragraph",
+            text: "To clear saved timings, go to Slide Show › Record › Clear › Clear Timings on All Slides."
+          }
+        ]
+      },
+      {
+        heading: "Use Presenter View well",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Presenter View starts when a second screen is connected and Slide Show › Use Presenter View is checked. Press Alt+F5 to practice it on one screen. It shows:"
           },
           {
             type: "list",
-            ordered: false,
             items: [
-              "From Beginning — starts the presentation from the first slide (F5).",
-              "From Current Slide — starts from whichever slide is currently selected (Shift+F5).",
-              "Custom Slide Show — presents a subset of slides in a custom order."
+              "The current slide and the next one, so you can lead into the next point.",
+              "Your speaker notes. Use the A buttons under the notes to make the text bigger.",
+              "A timer you can pause and reset.",
+              "Buttons for the pen, See All Slides, Zoom and blacking out the screen."
             ]
           },
           {
             type: "paragraph",
-            text: "You can also click the Slide Show view button in the lower-right corner of the PowerPoint window to start from the current slide."
+            text: "Keep notes to short prompts rather than full paragraphs; you should glance at them, not read them."
           }
         ]
       },
       {
-        heading: "Navigating During a Presentation",
+        heading: "Jump to any slide, including hidden ones",
         blocks: [
           {
             type: "paragraph",
-            text: "During a slide show, you can advance slides using the mouse, arrow keys, spacebar, or Page Down. Go back with the left arrow key or Page Up."
-          },
-          {
-            type: "paragraph",
-            text: "Right-click anywhere during the presentation to access a shortcut menu with navigation options, including See All Slides, which lets you jump directly to any slide. (Depending on the show type chosen in Set Up Slide Show, this command may be named Go to Slide instead.)"
-          },
-          {
-            type: "tip",
-            text: "Press a slide number followed by Enter to jump directly to that slide (e.g., press 5 then Enter to go to slide 5)."
+            text: "During the show, type a slide number and press Enter to go straight there, or click See All Slides and pick a thumbnail. Hidden slides do not appear in the normal sequence, but you can jump to them this way, which makes them perfect for backup answers."
           }
         ]
       },
       {
-        heading: "Using Presenter View",
+        heading: "Subtitles",
         blocks: [
           {
             type: "paragraph",
-            text: "Presenter View is a professional presenting mode that shows your slide on the audience's screen while you see a private view with the current slide, upcoming slide, speaker notes, and a timer."
-          },
-          {
-            type: "paragraph",
-            text: "Presenter View is built for two displays — your screen and the projector — and PowerPoint decides which is which. If your notes appear on the projector and the slides on your laptop, use Display Settings at the top of Presenter View and choose Swap Presenter View and Slide Show. Check this in the actual room before the audience arrives; it is the most common thing that goes wrong in the first thirty seconds."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Presenter View is designed for two displays: your laptop screen and a projector or external monitor. To practice with only one screen, start the slide show, select the three-dot button on the control bar at the bottom left, and choose Show Presenter View."
+            text: "PowerPoint for Microsoft 365 can show live subtitles of what you say. Under Slide Show › Subtitle Settings, choose the spoken language, the subtitle language and where the subtitles appear, then turn on Always Use Subtitles or use the Subtitles button on the presentation toolbar. Subtitles help people who are deaf or hard of hearing, people in the back of a noisy room, and anyone listening in a second language."
           }
         ]
       },
       {
-        heading: "Speaker Notes",
+        heading: "Record a presentation",
         blocks: [
           {
             type: "paragraph",
-            text: "Speaker notes appear in the Notes pane below each slide and are visible only to you in Presenter View. Use them to store reminders, talking points, or key statistics."
-          },
-          {
-            type: "paragraph",
-            text: "The notes pane is where the sentences you plan to say belong. Moving them off the slide is what lets you cut a slide down to the few words that benefit from being seen — the audience cannot read and listen at once, and given the choice they read."
-          },
-          {
-            type: "paragraph",
-            text: "You can also print speaker notes as handouts using File → Print → Notes Pages."
+            text: "For people who cannot attend, record the deck with your voice. Go to the Record tab (or Slide Show › Record) and choose From Beginning. Click Record, present each slide aloud, and use the pen if you like; PowerPoint saves your narration, ink and timings on each slide. When finished, export the result as a video with File › Export › Create a Video, using recorded timings and narrations."
           }
         ]
       },
       {
-        heading: "Using the Laser Pointer",
+        heading: "End well",
         blocks: [
           {
             type: "paragraph",
-            text: "The laser pointer is useful on a dense chart and unnecessary on a slide with four words. If you are reaching for it constantly, the slide is probably carrying too much."
-          },
-          {
-            type: "paragraph",
-            text: "Hold Ctrl and press the left mouse button to activate the laser pointer. Move the mouse to point to any area on the slide."
-          }
-        ]
-      },
-      {
-        heading: "Drawing on Slides During a Presentation",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PowerPoint's Pen and Highlighter tools let you draw or annotate on slides during a presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Right-click during the slide show, choose Pointer Options, and then select Pen or Highlighter."
-          },
-          {
-            type: "paragraph",
-            text: "At the end of the show, PowerPoint asks if you want to keep your ink annotations. You can keep them on the slides or discard them."
-          },
-          {
-            type: "tip",
-            text: "Press E to erase all pen marks on the current slide during a live presentation."
-          }
-        ]
-      },
-      {
-        heading: "Hiding Slides",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Sometimes you create slides with extra content that you only want to show if an audience member asks. Hidden slides stay in the file but are skipped automatically during the normal slide show."
-          },
-          {
-            type: "paragraph",
-            text: "A hidden slide stays in the file and is skipped during the show, which makes it the right way to hold backup detail for a question you might be asked. Press its number then Enter during the presentation to jump to it, and it appears as if you had planned for the question."
-          },
-          {
-            type: "paragraph",
-            text: "Hidden slides are indicated with a strikethrough number in the slide panel. To jump to a hidden slide during a presentation, type its number and press Enter."
-          }
-        ]
-      },
-      {
-        heading: "Ending a Slide Show",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Two more keys are worth knowing. B blanks the screen to black and W to white — press either when discussion starts, so the slide stops competing with the conversation. Typing a slide number then Enter jumps straight there, which is how you answer a question about slide 22 without clicking through fourteen slides while everyone watches."
-          },
-          {
-            type: "paragraph",
-            text: "If you have reached the last slide, a black end screen appears. Press Escape or click the screen to exit."
+            text: "Plan your last slide: a summary of the one thing to remember, or a slide for questions with your contact details. Press Esc to end the show, or advance past the last slide to the black end screen."
           }
         ]
       },
@@ -440,6 +363,31 @@ export const powerpointModule8Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Rehearse the timings for the whole deck, speaking as if presenting. Write down the total time and keep the timings.",
+          "Clear the timings, since this deck will be presented live.",
+          "Press Alt+F5 to open Presenter View. Make the notes text larger and pause and reset the timer.",
+          "Hide the slide titled \"Backup: details by month\". Start the show from slide 2 and jump to the hidden slide with its number, then return.",
+          "If subtitles are available on your computer, turn them on and say two sentences to test them.",
+          "Record narration for the first two slides, then export a video of those slides with recorded timings and narrations. If you have no microphone, write out what you would say in the speaker notes instead.",
+          "Rewrite the notes on one slide as three short prompts instead of full sentences."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Quarterly Results Talk.pptx",
+        url: "/practice/powerpoint/presenting-your-slideshow/Lakeside%20Quarterly%20Results%20Talk.pptx"
       }
     ]
   },
@@ -504,132 +452,86 @@ export const powerpointModule8Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Sharing and Exporting Matter",
+        heading: "Match the format to the reader",
         blocks: [
           {
-            type: "paragraph",
-            text: "A great presentation needs to reach your audience in the right format. Sometimes that means sharing a live editable file; other times you need a locked PDF or a self-contained video that can play anywhere."
-          },
-          {
-            type: "paragraph",
-            text: "Decide what the recipient needs to do before choosing the format. Watch it without you means video. Edit it means a .pptx via a link, not an attachment. Read it means PDF. Present it themselves means a PowerPoint Show or a packaged folder."
-          }
-        ]
-      },
-      {
-        heading: "Sharing via OneDrive",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Share button in the upper-right corner of PowerPoint lets you invite people to view or edit your presentation using OneDrive."
-          },
-          {
-            type: "paragraph",
-            text: "If the file is saved only on your computer, PowerPoint first asks you to save it to OneDrive. That prompt is telling you something useful: a share link points at a file in the cloud, so a local file has nothing to link to. Emailing a copy instead creates a second version that immediately starts diverging from yours."
-          },
-          {
-            type: "paragraph",
-            text: "Enter email addresses, choose whether recipients can edit or only view, and optionally add a message before clicking Send."
-          },
-          {
-            type: "tip",
-            text: "Use Can View instead of Can Edit when sharing with clients or stakeholders who should not modify the presentation."
-          }
-        ]
-      },
-      {
-        heading: "Sending as an Email Attachment",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To attach a copy of the presentation to an email, click Share in the upper-right corner and choose Share. In the Share dialog, select More options (...), then Send a copy, and choose the format to attach. PowerPoint opens your email app with the file attached to a new message."
-          },
-          {
-            type: "list",
-            ordered: false,
-            items: [
-              "PowerPoint Presentation: attaches the editable .pptx file.",
-              "PDF: converts the presentation and attaches a PDF version."
+            type: "table",
+            columns: [
+              "Reader",
+              "Send"
+            ],
+            rows: [
+              [
+                "A coworker who will edit the deck",
+                "A sharing link with Can edit, from a file in OneDrive or SharePoint"
+              ],
+              [
+                "Someone who only needs to read it",
+                "A PDF, or a link with Can view"
+              ],
+              [
+                "People who will watch without a presenter",
+                "A video"
+              ],
+              [
+                "A presenter using another computer",
+                "A packaged folder with the deck and its media"
+              ]
             ]
           }
         ]
       },
       {
-        heading: "Exporting as a PDF",
+        heading: "Share with a link",
         blocks: [
           {
             type: "paragraph",
-            text: "A PDF version of your presentation preserves formatting exactly as you designed it and can be opened on any device without PowerPoint installed."
-          },
-          {
-            type: "paragraph",
-            text: "PDF locks the layout and fonts so the deck renders identically anywhere, which also solves the font-substitution problem — if a recipient lacks a font you used, PowerPoint silently swaps it and your text reflows. PDF drops animation, transitions, and embedded video, so it suits a deck to be read rather than watched."
-          },
-          {
-            type: "paragraph",
-            text: "Click Options before publishing to control what is included — all slides, a range of slides, or hidden slides."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "PDF is the best format to use when you need recipients to view but not edit your presentation."
+            text: "Save the deck to OneDrive or SharePoint, click Share, enter names or email addresses, choose Can edit or Can view, add a message and send. Copy link gives you a link to paste anywhere. Link settings decide whether anyone with the link, people in your organization, or only the people you name can open it."
           }
         ]
       },
       {
-        heading: "Creating a Video from Your Presentation",
+        heading: "Send a copy by email",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint can export your entire presentation — including animations and transitions — as a standalone video file that plays without PowerPoint."
-          },
-          {
-            type: "paragraph",
-            text: "Video keeps animation, timing, and any recorded narration, which makes it the right format for training people watch on their own. Rendering a long deck takes several minutes and the file is large, so produce it the day before rather than the hour of."
-          },
-          {
-            type: "paragraph",
-            text: "PowerPoint will render the video and save it as an MP4 or WMV file. This can be shared, uploaded to a website, or played at a kiosk."
-          },
-          {
-            type: "tip",
-            text: "For most purposes choose Full HD (1080p). Use HD (720p) only if file size is a concern."
+            text: "Share › Send a copy, or attaching the file to an email, sends a separate copy. Changes the recipient makes do not come back to your file, so use a link instead when you want feedback in one place."
           }
         ]
       },
       {
-        heading: "Packaging a Presentation for Delivery",
+        heading: "Export a PDF",
         blocks: [
           {
             type: "paragraph",
-            text: "If you need to present on another computer, and especially if your presentation uses linked media files or fonts that computer may not have, use Package Presentation for CD."
-          },
-          {
-            type: "paragraph",
-            text: "Go to File → Export → Package Presentation for CD, then click Package for CD. This bundles your presentation and its linked files (and, if you choose them under Options, its TrueType fonts) into a single folder you can copy to a USB drive. The package does not include a viewer (Microsoft retired PowerPoint Viewer in 2018), so the computer you present on still needs PowerPoint, or you can open the file in PowerPoint for the web."
-          },
-          {
-            type: "callout",
-            variant: "warning",
-            text: "Despite the name, you do not need an actual CD. Copy to Folder saves everything to a location you choose, such as a USB drive or a network folder."
+            text: "File › Export › Create PDF/XPS Document. Under Options, choose slides, handouts or notes pages, and a range of slides if needed. A PDF keeps the layout and fonts, but not animations, transitions, audio or video."
           }
         ]
       },
       {
-        heading: "Marking a Presentation as Final",
+        heading: "Create a video",
         blocks: [
           {
             type: "paragraph",
-            text: "Mark as Final signals to recipients that the presentation is complete and discourages further editing. It sets the file to read-only and displays an information banner."
-          },
+            text: "File › Export › Create a Video. Choose a quality (Full HD suits most screens), choose whether to use recorded timings and narrations or a set number of seconds per slide, and click Create Video. Watch the finished video before sending it."
+          }
+        ]
+      },
+      {
+        heading: "Package a presentation for another computer",
+        blocks: [
           {
             type: "paragraph",
-            text: "Mark as Final is advisory, not protection. It sets the file read-only and shows a notice, and any recipient can dismiss it with one click. If a deck genuinely must not be altered, send a PDF; if it must be confidential, use Encrypt with Password on the same menu and consider where the file is stored."
-          },
+            text: "File › Export › Package Presentation for CD › Copy to Folder copies the presentation into a new folder together with any linked files, such as linked videos. Copy the folder to a USB drive or shared folder. The name comes from older versions; most people copy to a folder now, not a CD."
+          }
+        ]
+      },
+      {
+        heading: "Mark as final",
+        blocks: [
           {
-            type: "callout",
-            variant: "warning",
-            text: "Mark as Final is not a security feature. Any recipient can click Edit Anyway to remove the restriction and modify the file."
+            type: "paragraph",
+            text: "File › Info › Protect Presentation › Mark as Final makes the deck read-only and tells readers it is finished. Anyone can click Edit Anyway, so it is a signal, not a lock. To truly stop changes, share with Can view or send a PDF."
           }
         ]
       },
@@ -673,6 +575,30 @@ export const powerpointModule8Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation. Three audiences need it in different forms."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Save it to OneDrive and share it with a classmate as an editor. Copy a view-only link for a second person and paste it into an email to yourself.",
+          "Export a PDF of the slides for the partner organization, and a second PDF of notes pages for a substitute presenter.",
+          "Create a video at HD (720p) with 4 seconds per slide for new hires who will watch on their own.",
+          "Use Package Presentation for CD › Copy to Folder to package the deck, then open the folder and list what is inside.",
+          "Mark your OneDrive copy as final and note what changes on screen.",
+          "In two or three sentences, explain which format you would send to someone using a phone with no PowerPoint app, and why."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside New Hire Orientation.pptx",
+        url: "/practice/powerpoint/sharing-and-exporting/Lakeside%20New%20Hire%20Orientation.pptx"
       }
     ]
   }

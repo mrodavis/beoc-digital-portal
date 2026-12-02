@@ -38,211 +38,116 @@ export const powerpointModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Slide Views",
+        heading: "Pick the right view for the job",
         blocks: [
           {
-            type: "paragraph",
-            text: "PowerPoint includes several slide views that help you work with slides in different ways."
+            type: "table",
+            columns: [
+              "Job",
+              "View"
+            ],
+            rows: [
+              [
+                "Writing and designing individual slides",
+                "Normal"
+              ],
+              [
+                "Reordering many slides or seeing the whole deck",
+                "Slide Sorter"
+              ],
+              [
+                "Checking the argument from start to finish as text",
+                "Outline View"
+              ],
+              [
+                "Writing speaker notes with room to work, or seeing how they print",
+                "Notes Page"
+              ],
+              [
+                "Previewing the show in a window",
+                "Reading View"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "The slide view buttons are located in the bottom-right corner of the PowerPoint window."
-          },
-          {
-            type: "paragraph",
-            text: "Each view provides a different way to work with slides, including editing, organizing, and presenting your presentation."
-          },
-          {
-            type: "paragraph",
-            text: "As presentations grow larger, switching to the right view becomes more important. Instead of doing everything in one workspace, PowerPoint gives you different ways to focus on structure, content, notes, and delivery."
+            text: "All are on the View tab; Normal, Slide Sorter and Reading View also have buttons on the status bar."
           }
         ]
       },
       {
-        heading: "Normal View",
+        heading: "Reorder slides",
         blocks: [
           {
-            type: "paragraph",
-            text: "Normal View is the default editing view used when creating and editing slides."
-          },
-          {
-            type: "paragraph",
-            text: "This view displays the current slide in the center, slide thumbnails on the left, and the notes pane below the slide."
-          },
-          {
-            type: "paragraph",
-            text: "You can also drag slides in the navigation pane to quickly change their order."
-          },
-          {
-            type: "paragraph",
-            text: "Normal View is best when you are actively building content, editing text, inserting media, and making detailed slide changes. It is the main work area most users spend the majority of their time in."
+            type: "list",
+            items: [
+              "In Normal view, drag a thumbnail up or down the thumbnail pane.",
+              "In Slide Sorter, drag a slide to a new position among the others; the remaining slides move aside. Use the zoom slider to fit more slides on screen.",
+              "Select several slides with Ctrl+click or Shift+click and drag them together.",
+              "Cut and paste works too: Ctrl+X a slide, click between two slides, Ctrl+V."
+            ]
           }
         ]
       },
       {
-        heading: "Slide Sorter View",
+        heading: "Speaker notes",
         blocks: [
           {
             type: "paragraph",
-            text: "Slide Sorter View displays all slides as thumbnails so you can easily rearrange them."
+            text: "The Notes pane under the slide holds what you plan to say. You see it in Presenter View; the audience never does. Click Notes on the status bar to show the pane, and drag its top edge to make it taller."
           },
           {
             type: "paragraph",
-            text: "This view is helpful when organizing presentations with many slides."
-          },
-          {
-            type: "paragraph",
-            text: "To move a slide, simply click and drag it to a new position."
-          },
-          {
-            type: "paragraph",
-            text: "Slide Sorter View is especially useful when you want to look at the overall flow of a presentation. Instead of focusing on one slide at a time, you can step back and evaluate the sequence of ideas across the full deck."
+            text: "Notes Page view (View › Notes Page) shows each slide with its notes below, the way they print. Notes are the right place for the detail you took off a crowded slide."
           }
         ]
       },
       {
-        heading: "Reading View and Slide Show View",
+        heading: "Organize with sections",
         blocks: [
           {
             type: "paragraph",
-            text: "Reading View shows the presentation in a window while still allowing access to PowerPoint tools."
+            text: "Sections divide a long deck into named parts."
           },
           {
-            type: "paragraph",
-            text: "Slide Show View displays the presentation exactly as the audience will see it."
-          },
-          {
-            type: "paragraph",
-            text: "Reading View is useful when you want to preview slides without fully entering presentation mode. Slide Show View is better when you want to rehearse or present the deck as a finished product."
+            type: "list",
+            items: [
+              "**Add:** right-click the thumbnail where the section should start and choose Add Section. Type a name and click Rename.",
+              "**Rename:** right-click the section name and choose Rename Section.",
+              "**Move:** drag a section name, or right-click it and choose Move Section Up or Down. All its slides move with it.",
+              "**Collapse and expand:** click the arrow beside a section name, or right-click and choose Collapse All or Expand All.",
+              "**Remove:** right-click and choose Remove Section to keep the slides, or Remove Section & Slides to delete them too."
+            ]
           }
         ]
       },
       {
-        heading: "Outline View",
+        heading: "Jump around with Zoom",
         blocks: [
           {
             type: "paragraph",
-            text: "Outline View displays the text from your slides in outline form."
+            text: "Insert › Zoom creates clickable thumbnails that jump to other parts of the deck during the show:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Summary Zoom** builds a new slide with a thumbnail for each section; click one to go to that section and return to the summary afterward.",
+              "**Section Zoom** adds a thumbnail for one section to the current slide.",
+              "**Slide Zoom** adds a thumbnail for a single slide."
+            ]
           },
           {
             type: "paragraph",
-            text: "This makes it easier to review or edit the text from multiple slides at once."
-          },
-          {
-            type: "paragraph",
-            text: "Outline View is ideal when you want to focus on the presentation’s message rather than its design. It helps you see whether your slides are logically organized and whether the text communicates your ideas clearly."
+            text: "Zooms are useful when the audience's questions decide which part comes next."
           }
         ]
       },
       {
-        heading: "Adding Notes",
+        heading: "Hide and delete",
         blocks: [
           {
             type: "paragraph",
-            text: "You can add notes to slides using the Notes pane below the slide."
-          },
-          {
-            type: "paragraph",
-            text: "Notes are often used as speaker notes to help presenters remember what to say."
-          },
-          {
-            type: "paragraph",
-            text: "Speaker notes are not usually shown to the audience during a presentation, so they can include reminders, talking points, or extra detail that supports your delivery."
-          }
-        ]
-      },
-      {
-        heading: "Notes Page View",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can also view notes in Notes Page view."
-          },
-          {
-            type: "paragraph",
-            text: "This view shows the slide at the top with a large area below it where you can edit notes."
-          },
-          {
-            type: "paragraph",
-            text: "Notes Page View gives you more room to work with presenter notes than the standard Notes pane. This can be helpful when a slide needs more detailed speaking guidance."
-          }
-        ]
-      },
-      {
-        heading: "Creating Slide Sections",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When presentations contain many slides, sections can help organize them into groups."
-          },
-          {
-            type: "paragraph",
-            text: "To create a section, select a slide, click the Section command on the Home tab, and choose Add Section."
-          },
-          {
-            type: "paragraph",
-            text: "A new Untitled Section will appear in the slide navigation pane."
-          },
-          {
-            type: "paragraph",
-            text: "Sections are especially useful for large presentations because they break the deck into smaller parts. Instead of managing one long slide list, you can organize slides by topic, audience, or stage of the presentation."
-          }
-        ]
-      },
-      {
-        heading: "Renaming Sections",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can rename a section to better describe the slides it contains."
-          },
-          {
-            type: "paragraph",
-            text: "Click the Section command and choose Rename Section."
-          },
-          {
-            type: "paragraph",
-            text: "Clear section names make a presentation easier to navigate, especially when you revisit the file later or share it with another presenter."
-          }
-        ]
-      },
-      {
-        heading: "Collapsing and Removing Sections",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Sections can be collapsed in the slide navigation pane to hide slides inside them."
-          },
-          {
-            type: "paragraph",
-            text: "If you no longer need a section, you can remove it using the Section command."
-          },
-          {
-            type: "paragraph",
-            text: "Collapsing sections helps reduce clutter in the navigation pane so you can focus on the part of the presentation you are currently editing. Removing a section deletes the grouping, but it does not automatically delete the slides inside it."
-          }
-        ]
-      },
-      {
-        heading: "Completed Presentation Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After organizing slides into sections and adding notes, the presentation becomes easier to navigate and manage."
-          },
-          {
-            type: "paragraph",
-            text: "A well-organized presentation saves time during editing, makes it easier to prepare for delivery, and helps you stay in control as your slide deck grows."
-          }
-        ]
-      },
-      {
-        heading: "Pro Tip",
-        blocks: [
-          {
-            type: "callout",
-            variant: "success",
-            text: "When a presentation starts getting long, do not wait until the end to organize it. Add sections as you build so the file stays clean and manageable from the start."
+            text: "Slide Show › Hide Slide keeps a slide in the file but skips it in the show, which is ideal for backup slides. Delete removes it for good; select the thumbnail and press Delete."
           }
         ]
       },
@@ -304,6 +209,31 @@ export const powerpointModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation, a year-in-review deck that has grown messy."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "In Slide Sorter, move the two slides about patient ratings so they sit together after the results slides.",
+          "Create sections named Welcome, Results, People and Next Year, starting at the right slides.",
+          "Move the People section so it comes after Next Year, then decide whether that order is better. Move it back if not.",
+          "Collapse all sections, then expand only Results.",
+          "Write speaker notes for two slides, then check them in Notes Page view.",
+          "Add a Summary Zoom slide after the title slide that links to each section. Run the show and use it to jump to Next Year.",
+          "Hide the two backup slides at the end, and delete the slide marked \"Old draft\"."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Year in Review.pptx",
+        url: "/practice/powerpoint/managing-slides/Lakeside%20Year%20in%20Review.pptx"
       }
     ]
   },
@@ -372,88 +302,90 @@ export const powerpointModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Accessing the Print Screen",
+        heading: "Open the Print pane",
         blocks: [
           {
             type: "paragraph",
-            text: "To print a presentation, open the File tab to enter Backstage view, then select Print. This opens the print workspace where you can preview and adjust all print settings."
-          },
-          {
-            type: "paragraph",
-            text: "Check the preview before every print job, not just the settings. The page count is the fastest check available: a deck that shows 12 slides and previews 13 pages has a stray blank, and finding it now costs thirty seconds instead of a stack of wasted paper."
+            text: "Press Ctrl+P, or go to File › Print. Settings are on the left and a preview on the right, with arrows below it to page through."
           }
         ]
       },
       {
-        heading: "Understanding Print Settings",
+        heading: "Choose which slides to print",
         blocks: [
           {
             type: "paragraph",
-            text: "PowerPoint provides several print settings that allow you to control how your presentation will appear when printed."
-          },
-          {
-            type: "paragraph",
-            text: "Printing a range matters more than it sounds. When one slide changes after you have printed forty packets, printing just that page and swapping it is a few minutes; reprinting everything is an afternoon and a full toner cartridge."
-          },
-          {
-            type: "paragraph",
-            text: "For a dark-themed deck, choose Pure Black and White rather than Color. It prints readable dark text on white instead of reproducing the dark background, which saves most of the toner and produces something people can actually annotate."
+            text: "The first setting offers Print All Slides, Print Selection (the slides you selected in the thumbnail pane), Print Current Slide and Custom Range. In the Slides box, type numbers with commas and hyphens, such as 1,3,5-8."
           }
         ]
       },
       {
-        heading: "Print Layout Types",
+        heading: "Choose a print layout",
         blocks: [
           {
-            type: "paragraph",
-            text: "One of the most important decisions when printing is choosing the correct layout. PowerPoint offers several formats depending on how the presentation will be used."
+            type: "table",
+            columns: [
+              "Layout",
+              "Prints",
+              "Use it for"
+            ],
+            rows: [
+              [
+                "Full Page Slides",
+                "One slide per page",
+                "Posters or slides people will read closely"
+              ],
+              [
+                "Notes Pages",
+                "Each slide with its speaker notes",
+                "Your own script, or a substitute presenter"
+              ],
+              [
+                "Outline",
+                "Just the text, as an outline",
+                "Checking the argument without the design"
+              ],
+              [
+                "Handouts",
+                "1, 2, 3, 4, 6 or 9 slides per page",
+                "Packets for the audience. 3 per page adds lines for writing notes."
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Full Page is rarely the right choice for an audience. It uses one sheet per slide and leaves no room to write. Handouts at 3 per page add ruled lines beside each slide, which is what people actually want to take notes on."
-          },
-          {
-            type: "paragraph",
-            text: "Handouts allow you to print multiple slides per page. This is useful for audiences who want to follow along during a presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Notes Pages include each slide along with speaker notes beneath it. This is helpful when presenting or reviewing detailed talking points."
-          },
-          {
-            type: "paragraph",
-            text: "Printing the outline is a good way to check your own argument before you worry about design. Stripped of images and layout, a deck that does not make sense as a list of headings will not make sense to an audience either."
-          },
-          {
-            type: "tip",
-            text: "If you're presenting to an audience, print handouts with 3 slides per page so viewers can take notes during your presentation."
+            text: "The same menu has options to Frame Slides with a thin border, Scale to Fit Paper, and print in High Quality."
           }
         ]
       },
       {
-        heading: "Using Print Preview",
+        heading: "Color, grayscale and saving ink",
         blocks: [
           {
             type: "paragraph",
-            text: "Before printing, always review the print preview to ensure your slides appear correctly. This helps avoid issues such as incorrect layouts or cut-off content."
+            text: "The last setting chooses Color, Grayscale or Pure Black and White. Dark backgrounds use a lot of toner and can print muddy; grayscale or black and white usually prints them as light backgrounds with dark text, which is easier to read and cheaper."
+          },
+          {
+            type: "paragraph",
+            text: "To check before printing, use View › Grayscale or View › Black and White. These views show exactly what each object will look like; you can even change how a single object prints in grayscale from the Grayscale tab that appears. Click Back to Color View when you are done."
           }
         ]
       },
       {
-        heading: "Printing Your Presentation",
+        heading: "Headers and footers for handouts and notes",
         blocks: [
           {
             type: "paragraph",
-            text: "Once your settings are configured, click the Print button to print your presentation."
+            text: "Click Edit Header & Footer at the bottom of the Print settings, or go to Insert › Header & Footer, and open the Notes and Handouts tab. Add a date, page numbers, a header and a footer, then click Apply to All. Handouts with the date and page numbers are much easier to keep in order."
           }
         ]
       },
       {
-        heading: "Completed Output Example",
+        heading: "Print",
         blocks: [
           {
             type: "paragraph",
-            text: "A properly printed presentation should match your selected layout and provide a clear, readable format for your audience."
+            text: "Set the number of copies and Collated, pick the printer, and click Print. To make a PDF instead of paper, choose Microsoft Print to PDF as the printer, or use File › Export."
           }
         ]
       },
@@ -479,6 +411,30 @@ export const powerpointModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation. It uses a dark background that would waste toner. Use Microsoft Print to PDF if you do not have a printer."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Look at the presentation in Grayscale view and in Black and White view. Write down which one makes slide 3 easier to read.",
+          "Print handouts with 3 slides per page in grayscale to a PDF named \"Handouts\". Turn on Frame Slides.",
+          "Add a header with the meeting name and page numbers to the handouts, then print them again and check the PDF.",
+          "Print your notes pages for slides 2 to 4 only.",
+          "Print slides 1, 3 and 5 to 6 as full page slides in color.",
+          "Print the outline and use it to check that every slide has a clear title. Note any slide that does not."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Board Meeting Deck.pptx",
+        url: "/practice/powerpoint/printing-presentations/Lakeside%20Board%20Meeting%20Deck.pptx"
       }
     ]
   },
@@ -554,165 +510,140 @@ export const powerpointModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Starting a Slide Show",
+        heading: "Start and end the show",
         blocks: [
           {
-            type: "paragraph",
-            text: "To present your slides, you must enter Slide Show view. This mode displays your presentation in full screen, just as your audience will see it."
+            type: "table",
+            columns: [
+              "To",
+              "Do this"
+            ],
+            rows: [
+              [
+                "Start from the first slide",
+                "Press F5, or Slide Show › From Beginning"
+              ],
+              [
+                "Start from the current slide",
+                "Press Shift+F5, or click the Slide Show button on the status bar"
+              ],
+              [
+                "End the show",
+                "Press Esc"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Move through the slides",
+        blocks: [
+          {
+            type: "table",
+            columns: [
+              "To go",
+              "Press"
+            ],
+            rows: [
+              [
+                "Forward",
+                "Right Arrow, Space, Enter, Page Down or N, or click"
+              ],
+              [
+                "Back",
+                "Left Arrow, Backspace, Page Up or P"
+              ],
+              [
+                "To a specific slide",
+                "Type its number and press Enter"
+              ],
+              [
+                "To the first or last slide",
+                "Home or End"
+              ],
+              [
+                "To any slide, by picture",
+                "Click See All Slides on the toolbar at the bottom-left, then click a slide"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "You can start a slide show in several ways depending on your situation."
+            text: "Black out the screen with B (press it again to come back) or switch to white with W. A blank screen draws the room's attention back to you during a discussion."
+          }
+        ]
+      },
+      {
+        heading: "Draw and point",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Point at the bottom-left of the slide to see the presentation toolbar. The pen button offers:"
           },
           {
             type: "list",
             items: [
-              "Press F5 to start from the beginning",
-              "Use the Slide Show tab → From Beginning",
-              "Use From Current Slide to start from your current position",
-              "Click the Slide Show button in the bottom-right corner"
+              "**Laser Pointer** (Ctrl+L) to point without drawing.",
+              "**Pen** (Ctrl+P) and **Highlighter** to draw on the slide.",
+              "**Eraser** (Ctrl+E) to remove marks; press E to erase everything on the slide."
             ]
           },
           {
-            type: "tip",
-            text: "Use 'From Current Slide' when practicing or presenting updates so you don’t restart the entire presentation every time."
+            type: "paragraph",
+            text: "When you end the show, PowerPoint asks whether to keep your ink annotations. Keep them to save the marks on the slides; discard them to leave the deck as it was."
+          },
+          {
+            type: "paragraph",
+            text: "The Zoom button on the toolbar enlarges part of a slide, which helps the back of the room see a detail."
           }
         ]
       },
       {
-        heading: "Navigating Slides",
+        heading: "Use Presenter View",
         blocks: [
           {
             type: "paragraph",
-            text: "While presenting, you can move between slides using several methods."
+            text: "Presenter View shows you the current slide, the next slide, your notes, a timer and the tools, while the audience sees only the slide. When a second screen or projector is connected and Slide Show › Use Presenter View is checked, it starts automatically. To practice with one screen, press Alt+F5."
+          },
+          {
+            type: "paragraph",
+            text: "If the slides appear on your laptop instead of the projector, click Display Settings at the top of Presenter View and choose Swap Presenter View and Slide Show."
+          }
+        ]
+      },
+      {
+        heading: "Set up how the show runs",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Slide Show › Set Up Slide Show chooses:"
           },
           {
             type: "list",
             items: [
-              "Click the mouse to move forward",
-              "Press the spacebar or arrow keys",
-              "Use on-screen navigation arrows"
+              "**Presented by a speaker**, the normal full-screen show.",
+              "**Browsed by an individual**, in a window.",
+              "**Browsed at a kiosk**, which loops until someone presses Esc. Pair it with automatic slide timings for a lobby screen."
             ]
           },
           {
             type: "paragraph",
-            text: "Using multiple navigation methods ensures you can present smoothly whether using a keyboard, mouse, or remote clicker."
+            text: "It can also limit the show to a range of slides. Slide Show › Custom Slide Show saves a named subset of slides, such as a short version for a 10-minute slot."
           }
         ]
       },
       {
-        heading: "Ending a Slide Show",
+        heading: "Prepare for what goes wrong",
         blocks: [
-          {
-            type: "paragraph",
-            text: "To end your presentation, you can press the Esc key at any time."
-          },
-          {
-            type: "paragraph",
-            text: "You can also right-click during the presentation and select End Show from the menu."
-          },
-          {
-            type: "paragraph",
-            text: "At the end of the final slide, PowerPoint will display a message indicating the presentation has finished."
-          }
-        ]
-      },
-      {
-        heading: "Using Presentation Tools",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "During a presentation, you can access additional tools by right-clicking or using the Slide Options menu."
-          },
-          {
-            type: "paragraph",
-            text: "These tools allow you to navigate slides, access settings, and control your presentation without exiting Slide Show view."
-          }
-        ]
-      },
-      {
-        heading: "Jumping Between Slides",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can jump to any slide instantly by selecting 'See All Slides' during your presentation."
-          },
-          {
-            type: "paragraph",
-            text: "This is especially useful when answering audience questions or navigating a presentation out of order."
-          }
-        ]
-      },
-      {
-        heading: "Using Drawing Tools",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PowerPoint includes drawing tools that allow you to annotate slides during a presentation."
-          },
           {
             type: "list",
             items: [
-              "Pen for writing",
-              "Highlighter for emphasis",
-              "Different colors for visibility"
+              "Run through the deck on the room's computer and projector before the audience arrives.",
+              "Check that videos play and fonts look right on that machine.",
+              "Bring a copy on a USB drive and a PDF backup.",
+              "Know Windows+P, which switches a laptop between duplicating and extending to a projector.",
+              "Rehearse with Slide Show › Rehearse Timings to see how long each slide takes."
             ]
-          },
-          {
-            type: "tip",
-            text: "Use drawing tools to emphasize key data points while speaking—it keeps your audience engaged and focused."
-          }
-        ]
-      },
-      {
-        heading: "Using the Laser Pointer",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The laser pointer allows you to highlight areas without permanently marking the slide."
-          },
-          {
-            type: "paragraph",
-            text: "This is useful when you want to guide attention without adding annotations."
-          }
-        ]
-      },
-      {
-        heading: "Presenter View",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Presenter View allows you to see additional information while your audience only sees the slides."
-          },
-          {
-            type: "paragraph",
-            text: "Presenter View includes tools like a timer, slide previews, notes, and navigation controls."
-          },
-          {
-            type: "tip",
-            text: "Always use Presenter View when available—it allows you to stay organized and deliver a more professional presentation."
-          }
-        ]
-      },
-      {
-        heading: "Setting Up a Slide Show",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PowerPoint allows you to configure how your presentation behaves using the Set Up Slide Show dialog box."
-          },
-          {
-            type: "paragraph",
-            text: "You can choose presentation type, slide range, and how slides advance."
-          }
-        ]
-      },
-      {
-        heading: "Completed Presentation Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "A well-delivered presentation uses navigation tools, annotations, and Presenter View to guide the audience effectively."
           }
         ]
       },
@@ -738,6 +669,31 @@ export const powerpointModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Press Alt+F5 to practice in Presenter View. Read the notes for the first three slides and note the timer.",
+          "Without leaving the show, type a slide number and press Enter to jump to the slide about flu season.",
+          "Use the highlighter to mark one number on that slide, then use the laser pointer. End the show and keep the ink.",
+          "Start again from the current slide, black out the screen, bring it back, and end the show. Remove the ink you kept.",
+          "Create a custom slide show named \"Short Version\" with only five slides, and run it.",
+          "For the waiting room screen, set every slide to advance after 6 seconds (Transitions tab, After, then Apply To All) and set the show to loop at a kiosk. Run it, then press Esc.",
+          "Write three things you would check in the meeting room before presenting this deck."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Flu Season Update.pptx",
+        url: "/practice/powerpoint/presenting-your-slide-show/Lakeside%20Flu%20Season%20Update.pptx"
       }
     ]
   }

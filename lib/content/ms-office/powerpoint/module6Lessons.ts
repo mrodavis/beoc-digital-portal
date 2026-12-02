@@ -38,156 +38,89 @@ export const powerpointModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What are Slide Transitions?",
+        heading: "Transitions and animations are different",
         blocks: [
           {
             type: "paragraph",
-            text: "A slide transition is a visual effect that occurs when moving from one slide to the next during a presentation."
-          },
-          {
-            type: "paragraph",
-            text: "Transitions can be simple effects like fading between slides or more dynamic animations that add movement and energy to your presentation."
-          },
-          {
-            type: "paragraph",
-            text: "When used appropriately, transitions can give your presentation a polished and professional appearance."
+            text: "A **transition** is the effect between one slide and the next. An **animation** moves an object on a slide, such as a bullet appearing or a shape spinning. Transitions are set on the Transitions tab, animations on the Animations tab. A small star beside a thumbnail means the slide has a transition or animation."
           }
         ]
       },
       {
-        heading: "Transition Categories",
+        heading: "Apply a transition",
         blocks: [
           {
-            type: "paragraph",
-            text: "PowerPoint groups transitions into three categories: Subtle, Exciting, and Dynamic Content."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the slide in the thumbnail pane. Select several to change them at once.",
+              "Go to the Transitions tab and click a transition in the gallery. PowerPoint plays a preview.",
+              "Click the More arrow to see all of them, grouped as Subtle, Exciting and Dynamic Content."
+            ]
           },
           {
             type: "paragraph",
-            text: "Subtle transitions use simple animations and are the most commonly used for professional presentations."
-          },
-          {
-            type: "paragraph",
-            text: "Exciting transitions contain more complex animations. These can add visual interest but should be used sparingly."
-          },
-          {
-            type: "paragraph",
-            text: "Dynamic Content transitions animate only slide elements instead of the entire slide, helping maintain visual continuity between slides."
+            text: "Click Preview at the left of the tab to see it again."
           }
         ]
       },
       {
-        heading: "Applying a Transition",
+        heading: "Effect options, duration and sound",
         blocks: [
           {
-            type: "paragraph",
-            text: "Transitions are applied from the Transitions tab on the PowerPoint ribbon."
-          },
-          {
-            type: "paragraph",
-            text: "To apply a transition, first select the slide that you want the transition to appear on."
-          },
-          {
-            type: "paragraph",
-            text: "Open the Transitions tab and locate the Transition to This Slide group."
-          },
-          {
-            type: "paragraph",
-            text: "Click a transition to apply it to the selected slide. PowerPoint will automatically preview the transition."
+            type: "list",
+            items: [
+              "**Effect Options** changes the direction or style, such as a Push from the right or from the bottom.",
+              "**Duration**, in the Timing group, sets how long the transition takes in seconds. Shorter feels crisper; 0.5 to 1 second is plenty for most decks.",
+              "**Sound** adds a sound effect. Leave it at No Sound for nearly every business presentation."
+            ]
           }
         ]
       },
       {
-        heading: "Previewing Transitions",
+        heading: "Use one transition for the whole deck",
         blocks: [
           {
             type: "paragraph",
-            text: "You can preview transitions at any time to see how they will appear during your slideshow."
-          },
-          {
-            type: "paragraph",
-            text: "Click the Preview button on the Transitions tab to watch the effect."
-          },
-          {
-            type: "paragraph",
-            text: "You can also preview the transition by clicking the Play Animations button beside a slide in the slide navigation pane."
+            text: "After setting a transition, duration and timing on one slide, click Apply To All. One quiet transition throughout, such as Fade, looks deliberate. A different effect on every slide pulls attention from your content, and the time adds up. A different transition is best saved for a real change, such as the start of a new section."
           }
         ]
       },
       {
-        heading: "Applying Transitions to All Slides",
+        heading: "Advance slides automatically",
         blocks: [
           {
             type: "paragraph",
-            text: "If you want every slide to use the same transition, you can apply it to all slides at once."
+            text: "Under Advance Slide in the Timing group:"
+          },
+          {
+            type: "list",
+            items: [
+              "**On Mouse Click** waits for you. It is on by default.",
+              "**After** moves on automatically after the number of seconds you set."
+            ]
           },
           {
             type: "paragraph",
-            text: "After selecting a transition, click Apply to All in the Timing group."
+            text: "Self-running decks, such as a lobby display, need After on every slide. Leave both checked if you want the option to click ahead early."
           }
         ]
       },
       {
-        heading: "Changing Transition Effects",
+        heading: "Morph",
         blocks: [
           {
             type: "paragraph",
-            text: "Some transitions allow you to customize the direction or style of the effect."
-          },
-          {
-            type: "paragraph",
-            text: "Click Effect Options to choose different variations such as From Left, From Right, From Top, or From Bottom."
+            text: "In Microsoft 365, the Morph transition animates objects from their position on one slide to their position on the next. Duplicate a slide, move, resize or recolor objects on the copy, and apply Morph to the second slide. PowerPoint creates the movement between them. It is an easy way to show change without building animations by hand."
           }
         ]
       },
       {
-        heading: "Adjusting Duration and Sound",
+        heading: "Remove a transition",
         blocks: [
           {
             type: "paragraph",
-            text: "You can control how fast a transition plays by adjusting the duration setting."
-          },
-          {
-            type: "paragraph",
-            text: "PowerPoint also allows you to add sound effects to transitions. However, these should be used sparingly to avoid distracting the audience."
-          }
-        ]
-      },
-      {
-        heading: "Automatically Advancing Slides",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Normally slides advance when you click the mouse during a presentation."
-          },
-          {
-            type: "paragraph",
-            text: "You can configure slides to automatically advance after a set amount of time."
-          },
-          {
-            type: "paragraph",
-            text: "This feature is useful for presentations that run automatically, such as kiosk displays or trade show presentations."
-          }
-        ]
-      },
-      {
-        heading: "Removing Transitions",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you decide you no longer want a transition on a slide, you can remove it easily."
-          },
-          {
-            type: "paragraph",
-            text: "Select the slide, open the Transitions tab, and choose None from the transition gallery."
-          }
-        ]
-      },
-      {
-        heading: "Completed Slideshow Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When transitions are applied consistently and used in moderation, they can improve the flow and professionalism of your presentation."
+            text: "Select the slide and choose None at the start of the gallery. To remove transitions from every slide, choose None and click Apply To All."
           }
         ]
       },
@@ -213,6 +146,30 @@ export const powerpointModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Apply the Fade transition to slide 1 with a duration of 0.75 seconds, then use Apply To All.",
+          "Give the first slide of each section a Push transition from the bottom so new sections stand out. Preview each one.",
+          "Set the two slides marked \"Lobby\" to advance automatically after 5 seconds while still allowing a click.",
+          "Remove the transition from the closing slide.",
+          "Duplicate slide 3, then on the copy move the highlighted shape to the other side of the slide and make it larger. Apply Morph to the copy and preview it.",
+          "Run the slide show from the beginning and write one sentence about whether the transitions help or distract."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Waiting Room Slides.pptx",
+        url: "/practice/powerpoint/applying-transitions/Lakeside%20Waiting%20Room%20Slides.pptx"
       }
     ]
   },
@@ -276,139 +233,134 @@ export const powerpointModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Are Animations?",
+        heading: "Why animate",
         blocks: [
           {
             type: "paragraph",
-            text: "Animations in PowerPoint control how individual objects — text, images, and shapes — appear, move, or disappear on a slide."
-          },
-          {
-            type: "paragraph",
-            text: "Unlike transitions, which affect the entire slide, animations target specific objects. This makes them useful for revealing bullet points one at a time or drawing attention to a key graphic."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Use animations purposefully. Too many competing effects on a single slide can distract your audience instead of helping them follow along."
+            text: "Animation is useful when it controls what the audience sees and when: revealing steps one at a time so nobody reads ahead, or drawing the eye to the one number that matters. Animation that only decorates gets in the way."
           }
         ]
       },
       {
-        heading: "Animation Categories",
+        heading: "Kinds of animation",
         blocks: [
           {
-            type: "paragraph",
-            text: "Entrance brings something onto the slide, Emphasis draws attention to something already there, Exit removes it, and Motion Path moves it along a route you draw. Entrance is the one with a legitimate everyday use — revealing points as you discuss them — and the other three are usually decoration."
-          },
-          {
-            type: "list",
-            ordered: false,
-            items: [
-              "Entrance — controls how an object appears on the slide (e.g., Fade, Fly In, Appear).",
-              "Emphasis — draws attention to an object that is already visible (e.g., Pulse, Spin, Grow/Shrink).",
-              "Exit — controls how an object leaves the slide (e.g., Fade Out, Fly Out).",
-              "Motion Paths — moves an object along a defined path on the slide."
+            type: "table",
+            columns: [
+              "Kind",
+              "Color in the gallery",
+              "What it does"
+            ],
+            rows: [
+              [
+                "Entrance",
+                "Green",
+                "Brings an object onto the slide, such as Appear, Fade, Wipe or Fly In"
+              ],
+              [
+                "Emphasis",
+                "Yellow",
+                "Draws attention to an object already showing, such as Pulse or Grow/Shrink"
+              ],
+              [
+                "Exit",
+                "Red",
+                "Takes an object off the slide"
+              ],
+              [
+                "Motion Paths",
+                "Lines",
+                "Moves an object along a path"
+              ]
             ]
           }
         ]
       },
       {
-        heading: "Applying an Animation",
+        heading: "Apply an animation",
         blocks: [
-          {
-            type: "paragraph",
-            text: "To apply an animation, select an object on the slide and open the Animations tab."
-          },
-          {
-            type: "paragraph",
-            text: "Click an effect from the Animation gallery. PowerPoint will immediately preview the animation on your slide."
-          },
-          {
-            type: "paragraph",
-            text: "A small number badge appears beside each animated object. Those badges are the running order, and they do not renumber when you rearrange objects on the slide. If your reveals fire in an order that surprises you during a rehearsal, the badges will show you why."
-          }
-        ]
-      },
-      {
-        heading: "Effect Options",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Many animations offer additional variations through Effect Options. For example, a text box can fade in all at once, or paragraph by paragraph."
-          },
-          {
-            type: "paragraph",
-            text: "Click Effect Options on the Animations tab to see the available choices for the selected animation."
-          }
-        ]
-      },
-      {
-        heading: "The Animation Pane",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Animation Pane gives you a detailed list of every animation on the current slide and the order in which they play."
-          },
-          {
-            type: "paragraph",
-            text: "To open it, click Animation Pane on the Animations tab."
-          },
-          {
-            type: "paragraph",
-            text: "You can drag items up or down in the pane to reorder them, and click the Play All button at the top to preview the full sequence."
-          }
-        ]
-      },
-      {
-        heading: "Start, Duration, and Delay",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Start decides what triggers it: On Click waits for you, With Previous fires alongside the animation before it, and After Previous fires automatically once that one finishes. Duration sets the speed — under half a second for most things, because anything slower makes the audience wait. Delay staggers a sequence without needing extra clicks."
-          },
           {
             type: "list",
-            ordered: false,
+            ordered: true,
             items: [
-              "Start — On Click (default), With Previous (plays at the same time as the animation before it), or After Previous (plays automatically after the previous animation ends).",
-              "Duration — how long the animation takes to complete.",
-              "Delay — how many seconds to wait before the animation begins."
+              "Select the object or placeholder.",
+              "Go to the Animations tab and choose an effect from the gallery. PowerPoint previews it.",
+              "Use Effect Options for the direction, and for text, the sequence: As One Object, All at Once, or By Paragraph, which reveals one bullet per click."
             ]
           },
           {
-            type: "tip",
-            text: "Set multiple animations to With Previous or After Previous so the sequence plays automatically without requiring extra clicks."
-          }
-        ]
-      },
-      {
-        heading: "Reordering Animations",
-        blocks: [
-          {
             type: "paragraph",
-            text: "To change the order that animations play, select an animation in the Animation Pane and use the Move Earlier or Move Later buttons on the Animations tab."
-          }
-        ]
-      },
-      {
-        heading: "Removing an Animation",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To remove an animation, select the object on the slide or select the animation entry in the Animation Pane, then press the Delete key."
+            text: "A small number appears beside each animated object showing its order."
           },
           {
             type: "paragraph",
-            text: "You can also select the object and choose None from the Animation gallery to clear all animations from that object."
+            text: "To give an object a second animation, such as an entrance and later an emphasis, use Add Animation. Choosing from the main gallery replaces the existing animation instead."
           }
         ]
       },
       {
-        heading: "Completed Slide Example",
+        heading: "Timing",
         blocks: [
           {
             type: "paragraph",
-            text: "When animations are applied consistently and sequenced correctly, they guide the audience through your content in a controlled and professional way."
+            text: "In the Timing group:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Setting",
+              "Choices"
+            ],
+            rows: [
+              [
+                "Start",
+                "On Click (waits for you), With Previous (at the same time as the one before), After Previous (as soon as the one before finishes)"
+              ],
+              [
+                "Duration",
+                "How long the effect takes"
+              ],
+              [
+                "Delay",
+                "How long to wait before it starts"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Manage animations in the Animation Pane",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Click Animation Pane to list every animation on the slide in order. From the pane you can:"
+          },
+          {
+            type: "list",
+            items: [
+              "Drag items, or use Move Earlier and Move Later, to change the order.",
+              "Click an item's arrow for Effect Options and Timing, including a Trigger that starts the animation when a particular object is clicked.",
+              "Click Play From to preview from that point.",
+              "Select an item and press Delete to remove its animation."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Copy animations with Animation Painter",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Select an animated object, click Animation Painter, then click another object to give it the same animation. Double-click Animation Painter to paint several objects in a row."
+          }
+        ]
+      },
+      {
+        heading: "Animate a chart one part at a time",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Select a chart, apply an entrance animation such as Wipe, and choose Effect Options › By Category or By Series. The chart then builds one column group or one series at a time, so you can talk about each in turn."
           }
         ]
       },
@@ -434,6 +386,31 @@ export const powerpointModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "On slide 2, make the four process shapes appear one at a time with Wipe from the left, each on its own click.",
+          "Change the second, third and fourth shapes to start After Previous with a 0.5-second delay, so one click reveals the whole process in order. Decide which version works better for a live talk.",
+          "Use Animation Painter to give the bulleted list on slide 3 the same entrance, then set it to appear By Paragraph.",
+          "On slide 4, add a Pulse emphasis to the key number, set to play after the number appears.",
+          "Make the chart on slide 5 build By Category.",
+          "Open the Animation Pane on slide 2 and reorder one animation, then remove the animation from the slide title.",
+          "Run the show and judge whether every animation earns its place. Remove any that do not."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Process Talk.pptx",
+        url: "/practice/powerpoint/animating-text-and-objects/Lakeside%20Process%20Talk.pptx"
       }
     ]
   },
@@ -471,111 +448,93 @@ export const powerpointModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Add Audio to a Presentation?",
+        heading: "When sound helps",
         blocks: [
           {
             type: "paragraph",
-            text: "Audio is worth adding for narration on a self-running deck and rarely worth it in a live presentation, where you are the narration. Two constraints apply whatever the use: any information carried by audio must also appear on screen, because deaf and hard-of-hearing viewers and anyone with the sound off receive none of it; and music must be licensed for the setting, since commercial recordings are not free to play in a waiting room or a classroom."
-          },
-          {
-            type: "paragraph",
-            text: "Common uses include background music for kiosk displays, recorded narration for self-running presentations, and sound cues that accompany specific slides."
-          },
-          {
-            type: "callout",
-            variant: "warning",
-            text: "Use audio with purpose. Background music or sounds that don't match your content can distract your audience."
+            text: "Sound can set a mood for a self-running display, carry narration for a deck people watch on their own, or play a short recording a speaker refers to. In a live talk, unexpected sound usually distracts. Remember that some viewers cannot hear audio; anything important in a recording should also be in text, such as the slide or the speaker notes."
           }
         ]
       },
       {
-        heading: "Inserting Audio from Your Computer",
+        heading: "Insert audio",
         blocks: [
-          {
-            type: "paragraph",
-            text: "To add an audio file, go to the Insert tab and select Audio, then choose Audio on My PC."
-          },
-          {
-            type: "paragraph",
-            text: "Browse to and select your audio file. PowerPoint supports common formats including MP3 and WAV."
-          },
-          {
-            type: "paragraph",
-            text: "After inserting, a speaker icon appears on the slide along with a small audio player bar."
-          }
-        ]
-      },
-      {
-        heading: "The Audio Format and Playback Tabs",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When the audio icon is selected, two new tabs appear on the ribbon: Audio Format and Playback."
-          },
-          {
-            type: "paragraph",
-            text: "The Playback tab is where you configure most audio settings including start behavior, looping, and volume."
-          }
-        ]
-      },
-      {
-        heading: "Playback Settings",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Audio stops when the slide changes unless you also turn on Play Across Slides on the Playback tab. That is the setting people miss when background music cuts out one slide in — the file is fine, it simply belongs to the slide it was inserted on."
-          },
           {
             type: "list",
-            ordered: false,
+            ordered: true,
             items: [
-              "In Click Sequence — audio plays when you reach it during your click sequence.",
-              "Automatically — audio starts as soon as the slide appears.",
-              "When Clicked On — audio only plays when the audience clicks the icon."
+              "Select the slide where the sound should start.",
+              "Go to Insert › Audio › Audio on My PC, choose a file and click Insert. Record Audio, in the same menu, records from your microphone instead.",
+              "A speaker icon appears on the slide. Click it to see play controls and the Audio Format and Playback tabs."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Playback settings",
+        blocks: [
+          {
+            type: "table",
+            columns: [
+              "Setting (Playback tab)",
+              "What it does"
+            ],
+            rows: [
+              [
+                "Start",
+                "In Click Sequence, Automatically, or When Clicked On (only when you click the icon)"
+              ],
+              [
+                "Play Across Slides",
+                "Keeps playing when the slide changes. Without it, audio stops at the next slide."
+              ],
+              [
+                "Loop until Stopped",
+                "Repeats until the show ends or the slide changes"
+              ],
+              [
+                "Hide During Show",
+                "Hides the speaker icon in Slide Show"
+              ],
+              [
+                "Rewind after Playing",
+                "Returns to the start when finished"
+              ],
+              [
+                "Volume",
+                "Low, Medium, High or Mute"
+              ],
+              [
+                "Fade In / Fade Out",
+                "Eases the sound in and out over the seconds you set"
+              ]
             ]
           },
           {
             type: "paragraph",
-            text: "You can also enable Loop until Stopped to repeat the audio continuously, and Hide During Show to keep the speaker icon invisible during the presentation."
+            text: "**Play in Background** sets Automatically, Play Across Slides, Loop until Stopped and Hide During Show in one click, which is exactly what background music for a display needs. **No Style** resets them."
           }
         ]
       },
       {
-        heading: "Playing Audio Across Slides",
+        heading: "Trim audio",
         blocks: [
           {
             type: "paragraph",
-            text: "By default, audio stops when you move to the next slide. To have music continue across multiple slides, check Play Across Slides in the Playback tab."
+            text: "Click Trim Audio on the Playback tab. Drag the green start marker and the red end marker, or type the Start Time and End Time, then click OK. The original recording is kept, so you can trim again later."
+          }
+        ]
+      },
+      {
+        heading: "Bookmarks",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Play the audio, pause at a moment you want to mark, and click Add Bookmark. A bookmark lets you jump to that point, or trigger an animation when playback reaches it."
           },
           {
             type: "tip",
-            text: "Combine Play Across Slides with Hide During Show and Loop until Stopped for seamless background music throughout a presentation."
-          }
-        ]
-      },
-      {
-        heading: "Trimming Audio",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Trimming in PowerPoint is non-destructive: it changes the start and end points used during playback and leaves the original file whole, so you can always widen the trim again. It does not shrink the file, though — the untrimmed audio is still embedded, which matters when you are emailing the deck."
-          },
-          {
-            type: "paragraph",
-            text: "Click Trim Audio on the Playback tab. Drag the green start marker and red end marker to define the portion you want to keep."
-          },
-          {
-            type: "paragraph",
-            text: "Click OK to apply the trim. The audio clip will now start and stop at the points you selected."
-          }
-        ]
-      },
-      {
-        heading: "Adjusting Volume",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Use the Volume button on the Playback tab to set the default playback level to Low, Medium, High, or Mute."
+            text: "Embedded audio makes the file larger. File › Info › Compress Media reduces the size, and also prepares the sound to play on other computers."
           }
         ]
       },
@@ -601,6 +560,35 @@ export const powerpointModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation and the audio file."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "On slide 1, insert the audio file.",
+          "Use Play in Background, then open the Playback tab and confirm which four settings it turned on.",
+          "Trim the audio so it plays only the first 20 seconds, and add a 2-second fade out.",
+          "Set the volume to Low.",
+          "Add a bookmark at about 10 seconds.",
+          "Run the show from the beginning and check that the music keeps playing as the slides advance and that no speaker icon shows.",
+          "Add a speaker note to slide 1 explaining what the audio is, for anyone who cannot hear it."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Waiting Room Loop.pptx",
+        url: "/practice/powerpoint/working-with-audio/Lakeside%20Waiting%20Room%20Loop.pptx"
+      },
+      {
+        name: "Lakeside Background Music.wav",
+        url: "/practice/powerpoint/working-with-audio/Lakeside%20Background%20Music.wav"
       }
     ]
   },
@@ -642,134 +630,111 @@ export const powerpointModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Embed Video in a Presentation?",
+        heading: "Embedded versus linked video",
         blocks: [
-          {
-            type: "paragraph",
-            text: "Videos can make a presentation far more engaging than static slides. A short clip can demonstrate a process, share a testimonial, or show a product in action."
-          },
-          {
-            type: "paragraph",
-            text: "Embedding video directly into your presentation keeps everything in one file, so you don't need to switch applications during a live presentation."
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Keep embedded videos short. Long clips can increase file size significantly and may slow down your presentation."
-          }
-        ]
-      },
-      {
-        heading: "Inserting Video from Your Computer",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Go to the Insert tab, click Video, then select This Device."
-          },
-          {
-            type: "paragraph",
-            text: "Browse to your video file and click Insert. PowerPoint supports common formats including MP4, MOV, and AVI."
-          },
-          {
-            type: "paragraph",
-            text: "The video appears on the slide as a preview image with a playback bar beneath it."
-          }
-        ]
-      },
-      {
-        heading: "Inserting an Online Video",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can also embed a video from an online source such as YouTube without downloading it first."
-          },
-          {
-            type: "paragraph",
-            text: "Copy the video's web address from your browser. Then go to Insert → Video → Online Videos, paste the address into the box, and click Insert."
-          },
-          {
-            type: "callout",
-            variant: "warning",
-            text: "Online videos require an internet connection during your presentation. If connectivity is uncertain, use a locally saved video file instead."
-          }
-        ]
-      },
-      {
-        heading: "The Video Format and Playback Tabs",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When a video is selected, the Video Format and Playback tabs appear on the ribbon."
-          },
-          {
-            type: "paragraph",
-            text: "Video Format lets you apply styles, adjust borders, and crop the video frame. Playback controls how the video behaves during the presentation."
-          }
-        ]
-      },
-      {
-        heading: "Playback Settings",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Start setting works the same as audio — In Click Sequence, Automatically, or When Clicked On."
-          },
-          {
-            type: "paragraph",
-            text: "Additional useful options include:"
-          },
           {
             type: "list",
-            ordered: false,
             items: [
-              "Play Full Screen — expands the video to fill the entire screen during playback.",
-              "Hide While Not Playing — hides the video frame until it starts playing.",
-              "Loop until Stopped — repeats the video continuously.",
-              "Rewind after Playing — returns the video to the first frame when it ends."
+              "**Embedded:** Insert › Video › This Device puts a copy of the video inside the presentation. The file gets larger, but the video goes wherever the file goes. This is usually the right choice.",
+              "**Linked:** choosing Link to File from the Insert button's arrow keeps the video as a separate file. The presentation stays small, but the video plays only if the linked file is in the same place on the presenting computer.",
+              "**Online:** Insert › Video › Online Videos plays a video from a supported site such as YouTube. It needs an internet connection during the show."
             ]
           }
         ]
       },
       {
-        heading: "Trimming Video",
+        heading: "Insert a video",
         blocks: [
           {
-            type: "paragraph",
-            text: "To use only part of a video, click Trim Video on the Playback tab."
-          },
-          {
-            type: "paragraph",
-            text: "Drag the green start marker and the red end marker to define the clip you want to keep, then click OK."
-          },
-          {
-            type: "tip",
-            text: "Trimming is non-destructive — the original video file is not modified. You can re-open the dialog and adjust the markers at any time."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the slide, or click the Insert Video icon in a content placeholder.",
+              "Go to Insert › Video and choose This Device, Stock Videos or Online Videos.",
+              "Select the video and click Insert, or paste the online video's address.",
+              "Resize the video with a corner handle and drag it into place."
+            ]
           }
         ]
       },
       {
-        heading: "Adding a Video Poster Frame",
+        heading: "Playback settings",
         blocks: [
           {
             type: "paragraph",
-            text: "A poster frame is the still image shown on the video before it plays. By default, PowerPoint shows the first frame."
+            text: "On the Playback tab:"
           },
           {
-            type: "paragraph",
-            text: "To set a custom poster frame, play the video to the frame you want, pause it, then click Poster Frame → Current Frame on the Video Format tab."
+            type: "table",
+            columns: [
+              "Setting",
+              "What it does"
+            ],
+            rows: [
+              [
+                "Start",
+                "In Click Sequence, Automatically, or When Clicked On"
+              ],
+              [
+                "Play Full Screen",
+                "Fills the screen while the video plays"
+              ],
+              [
+                "Hide While Not Playing",
+                "Keeps the video invisible until it starts"
+              ],
+              [
+                "Loop until Stopped",
+                "Repeats the video"
+              ],
+              [
+                "Rewind after Playing",
+                "Returns to the first frame at the end"
+              ],
+              [
+                "Volume, Fade In, Fade Out",
+                "Sound level and gentle starts and ends"
+              ],
+              [
+                "Insert Captions",
+                "Adds a captions file (.vtt) for viewers who are deaf or hard of hearing"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Formatting the Video Frame",
+        heading: "Trim a video",
         blocks: [
           {
             type: "paragraph",
-            text: "Just like images, videos can be styled with borders, shadows, and reflections using the Video Styles gallery on the Video Format tab."
+            text: "Click Trim Video, drag the green and red markers or type start and end times, and click OK. Like audio, the trimmed parts are kept in the file until you compress media."
+          }
+        ]
+      },
+      {
+        heading: "Poster frame and styling",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The poster frame is the picture shown before the video plays. Play the video to a good frame, pause, and choose Video Format › Poster Frame › Current Frame. Image from File uses any picture instead."
           },
           {
             type: "paragraph",
-            text: "You can also resize and reposition the video frame on the slide the same way you would resize an image."
+            text: "The Video Format tab also offers Video Styles, Video Shape, Video Border and Video Effects, which work like their picture equivalents."
+          }
+        ]
+      },
+      {
+        heading: "Prepare video for another computer",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Embed rather than link, unless the file would be too large.",
+              "Go to File › Info › Compress Media and choose a quality to shrink the file; Optimize Media Compatibility appears there when a video might not play elsewhere.",
+              "Test the video on the presenting computer before the audience arrives, and have a backup plan, such as a printed screenshot or a sentence describing what it shows."
+            ]
           }
         ]
       },
@@ -795,6 +760,35 @@ export const powerpointModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice presentation and the video file."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "On slide 3, insert the video from your computer into the content placeholder.",
+          "Trim 2 seconds from the start and 2 from the end.",
+          "Set the video to start when clicked on, play full screen, and rewind after playing.",
+          "Choose a poster frame from the middle of the clip that shows a clear step.",
+          "Apply a video style with a frame, then add a short caption text box under the video describing what it shows.",
+          "Note the presentation's file size, use Compress Media at Standard quality, save, and compare the size.",
+          "Write two sentences on why this video should be embedded rather than linked for a talk in someone else's meeting room."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Hand Washing Class.pptx",
+        url: "/practice/powerpoint/working-with-video/Lakeside%20Hand%20Washing%20Class.pptx"
+      },
+      {
+        name: "Lakeside Hand Washing Steps.mp4",
+        url: "/practice/powerpoint/working-with-video/Lakeside%20Hand%20Washing%20Steps.mp4"
       }
     ]
   }
