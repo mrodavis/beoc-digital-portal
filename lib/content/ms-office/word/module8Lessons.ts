@@ -75,56 +75,119 @@ export const wordModule8Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is Word for the Web?",
+        heading: "What Word for the web is",
         blocks: [
           {
             type: "paragraph",
-            text: "Word for the web (formerly called Word Online) is a free browser-based version of Microsoft Word that you use with a Microsoft account. It lets you create, view, and edit Word documents from any device with a browser, with no software to install."
+            text: "Word for the web is a version of Word that runs in a web browser. Nothing is installed, so it works on a shared computer, a library computer or a Chromebook. It is free with a Microsoft account, and it saves every document to OneDrive automatically."
+          },
+          {
+            type: "paragraph",
+            text: "It has the everyday tools: fonts, styles, lists, tables, pictures, comments, track changes and sharing. Some features need the desktop app, such as macros, the full mail merge and some advanced layout and reference tools."
           }
         ]
       },
       {
-        heading: "Opening Word for the Web",
+        heading: "Open Word for the web",
         blocks: [
           {
-            type: "paragraph",
-            text: "In a browser, go to m365.cloud.microsoft and sign in with your school, work, or personal Microsoft account. The older addresses office.com and microsoft365.com still take you there. Microsoft now calls this start page the Microsoft Copilot app (it was the Microsoft 365 app), so the name at the top may differ from the picture. Choose Word to start or open a document. A .docx file stored in OneDrive also opens in Word for the web when you open it from OneDrive in your browser."
+            type: "list",
+            ordered: true,
+            items: [
+              "In a browser, go to office.com and sign in with your Microsoft account or your work or school account. It takes you to the Microsoft 365 home page.",
+              "Choose Word from the list of apps.",
+              "Start a blank document, pick a template, or open a recent file. You can also open any Word file stored in OneDrive by clicking it at onedrive.com."
+            ]
           }
         ]
       },
       {
-        heading: "Creating a New Document",
+        heading: "Create, name and save a document",
         blocks: [
           {
             type: "paragraph",
-            text: "Start a new blank document from the Word start page. Files you create in Word for the web are saved to OneDrive automatically as you work."
+            text: "Click Blank document. Word for the web gives it a name such as Document 1 and saves it to OneDrive straight away. There is no Save button because every change is saved as you work; the word Saved appears next to the file name."
+          },
+          {
+            type: "paragraph",
+            text: "To rename the document, click its name at the top of the window, type a new name and press Enter. The same box shows which folder the file is in."
           }
         ]
       },
       {
-        heading: "Editing Mode vs. Reading View",
+        heading: "Editing, Reviewing and Viewing modes",
         blocks: [
           {
             type: "paragraph",
-            text: "Word for the web opens documents for editing by default. Click View → Reading View to switch to a clean, non-editable layout. Switch back to editing to make changes."
+            text: "A mode menu near the top-right of the window controls what you can do:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Mode",
+              "What happens"
+            ],
+            rows: [
+              [
+                "Editing",
+                "You can change anything"
+              ],
+              [
+                "Reviewing",
+                "Your edits are recorded as tracked changes"
+              ],
+              [
+                "Viewing",
+                "Read only, so you cannot change the document by accident"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "When someone shares a file with you as view only, you can only use Viewing."
           }
         ]
       },
       {
-        heading: "Opening in the Desktop App",
+        heading: "Move between the browser and the desktop app",
         blocks: [
           {
             type: "paragraph",
-            text: "If you need a feature that Word for the web does not have, choose Open in Desktop App. The file opens in the Word desktop application, and because it stays in OneDrive, your changes keep saving to the same file."
+            text: "When you need a feature that only the desktop app has, open the same file there. Choose Open in Desktop App from the mode menu or the ribbon. Word opens the file from OneDrive, so changes made in either place end up in the same file."
           }
         ]
       },
       {
-        heading: "Key Differences from the Desktop App",
+        heading: "Choose the right version for the job",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Task",
+              "Better choice"
+            ],
+            rows: [
+              [
+                "Quick fix on a computer without Office",
+                "Word for the web"
+              ],
+              [
+                "Editing a document with coworkers at the same time",
+                "Either one; the web version needs nothing installed"
+              ],
+              [
+                "Mail merge, macros, or complex page layout",
+                "Desktop app"
+              ],
+              [
+                "Working with no internet connection",
+                "Desktop app"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Word for the web covers the most common tasks but lacks some advanced desktop features, including macros, certain advanced layout tools, and some reference and mail merge functions. For everyday writing and editing, it works well."
+            text: "The ribbon in Word for the web can be shown as a simplified single row or a classic full ribbon. Use the arrow at the right end of the ribbon to switch."
           }
         ]
       },
@@ -149,6 +212,21 @@ export const wordModule8Lessons: Lesson[] = [
               "The desktop app has the more advanced layout tools. The browser version is deliberately simpler."
             ]
           }
+        ]
+      }
+    ],
+    challenge: [
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "In a web browser, go to office.com, sign in, and open Word.",
+          "Create a blank document and rename it \"Lakeside Lobby Sign\".",
+          "Type a heading and two lines of text for a sign that tells patients where to wait. Apply the Heading 1 style to the heading and center everything.",
+          "Switch to Reviewing mode, change one word, and see how the change is shown. Switch to Viewing mode and try to type.",
+          "Go back to Editing mode. Open onedrive.com in a new tab and find where the document was saved.",
+          "If the desktop app is installed, open the document in it with Open in Desktop App, add one line, and close it. Return to the browser and confirm the new line is there.",
+          "Write down one task from your own work that you would do in Word for the web and one you would save for the desktop app, with a reason for each."
         ]
       }
     ]
@@ -195,56 +273,101 @@ export const wordModule8Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is Co-Authoring?",
+        heading: "What co-authoring is",
         blocks: [
           {
             type: "paragraph",
-            text: "Co-authoring lets multiple people edit the same Word document at the same time. Changes from each author appear in real time without requiring anyone to check the file in or out."
+            text: "Co-authoring means two or more people edit the same document at the same time. Each person sees the others' changes within seconds, and there is only one copy, so nobody ends up with an outdated version."
+          },
+          {
+            type: "paragraph",
+            text: "Co-authoring needs:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "The document saved in OneDrive or SharePoint.",
+              "A current file format such as .docx.",
+              "Everyone using Word for Microsoft 365, a recent desktop version, Word for the web, or the Word mobile app.",
+              "AutoSave on in the desktop app."
+            ]
           }
         ]
       },
       {
-        heading: "Sharing a Document for Co-Authoring",
+        heading: "Share the document",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Save the document to OneDrive or SharePoint.",
+              "Click Share at the top-right.",
+              "Enter the coworkers' names or email addresses.",
+              "Set the permission to Can edit for people who will write with you, or Can view for people who only need to read.",
+              "Add a message and click Send."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "The document must be saved to OneDrive or SharePoint to enable co-authoring. Click Share in the top-right corner, enter the email addresses of your collaborators, choose their permission level (Can edit or Can view), and select Share or Send."
+            text: "People you share with get an email with a link. When they open it, they are in the same file as you."
           }
         ]
       },
       {
-        heading: "Seeing Other Authors in Real Time",
+        heading: "See who is working and where",
         blocks: [
           {
+            type: "list",
+            items: [
+              "Profile pictures or initials of everyone in the document appear near the top-right of the window. Click a person to see where they are working and go to that spot.",
+              "A small colored flag with the person's name marks the paragraph they are editing. Their changes appear as they type."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "When another person is editing the document, their cursor and a colored flag with their name appear in the document. Each co-author is assigned a unique color so you can see exactly where they are working."
+            text: "Two people can work in the same paragraph, but editing the same sentence at the same moment is confusing. Divide the work by section, or talk first."
           }
         ]
       },
       {
-        heading: "Viewing Who Has the File Open",
+        heading: "Talk inside the document",
         blocks: [
           {
             type: "paragraph",
-            text: "Profile pictures or initials appear in the top-right corner for everyone currently in the document. Click an icon to see the person's name and jump to where they are editing."
+            text: "Use comments to ask questions and @mentions to get someone's attention. Type @ and a coworker's name in a comment, and they get an email that takes them straight to it. Reply in the comment thread rather than by email so the conversation stays with the document."
           }
         ]
       },
       {
-        heading: "AutoSave and Co-Authoring",
+        heading: "AutoSave and version history",
         blocks: [
           {
             type: "paragraph",
-            text: "When a file is stored on OneDrive, AutoSave turns on automatically and saves your changes every few seconds. This ensures other co-authors always see the most recent version of the document."
+            text: "With AutoSave on, every change is saved within seconds. If someone deletes something by mistake, open Version History (click the file name at the top, or go to File › Info) and open or restore an earlier version."
           }
         ]
       },
       {
-        heading: "Managing Sharing Permissions",
+        heading: "Manage who has access",
         blocks: [
           {
             type: "paragraph",
-            text: "To change or remove someone's access, click Share → Manage Access. From here you can change a collaborator's permission to Can view or remove their access entirely."
+            text: "To see who can open the file and change it:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click Share, then open the menu with the three dots and choose Manage access.",
+              "Change a person's permission between Can edit and Can view, or stop sharing with them.",
+              "To turn off a sharing link, remove the link from the list."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Review access when a project ends or someone leaves the team."
           }
         ]
       },
@@ -269,6 +392,25 @@ export const wordModule8Lessons: Lesson[] = [
               "Emailing attachments creates separate copies for each recipient — exactly the version-conflict problem co-authoring solves."
             ]
           }
+        ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Work with a partner for this challenge. If you have no partner, use a second account or a second device signed in as yourself."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Create a document named \"Lakeside Holiday Schedule Draft\" with two headings: \"Week of December 21\" and \"Week of December 28\". Save it to OneDrive.",
+          "Share it with your partner with permission to edit.",
+          "Each of you writes a few lines under a different heading at the same time. Watch for your partner's flag.",
+          "Click your partner's picture at the top of the window to jump to where they are working.",
+          "Add a comment that @mentions your partner with a question. Have your partner reply in the thread.",
+          "Have your partner delete a line. Use Version History to find the earlier version and restore the deleted line.",
+          "Change your partner's permission to Can view in Manage access. Have them confirm they can no longer type."
         ]
       }
     ]
@@ -507,6 +649,25 @@ export const wordModule8Lessons: Lesson[] = [
           }
         ]
       }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Use a short document you are writing for a class or for work, or the practice simulation's handout."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "In a web browser, find two sources for claims in your document. For each one, write one sentence answering the four questions: who published it, when, what evidence it gives, and why it exists.",
+          "Set the citation style your instructor asks for (APA if none is given).",
+          "Cite the first source with Insert Citation > Add New Source.",
+          "Cite the second source the same way, then cite the first source again in a different sentence by choosing it from the Insert Citation list.",
+          "Insert a bibliography at the end of the document.",
+          "Use the Thesaurus to replace one overused word, and check that the meaning did not change.",
+          "Submit the document and your source notes to your instructor or course folder."
+        ]
+      }
     ]
   },
   {
@@ -547,56 +708,117 @@ export const wordModule8Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is Dictation?",
+        heading: "What dictation does",
         blocks: [
           {
             type: "paragraph",
-            text: "Dictation converts your spoken words into typed text in Word. It works with a microphone connected to your computer and uses Microsoft's speech recognition service. Dictation is available in both the desktop app and Word for the web."
+            text: "Dictation turns your speech into text as you talk. It is useful for getting a first draft down quickly, for long notes, and for anyone who finds typing slow or painful. It needs a microphone and an internet connection, because the speech is processed by Microsoft's online service. In the desktop app, dictation is part of a Microsoft 365 subscription; it is also in Word for the web."
           }
         ]
       },
       {
-        heading: "Starting Dictation",
+        heading: "Start and stop dictating",
         blocks: [
           {
-            type: "paragraph",
-            text: "Click inside your document where you want to start typing, then go to Home → Dictate. The microphone icon turns red and a listening indicator appears. Speak clearly and Word types your words in real time."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in the document where the text should go.",
+              "Go to Home › Dictate (the microphone), or press Alt+` (the key above Tab).",
+              "Wait for the microphone icon to show it is listening, then speak in a normal voice at a steady pace.",
+              "To stop, click the microphone again or say \"exit dictation\". To pause, say \"pause dictation\"."
+            ]
           }
         ]
       },
       {
-        heading: "Adding Punctuation by Voice",
+        heading: "Speak punctuation and line breaks",
         blocks: [
           {
             type: "paragraph",
-            text: "Speak punctuation marks aloud as you dictate. For example, say 'comma', 'period', 'question mark', or 'new paragraph' and Word will insert them automatically."
+            text: "Dictation does not guess most punctuation, so say it:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Say",
+              "To get"
+            ],
+            rows: [
+              [
+                "\"period\" or \"full stop\"",
+                "."
+              ],
+              [
+                "\"comma\"",
+                ","
+              ],
+              [
+                "\"question mark\"",
+                "?"
+              ],
+              [
+                "\"exclamation point\"",
+                "!"
+              ],
+              [
+                "\"colon\"",
+                ":"
+              ],
+              [
+                "\"new line\"",
+                "A new line"
+              ],
+              [
+                "\"new paragraph\"",
+                "A new paragraph"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The Enable auto punctuation setting lets Word add some punctuation on its own. Check the result either way."
           }
         ]
       },
       {
-        heading: "Voice Commands for Editing",
+        heading: "Edit with your voice",
         blocks: [
           {
             type: "paragraph",
-            text: "You can use voice commands to make edits while dictating. Say 'delete' followed by a word or phrase to remove it, 'undo' to undo the last action, or 'select' followed by a word or phrase to select that text for formatting."
+            text: "Some editing commands work while you dictate, such as \"undo\", \"delete\" to remove the last word or phrase you said, and \"select\" followed by a word or phrase. For anything more, it is usually faster to stop and fix it with the keyboard."
           }
         ]
       },
       {
-        heading: "Changing Dictation Language",
+        heading: "Settings and languages",
         blocks: [
           {
             type: "paragraph",
-            text: "Open the dictation settings (the gear icon on the dictation toolbar) and choose a language under Spoken Language. Word supports dozens of languages and regional accents for dictation."
+            text: "Click the gear on the dictation toolbar to choose:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Spoken language**, such as English (United States) or Spanish (Mexico). Choose the language before you start speaking it.",
+              "**Microphone**, if your computer has more than one.",
+              "**Enable auto punctuation**.",
+              "**Filter sensitive phrases**, which masks offensive words."
+            ]
           }
         ]
       },
       {
-        heading: "Stopping Dictation",
+        heading: "Proofread by ear",
         blocks: [
           {
             type: "paragraph",
-            text: "To stop, select Dictate again or close the dictation toolbar. You can also say \"stop dictation\". The microphone icon turns back to its normal color."
+            text: "Dictation mishears homophones such as \"their\" and \"there\", names and numbers. Review › Read Aloud reads your text back to you, highlighting each word as it goes. Listening is a good way to catch errors your eyes skip over."
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "Dictation is spoken out loud. Do not dictate patients' names, health details or insurance numbers where others can hear you, such as at a front counter or in a shared office."
           }
         ]
       },
@@ -621,6 +843,26 @@ export const wordModule8Lessons: Lesson[] = [
               "Punctuation is spoken, not clicked: say the name of the mark where it belongs."
             ]
           }
+        ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Use a microphone in a quiet spot where you can speak freely."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open a blank document and start dictation with the keyboard shortcut.",
+          "Dictate a three-sentence note about your day at Lakeside Medical Associates, including one question. Speak all the punctuation.",
+          "Say \"new paragraph\" and dictate a short list of three things to do tomorrow, saying \"new line\" between them.",
+          "Say \"pause dictation\", then start again and dictate one more sentence.",
+          "Stop dictation. Fix any words it got wrong by typing, and count how many you fixed.",
+          "Turn on auto punctuation in the settings, dictate one more sentence without saying any punctuation, and compare.",
+          "Use Read Aloud to listen to the whole note and fix anything that sounds wrong.",
+          "In one or two sentences, name a task at work where dictation would be a bad idea and say why."
         ]
       }
     ]
@@ -719,56 +961,88 @@ export const wordModule8Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Accessibility Matters",
+        heading: "Run the Accessibility Checker",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Review › Check Accessibility. A pane opens listing what it found. (In some versions the pane is called Accessibility Assistant.)",
+              "Problems are grouped as Errors, which make content very hard or impossible to use; Warnings, which make it harder; and Tips, which improve it.",
+              "Click an issue to jump to it in the document. The pane explains why it matters and often offers a one-click fix in a menu beside it.",
+              "Fix each issue and watch the list shrink."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "An accessible document can be read and navigated by people who use screen readers, keyboard-only navigation, or other assistive technologies. Word includes tools that help you catch common accessibility issues before sharing your document."
+            text: "Check Keep accessibility checker running while I work at the bottom of the pane. The status bar then shows the document's accessibility status all the time."
           }
         ]
       },
       {
-        heading: "Running the Accessibility Checker",
+        heading: "Describe pictures with alt text",
         blocks: [
           {
             type: "paragraph",
-            text: "Go to Review → Check Accessibility. The Accessibility pane opens on the right, listing Errors, Warnings, and Tips. Click any issue to jump directly to the problem in the document."
+            text: "Alt text is read aloud by screen readers in place of a picture. Right-click a picture, chart or shape and choose View Alt Text."
+          },
+          {
+            type: "list",
+            items: [
+              "Describe what the picture shows and why it is there, in one or two sentences.",
+              "For a chart, state the finding, such as \"Requests rose from 320 in January to 480 in June,\" not \"a chart.\"",
+              "Do not start with \"Picture of\"; the screen reader already says it is a picture.",
+              "If the picture is decoration only, check Mark as decorative so screen readers skip it."
+            ]
           }
         ]
       },
       {
-        heading: "Adding Alt Text to Images",
+        heading: "Give the document a real structure",
         blocks: [
           {
             type: "paragraph",
-            text: "Alt text describes an image for screen readers. Right-click an image and choose View Alt Text (or select it, then Picture Format > Alt Text). Type a brief, descriptive sentence that explains what the image shows. Avoid vague descriptions like 'image 1'."
+            text: "Screen reader users move through a document by its headings, the way sighted readers skim. Use the built-in heading styles, in order: Heading 1 for main sections, Heading 2 under them, and so on, without skipping a level. Text made big and bold by hand is not a heading to a screen reader."
+          },
+          {
+            type: "paragraph",
+            text: "Use real lists (the Bullets and Numbering buttons) instead of typed dashes or numbers, so screen readers announce \"list of five items.\""
           }
         ]
       },
       {
-        heading: "Using Meaningful Heading Structure",
+        heading: "Make tables readable",
         blocks: [
           {
-            type: "paragraph",
-            text: "Screen readers use heading styles to help users navigate long documents. Use Heading 1 for main sections, Heading 2 for subsections, and so on — never skip levels (e.g., going from Heading 1 directly to Heading 3)."
+            type: "list",
+            items: [
+              "Mark the first row as a header row: on the Table Design tab, check Header Row, and on the Layout tab, click Repeat Header Rows.",
+              "Keep tables simple. Avoid merged cells, split cells and blank rows or columns used for spacing, which confuse the reading order.",
+              "Never use a table just to lay out a page."
+            ]
           }
         ]
       },
       {
-        heading: "Making Tables Accessible",
+        heading: "Write link text that makes sense on its own",
         blocks: [
           {
             type: "paragraph",
-            text: "Data tables should have a header row that labels each column. Select your table, go to Table Design → check Header Row, and confirm the first row is formatted as a header so screen readers can announce column names."
+            text: "Screen reader users often pull up a list of every link on a page. \"Click here\" repeated five times tells them nothing. Link text should name the destination, such as \"Pay your invoice online\". To change it, right-click the link, choose Edit Link, and change Text to display."
           }
         ]
       },
       {
-        heading: "Using Meaningful Hyperlink Text",
+        heading: "Color, contrast and size",
         blocks: [
           {
-            type: "paragraph",
-            text: "Avoid hyperlinks that only show the raw URL or phrases like 'click here'. Instead, use descriptive link text such as 'Visit the Microsoft 365 support page' so screen reader users understand the link's destination."
+            type: "list",
+            items: [
+              "Make sure text stands out from its background. The checker flags hard-to-read color combinations.",
+              "Never use color as the only way to show meaning. \"Items in red are overdue\" fails for anyone who cannot see red; add a word or symbol too.",
+              "Keep body text at 11 points or larger, and avoid long passages in all capital letters or italics.",
+              "Give the document a title in File › Info › Properties, so screen readers announce it."
+            ]
           }
         ]
       },
@@ -794,6 +1068,32 @@ export const wordModule8Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a patient guide with several accessibility problems."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Run the Accessibility Checker and write down how many errors and warnings it finds.",
+          "Add alt text to the photo and the chart. The chart's alt text must state what the chart shows.",
+          "Mark the decorative divider as decorative.",
+          "Fix the headings: one heading skips a level, and one section title is bold text instead of a heading style.",
+          "The office hours table has no header row and uses an empty row for spacing. Mark the header row, repeat it, and delete the empty row.",
+          "Change the \"click here\" link text so it says where the link goes.",
+          "Find the light gray text and change it to a color with strong contrast. Fix the sentence that uses color alone to show meaning.",
+          "Add a document title in the file properties. Run the checker again until it shows no errors."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Patient Guide.docx",
+        url: "/practice/word/accessibility-features/Lakeside%20Patient%20Guide.docx"
       }
     ]
   }

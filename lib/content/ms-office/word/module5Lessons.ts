@@ -43,56 +43,145 @@ export const wordModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Use Tables?",
+        heading: "Insert a table with the grid",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click where the table should go.",
+              "Go to Insert › Table.",
+              "Move the pointer across the grid to highlight the number of columns and rows you need. The table previews in your document as you move.",
+              "Click to insert it."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Tables organize information into rows and columns, making data easier to read and compare. Common uses include schedules, contact lists, comparison charts, and data summaries."
+            text: "The grid goes up to 10 columns and 8 rows. Rows are easy to add later, so it is fine to start small."
           }
         ]
       },
       {
-        heading: "Inserting a Table Using the Grid",
+        heading: "Insert a table with the dialog box",
         blocks: [
           {
             type: "paragraph",
-            text: "Go to Insert → Table. Move your mouse over the grid to select the number of columns and rows, then click to insert the table."
+            text: "Insert › Table › Insert Table opens a dialog box for exact sizes and for how the columns should behave:"
+          },
+          {
+            type: "table",
+            columns: [
+              "AutoFit setting",
+              "Columns"
+            ],
+            rows: [
+              [
+                "Fixed column width",
+                "Stay the width you set, or share the page equally when set to Auto"
+              ],
+              [
+                "AutoFit to contents",
+                "Grow and shrink to fit what you type"
+              ],
+              [
+                "AutoFit to window",
+                "Stretch so the table always fills the space between the margins"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Check Remember dimensions for new tables if you make the same size table often."
           }
         ]
       },
       {
-        heading: "Inserting a Table Using the Dialog Box",
+        heading: "Move around a table from the keyboard",
         blocks: [
           {
-            type: "paragraph",
-            text: "For precise control, go to Insert → Table → Insert Table. Enter the exact number of columns and rows in the dialog box, then click OK."
+            type: "table",
+            columns: [
+              "Key",
+              "Does"
+            ],
+            rows: [
+              [
+                "Tab",
+                "Moves to the next cell. In the last cell, adds a new row."
+              ],
+              [
+                "Shift+Tab",
+                "Moves to the previous cell"
+              ],
+              [
+                "Arrow keys",
+                "Move one character, or into the next cell at the edge of the text"
+              ],
+              [
+                "Ctrl+Tab",
+                "Types an actual tab character inside a cell"
+              ],
+              [
+                "Enter",
+                "Starts a new line inside the same cell"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Navigating a Table",
+        heading: "Turn existing text into a table",
         blocks: [
           {
             type: "paragraph",
-            text: "Click any cell to position your cursor there. Press Tab to move to the next cell, or Shift + Tab to move to the previous cell. Pressing Tab in the last cell of the last row automatically adds a new row."
+            text: "If the information is already typed with tabs or commas between the items, Word can build the table for you."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the lines of text. Each line becomes a row.",
+              "Go to Insert › Table › Convert Text to Table.",
+              "Under Separate text at, choose what divides the columns: Tabs, Commas, Paragraphs, or Other with the character you used.",
+              "Check that the number of columns looks right, then click OK."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The reverse works too. Click in a table and go to Layout › Convert to Text to turn it back into lines separated by tabs."
           }
         ]
       },
       {
-        heading: "Converting Text to a Table",
+        heading: "The Table Design and Layout tabs",
         blocks: [
           {
             type: "paragraph",
-            text: "If you have a list of text separated by tabs or commas, you can convert it to a table. Select the text, go to Insert → Table → Convert Text to Table, choose the separator, and click OK."
+            text: "Clicking inside a table shows two extra tabs on the Ribbon."
+          },
+          {
+            type: "list",
+            items: [
+              "**Table Design** controls the look: table styles, shading, borders, and the Table Style Options checkboxes such as Header Row and Banded Rows.",
+              "**Layout** (the one to the right of Table Design) controls the structure: inserting and deleting rows and columns, merging cells, cell size and alignment, sorting, and header rows."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The next lesson works through both tabs."
           }
         ]
       },
       {
-        heading: "The Table Design and Layout Tabs",
+        heading: "Repeat the header row and add alt text",
         blocks: [
           {
             type: "paragraph",
-            text: "When your cursor is inside a table, two contextual tabs appear: Table Design (for styles and borders) and Layout (for rows, columns, alignment, and cell size)."
+            text: "When a table runs onto a second page, readers lose track of which column is which. Click in the first row and go to Layout › Repeat Header Rows. Word repeats that row at the top of every page the table reaches, and screen readers announce it as the table's header."
+          },
+          {
+            type: "paragraph",
+            text: "To describe the table for screen reader users, right-click it, choose Table Properties, and fill in the Alt Text tab with a short title and description."
           }
         ]
       },
@@ -118,6 +207,31 @@ export const wordModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. It has information that belongs in tables."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Under the heading \"Staff phone list\", insert a table with the Insert Table dialog box: 3 columns, 6 rows, AutoFit to window.",
+          "Type the headings Name, Role and Extension, then enter the five people listed in the paragraph above the table. Move between cells with Tab only.",
+          "Press Tab in the last cell to add a row, and enter a sixth person of your own.",
+          "The supply list further down is typed with tabs between the columns. Convert it to a table.",
+          "Make the first row of the converted table repeat as a header row, then add enough blank rows (with Tab) to push the table onto a second page and check that the header repeats.",
+          "Delete the extra blank rows. Add alt text to both tables.",
+          "Convert the phone list back to text, look at the result, then undo."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Office Reference Sheet.docx",
+        url: "/practice/word/inserting-tables/Lakeside%20Office%20Reference%20Sheet.docx"
       }
     ]
   },
@@ -190,56 +304,144 @@ export const wordModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Adding Rows and Columns",
+        heading: "Select parts of a table",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "To select",
+              "Do this"
+            ],
+            rows: [
+              [
+                "A cell",
+                "Point just inside its left edge until the pointer becomes a small black arrow, then click"
+              ],
+              [
+                "A row",
+                "Point just outside the table's left edge, beside the row, and click"
+              ],
+              [
+                "A column",
+                "Point at the top border of the column until a black down arrow appears, then click"
+              ],
+              [
+                "The whole table",
+                "Click the four-headed arrow handle at the table's top-left corner"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Right-click a cell and choose Insert to add rows above or below, or columns to the left or right. You can also hover over the edge of a row or column to see the quick-insert (+) button."
+            text: "Or click in a cell and use Layout › Select."
           }
         ]
       },
       {
-        heading: "Deleting Rows, Columns, and the Table",
+        heading: "Add rows and columns",
         blocks: [
           {
-            type: "paragraph",
-            text: "Select the row or column you want to remove, right-click, and choose Delete Rows or Delete Columns. To delete the entire table, right-click and choose Delete Table."
+            type: "list",
+            items: [
+              "Click in a cell and use Layout › Insert Above, Insert Below, Insert Left or Insert Right.",
+              "Point at the left edge of the table between two rows, or above it between two columns. A plus sign appears; click it to insert a row or column there.",
+              "Select several rows first to insert that many at once."
+            ]
           }
         ]
       },
       {
-        heading: "Merging Cells",
+        heading: "Delete rows, columns or the table",
         blocks: [
           {
             type: "paragraph",
-            text: "Select two or more adjacent cells, go to the Layout tab, and click Merge Cells. The selected cells combine into one, which is useful for spanning a header across multiple columns."
+            text: "Click in the row or column and go to Layout › Delete, then choose Delete Cells, Delete Columns, Delete Rows or Delete Table."
+          },
+          {
+            type: "paragraph",
+            text: "Pressing Delete on a selected row only clears the text and leaves the empty row. To remove a whole selected row, column or table, press Backspace or use the Delete menu."
           }
         ]
       },
       {
-        heading: "Splitting Cells",
+        heading: "Merge and split cells",
         blocks: [
           {
             type: "paragraph",
-            text: "Select a cell, go to the Layout tab, and click Split Cells. Enter the number of columns and rows to divide the cell into, then click OK."
+            text: "**Merge Cells** joins selected neighboring cells into one, for example a title that spans every column. Select the cells and go to Layout › Merge Cells."
+          },
+          {
+            type: "paragraph",
+            text: "**Split Cells** divides a cell into the number of columns and rows you choose. **Split Table** breaks the table into two at the row your cursor is in."
           }
         ]
       },
       {
-        heading: "Resizing Columns and Rows",
+        heading: "Size columns and rows",
         blocks: [
           {
-            type: "paragraph",
-            text: "Drag the column or row border to resize manually. For precise sizing, select a column and use the Width field in the Layout tab's Cell Size group. Click AutoFit → AutoFit Contents to resize all columns to fit their content automatically."
+            type: "list",
+            items: [
+              "Drag a column's border to resize it. Double-click the border to fit the column to its longest entry.",
+              "Layout › AutoFit offers AutoFit Contents, AutoFit Window and Fixed Column Width for the whole table.",
+              "Distribute Rows and Distribute Columns make the selected rows or columns exactly the same size.",
+              "Type exact measurements in the Height and Width boxes in the Cell Size group."
+            ]
           }
         ]
       },
       {
-        heading: "Applying Table Styles",
+        heading: "Align text in cells and change cell margins",
         blocks: [
           {
             type: "paragraph",
-            text: "Click inside the table, go to the Table Design tab, and browse the Table Styles gallery. Hover over any style to preview it on your table, then click to apply."
+            text: "The Alignment group on the Layout tab has nine buttons that set where text sits in a cell: top, center or bottom, and left, center or right. Numbers usually read best aligned right; headings often look best centered. Cell Margins sets the space between the text and the cell borders for the whole table."
+          }
+        ]
+      },
+      {
+        heading: "Sort a table",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in the table and go to Layout › Sort.",
+              "Check My list has a Header row so the headings stay at the top.",
+              "Choose the column to Sort by, the Type (Text, Number or Date) and Ascending or Descending.",
+              "Click OK."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Apply a table style",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "On the Table Design tab, point at styles in the Table Styles gallery to preview them, then click one. The Table Style Options checkboxes change how the style is applied:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Header Row** formats the first row differently.",
+              "**Total Row** formats the last row as a total.",
+              "**Banded Rows** shades every other row, which helps the eye follow a wide row.",
+              "**First Column** highlights the first column, useful when it holds labels."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Shading and Borders on the same tab change individual cells. Use them sparingly; a clean style with one strong header row is easier to read than a grid of heavy lines."
+          }
+        ]
+      },
+      {
+        heading: "Add a total with a formula",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Word tables can do simple math. Click in the empty cell below a column of numbers, go to Layout › Formula, and accept =SUM(ABOVE). Word adds the numbers above. If a number changes, right-click the total and choose Update Field. For anything more complex, use Excel."
           }
         ]
       },
@@ -265,6 +467,33 @@ export const wordModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. The table works but is hard to read."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Insert a new column to the right of the Item column titled \"Supplier\", and fill in two made-up supplier names for the first rows.",
+          "Delete the row marked \"Discontinued\".",
+          "Sort the table by the Cost column from largest to smallest, keeping the header row at the top.",
+          "Insert a row at the very top, merge its cells, and type \"Fourth Quarter Supply Order\" as a title across the table.",
+          "Split the cell that holds two notes into two cells side by side, one note in each.",
+          "Make every column fit its contents, then distribute the rows evenly.",
+          "Right-align the Quantity and Cost columns.",
+          "Apply a table style with a header row and banded rows, and turn off First Column.",
+          "Add a total row at the bottom and use a formula to total the Cost column."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Supply Order.docx",
+        url: "/practice/word/modifying-tables/Lakeside%20Supply%20Order.docx"
       }
     ]
   },
@@ -337,56 +566,111 @@ export const wordModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Inserting a Chart",
+        heading: "Insert a chart",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click where the chart should go.",
+              "Go to Insert › Chart.",
+              "Choose a chart type on the left and a style at the top, and look at the preview.",
+              "Click OK. Word inserts a sample chart and opens a small spreadsheet window titled Chart in Microsoft Word.",
+              "Replace the sample numbers and labels with your own. The chart updates as you type.",
+              "Drag the small blue corner of the data range to include more or fewer rows or columns.",
+              "Close the spreadsheet window when you are done."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Go to Insert → Chart. The Insert Chart dialog opens with a list of chart types on the left. Select the type you want (such as Column, Bar, Pie, or Line), choose a subtype, and click OK."
+            text: "To change the data later, select the chart and go to Chart Design › Edit Data. Edit Data in Excel opens the full Excel window instead."
           }
         ]
       },
       {
-        heading: "Editing Chart Data",
+        heading: "Pick a chart that answers the question",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Question",
+              "Chart type"
+            ],
+            rows: [
+              [
+                "How do these categories compare?",
+                "Column, or Bar when the labels are long"
+              ],
+              [
+                "How did this change over time?",
+                "Line"
+              ],
+              [
+                "What share of the whole is each part?",
+                "Pie, with no more than five or six slices"
+              ],
+              [
+                "How do two measurements relate?",
+                "Scatter (X Y)"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "After inserting a chart, a small Excel-style spreadsheet opens next to it. Edit the sample data in this window — the chart updates automatically as you type. Close the data window when you are done."
+            text: "To change your mind after inserting, select the chart and go to Chart Design › Change Chart Type. Your data stays the same."
           }
         ]
       },
       {
-        heading: "Changing the Chart Type",
+        heading: "Add titles, labels and a legend",
         blocks: [
           {
             type: "paragraph",
-            text: "Right-click the chart and choose Change Chart Type to switch to a different visualization. You can switch between column, bar, line, pie, and many other types."
+            text: "Select the chart and click the plus sign (Chart Elements) beside its top-right corner. Check the elements you want:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Chart Title.** Click the title on the chart and type a title that says what the chart shows.",
+              "**Axis Titles.** Labels for the units, such as \"Dollars\" or \"Month\".",
+              "**Data Labels.** The value printed on each bar, point or slice.",
+              "**Legend.** The key that explains each color. Turn it off if there is only one series.",
+              "**Gridlines.** Light lines that help readers estimate values."
+            ]
           }
         ]
       },
       {
-        heading: "Chart Design and Format Tabs",
+        heading: "Style and color",
         blocks: [
           {
             type: "paragraph",
-            text: "Clicking a chart reveals two contextual tabs: Chart Design (for layouts, styles, and data) and Format (for shapes, fills, and text formatting). Use these to customize the appearance of your chart."
+            text: "The brush button beside the chart (Chart Styles) offers coordinated designs and color sets. The Chart Design tab has the same galleries plus Quick Layout, which rearranges titles, labels and legend in one click. For individual pieces, select a bar, line or label and use the Format tab."
           }
         ]
       },
       {
-        heading: "Adding Chart Titles and Labels",
+        heading: "Rearrange and filter the data",
         blocks: [
           {
-            type: "paragraph",
-            text: "On the Chart Design tab, click Add Chart Element to add or adjust chart titles, axis titles, data labels, legends, and gridlines."
+            type: "list",
+            items: [
+              "**Switch Row/Column** on the Chart Design tab swaps what is shown along the bottom and what appears in the legend. The data window must be open for it to work.",
+              "**Chart Filters**, the funnel button beside the chart, hides categories or series without deleting the data."
+            ]
           }
         ]
       },
       {
-        heading: "Applying a Chart Style",
+        heading: "Bring a chart in from Excel",
         blocks: [
           {
             type: "paragraph",
-            text: "In the Chart Design tab, browse the Chart Styles gallery to quickly apply a coordinated color scheme and style to the entire chart."
+            text: "When the numbers already live in an Excel workbook, build the chart there and copy it. In Word, paste, then click the Paste Options button and choose Use Destination Theme & Link Data. The chart stays linked to the workbook; when the workbook changes, select the chart in Word and click Chart Design › Refresh Data."
+          },
+          {
+            type: "paragraph",
+            text: "Like any picture, a chart needs alt text. Right-click it and choose View Alt Text."
           }
         ]
       },
@@ -412,6 +696,32 @@ export const wordModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. It holds a small table of numbers but no chart."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Below the table, insert a Clustered Column chart and replace the sample data with the numbers from the table.",
+          "Delete the extra sample column in the data window so only your data shows. Close the window.",
+          "Give the chart a title that says what it shows, and add a vertical axis title.",
+          "Switch Row/Column, compare the two versions, and keep the one that answers the question in the paragraph above the table. Write one sentence explaining your choice.",
+          "Change the chart to a Line chart, then back to Clustered Column. Decide which suits the data better and keep it.",
+          "Add data labels and apply a chart style and color set.",
+          "Use Chart Filters to hide one month, then show it again.",
+          "Add alt text that states the main finding, not just \"a chart\"."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Quarterly Visits Report.docx",
+        url: "/practice/word/inserting-charts/Lakeside%20Quarterly%20Visits%20Report.docx"
       }
     ]
   },
@@ -482,56 +792,117 @@ export const wordModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is Mail Merge?",
+        heading: "How mail merge works",
         blocks: [
           {
             type: "paragraph",
-            text: "Mail Merge combines a letter template (the main document) with a list of recipients (the data source) to automatically produce personalized copies. It is commonly used for form letters, address labels, and name badges."
+            text: "Mail merge combines two files:"
+          },
+          {
+            type: "list",
+            items: [
+              "**The main document:** the letter, envelope or label with fixed text and placeholders called merge fields.",
+              "**The data source:** a list with one row per person and one column per piece of information, such as First_Name, Street or Visit_Date. An Excel sheet works well."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Word makes one copy of the main document for each row of the data source, filling in the fields."
+          },
+          {
+            type: "tip",
+            text: "Check the data source before you start. The first row must hold the column headings, there should be no blank rows, and every column should hold one kind of information. Most merge problems come from the list, not from Word."
           }
         ]
       },
       {
-        heading: "Step 1 – Start the Mail Merge",
+        heading: "Step 1: Start the merge",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Open or write the letter that will be your main document.",
+              "Go to Mailings › Start Mail Merge and choose Letters. Other choices include E-mail Messages, Envelopes and Labels."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Go to Mailings → Start Mail Merge and choose the document type: Letters, Envelopes, Labels, or Email Messages. For this lesson, select Letters."
+            text: "If you prefer a guided version, Mailings › Start Mail Merge › Step-by-Step Mail Merge Wizard walks you through the same steps in a pane."
           }
         ]
       },
       {
-        heading: "Step 2 – Select Recipients",
+        heading: "Step 2: Choose the recipients",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click Select Recipients › Use an Existing List.",
+              "Find the Excel workbook and click Open.",
+              "Pick the sheet that holds the list. Leave First row of data contains column headers checked. Click OK."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Click Select Recipients on the Mailings tab. Choose Use an Existing List to connect an Excel spreadsheet or CSV file as your data source. Navigate to the file and click Open, then select the correct sheet."
+            text: "Click Edit Recipient List to see the rows. Clear a checkbox to leave someone out, or use Sort and Filter to merge only certain rows, such as everyone in one town."
           }
         ]
       },
       {
-        heading: "Step 3 – Insert Merge Fields",
+        heading: "Step 3: Insert merge fields",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click where a piece of information should appear.",
+              "Choose a field from the Write & Insert Fields group (see the list below).",
+              "Fields appear in the letter in chevrons, such as «Visit_Date». Leave a space between fields and the words around them, just as you would type normally."
+            ]
+          },
+          {
+            type: "list",
+            items: [
+              "**Address Block** inserts the whole name and address in a standard layout.",
+              "**Greeting Line** inserts \"Dear\" and a name in the format you choose.",
+              "**Insert Merge Field** inserts any single column, such as Visit_Date."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Place your cursor in the document where you want personalized data (such as the recipient's name). Click Insert Merge Field on the Mailings tab and choose the field from your data source, such as FirstName or City."
+            text: "**Rules › If...Then...Else** inserts text that changes based on the data. For example: if the Plan column says Gold, insert \"Your inspection is free\"; otherwise insert \"Your inspection costs $95.\""
           }
         ]
       },
       {
-        heading: "Step 4 – Preview Results",
+        heading: "Step 4: Preview the results",
         blocks: [
           {
             type: "paragraph",
-            text: "Click Preview Results on the Mailings tab to see how the first recipient's data fills in. Use the arrow buttons to cycle through all records and confirm the merge looks correct."
+            text: "Click Preview Results. The chevrons are replaced by real data from the first row. Use the arrows beside it to step through recipients, or Find Recipient to check a particular person. Look for missing spaces, odd capitalization and blank lines where data was empty."
           }
         ]
       },
       {
-        heading: "Step 5 – Finish & Merge",
+        heading: "Step 5: Finish the merge",
         blocks: [
           {
             type: "paragraph",
-            text: "Click Finish & Merge on the Mailings tab. Choose Edit Individual Documents to create a new document with all personalized copies combined, or Print Documents to send them directly to the printer."
+            text: "Click Finish & Merge and choose:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Edit Individual Documents** to create a new document with every letter, one after another, which you can check and edit before printing. This is the safest choice.",
+              "**Print Documents** to send the letters straight to the printer.",
+              "**Send Email Messages** to send each copy as an email through Outlook, using an email column from your data source."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Save the main document. Its connection to the data source is saved with it, so you can run the same merge again next time."
           }
         ]
       },
@@ -557,6 +928,36 @@ export const wordModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download both practice files: the letter and the recipient list."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open the recipient list in Excel and find the one problem that would break the merge, such as a blank row or a missing heading. Fix it, save and close it.",
+          "Open the letter and start a Letters mail merge using the recipient list.",
+          "Replace the address placeholder with an Address Block and the greeting placeholder with a Greeting Line that uses the first name only.",
+          "Replace the date placeholder with the visit date field.",
+          "Add an If...Then...Else rule after the first paragraph that says one sentence to patients with Member set to Yes and a different sentence to everyone else.",
+          "Preview the results and step through every recipient. Fix any spacing problem around the fields.",
+          "Filter the recipient list so only people in one ZIP code are included.",
+          "Finish the merge with Edit Individual Documents and count the letters. Save the main document."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Checkup Letter.docx",
+        url: "/practice/word/mail-merge-basics/Lakeside%20Checkup%20Letter.docx"
+      },
+      {
+        name: "Lakeside Checkup List.xlsx",
+        url: "/practice/word/mail-merge-basics/Lakeside%20Checkup%20List.xlsx"
       }
     ]
   }

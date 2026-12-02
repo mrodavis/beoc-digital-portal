@@ -79,109 +79,160 @@ export const wordModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Inserting a Picture from Your Computer",
+        heading: "Insert a picture",
         blocks: [
           {
-            type: "paragraph",
-            text: "To insert a picture from your computer, go to the Insert tab and click Pictures. Then choose This Device and select your image."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in the paragraph where the picture should go.",
+              "Go to Insert › Pictures.",
+              "Choose where the picture comes from (see the list below).",
+              "Select the picture and click Insert."
+            ]
+          },
+          {
+            type: "list",
+            items: [
+              "**This Device** opens a file window for pictures saved on your computer.",
+              "**Stock Images** offers a library of photos, icons and illustrations that Microsoft 365 subscribers can use.",
+              "**Online Pictures** searches the web through Bing."
+            ]
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "A picture found online is not automatically free to use. In the Online Pictures search, the Creative Commons only filter narrows the results, but you still need to check each picture's license and give credit where it asks. Pictures your company owns, or Stock Images in Microsoft 365, are the safer choice for work documents."
           }
         ]
       },
       {
-        heading: "Inserting an Online Picture",
+        heading: "Resize a picture without distorting it",
         blocks: [
           {
             type: "paragraph",
-            text: "You can also insert images from online sources. Click Insert → Pictures → Online Pictures, search for a keyword, select an image, and click Insert. Insert → Pictures → Stock Images offers a library of high-quality images as well."
-          }
-        ]
-      },
-      {
-        heading: "Resizing a Picture",
-        blocks: [
+            text: "Click the picture to select it. Small circles called sizing handles appear around its edge."
+          },
           {
-            type: "paragraph",
-            text: "To resize a picture, click the image and drag a corner handle. Dragging from the corner keeps the image proportional and prevents distortion."
-          }
-        ]
-      },
-      {
-        heading: "Understanding Text Wrapping",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "By default, pictures are inserted In Line with Text. To freely move and position a picture, you must change its wrapping style."
+            type: "list",
+            items: [
+              "Drag a corner handle to resize. Corner handles keep the picture's proportions.",
+              "Avoid the handles in the middle of each side. They stretch or squash the picture.",
+              "For an exact size, type a height or width in the Size group on the Picture Format tab. Word changes the other measurement to match."
+            ]
           },
           {
             type: "paragraph",
-            text: "Select the image, then click the Layout Options icon or go to Picture Format → Wrap Text."
+            text: "The curved arrow above the picture is the rotation handle. Drag it to turn the picture; hold Shift while dragging to rotate in 15-degree steps."
           }
         ]
       },
       {
-        heading: "Wrap Text Options",
+        heading: "How text wrapping works",
         blocks: [
           {
             type: "paragraph",
-            text: "Word provides several wrapping options: In Line with Text, Square, Tight, Through, Top and Bottom, Behind Text, and In Front of Text."
+            text: "Every picture has a wrapping setting that decides how it relates to the text around it. There are two families."
           },
           {
             type: "paragraph",
-            text: "Square wrapping is commonly used in newsletters because it allows text to flow neatly around the image."
+            text: "**In Line with Text** is the default. The picture behaves like one very large character inside a line of text. It moves when the text moves and cannot be dragged anywhere you like. It is the most predictable choice and the best for accessibility."
+          },
+          {
+            type: "paragraph",
+            text: "**Floating** settings let the picture sit anywhere on the page while text arranges itself around it:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Wrapping",
+              "Text behavior",
+              "Good for"
+            ],
+            rows: [
+              [
+                "Square",
+                "Wraps in a straight edge around the picture's box",
+                "A photo beside a paragraph"
+              ],
+              [
+                "Tight",
+                "Wraps close to the picture's outline",
+                "Pictures with irregular edges or no background"
+              ],
+              [
+                "Through",
+                "Fills any open spaces inside the picture's outline",
+                "Rarely needed; works like Tight on most pictures"
+              ],
+              [
+                "Top and Bottom",
+                "Stops above and resumes below, leaving the sides empty",
+                "A map or chart that needs its own row"
+              ],
+              [
+                "Behind Text",
+                "Runs over the picture",
+                "Watermarks and background images"
+              ],
+              [
+                "In Front of Text",
+                "Runs underneath the picture, hidden",
+                "Placing a picture over a specific spot, such as a signature line"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Using Square Text Wrapping",
+        heading: "Change the wrapping",
         blocks: [
           {
-            type: "paragraph",
-            text: "After selecting Square wrapping, drag the image to position it. The surrounding text will automatically adjust around the picture."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the picture.",
+              "Click the Layout Options button that appears just outside its top-right corner. Or go to Picture Format › Wrap Text.",
+              "Choose a wrapping style. Point at each one first to preview it."
+            ]
           }
         ]
       },
       {
-        heading: "Using Top and Bottom Wrapping",
+        heading: "Keep a picture with its paragraph",
         blocks: [
           {
             type: "paragraph",
-            text: "Top and Bottom wrapping places text above and below the image only. This is useful when separating content sections."
+            text: "A floating picture is attached to a paragraph by an anchor. When a picture is selected, the anchor icon in the margin shows which paragraph owns it."
+          },
+          {
+            type: "list",
+            items: [
+              "**Move with text** (in Layout Options) keeps the picture beside its paragraph as text is added or deleted above it. Use it for a photo that illustrates a specific paragraph.",
+              "**Fix position on page** keeps the picture at the same spot on the page no matter what happens to the text. Use it for a logo in a corner."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "If a picture keeps jumping to the wrong page, drag its anchor icon to the paragraph it belongs with. For more control, open Layout Options › See more, and on the Position tab check Lock anchor."
           }
         ]
       },
       {
-        heading: "Move with Text vs Fix Position",
+        heading: "Position and align",
         blocks: [
           {
             type: "paragraph",
-            text: "When using wrapping styles, you can choose Move with Text or Fix Position on Page. Move with Text keeps the image connected to surrounding content."
+            text: "Picture Format › Position offers nine preset spots on the page, such as top right or middle center, each with Square wrapping applied. For alignment, use Picture Format › Align and choose Align Center, Align Right or another option. Check whether Align to Margin or Align to Page is ticked at the bottom of that menu, because it changes what the picture lines up with."
           }
         ]
       },
       {
-        heading: "Using Position Presets",
+        heading: "Add alt text",
         blocks: [
           {
             type: "paragraph",
-            text: "Instead of manually dragging images, use Picture Format → Position to choose preset layout options."
-          }
-        ]
-      },
-      {
-        heading: "Aligning Images",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Use Picture Format → Align to align images precisely. Alignment guides help create professional layouts."
-          }
-        ]
-      },
-      {
-        heading: "Final Result",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After inserting and wrapping images properly, your newsletter should have balanced spacing, clear structure, and professional image placement."
+            text: "People who use screen readers hear a description of each picture instead of seeing it. Right-click the picture and choose View Alt Text, or go to Picture Format › Alt Text. Write one or two sentences that say what the picture shows and why it is there. If the picture is purely decorative, check Mark as decorative."
           }
         ]
       },
@@ -207,6 +258,35 @@ export const wordModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download both practice files: the newsletter and the picture."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "In the newsletter, click at the start of the paragraph about the spring health fair. Insert the picture file from this device.",
+          "Resize the picture with a corner handle so it is about 2.5 inches wide. Check the exact width in the Size group.",
+          "Apply Square wrapping, then move the picture to the right side of the paragraph using the Position presets.",
+          "Add three new lines of text above the paragraph. Watch the picture. Then switch it to Fix position on page, add another line, and note in one sentence what changed.",
+          "Switch it back to Move with text and drag its anchor so it is attached to the health fair paragraph.",
+          "The map near the end of the newsletter is In Line with Text. Change it to Top and Bottom and center it on the page.",
+          "Add alt text to both pictures. Mark the decorative divider line at the top of the newsletter as decorative."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Spring Newsletter.docx",
+        url: "/practice/word/pictures-text-wrapping/Lakeside%20Spring%20Newsletter.docx"
+      },
+      {
+        name: "Lakeside Health Fair Photo.png",
+        url: "/practice/word/pictures-text-wrapping/Lakeside%20Health%20Fair%20Photo.png"
       }
     ]
   },
@@ -252,92 +332,136 @@ export const wordModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Introduction to Formatting Pictures",
+        heading: "Crop out what does not belong",
         blocks: [
           {
             type: "paragraph",
-            text: "Microsoft Word provides powerful tools for formatting pictures. You can crop images, apply artistic effects, adjust brightness and color, add borders, and compress pictures to reduce file size."
+            text: "Cropping trims the edges of a picture without shrinking what is left."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the picture and go to Picture Format › Crop.",
+              "Thick black crop handles appear on the edges and corners. Drag a handle inward to hide that part of the picture.",
+              "Drag the picture itself, inside the crop frame, to choose which part shows.",
+              "Click Crop again, or press Esc, to finish."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The arrow under the Crop button offers two shortcuts. **Aspect Ratio** crops to a fixed shape such as 1:1 (square) or 4:3, so a set of photos can match. **Crop to Shape** trims the picture to any shape, such as a circle or rounded rectangle. For a perfect circle, crop to a 1:1 aspect ratio first, then crop to the Oval shape."
+          },
+          {
+            type: "paragraph",
+            text: "Cropped areas are only hidden until you compress the picture, so you can always crop again to bring them back."
           }
         ]
       },
       {
-        heading: "Cropping an Image",
+        heading: "Remove a background",
         blocks: [
           {
             type: "paragraph",
-            text: "Cropping removes unwanted areas of an image. Select the image, go to the Picture Format tab, and click Crop."
+            text: "For a picture of an object on a plain background, Word can cut the background away."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the picture and go to Picture Format › Remove Background.",
+              "Word colors the parts it plans to remove magenta.",
+              "Use Mark Areas to Keep and Mark Areas to Remove to draw over anything it got wrong.",
+              "Click Keep Changes."
+            ]
           }
         ]
       },
       {
-        heading: "Crop to Shape",
+        heading: "Adjust brightness, color and sharpness",
         blocks: [
           {
             type: "paragraph",
-            text: "You can crop a picture into a specific shape. Click Crop → Crop to Shape and select a shape such as circle, star, or banner."
+            text: "The Adjust group on the Picture Format tab fixes most problems with a photo taken on a phone:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Button",
+              "What it changes",
+              "Use it when"
+            ],
+            rows: [
+              [
+                "Corrections",
+                "Sharpness, brightness and contrast",
+                "A photo is too dark, washed out or slightly blurry"
+              ],
+              [
+                "Color",
+                "Saturation, color tone and recoloring",
+                "Colors look too cold or too strong, or every picture should match a brand color"
+              ],
+              [
+                "Transparency",
+                "How see-through the picture is",
+                "Placing a faint picture behind text"
+              ],
+              [
+                "Artistic Effects",
+                "Filters such as pencil sketch or blur",
+                "Decoration only. Use sparingly in business documents."
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Each gallery previews its options as you point at them. The bottom of each gallery has an Options link for exact percentages."
           }
         ]
       },
       {
-        heading: "Adding a Picture Border",
+        heading: "Borders and picture styles",
         blocks: [
           {
             type: "paragraph",
-            text: "You can add a colored border to any image. Use Picture Border to choose a color, weight (thickness), and line style."
+            text: "**Picture Border** in the Picture Styles group adds an outline. Choose a color first, then Weight for the thickness and Dashes for the line style."
+          },
+          {
+            type: "paragraph",
+            text: "**Picture Styles** applies a ready-made look in one click, such as a white frame with a shadow or a rounded, soft-edged corner. Point at each style to preview it. Apply the same style to every picture of the same kind so a document looks consistent."
+          },
+          {
+            type: "paragraph",
+            text: "**Picture Effects** adds shadow, reflection, glow, soft edges, bevel or 3-D rotation one at a time."
+          },
+          {
+            type: "paragraph",
+            text: "To undo everything at once, use Reset Picture in the Adjust group. Reset Picture & Size also restores the original size and removes cropping."
           }
         ]
       },
       {
-        heading: "Using Corrections",
+        heading: "Compress pictures to shrink the file",
         blocks: [
           {
             type: "paragraph",
-            text: "The Corrections tool allows you to sharpen or soften an image and adjust brightness and contrast."
-          }
-        ]
-      },
-      {
-        heading: "Adjusting Color",
-        blocks: [
+            text: "Photos from modern phones are often much larger than a document needs, which makes files slow to open and too big to email."
+          },
           {
-            type: "paragraph",
-            text: "The Color tool allows you to adjust saturation (vibrancy), tone (warm or cool), and recolor the entire image."
-          }
-        ]
-      },
-      {
-        heading: "Applying Artistic Effects",
-        blocks: [
+            type: "list",
+            ordered: true,
+            items: [
+              "Select any picture and go to Picture Format › Compress Pictures.",
+              "Clear Apply only to this picture to compress every picture in the document.",
+              "Check Delete cropped areas of pictures to throw away what you cropped out. You will not be able to bring it back.",
+              "Choose a resolution. Print (220 ppi) is enough for printed documents, Web (150 ppi) for screens, and E-mail (96 ppi) for the smallest file.",
+              "Click OK."
+            ]
+          },
           {
-            type: "paragraph",
-            text: "Artistic Effects apply stylized filters such as pastel, watercolor, or glow. These should be used carefully in professional documents."
-          }
-        ]
-      },
-      {
-        heading: "Using Picture Styles",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Picture Styles are predefined formats that quickly apply frames, shadows, and visual effects without manually adjusting settings."
-          }
-        ]
-      },
-      {
-        heading: "Compressing Pictures",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Large images increase document size. Use Compress Pictures to reduce resolution and delete cropped areas."
-          }
-        ]
-      },
-      {
-        heading: "Final Result",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After applying picture styles, cropping to shapes, recoloring elements, and compressing images, your finished document should look like this:"
+            type: "tip",
+            text: "Compress a copy, not your only version, if the pictures might be printed large later. Compression cannot add back the detail it removes."
           }
         ]
       },
@@ -363,6 +487,31 @@ export const wordModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. It holds three pictures for a staff spotlight page."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Crop the first picture to a 1:1 aspect ratio, then crop it to an Oval so it becomes a circle.",
+          "Remove the plain background from the second picture so only the object is left.",
+          "The third picture is too dark. Use Corrections to brighten it, then use Color to lower the saturation so it matches the other two.",
+          "Give the first and third pictures the same 3-point dark blue border.",
+          "Try two Artistic Effects on the second picture, then use Reset Picture to remove them.",
+          "Apply one picture style to all three pictures so they look like a set.",
+          "Note the file size of the practice file. Compress every picture to Web (150 ppi) with cropped areas deleted, save, and compare the new file size."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Staff Spotlight.docx",
+        url: "/practice/word/formatting-pictures/Lakeside%20Staff%20Spotlight.docx"
       }
     ]
   },
@@ -439,104 +588,83 @@ export const wordModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Inserting a Shape",
+        heading: "Draw a shape",
         blocks: [
           {
-            type: "paragraph",
-            text: "To insert a shape, go to the Insert tab and click Shapes. Choose a shape from the dropdown menu, then click and drag on the page to draw it."
-          }
-        ]
-      },
-      {
-        heading: "Adding Text to a Shape",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can type directly inside most shapes. After inserting the shape, simply begin typing. Use the Home tab to adjust font, size, color, and alignment."
-          }
-        ]
-      },
-      {
-        heading: "Resizing and Rotating Shapes",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Select a shape to display sizing handles. Drag corner handles to resize proportionally. Use the circular rotation handle at the top to rotate the shape."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Insert › Shapes and choose a shape from the gallery: lines, rectangles, basic shapes, arrows, flowchart symbols, callouts and more.",
+              "Click and drag on the page to draw it. Hold Shift while you drag for a perfect square or circle, or a perfectly straight line.",
+              "Release the mouse. The shape stays selected and the Shape Format tab appears."
+            ]
           },
           {
             type: "paragraph",
-            text: "Some shapes include yellow adjustment handles. These allow you to modify specific parts of the shape, such as banner folds."
+            text: "To draw several shapes in a flowchart or diagram, start with Insert › Shapes › New Drawing Canvas. Shapes on a canvas move together and stay in place while you edit the text around them."
           }
         ]
       },
       {
-        heading: "Changing Shape Order",
+        heading: "Put text in a shape",
         blocks: [
           {
             type: "paragraph",
-            text: "When shapes overlap, you can control which appears in front. Right-click the shape and choose Bring to Front or Send to Back."
+            text: "Select the shape and start typing. The text is centered in the shape. Format it like any other text with the Home tab. If the text does not fit, make the shape larger, or right-click it, choose Format Shape, and under Text Options › Text Box choose Resize shape to fit text."
+          }
+        ]
+      },
+      {
+        heading: "Resize, rotate and reshape",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Drag a sizing handle to resize. Hold Shift on a corner handle to keep the proportions.",
+              "Drag the curved rotation arrow to turn the shape.",
+              "Some shapes have a small yellow handle. Drag it to change the shape's form, such as how round the corners of a rounded rectangle are, or how wide the head of an arrow is.",
+              "To swap a shape for a different one without losing its text and formatting, go to Shape Format › Edit Shape › Change Shape."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Fill, outline and effects",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The Shape Styles group on the Shape Format tab controls a shape's look."
+          },
+          {
+            type: "list",
+            items: [
+              "**Shape Styles** gallery: a coordinated fill, outline and effect in one click. Styles follow the document's theme colors.",
+              "**Shape Fill:** a solid color, a picture, a gradient or a texture. No Fill makes the inside see-through.",
+              "**Shape Outline:** the border's color, weight and dashes. No Outline removes it.",
+              "**Shape Effects:** shadow, reflection, glow, soft edges, bevel and 3-D rotation."
+            ]
           },
           {
             type: "paragraph",
-            text: "For complex documents, use the Selection Pane (Shape Format tab → Selection Pane) to select and manage overlapping shapes."
+            text: "Once one shape looks right, right-click it and choose Set as Default Shape. Every new shape you draw in that document will start with the same formatting."
           }
         ]
       },
       {
-        heading: "Applying Shape Styles",
+        heading: "Stack shapes in order",
         blocks: [
           {
             type: "paragraph",
-            text: "Use Shape Styles on the Shape Format tab to quickly apply preset combinations of fill, outline, and effects."
+            text: "When shapes overlap, the one drawn last sits on top. To change the order, select a shape and use the Arrange group on the Shape Format tab: Bring Forward moves it up one layer, Bring to Front moves it to the top, and Send Backward and Send to Back move it down. The Align, Order and Group lesson covers arranging many shapes at once."
           }
         ]
       },
       {
-        heading: "Changing Shape Fill",
+        heading: "Connect shapes with lines",
         blocks: [
           {
             type: "paragraph",
-            text: "Click Shape Fill to change the interior color of a shape. You can choose theme colors, gradients, textures, or select No Fill for transparency."
-          }
-        ]
-      },
-      {
-        heading: "Changing Shape Outline",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Use Shape Outline to change border color, thickness (weight), dashes, or remove the outline entirely."
-          }
-        ]
-      },
-      {
-        heading: "Adding Shape Effects",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Select Shape Effects to add shadows, reflections, glow, bevel, or 3-D rotation effects."
-          },
-          {
-            type: "paragraph",
-            text: "For advanced customization, open the Format Shape pane to fine-tune bevel size, depth, lighting, and more."
-          }
-        ]
-      },
-      {
-        heading: "Changing to a Different Shape",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can convert one shape into another without deleting it. Go to Format → Edit Shape → Change Shape and choose a new option."
-          }
-        ]
-      },
-      {
-        heading: "Final Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After inserting, formatting, layering, and applying effects, your completed design might look like this:"
+            text: "Lines and arrows from the Shapes gallery can snap to a shape. As you start or end a line on a shape, small gray connection points appear on its edges. Release on one of them and the line stays connected when you move the shape. Connected lines are what keep a flowchart tidy when you rearrange it."
           }
         ]
       },
@@ -561,6 +689,26 @@ export const wordModule3Lessons: Lesson[] = [
               "Right-clicking a shape does offer Add Text on the context menu, but it opens no dialog — and simply clicking and typing achieves the same thing in one step."
             ]
           }
+        ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Draw a simple flowchart for how a patient's prescription refill request moves through the office. Start a new blank document."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Insert a drawing canvas.",
+          "Draw four rounded rectangles for these steps: Request received, Check the details, Approve or schedule, Tell the patient. Hold Shift while you draw the first one.",
+          "Type the step names into the shapes.",
+          "Format the first shape with a fill, outline and shadow you like, then set it as the default shape. Draw one more rectangle to check that it picks up the formatting, then delete it.",
+          "Change the third shape to a Diamond, the flowchart symbol for a decision, without retyping its text.",
+          "Connect the shapes in order with arrows that snap to the connection points. Move one shape and confirm the arrow follows.",
+          "Use the yellow handle to make the corners of the first and last shapes rounder.",
+          "Draw a large light gray rectangle behind everything as a background panel. Send it to the back."
         ]
       }
     ]
@@ -633,65 +781,101 @@ export const wordModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Inserting a Built-In Text Box",
+        heading: "When to use a text box",
         blocks: [
           {
             type: "paragraph",
-            text: "Go to the Insert tab and click Text Box. Choose from the built-in text box gallery to quickly add styled text areas to your document."
+            text: "A text box holds text that sits apart from the main flow of the document: a sidebar, a pull quote, a label on a diagram, or a box of contact details in the margin. If the text is simply part of the reading order, a regular paragraph, a bordered paragraph, or a table is easier for everyone to edit and easier for screen readers to follow."
           }
         ]
       },
       {
-        heading: "Drawing a Custom Text Box",
+        heading: "Insert a built-in text box",
         blocks: [
           {
-            type: "paragraph",
-            text: "Select Draw Text Box from the Text Box dropdown. Click and drag anywhere in the document to create a custom-sized text box."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Insert › Text Box.",
+              "Choose a design from the gallery, such as Simple Text Box or a sidebar. Word places it on the page with placeholder text.",
+              "Click the placeholder text and type your own. It is selected already, so typing replaces it."
+            ]
           }
         ]
       },
       {
-        heading: "Typing and Formatting Text",
+        heading: "Draw your own text box",
         blocks: [
           {
-            type: "paragraph",
-            text: "Click inside the text box and begin typing. Use the Home tab to change font style, size, color, and alignment."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Insert › Text Box › Draw Text Box.",
+              "Drag on the page to draw the box.",
+              "Type inside it."
+            ]
           }
         ]
       },
       {
-        heading: "Moving and Resizing Text Boxes",
+        heading: "Move and resize",
         blocks: [
           {
             type: "paragraph",
-            text: "Click the border of the text box to select it. Drag from the border to move it. Use the corner sizing handles to resize proportionally."
+            text: "Point at the edge of the text box until the pointer turns into a four-headed arrow, then drag to move the box. Drag a sizing handle to resize it. Like a picture, a text box has a Layout Options button for text wrapping and the same position presets under Shape Format › Position."
           }
         ]
       },
       {
-        heading: "Applying Shape Styles",
+        heading: "Format the box",
         blocks: [
           {
             type: "paragraph",
-            text: "When a text box is selected, the Shape Format tab appears. Use Shape Styles to quickly apply preset fill, outline, and effect combinations."
+            text: "Select the box by clicking its edge, then use the Shape Format tab:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Shape Styles, Shape Fill, Shape Outline and Shape Effects** work the same way they do for shapes.",
+              "**Text Direction** turns the text sideways, useful for a label along a page edge.",
+              "**Align Text** sets the text to the top, middle or bottom of the box.",
+              "**Edit Shape › Change Shape** turns the box into another shape, such as a rounded rectangle or a callout."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "For the space between the text and the box's edge, right-click the box and choose Format Shape. Under Text Options › Text Box, set the left, right, top and bottom margins, and choose whether the shape should resize to fit the text."
           }
         ]
       },
       {
-        heading: "Changing the Text Box Shape",
+        heading: "Flow text from one box to another",
         blocks: [
           {
             type: "paragraph",
-            text: "You can convert a text box into another shape. Go to Format → Edit Shape → Change Shape and select a new shape."
+            text: "For a newsletter story that continues in another spot, you can link text boxes so overflowing text moves to the next box."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Draw both text boxes. The second must be empty.",
+              "Select the first box and go to Shape Format › Create Link. The pointer turns into a small pitcher.",
+              "Click inside the second box."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Text that does not fit in the first box now continues in the second. Break Link undoes the connection."
           }
         ]
       },
       {
-        heading: "Final Example",
+        heading: "Make text boxes accessible",
         blocks: [
           {
             type: "paragraph",
-            text: "After inserting, styling, resizing, and changing shapes, your final promotional layout might look like this:"
+            text: "Screen readers may read floating text boxes out of order, or skip them. If a text box holds something every reader needs, such as an emergency phone number, also include that information in the main text. Run Review › Check Accessibility before you share the document; it flags objects that are not in line with text."
           }
         ]
       },
@@ -717,6 +901,31 @@ export const wordModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, an information sheet that needs two boxes of highlighted information."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Insert a built-in sidebar text box and move the \"Before you arrive\" tips from the main text into it. Delete them from the main text afterward.",
+          "Draw a custom text box at the bottom of the page for the office phone number and hours.",
+          "Give the custom box a light fill, a 1.5-point outline in a theme color, and 0.2-inch internal margins on every side.",
+          "Set the custom box so it resizes to fit its text, then add one more line and watch it grow.",
+          "Draw two small empty text boxes side by side. Paste the long \"Our story\" paragraph into the first box, then link the two boxes so the text continues in the second one.",
+          "Change the shape of the custom box to a rounded rectangle.",
+          "Run Check Accessibility and write down what it says about your text boxes. Then make sure the phone number also appears in the main text."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Visit Information Sheet.docx",
+        url: "/practice/word/text-boxes/Lakeside%20Visit%20Information%20Sheet.docx"
       }
     ]
   },
@@ -782,65 +991,121 @@ export const wordModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Aligning Objects",
+        heading: "Select several objects at once",
         blocks: [
           {
             type: "paragraph",
-            text: "Select multiple objects by holding Ctrl and clicking each one. Go to Format → Align to align objects left, center, right, top, middle, or bottom."
+            text: "Click the first shape or picture, then hold Shift and click each of the others. When the objects are hard to click because they overlap, open the Selection pane (described below) and Ctrl+click their names."
+          },
+          {
+            type: "paragraph",
+            text: "Pictures must use a floating wrapping setting, not In Line with Text, before they can be aligned, layered or grouped with other objects."
           }
         ]
       },
       {
-        heading: "Distributing Objects Evenly",
+        heading: "Align objects to each other",
         blocks: [
           {
-            type: "paragraph",
-            text: "Use Distribute Horizontally or Distribute Vertically to evenly space selected objects."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the objects.",
+              "Go to Shape Format (or Picture Format) › Align.",
+              "At the bottom of the menu, choose Align Selected Objects to line them up with each other, or Align to Margin or Align to Page to line them up with the page.",
+              "Choose an alignment:"
+            ]
+          },
+          {
+            type: "table",
+            columns: [
+              "Command",
+              "Lines up"
+            ],
+            rows: [
+              [
+                "Align Left, Center, Right",
+                "The left edges, the centers, or the right edges, in a vertical line"
+              ],
+              [
+                "Align Top, Middle, Bottom",
+                "The top edges, the middles, or the bottom edges, in a horizontal row"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Flipping and Rotating Objects",
+        heading: "Space objects evenly",
         blocks: [
           {
             type: "paragraph",
-            text: "Use the Rotate dropdown on the Shape Format tab (Picture Format for pictures) to rotate or flip objects horizontally or vertically."
+            text: "Distribute Horizontally and Distribute Vertically, at the bottom of the Align menu, make the gaps between three or more objects equal. Line the objects up first, then distribute them."
+          },
+          {
+            type: "tip",
+            text: "Align and distribute are more accurate than dragging by eye. A gap that looks even on screen can be visibly uneven once it is printed."
           }
         ]
       },
       {
-        heading: "Changing Object Order",
+        heading: "Rotate and flip",
         blocks: [
           {
             type: "paragraph",
-            text: "When objects overlap, use Bring Forward, Send Backward, Send to Back, or Bring to Front to control layering."
+            text: "Arrange › Rotate turns an object 90 degrees right or left, or flips it vertically or horizontally. Flipping is the quick way to turn an arrow around without redrawing it."
           }
         ]
       },
       {
-        heading: "Using the Selection Pane",
+        heading: "Bring forward and send backward",
         blocks: [
           {
             type: "paragraph",
-            text: "Open the Selection Pane (Format → Selection Pane) to view, rename, hide, or reorder objects easily."
+            text: "Overlapping objects sit in layers. Use these commands in the Arrange group:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Bring Forward / Bring to Front:** up one layer, or all the way to the top.",
+              "**Send Backward / Send to Back:** down one layer, or all the way to the bottom.",
+              "**Bring in Front of Text / Send Behind Text:** set the object's layer relative to the document's text."
+            ]
           }
         ]
       },
       {
-        heading: "Grouping and Ungrouping Objects",
+        heading: "Use the Selection pane",
         blocks: [
           {
             type: "paragraph",
-            text: "Select multiple objects and click Group to combine them into one unit. Use Ungroup to separate them again."
+            text: "Arrange › Selection Pane lists every object on the page. The top of the list is the top layer."
+          },
+          {
+            type: "list",
+            items: [
+              "Click a name to select that object, even if it is hidden behind others.",
+              "Drag names up or down to change the layering.",
+              "Click the eye icon beside a name to hide or show that object while you work.",
+              "Double-click a name to rename it. Names like \"Step 1\" or \"Logo\" are easier to work with than \"Rectangle 7\"."
+            ]
           }
         ]
       },
       {
-        heading: "Final Example",
+        heading: "Group objects",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the objects.",
+              "Go to Arrange › Group › Group."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "After aligning, ordering, and grouping objects, your completed layout should look clean, balanced, and professional."
+            text: "The objects now move, resize and copy as one. You can still click inside the group to select and format a single member. To separate them, select the group and choose Group › Ungroup."
           }
         ]
       },
@@ -865,6 +1130,26 @@ export const wordModule3Lessons: Lesson[] = [
               "Correct. The objects behave as a single unit, so the diagram keeps its internal alignment wherever you move it."
             ]
           }
+        ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Start a new blank document and build a small waiting room sign out of shapes."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Draw five shapes of different sizes anywhere on the page: a large rectangle, three small circles and a text box with the words \"Lakeside Safety First\".",
+          "Open the Selection pane and rename the shapes Background, Dot 1, Dot 2, Dot 3 and Title.",
+          "Align the three dots to their middles, then distribute them horizontally.",
+          "Center the title text box over the background using Align Center and Align Middle with Align Selected Objects.",
+          "The background covers everything. Send it to the back.",
+          "Draw an arrow pointing left, then flip it so it points right.",
+          "Hide Dot 2 with the Selection pane, then show it again.",
+          "Group everything except the arrow, then move the group to the center of the page with Align to Page. Ungroup it and regroup it to practice both commands."
         ]
       }
     ]

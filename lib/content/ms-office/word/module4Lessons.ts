@@ -39,78 +39,123 @@ export const wordModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Creating a Header",
+        heading: "Open the header or footer",
         blocks: [
           {
             type: "paragraph",
-            text: "Go to Insert → Header. Choose a built-in style or select Blank to create your own header."
-          }
-        ]
-      },
-      {
-        heading: "Working with Preset Header Placeholders",
-        blocks: [
+            text: "The header is the strip in the top margin of every page; the footer is the strip in the bottom margin. Whatever you put there repeats on every page."
+          },
           {
-            type: "paragraph",
-            text: "Built-in headers include content controls such as [Document Title]. Click inside the placeholder to replace it with your own text."
+            type: "list",
+            items: [
+              "Double-click in the top or bottom margin of any page, or",
+              "Go to Insert › Header or Insert › Footer."
+            ]
           },
           {
             type: "paragraph",
-            text: "To remove the placeholder entirely, right-click the field and choose Remove Content Control."
+            text: "The body text fades, the header or footer area opens with a dashed line, and the Header & Footer tab appears on the Ribbon."
           }
         ]
       },
       {
-        heading: "Editing a Header",
+        heading: "Use a built-in design or start blank",
         blocks: [
           {
             type: "paragraph",
-            text: "Double-click at the top of the page to open the header area. The Header & Footer tab appears on the Ribbon."
+            text: "Insert › Header and Insert › Footer each open a gallery of designs. Blank gives you an empty area with the insertion point ready. Other designs include placeholders, such as [Document title] or [Date], laid out in columns or with a colored bar. Click a placeholder to replace it with your own text."
+          },
+          {
+            type: "paragraph",
+            text: "Some placeholders are linked to the document's properties. Typing in a Title placeholder, for example, also fills in the title in File › Info. Delete any placeholder you do not need so it does not print as a bracketed label."
           }
         ]
       },
       {
-        heading: "Inserting Date & Time",
+        heading: "Add page numbers",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Insert › Page Number (or Header & Footer › Page Number while the header is open).",
+              "Point at Top of Page, Bottom of Page or Page Margins, and choose a design. The Page X of Y designs show the total page count too."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Click Date & Time inside the header. Choose a format and check Update automatically if needed."
+            text: "Word numbers the pages automatically and updates the numbers as pages are added or removed. Never type page numbers by hand."
+          },
+          {
+            type: "paragraph",
+            text: "To change how numbers look or where they start, choose Page Number › Format Page Numbers. You can pick a format such as i, ii, iii, or set Start at to any number."
           }
         ]
       },
       {
-        heading: "Adding Page Numbers",
+        heading: "Add the date",
         blocks: [
           {
-            type: "paragraph",
-            text: "Go to Insert → Page Number and choose placement and alignment."
+            type: "list",
+            ordered: true,
+            items: [
+              "With the header or footer open, click where the date should go.",
+              "Go to Header & Footer › Date & Time.",
+              "Choose a format.",
+              "Decide whether to check Update automatically (see below).",
+              "Click OK."
+            ]
+          },
+          {
+            type: "list",
+            items: [
+              "**Checked:** the date changes to today's date each time the document is opened or printed. Use it for a working draft.",
+              "**Cleared:** the date stays fixed as it is today. Use it for a letter, a signed quote or anything that records when it was written."
+            ]
           }
         ]
       },
       {
-        heading: "Different First Page",
+        heading: "Give the first page its own header",
         blocks: [
           {
             type: "paragraph",
-            text: "Select Different First Page on the Header & Footer tab to remove the header from the first page only."
+            text: "Cover pages and letterhead pages usually should not repeat the running header or show a page number."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Open the header or footer.",
+              "On the Header & Footer tab, check Different First Page.",
+              "The first page now has its own empty header and footer. Leave them blank, or add something different."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Different Odd & Even Pages works the same way for documents printed on both sides and bound like a book, where page numbers sit on the outside edge of each page."
           }
         ]
       },
       {
-        heading: "Removing a Header",
+        heading: "Headers that change partway through",
         blocks: [
           {
             type: "paragraph",
-            text: "To remove the header entirely, go to Insert → Header → Remove Header."
+            text: "A header applies to a whole section. To give part of a document a different header, such as an appendix, insert a section break at that point (Layout › Breaks › Next Page). In the new section's header, click Link to Previous on the Header & Footer tab to turn it off. Now changes in that header no longer affect the section before it. The Breaks lesson in Module 6 covers section breaks in detail."
           }
         ]
       },
       {
-        heading: "Closing the Header Area",
+        heading: "Close the header and remove one",
         blocks: [
           {
             type: "paragraph",
-            text: "Click Close Header and Footer to return to the main document."
+            text: "To return to the body, click Close Header and Footer, double-click anywhere in the body, or press Esc."
+          },
+          {
+            type: "paragraph",
+            text: "To delete a header or footer completely, go to Insert › Header › Remove Header (or Footer › Remove Footer)."
           }
         ]
       },
@@ -136,6 +181,31 @@ export const wordModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a multi-page new patient packet with a cover page."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Insert a built-in header design that has a title placeholder. Type the document's title into it and delete any other placeholders you will not use.",
+          "Add a footer with page numbers in the Page X of Y style at the bottom center.",
+          "Turn on Different First Page so the cover shows no header and no page number.",
+          "Format the page numbers so the first page after the cover shows \"Page 1\". Hint: think about what number the cover page would need to be.",
+          "In the footer, add the date the proposal was written so that it never changes, on the left side.",
+          "Find the appendix at the end. Insert a Next Page section break before it, unlink its header from the previous section, and change its header text to \"Appendix\".",
+          "Scroll through every page and confirm the cover, the body and the appendix each show the right header and footer."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside New Patient Packet.docx",
+        url: "/practice/word/headers-and-footers/Lakeside%20New%20Patient%20Packet.docx"
       }
     ]
   },
@@ -232,65 +302,126 @@ export const wordModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is Track Changes?",
+        heading: "Turn on Track Changes",
         blocks: [
           {
             type: "paragraph",
-            text: "Track Changes is a feature in Word that records every edit made to a document — insertions, deletions, and formatting changes — so reviewers can see exactly what was modified and by whom."
+            text: "On the Review tab, in the Tracking group, click Track Changes. The button stays highlighted while tracking is on. The shortcut is Ctrl+Shift+E."
+          },
+          {
+            type: "paragraph",
+            text: "While tracking is on, Word records every insertion, deletion and formatting change, with the name of the person who made it and when. Make sure your name is correct in File › Options › General, under Personalize your copy of Microsoft Office, before you start editing someone else's document."
+          },
+          {
+            type: "callout",
+            variant: "version",
+            text: "In Word for Microsoft 365, the arrow under Track Changes offers For Everyone and Just Mine. Just Mine records only your edits on a shared document while others' edits are not tracked."
           }
         ]
       },
       {
-        heading: "Turning On Track Changes",
+        heading: "Read the markup",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Change",
+              "How it looks in All Markup"
+            ],
+            rows: [
+              [
+                "Inserted text",
+                "Underlined, in the reviewer's color"
+              ],
+              [
+                "Deleted text",
+                "Struck through, or shown in a balloon in the margin"
+              ],
+              [
+                "Formatting change",
+                "Described in a balloon in the margin"
+              ],
+              [
+                "Any changed line",
+                "A vertical bar in the left margin"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Go to the Review tab and click Track Changes to toggle it on. When active, the button appears highlighted and all edits are marked in the document."
+            text: "Each reviewer gets a different color, so you can tell who changed what."
           }
         ]
       },
       {
-        heading: "How Changes Appear in the Document",
+        heading: "Choose how much markup to show",
         blocks: [
           {
             type: "paragraph",
-            text: "Inserted text appears underlined, deleted text appears with a strikethrough, and a change bar appears in the margin to mark edited lines. Each reviewer's changes appear in a different color."
+            text: "The Display for Review box in the Tracking group changes what you see, not what is in the file:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Simple Markup** shows the document with changes applied and a red bar in the margin wherever something changed. Click the bar to switch to All Markup.",
+              "**All Markup** shows every insertion and deletion in place.",
+              "**No Markup** shows how the document would look if every change were accepted.",
+              "**Original** shows the document as it was before any tracked changes."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Show Markup, beside it, lets you hide certain kinds of changes or certain reviewers."
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "No Markup only hides the changes on your screen. The tracked changes are still in the file, and anyone who opens it can display them. Accept or reject every change before a document leaves the company."
           }
         ]
       },
       {
-        heading: "Controlling What Markup Is Shown",
+        heading: "Accept or reject changes",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Press Ctrl+Home to go to the start, then click Next in the Changes group on the Review tab to jump to the first change.",
+              "Click Accept to keep the change or Reject to undo it. Word moves to the next change.",
+              "Repeat until Word tells you there are no more changes."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Use the Show Markup menu on the Review tab to control which types of changes are visible. You can also switch the display to Simple Markup (margin indicators only) or No Markup (clean view) using the dropdown next to Track Changes."
+            text: "The arrows under Accept and Reject offer bulk options: Accept All Changes, Reject All Changes, and Accept All Changes and Stop Tracking. Right-clicking a single change also offers Accept and Reject."
           }
         ]
       },
       {
-        heading: "Accepting and Rejecting Changes",
+        heading: "Use the Reviewing pane",
         blocks: [
           {
             type: "paragraph",
-            text: "Click inside a tracked change, then choose Accept or Reject from the Review tab. Use Accept All or Reject All to process every change at once."
+            text: "Click Reviewing Pane in the Tracking group to list every change and comment in a pane beside or below the document, with a count at the top. It is the easiest way to confirm nothing is left before you send a file."
           }
         ]
       },
       {
-        heading: "Using the Review Pane",
+        heading: "Lock tracking",
         blocks: [
           {
             type: "paragraph",
-            text: "Click Reviewing Pane on the Review tab to open a sidebar listing all tracked changes and comments in sequence. This is useful for quickly navigating between edits in long documents."
+            text: "To stop anyone from turning tracking off, click the arrow under Track Changes and choose Lock Tracking. Enter a password if you want one. Reviewers can still edit, but every edit will be tracked."
           }
         ]
       },
       {
-        heading: "Locking Track Changes",
+        heading: "Compare two versions",
         blocks: [
           {
             type: "paragraph",
-            text: "To prevent others from turning off Track Changes, go to Track Changes → Lock Tracking and set a password. Changes cannot be accepted or rejected until the document is unlocked."
+            text: "If someone edited a copy without tracking, go to Review › Compare › Compare. Choose the original and the revised document, and Word produces a third document showing the differences as tracked changes."
           }
         ]
       },
@@ -316,6 +447,30 @@ export const wordModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. Two coworkers have already reviewed it with Track Changes on."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Switch to All Markup and open the Reviewing pane. Write down how many changes each reviewer made.",
+          "Turn on Track Changes and make two edits of your own: add a sentence to the first section and delete an unneeded word somewhere else. Check that your edits appear in your own color.",
+          "Switch between Simple Markup, No Markup and Original. In one sentence each, describe what changes on the screen.",
+          "Starting from the top, go through every change with Next. Accept the changes that fix mistakes or add something useful, and reject the two that change a price or a time without explanation.",
+          "Lock tracking with no password, then try to turn Track Changes off and note what happens. Unlock it.",
+          "Confirm that the Reviewing pane shows no changes left. Save the document as \"Lakeside Policy - Final\"."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Visitor Policy Draft.docx",
+        url: "/practice/word/track-changes/Lakeside%20Visitor%20Policy%20Draft.docx"
       }
     ]
   },
@@ -361,56 +516,90 @@ export const wordModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Are Comments?",
+        heading: "Comments versus edits",
         blocks: [
           {
             type: "paragraph",
-            text: "Comments let you attach notes to specific text in a document without changing the content. They appear as comment cards beside the text, or in the Comments pane, and are ideal for feedback, questions, and review notes."
+            text: "A comment is a note attached to part of the document that does not change the text. Use a comment to ask a question, explain a change, or suggest something the author should decide. Use a tracked edit when the fix is obvious and small."
           }
         ]
       },
       {
-        heading: "Inserting a Comment",
+        heading: "Add a comment",
         blocks: [
           {
-            type: "paragraph",
-            text: "Select the text you want to comment on, then go to Review → New Comment (or press Ctrl+Alt+M). A comment card opens beside your selected text. Type your note, then select Post comment (or press Ctrl+Enter)."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the text the comment is about. If you select nothing, the comment attaches to the word at the insertion point.",
+              "Go to Review › New Comment, or press Ctrl+Alt+M. You can also right-click the selection and choose New Comment.",
+              "Type your comment in the comment card that opens in the margin.",
+              "Click the Post button (the paper airplane) or press Ctrl+Enter."
+            ]
+          },
+          {
+            type: "tip",
+            text: "Write comments a busy person can act on without asking you anything. Say what the problem is and what would fix it: \"This date conflicts with page 2 (March 4). Which one is right?\" works; \"Check this\" does not."
           }
         ]
       },
       {
-        heading: "Replying to a Comment",
+        heading: "Mention a coworker",
         blocks: [
           {
             type: "paragraph",
-            text: "Click the Reply box inside an existing comment card, type your reply, and select the Post comment button (or press Ctrl+Enter) to add a threaded reply. This creates a conversation thread attached to the same text."
+            text: "In a document saved in OneDrive or SharePoint, type @ followed by a coworker's name in a comment. Word lets you pick the person from your organization, and they get an email with a link straight to the comment."
           }
         ]
       },
       {
-        heading: "Resolving a Comment",
+        heading: "Reply to a comment",
         blocks: [
           {
             type: "paragraph",
-            text: "Select More thread actions (…) on the comment card and choose Resolve thread. The thread is marked Resolved and stays in the document. In the Comments pane's default Contextual view, resolved threads are hidden from the margin; switch to List view (Review > Show Comments > List) to see every comment, resolved ones included."
+            text: "Click in the Reply box at the bottom of a comment card, type your reply, and post it. Replies stay with the original comment as a conversation thread, so the whole discussion is in one place."
           }
         ]
       },
       {
-        heading: "Deleting a Comment",
+        heading: "Edit, resolve and reopen",
         blocks: [
           {
-            type: "paragraph",
-            text: "To permanently remove a comment, select More thread actions (…) on the comment card and choose Delete thread, or click in the commented text and select Delete on the Review tab. To remove every comment at once, select the arrow under Delete and choose Delete All Comments in Document."
+            type: "list",
+            items: [
+              "To change a comment you posted, point at it and click the pencil icon.",
+              "When the issue in a comment has been handled, click More thread actions (the three dots) on the comment card and choose Resolve thread. The thread grays out and collapses but stays in the document as a record of what was decided.",
+              "Click Reopen on a resolved thread to bring it back."
+            ]
           }
         ]
       },
       {
-        heading: "Navigating Between Comments",
+        heading: "Delete comments",
         blocks: [
           {
             type: "paragraph",
-            text: "Use the Previous and Next buttons in the Comments group on the Review tab to jump between comments without scrolling through the document manually."
+            text: "Deleting removes the comment completely."
+          },
+          {
+            type: "list",
+            items: [
+              "For one comment, click More thread actions › Delete thread, or select it and click Delete in the Comments group of the Review tab.",
+              "For every comment at once, click the arrow under Delete and choose Delete All Comments in Document."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Resolve a comment when the conversation is worth keeping during editing. Delete comments before a document goes outside the company, so private notes are not sent along with it."
+          }
+        ]
+      },
+      {
+        heading: "Move between comments",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Previous and Next in the Comments group jump from one comment to the next without scrolling. Show Comments switches between contextual view, where comment cards sit in the margin beside their text, and list view, which shows every comment in a pane."
           }
         ]
       },
@@ -436,6 +625,31 @@ export const wordModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. A manager has already left some comments on it."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Read every comment using Previous and Next, without scrolling.",
+          "Reply to the comment that asks a question with a clear answer.",
+          "One comment asks for a change you can make. Make the change in the text, then resolve that comment.",
+          "Add two comments of your own. Each must name a specific problem and suggest a fix, the way the tip in this lesson describes.",
+          "Edit one of your comments to make it shorter.",
+          "Delete the comment that says it needs no action.",
+          "Switch to list view, check what is left, then use Delete All Comments in Document on a copy saved as \"Lakeside Form - Outgoing\", as if it were going to someone outside the company."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Patient Intake Form Draft.docx",
+        url: "/practice/word/comments/Lakeside%20Patient%20Intake%20Form%20Draft.docx"
       }
     ]
   }

@@ -64,136 +64,224 @@ export const wordModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Introduction",
+        heading: "A tour of the Word window",
         blocks: [
           {
             type: "paragraph",
-            text: "Microsoft Word is a word processing application that allows you to create a variety of documents, including letters, resumes, and more. In this lesson, you'll learn how to navigate the Word interface and become familiar with important features such as the Ribbon, Quick Access Toolbar, and Backstage view."
-          }
-        ]
-      },
-      {
-        heading: "About This Tutorial",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "This course teaches Word for Microsoft 365. The steps also work in Word 2024, and the lessons point out the places where versions differ. Office 2019 reached end of support on October 14, 2025, so if you still find it on a computer, expect a few commands to look or sit differently."
-          }
-        ]
-      },
-      {
-        heading: "The Word Interface",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When you open Word for the first time, the Start Screen appears. From here, you can create a new document, choose a template, or access recently edited documents. Select Blank Document to access the Word interface."
-          }
-        ]
-      },
-      {
-        heading: "Working with the Word Environment",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "All recent versions of Word include the Ribbon and the Quick Access Toolbar, where you'll find commands to perform common tasks in Word, as well as Backstage view."
-          }
-        ]
-      },
-      {
-        heading: "The Ribbon",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Word uses a tabbed Ribbon system instead of traditional menus. The Ribbon contains multiple tabs near the top of the Word window. Each tab contains groups of related commands."
+            text: "Open Word and choose Blank document from the Home screen. Every part of the window below has one job. Learn the job and you will know where to look."
           },
           {
-            type: "paragraph",
-            text: "Some groups have a small arrow in the bottom-right corner that opens additional options."
-          }
-        ]
-      },
-      {
-        heading: "Showing and Hiding the Ribbon",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If the Ribbon takes up too much space, you can hide it. Click the Ribbon Display Options button, the small arrow at the bottom-right corner of the Ribbon, and choose one of these options:"
-          },
-          {
-            type: "list",
-            ordered: false,
-            items: [
-              "Full-screen mode – Hides the Ribbon and its tabs so the document fills the screen.",
-              "Show tabs only – Shows only the tab names. Click a tab to see its commands.",
-              "Always show Ribbon – Shows the tabs and all their commands all the time."
+            type: "table",
+            columns: [
+              "Part",
+              "Where it sits",
+              "What you use it for"
+            ],
+            rows: [
+              [
+                "Title bar and Search box",
+                "Very top of the window",
+                "Shows the file name. Click the Search box (or press Alt+Q) to find any command by typing what you want to do."
+              ],
+              [
+                "Ribbon",
+                "Under the title bar",
+                "Tabs of commands grouped by task: Home for everyday formatting, Insert for things you add, Layout for the page itself, Review for proofing and comments."
+              ],
+              [
+                "Quick Access Toolbar",
+                "Above or below the Ribbon, when it is turned on",
+                "A short row of commands you choose yourself, such as Save, Undo and Quick Print."
+              ],
+              [
+                "Ruler",
+                "Above the page, when it is turned on",
+                "Shows margins, indents and tab stops for the paragraph your cursor is in."
+              ],
+              [
+                "Document area",
+                "The middle of the screen",
+                "The page you type on. The blinking line is the insertion point, where your next keystroke lands."
+              ],
+              [
+                "Status bar",
+                "Bottom edge of the window",
+                "Page count, word count, proofing status, view buttons and the zoom slider."
+              ]
             ]
           },
           {
-            type: "callout",
-            variant: "version",
-            text: "In Office 2016 and 2019 the Ribbon Display Options button sat in the upper-right corner of the window, and the same three choices were called Auto-hide Ribbon, Show Tabs, and Show Tabs and Commands."
+            type: "tip",
+            text: "Hover over any Ribbon button and wait a second. A ScreenTip appears with the command name, its shortcut key and a one-line explanation. It is the fastest way to learn the Ribbon."
           }
         ]
       },
       {
-        heading: "Using the Search Box",
+        heading: "Collapse and restore the Ribbon",
         blocks: [
           {
             type: "paragraph",
-            text: "If you're having trouble finding a command, use the Search box at the top of the window, or press Alt+Q to jump to it. Type what you want to do, such as page number, and select a command from the list of results. The same box can also find help articles and files."
-          }
-        ]
-      },
-      {
-        heading: "The Quick Access Toolbar",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Quick Access Toolbar gives you one-click access to commands such as Save, Undo, and Redo, and you can add more. If you don't see it, right-click an empty part of the Ribbon and choose Show Quick Access Toolbar."
+            text: "On a small laptop screen the Ribbon can take up a quarter of your view. You can shrink it to just the tab names and bring it back when you need it."
           },
           {
             type: "list",
             ordered: true,
             items: [
-              "Click the drop-down arrow next to the Quick Access Toolbar.",
-              "Select the command you want to add.",
-              "The command will appear on the toolbar."
+              "Double-click any tab name, such as Home. The Ribbon collapses to a single row of tab names.",
+              "Click a tab name once. The Ribbon drops down over the page so you can pick a command, then tucks itself away again.",
+              "Double-click a tab name again to pin the full Ribbon back in place."
             ]
-          }
-        ]
-      },
-      {
-        heading: "The Ruler",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Ruler appears at the top and left of the document and helps you adjust margins and alignment precisely."
           },
           {
             type: "paragraph",
-            text: "To show or hide the Ruler, click the View tab and check or uncheck the Ruler box."
+            text: "Ctrl+F1 does the same thing from the keyboard. For more choices, click the small arrow at the bottom-right corner of the Ribbon. Ribbon display options offers Full-screen mode, Show tabs only and Always show Ribbon."
+          },
+          {
+            type: "callout",
+            variant: "version",
+            text: "Older versions of Word kept Ribbon Display Options as a button in the title bar. In Word for Microsoft 365 the choices sit behind the arrow at the bottom-right of the Ribbon."
           }
         ]
       },
       {
-        heading: "Backstage View",
+        heading: "Find a command with the Search box",
         blocks: [
           {
             type: "paragraph",
-            text: "Backstage view provides options for saving, printing, sharing, and managing documents. Click the File tab to open Backstage view."
-          }
-        ]
-      },
-      {
-        heading: "Document Views and Zooming",
-        blocks: [
+            text: "You do not need to know which tab a command lives on. Describe the job instead."
+          },
           {
-            type: "paragraph",
-            text: "Word offers several document views: Read Mode, Print Layout, and Web Layout. These views change how your document appears."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click the Search box at the top of the window, or press Alt+Q.",
+              "Type a few plain words, such as page number, word count or line spacing.",
+              "Under Actions, choose the command. Word runs it, or opens its menu, right there."
+            ]
           },
           {
             type: "paragraph",
-            text: "You can zoom in or out using the zoom slider in the bottom-right corner of the window."
+            text: "Results can also include help articles and matching text in your document. When you find a command this way that you use often, note which tab it belongs to. Next time you will go straight to it."
+          }
+        ]
+      },
+      {
+        heading: "Set up the Quick Access Toolbar",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The Quick Access Toolbar holds the commands you want no matter which tab is open."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "If you cannot see it, click the arrow at the bottom-right of the Ribbon and choose Show Quick Access Toolbar.",
+              "Click the small down arrow at the end of the toolbar to see a list of popular commands, such as Quick Print, Spelling & Grammar and Open.",
+              "Click a command in the list to add it. Click it again later to remove it.",
+              "To add any other Ribbon command, right-click the button on the Ribbon and choose Add to Quick Access Toolbar."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The same down arrow lets you move the toolbar above or below the Ribbon. Below the Ribbon puts it closer to the page, which saves mouse travel."
+          }
+        ]
+      },
+      {
+        heading: "Turn on the ruler and use the status bar",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The ruler is off by default. Go to the View tab and, in the Show group, check Ruler. The light strip on the ruler is the typing area; the darker ends are the margins."
+          },
+          {
+            type: "paragraph",
+            text: "The status bar along the bottom reports on your document as you work:"
+          },
+          {
+            type: "list",
+            items: [
+              "Page 2 of 4 tells you where you are. Click it to open the Navigation pane.",
+              "The word count updates as you type. Click it for characters, paragraphs and lines.",
+              "The proofing icon shows whether Word has found spelling or grammar issues. Click it to start reviewing them.",
+              "The buttons near the right switch views, and the slider beside them changes the zoom."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Right-click an empty part of the status bar to choose what it shows. Line Number, for example, helps when someone on the phone says \"look at line 12.\""
+          }
+        ]
+      },
+      {
+        heading: "Backstage view: work on the file, not the text",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Click File to open Backstage view. The Ribbon disappears and a menu runs down the left side. Everything here acts on the document as a whole:"
+          },
+          {
+            type: "list",
+            items: [
+              "Info shows the file's location and properties, version history, and tools for protecting and inspecting the document.",
+              "New and Open start or reopen documents.",
+              "Save As (called Save a Copy when AutoSave is on) stores the file under a new name, location or type.",
+              "Print, Share and Export send the document somewhere else.",
+              "Options, at the bottom, holds Word's settings."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "To get back to your document, click the arrow at the top of the menu or press Esc."
+          }
+        ]
+      },
+      {
+        heading: "Choose a view and zoom level",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Word shows the same document several ways. Switch views on the View tab, in the Views group, or with the buttons on the status bar."
+          },
+          {
+            type: "table",
+            columns: [
+              "View",
+              "What you see",
+              "Use it when"
+            ],
+            rows: [
+              [
+                "Print Layout",
+                "Pages exactly as they will print, with margins, headers and page breaks",
+                "Most of the time. It is the default."
+              ],
+              [
+                "Read Mode",
+                "Large text in columns that fit the screen, with editing tools hidden",
+                "Proofreading or reading a long document on screen. Press Esc to leave it."
+              ],
+              [
+                "Web Layout",
+                "One long page with no page breaks",
+                "Checking how text will look as a web page or an email"
+              ],
+              [
+                "Outline",
+                "Headings as a collapsible list",
+                "Reorganizing a long document by dragging headings"
+              ],
+              [
+                "Draft",
+                "Plain text without page edges",
+                "Fast typing when layout does not matter yet"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "To zoom, drag the slider on the status bar, hold Ctrl and roll the mouse wheel, or use the View tab's Zoom group. Page Width fills the window with the page. One Page shows a whole page at once for checking layout."
           }
         ]
       },
@@ -248,6 +336,26 @@ export const wordModule1Lessons: Lesson[] = [
               "The Quick Access Toolbar holds a handful of shortcuts you choose yourself. It is a convenience layer on top of the Ribbon, not the source of the commands."
             ]
           }
+        ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Set Word up the way you would on your first morning at Lakeside Medical Associates. Start with a new blank document."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Turn on the Quick Access Toolbar if it is hidden, move it below the Ribbon, and add Quick Print and Spelling & Grammar to it.",
+          "Turn on the ruler.",
+          "Use the Search box to find the command that inserts today's date. Insert the date in a format that spells out the month, such as December 2, 2026.",
+          "Type two short sentences describing what Lakeside Medical Associates does. Then customize the status bar so it also shows the line number.",
+          "Change the zoom to Page Width, then to One Page.",
+          "Switch to Read Mode, then use Esc to return to Print Layout.",
+          "Set the Ribbon to Show tabs only. Use a command from the Home tab without restoring the Ribbon, then restore it to Always show Ribbon.",
+          "Open Backstage view and write down three things the Info page tells you about your document. Close the document without saving."
         ]
       }
     ]
@@ -321,46 +429,108 @@ export const wordModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Introduction",
+        heading: "Local storage and cloud storage",
         blocks: [
           {
             type: "paragraph",
-            text: "Many of the features in Microsoft Office are designed for saving and sharing files online. OneDrive is Microsoft’s cloud storage space that allows you to save, edit, and share your documents from any device."
+            text: "When you save to This PC, the file lives on one computer's drive. If that computer is lost, stolen, or will not start, the file is gone with it, and you can only open it while you sit at that machine."
           },
           {
             type: "paragraph",
-            text: "You can access OneDrive from your computer, smartphone, or tablet. To get started, you’ll need a free Microsoft account."
+            text: "OneDrive is Microsoft's cloud storage. A file saved there is stored on Microsoft's servers and copied to the devices you sign in on. That gives you three things a local file cannot:"
+          },
+          {
+            type: "list",
+            items: [
+              "You can open it from any computer, tablet or phone by signing in to your Microsoft account.",
+              "It survives the loss of any one device.",
+              "It can be shared with a link instead of an email attachment, so everyone works on the same copy."
+            ]
           },
           {
             type: "paragraph",
-            text: "Once you have a Microsoft account, click Sign in in the upper-right corner of the Word window to connect your account."
+            text: "A free Microsoft account includes 5 GB of OneDrive storage. Microsoft 365 subscriptions include much more. Workplaces usually provide OneDrive for work or school, which is managed by the company's IT team."
           }
         ]
       },
       {
-        heading: "Benefits of Using OneDrive",
+        heading: "Sign in to Word",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "OneDrive features need you to be signed in. Look at the top-right corner of the Word window. If you see your name or picture, you are signed in. If you see Sign in, click it and use your Microsoft account or your work or school account."
+          },
+          {
+            type: "paragraph",
+            text: "To check which account Word is using, go to File › Account. The account you are signed in with decides which OneDrive your files save to."
+          }
+        ]
+      },
+      {
+        heading: "Save a document to OneDrive",
         blocks: [
           {
             type: "list",
-            ordered: false,
+            ordered: true,
             items: [
-              "Access your files anywhere – Open documents from any device with an Internet connection.",
-              "Back up your files – Protect your documents even if something happens to your computer.",
-              "Share files – Allow others to view or edit your documents for collaboration."
+              "Press Ctrl+S, or go to File › Save As.",
+              "In the save box, type a file name.",
+              "Open the location list and choose OneDrive. A personal account shows as OneDrive - Personal; a work account shows your organization's name.",
+              "Pick a folder, or use More options to browse, then click Save."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Once a file is in OneDrive, the AutoSave switch at the top-left of the window turns on. From then on Word saves every change within seconds. There is no need to press Save."
+          }
+        ]
+      },
+      {
+        heading: "Reopen your file anywhere",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**In Word on any computer:** sign in with the same account, go to File › Open, and choose OneDrive.",
+              "**In a web browser:** go to onedrive.com or office.com, sign in, and click the file. It opens in Word for the web, which has the core editing tools and needs no installation.",
+              "**On a phone:** install the Word or OneDrive app, sign in, and open the file from the file list."
             ]
           }
         ]
       },
       {
-        heading: "Saving and Opening Files",
+        heading: "What AutoSave needs to work",
         blocks: [
           {
             type: "paragraph",
-            text: "When signed in, OneDrive appears as a save location whenever you click Save or Save As."
+            text: "AutoSave is not a setting you can switch on for any file. It works only when all of these are true:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "The file is saved in OneDrive, OneDrive for work or school, or SharePoint.",
+              "You are signed in to Word with the account that owns that storage.",
+              "The file is in a current format, such as .docx, not an older .doc file."
+            ]
           },
           {
             type: "paragraph",
-            text: "You can choose between saving to OneDrive or saving locally to This PC."
+            text: "If the AutoSave switch is gray, one of these is missing. Files saved to This PC rely on manual saving plus AutoRecover, which is covered in Saving and Sharing Documents."
+          }
+        ]
+      },
+      {
+        heading: "Version history: the safety net",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Because OneDrive saves constantly, it also keeps earlier versions. Click the file name in the title bar and choose Version History, or go to File › Info › Version History. A pane lists earlier saves by date and author. Open one to read it, and restore it if today's edits went wrong."
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "Use the account your job gives you. Customer records, employee information and anything with account numbers belong in your employer's OneDrive for work or school, where the company controls access and keeps the records. Never move them into a personal OneDrive account, even to work from home."
           }
         ]
       },
@@ -385,6 +555,22 @@ export const wordModule1Lessons: Lesson[] = [
               "A OneDrive plan does come with storage space, but that is a billing detail, not the reason to use it. The point is access from anywhere, plus AutoSave and co-authoring."
             ]
           }
+        ]
+      }
+    ],
+    challenge: [
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Check that Word is signed in. Go to File › Account and write down which account is in use and whether it is a personal or a work or school account.",
+          "Create a new document titled \"Lakeside Office Phone List\". Add a two-column list of four made-up names with an extension for each.",
+          "Save it to a folder named Office Practice in your OneDrive. Confirm that AutoSave turns on.",
+          "Close Word. In a web browser, sign in at onedrive.com, find the file, and open it in Word for the web.",
+          "In the browser, add a fifth name and extension. Close the tab. You do not need to save; watch for the Saved status first.",
+          "Open the file again in desktop Word and confirm the fifth name is there.",
+          "Open Version History and find the version from before your browser edit.",
+          "In two or three sentences, explain to a new coworker why this phone list can go in OneDrive but a list of patient insurance numbers should never go in a personal account."
         ]
       }
     ]
@@ -439,66 +625,110 @@ export const wordModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Creating a New Document",
+        heading: "Start a blank document",
         blocks: [
           {
             type: "paragraph",
-            text: "To create a new document, click the File tab to open Backstage view, then select New. You can choose Blank document or search for a template."
+            text: "When Word opens, the Home screen offers Blank document at the top. Click it to start with an empty page. If Word is already open, press Ctrl+N for a new blank document, or go to File › New › Blank document."
           },
           {
             type: "paragraph",
-            text: "You can type a keyword such as flyer in the search bar to find matching templates."
-          },
-          {
-            type: "paragraph",
-            text: "Templates are also organized by category. Select a category such as Flyers to browse available designs."
-          },
-          {
-            type: "paragraph",
-            text: "Click a template preview, then select Create to open the new document."
+            text: "A blank document uses Word's default settings: Aptos 12 point text, 1-inch margins and letter-size paper in the United States."
           }
         ]
       },
       {
-        heading: "Opening an Existing Document",
+        heading: "Start from a template",
         blocks: [
           {
             type: "paragraph",
-            text: "To open an existing file, click File, then select Open. You can choose from Recent documents, OneDrive, or This PC."
+            text: "A template is a ready-made document with layout, fonts and placeholder text already in place. Templates save the most time on documents you make again and again, such as letters, invoices, flyers and meeting agendas."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to File › New.",
+              "Browse the featured templates, or type a word such as letter, invoice or agenda in the search box and press Enter.",
+              "Click a template to see a larger preview and a description.",
+              "Click Create. Word opens a new, untitled document based on the template. The template itself stays unchanged.",
+              "Click each bracketed placeholder, such as [Your Name], and type your own text over it."
+            ]
           },
           {
             type: "paragraph",
-            text: "Select Browse to locate a file stored on your computer."
+            text: "When you have built a document your office will reuse, you can save it as your own template. That is covered in Saving and Sharing Documents."
           }
         ]
       },
       {
-        heading: "Pinning and Unpinning Documents",
+        heading: "Open a document you already have",
         blocks: [
           {
-            type: "paragraph",
-            text: "You can pin frequently used documents so they stay at the top of your Recent list."
+            type: "list",
+            ordered: true,
+            items: [
+              "Press Ctrl+O, or go to File › Open.",
+              "The Recent list shows the documents you opened most recently. Click one to open it.",
+              "If the file is not there, choose a location: OneDrive, This PC, or Browse to open the familiar Windows file window.",
+              "Find the file and double-click it."
+            ]
           },
           {
             type: "paragraph",
-            text: "Click the pushpin icon again to unpin the document."
+            text: "You can also open a document by double-clicking it in File Explorer, or by dragging it from a folder onto the Word window."
           }
         ]
       },
       {
-        heading: "Compatibility Mode and Converting Files",
+        heading: "Pin the files you use every day",
         blocks: [
           {
             type: "paragraph",
-            text: "If you open a document created in an older version of Word, it may open in Compatibility Mode. Some features may be limited."
+            text: "Recent lists change constantly, so a file you open daily can drop out of view. Pin it instead."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to File › Open (or look at the Home screen).",
+              "Point at the file in the Recent list. A pin icon appears at the right end of its row.",
+              "Click the pin. The file moves to the Pinned list and stays there."
+            ]
           },
           {
             type: "paragraph",
-            text: "To upgrade the file to the latest format, click File, then select Convert."
+            text: "Click the pin again to unpin it. You can pin folders the same way from the Folders list."
+          }
+        ]
+      },
+      {
+        heading: "Compatibility Mode and converting old files",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Files made in Word 2003 and earlier use the .doc format. Word still opens them, but in Compatibility Mode, shown beside the file name in the title bar. Compatibility Mode turns off features the old format cannot store, such as newer chart types and some layout options, so the file still works for someone using the old software."
           },
           {
             type: "paragraph",
-            text: "Click OK to confirm the conversion."
+            text: "To bring the file up to date:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to File › Info.",
+              "Click Convert. Word explains that the layout may change slightly.",
+              "Click OK. Word replaces the old file with a .docx version, and Compatibility Mode disappears."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "If you want to keep the original .doc file untouched, use File › Save As instead, and choose Word Document (*.docx) as the file type. You end up with two files: the old one and a new converted copy."
+          },
+          {
+            type: "tip",
+            text: "Before converting a file other people use, ask whether anyone still relies on very old software. Nearly every current device opens .docx, but converting a shared form without warning can surprise the person who maintains it."
           }
         ]
       },
@@ -524,6 +754,26 @@ export const wordModule1Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Create a new document from a template that fits your office: a business letter, a memo or a meeting agenda. Replace at least three placeholders with details for Lakeside Medical Associates, then save it as \"Lakeside Template Practice\" in your Documents folder or OneDrive.",
+          "Close the document. Open it again from the Recent list, then pin it so it stays at the top.",
+          "Download the practice file and open it from your Downloads folder with File › Open › Browse. Confirm that Compatibility Mode appears in the title bar.",
+          "Read the file. In one sentence, note anything in it that looks out of date.",
+          "Keep the original by using Save As to save a converted copy named \"Lakeside Equipment Sign-Out (Updated)\" as a Word Document (.docx). Check that Compatibility Mode is gone from the new file.",
+          "Unpin your template practice file when you are finished."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Equipment Sign-Out.doc",
+        url: "/practice/word/creating-and-opening-documents/Lakeside%20Equipment%20Sign-Out.doc"
       }
     ]
   },
@@ -601,60 +851,162 @@ export const wordModule1Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Saving a Document",
+        heading: "Save and Save As are different commands",
         blocks: [
           {
-            type: "paragraph",
-            text: "To save a document, click the File tab, then select Save or Save As. If it is your first time saving the file, you will be prompted to choose a location."
-          }
-        ]
-      },
-      {
-        heading: "Using AutoRecover",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Word automatically saves temporary versions of your document using AutoRecover. If Word closes unexpectedly, you may see the Document Recovery pane when you reopen it."
-          }
-        ]
-      },
-      {
-        heading: "Changing Default Save Options",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can change how Word saves documents by going to File → Options → Save. From here, you can adjust AutoRecover timing and default save locations."
-          }
-        ]
-      },
-      {
-        heading: "Using Save As and Browsing",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Select Save As to save a copy of your document in a different location or under a different name."
-          }
-        ]
-      },
-      {
-        heading: "Changing File Types and Exporting",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can change the file type by selecting File → Export → Change File Type."
+            type: "list",
+            items: [
+              "**Save (Ctrl+S)** writes your changes over the file that is open. The first time you save a new document, Word asks for a name and location; after that, Save simply updates that file.",
+              "**Save As (F12)** creates a new file with whatever name, location or file type you give it. The original stays exactly as it was when you last saved it."
+            ]
           },
           {
             type: "paragraph",
-            text: "To create a PDF, choose File → Export → Create PDF/XPS Document."
+            text: "The rule of thumb: when you open an existing document to make a new version of it, use Save As before you change anything. Then every later Ctrl+S updates the new file, and the original stays safe."
+          },
+          {
+            type: "callout",
+            variant: "version",
+            text: "When a file is stored in OneDrive with AutoSave on, the Backstage menu shows Save a Copy in place of Save As. It does the same job: it makes a new file and leaves the original alone."
           }
         ]
       },
       {
-        heading: "Sharing a Document",
+        heading: "Save to a specific folder",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Press F12, or go to File › Save As › Browse.",
+              "In the Save As window, choose a folder on the left, or create one with New folder.",
+              "Type a file name. Names that say what and when, such as \"Estimate Letter - Ramos - 2026-11\", are easier to find later than \"Letter2\".",
+              "Check the Save as type box, then click Save."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Set up AutoRecover",
         blocks: [
           {
             type: "paragraph",
-            text: "You can share documents directly from Word by selecting File → Share."
+            text: "AutoRecover saves a backup copy in the background while you work on files that are not in OneDrive. If Word crashes or the power goes out, the next time you open Word a Document Recovery pane offers the recovered versions."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to File › Options › Save.",
+              "Make sure Save AutoRecover information every is checked, and set the number of minutes. The default is 10. A smaller number means less lost work.",
+              "Leave Keep the last AutoRecovered version if I close without saving checked.",
+              "Click OK."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "AutoRecover is a backup, not a replacement for saving. Its files are deleted once you save and close normally."
+          },
+          {
+            type: "tip",
+            text: "To find a document you closed without saving, go to File › Info › Manage Document › Recover Unsaved Documents."
+          }
+        ]
+      },
+      {
+        heading: "Choose where Word saves by default",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "In File › Options › Save, the Default local file location box sets the folder Word suggests for new files. Check Save to Computer by default if you would rather Word suggest This PC than OneDrive. Your workplace may have its own rule, so follow it."
+          }
+        ]
+      },
+      {
+        heading: "Pick the right file type",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Save As lets you change the format. The format should match what the reader needs to do with the file."
+          },
+          {
+            type: "table",
+            columns: [
+              "Format",
+              "Extension",
+              "Choose it when"
+            ],
+            rows: [
+              [
+                "Word Document",
+                ".docx",
+                "You or others will keep editing the file. This is the default."
+              ],
+              [
+                "PDF",
+                ".pdf",
+                "The document is final and should look the same on every device, such as a signed estimate or a policy."
+              ],
+              [
+                "Word Template",
+                ".dotx",
+                "You want a reusable starting point. Each time someone opens it, Word creates a new untitled copy."
+              ],
+              [
+                "Plain Text",
+                ".txt",
+                "You need words only, with no formatting, for pasting into another system"
+              ],
+              [
+                "Rich Text Format",
+                ".rtf",
+                "Someone uses a program that cannot open .docx files"
+              ],
+              [
+                "Word 97-2003 Document",
+                ".doc",
+                "A recipient has very old Word. Rare today."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Export a PDF",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to File › Export › Create PDF/XPS Document › Create PDF/XPS.",
+              "Choose a folder and file name.",
+              "Under Optimize for, choose Standard for printing or Minimum size for email.",
+              "Click Options to export only certain pages, if you need to.",
+              "Click Publish. Your Word file stays as it is; the PDF is a separate copy."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Share a document with a link",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Sharing lets other people open the same copy of a document instead of separate attachments. The file must be saved in OneDrive or SharePoint first; Word offers to move it there if it is not."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click Share at the top-right of the window.",
+              "Enter the names or email addresses of the people to share with, and add a short message.",
+              "Open the permission setting and choose Can edit or Can view. Choose Can view whenever the person only needs to read.",
+              "Click Send. Or choose Copy link to paste the link into a chat or email yourself."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Link settings decide who the link works for: anyone who has it, people in your organization, or only the people you name. For anything sensitive, choose specific people."
           }
         ]
       },
@@ -710,6 +1062,27 @@ export const wordModule1Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Download and open the practice file. Before you change anything, use Save As to save your own copy named \"Warranty Reminder - Your Last Name\" in a new folder called Saving Practice.",
+          "In your copy, change the name and date in the letter to a made-up patient and today's date. Save with Ctrl+S, then confirm the original practice file still has the old name.",
+          "Set AutoRecover to save every 5 minutes.",
+          "Export your letter as a PDF, optimized for minimum size.",
+          "Save the letter again as Plain Text. Open the .txt file and write down two kinds of formatting that disappeared.",
+          "Save one more copy as a Word Template named \"Lakeside Reminder Template\". Close everything, then open the template from File Explorer and note what Word names the new document.",
+          "If you have OneDrive, share your PDF with a classmate or with yourself at another email address so they can view it but not edit it."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Annual Visit Reminder.docx",
+        url: "/practice/word/saving-and-sharing-documents/Lakeside%20Annual%20Visit%20Reminder.docx"
       }
     ]
   }

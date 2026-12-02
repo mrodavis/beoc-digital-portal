@@ -80,47 +80,197 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Selecting Text",
+        heading: "Place the insertion point",
         blocks: [
           {
             type: "paragraph",
-            text: "Before editing text, you must first select it. You can click and drag your mouse across text, double-click to select a word, triple-click to select a paragraph, or press Ctrl + A to select the entire document."
+            text: "The blinking vertical line is the insertion point. Whatever you type appears there. Click anywhere in the text to move it, or use the keyboard:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Keys",
+              "Moves the insertion point"
+            ],
+            rows: [
+              [
+                "Arrow keys",
+                "One character or one line at a time"
+              ],
+              [
+                "Ctrl+Left or Ctrl+Right",
+                "One word at a time"
+              ],
+              [
+                "Home or End",
+                "To the start or end of the line"
+              ],
+              [
+                "Ctrl+Home or Ctrl+End",
+                "To the very start or end of the document"
+              ],
+              [
+                "Page Up or Page Down",
+                "One screen at a time"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Backspace deletes the character to the left of the insertion point. Delete removes the character to the right. Add Ctrl to either key to delete a whole word."
+          },
+          {
+            type: "tip",
+            text: "If typing starts erasing the letters ahead of it, Overtype mode is on. Press the Insert key to turn it off."
           }
         ]
       },
       {
-        heading: "Cut, Copy, and Paste",
+        heading: "Select exactly what you mean",
         blocks: [
           {
             type: "paragraph",
-            text: "The Cut command removes selected text and places it on the clipboard. The Copy command duplicates selected text. Paste inserts the content from the clipboard."
+            text: "Word applies a command to whatever is selected, so selecting precisely is the first skill of editing."
+          },
+          {
+            type: "table",
+            columns: [
+              "To select",
+              "Do this"
+            ],
+            rows: [
+              [
+                "A word",
+                "Double-click it"
+              ],
+              [
+                "A sentence",
+                "Hold Ctrl and click anywhere in the sentence"
+              ],
+              [
+                "A paragraph",
+                "Triple-click it"
+              ],
+              [
+                "A line",
+                "Point in the left margin until the pointer turns into a right-leaning arrow, then click"
+              ],
+              [
+                "Any stretch of text",
+                "Click at the start, then Shift+click at the end"
+              ],
+              [
+                "A little more or less",
+                "Hold Shift and press the arrow keys"
+              ],
+              [
+                "The whole document",
+                "Ctrl+A"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "To deselect, click anywhere in the text or press an arrow key."
           }
         ]
       },
       {
-        heading: "Moving Text",
+        heading: "Cut, copy and paste",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the text.",
+              "Press Ctrl+X to cut it (remove it and hold it) or Ctrl+C to copy it (leave it and hold a duplicate). The same commands are on the Home tab in the Clipboard group.",
+              "Click where the text should go.",
+              "Press Ctrl+V to paste."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "To move text, select it, cut it, then paste it in the desired location."
+            text: "Right after you paste, a small Paste Options button appears beside the text. Click it, or press Ctrl, to choose how the text should arrive:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Keep Source Formatting** brings the font, color and size from where you copied it.",
+              "**Merge Formatting** keeps simple emphasis such as bold but matches the surrounding font.",
+              "**Keep Text Only** brings the words alone and adopts the formatting around the insertion point."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Ctrl+Shift+V pastes text only in one step. Use it whenever you copy from a website or an email."
           }
         ]
       },
       {
-        heading: "Insertion Point",
+        heading: "Move text by dragging",
         blocks: [
           {
             type: "paragraph",
-            text: "The insertion point is the blinking vertical line that shows where text will appear when you type."
+            text: "For short moves on the same screen, dragging is faster than cutting and pasting."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the text.",
+              "Point at the selection, press and hold the mouse button, and drag. A small gray bar shows where the text will land.",
+              "Release the button."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Hold Ctrl while you release to drop a copy and leave the original in place."
           }
         ]
       },
       {
-        heading: "Using Symbols",
+        heading: "Collect several items with the Clipboard pane",
         blocks: [
           {
             type: "paragraph",
-            text: "You can insert special symbols like ™ from the Insert tab by selecting Symbol."
+            text: "Ctrl+C normally holds one item at a time. The Office Clipboard holds up to 24."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "On the Home tab, click the small arrow at the bottom-right of the Clipboard group. The Clipboard pane opens on the left.",
+              "Copy or cut several pieces of text, one after another. Each one appears in the pane, newest at the top.",
+              "Click where you want an item, then click it in the pane to paste it. Paste All pastes every item in order."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Undo and redo",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Ctrl+Z undoes your last action. Press it again to keep stepping back. Ctrl+Y redoes what you undid. The Undo and Redo buttons are at the left end of the Home tab, and the arrow beside Undo shows a list of recent actions you can step back through."
+          }
+        ]
+      },
+      {
+        heading: "Insert symbols the keyboard does not have",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click where the symbol should go.",
+              "Go to Insert › Symbols › Symbol. A short list of recent symbols appears.",
+              "Click More Symbols for the full set. The Special Characters tab lists common marks such as ©, ™, the nonbreaking hyphen and the section sign.",
+              "Select a symbol and click Insert, then Close."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Word also converts some typing automatically. Type (c) for ©, (r) for ®, (tm) for ™, and 1/2 becomes ½."
           }
         ]
       },
@@ -176,6 +326,31 @@ export const wordModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. It is a checklist that was put together in a hurry."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "The steps are out of order. Use cut and paste to move each step under the correct time of day, as the note at the top of the file explains.",
+          "Use drag and drop to move the \"Last one out\" step to the very end.",
+          "The checklist repeats one step twice. Delete the duplicate with a single selection and one keystroke.",
+          "The pasted note near the bottom came from a website and has its own font and color. Copy it, paste it at the end of the document as text only, then delete the original.",
+          "Open the Clipboard pane. Copy the phone number and the email address from the header, then use the pane to paste both at the bottom under \"Questions\".",
+          "Insert a © symbol before the company name in the last line, and a ½ in place of \"one half\" in the steps.",
+          "Delete a paragraph on purpose, then undo it. Redo it, then undo again so the paragraph is back."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Daily Front Desk Checklist.docx",
+        url: "/practice/word/text-basics/Lakeside%20Daily%20Front%20Desk%20Checklist.docx"
       }
     ]
   },
@@ -257,74 +432,185 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Text Alignment",
+        heading: "Fonts and sizes",
         blocks: [
           {
             type: "paragraph",
-            text: "Alignment controls how text is positioned between the margins. You can align text to the left, center, right, or justify it."
+            text: "Select the text first, then use the Font group on the Home tab."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Open the Font box and point at a font name. Word shows a live preview on your selection before you commit.",
+              "Click the font to apply it.",
+              "Open the Font Size box and choose a size, or type any size, such as 13 or 15.5, and press Enter."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The Increase Font Size and Decrease Font Size buttons (A with an up or down arrow) step the size up or down. From the keyboard, press Ctrl+Shift+> or Ctrl+Shift+<."
+          },
+          {
+            type: "paragraph",
+            text: "Body text in most business documents sits between 10 and 12 points. Headings are usually 14 points or larger."
           }
         ]
       },
       {
-        heading: "Changing Text Case",
+        heading: "Bold, italic, underline and more",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Command",
+              "Shortcut",
+              "Common use"
+            ],
+            rows: [
+              [
+                "Bold",
+                "Ctrl+B",
+                "Words a reader must not miss, such as a deadline"
+              ],
+              [
+                "Italic",
+                "Ctrl+I",
+                "Titles of publications, or a light touch of emphasis"
+              ],
+              [
+                "Underline",
+                "Ctrl+U",
+                "Rare in modern documents, because readers mistake it for a link"
+              ],
+              [
+                "Strikethrough",
+                "none",
+                "Showing a change, such as an old price crossed out"
+              ],
+              [
+                "Subscript",
+                "Ctrl+=",
+                "The 2 in H₂O"
+              ],
+              [
+                "Superscript",
+                "Ctrl+Shift+=",
+                "The st in 1st, or the 2 in ft²"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "The Change Case command allows you to quickly convert text to uppercase, lowercase, or capitalize each word."
+            text: "Each command is a toggle. Click it again, or press the shortcut again, to turn it off."
           }
         ]
       },
       {
-        heading: "Changing Font Type",
+        heading: "Font color and highlighting",
         blocks: [
           {
+            type: "list",
+            items: [
+              "**Font Color** (the A with a colored bar) changes the color of the letters. Click the arrow beside it for the full palette.",
+              "**Text Highlight Color** (the highlighter pen) colors the background behind the letters, like a marker on paper. It works best as a temporary flag for a reviewer."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "You can change the font style from the Font dropdown menu in the Home tab."
+            text: "To use the highlighter freely, click its button with nothing selected. The pointer turns into a pen; drag across any text you want to mark. Press Esc when you are done."
           }
         ]
       },
       {
-        heading: "Changing Font Size",
+        heading: "Change case without retyping",
         blocks: [
           {
             type: "paragraph",
-            text: "Adjust font size using the size dropdown menu or the Increase/Decrease Font Size buttons."
+            text: "Select the text, then open Change Case (the Aa button) in the Font group:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Sentence case.** Capitalizes the first letter of each sentence.",
+              "**lowercase** and **UPPERCASE.** All small or all capital letters.",
+              "**Capitalize Each Word.** Useful for titles, though you may need to lowercase short words like \"of\" and \"the\" by hand.",
+              "**tOGGLE cASE.** Fixes text typed with Caps Lock on."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Shift+F3 cycles through lowercase, UPPERCASE and Capitalize Each Word on the selected text."
           }
         ]
       },
       {
-        heading: "Changing Font Color",
+        heading: "Align text",
         blocks: [
           {
             type: "paragraph",
-            text: "Use the Font Color dropdown to apply theme colors or choose custom colors."
+            text: "Alignment applies to whole paragraphs, so you only need to click inside the paragraph."
+          },
+          {
+            type: "table",
+            columns: [
+              "Alignment",
+              "Shortcut",
+              "Use it for"
+            ],
+            rows: [
+              [
+                "Align Left",
+                "Ctrl+L",
+                "Body text in nearly every document"
+              ],
+              [
+                "Center",
+                "Ctrl+E",
+                "Titles and short lines on flyers or certificates"
+              ],
+              [
+                "Align Right",
+                "Ctrl+R",
+                "Dates, or numbers you want lined up on the right"
+              ],
+              [
+                "Justify",
+                "Ctrl+J",
+                "Text in newspaper-style columns. It can leave uneven gaps between words."
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Text Highlighting",
+        heading: "Copy formatting with Format Painter",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click inside text that already looks the way you want.",
+              "On the Home tab, click Format Painter (the paintbrush). The pointer turns into a brush.",
+              "Drag across the text you want to match. It takes on the same formatting."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "The Text Highlight tool allows you to emphasize important information."
+            text: "Double-click Format Painter instead to keep the brush on, so you can paint several places in a row. Press Esc to turn it off."
           }
         ]
       },
       {
-        heading: "Bold, Italic, and Underline",
+        heading: "The Font dialog box and clearing formatting",
         blocks: [
           {
             type: "paragraph",
-            text: "Use Bold, Italic, and Underline to emphasize text."
-          }
-        ]
-      },
-      {
-        heading: "Final Result",
-        blocks: [
+            text: "For options that are not on the Ribbon, press Ctrl+D or click the small arrow at the bottom-right of the Font group. The Font dialog box adds effects such as Small caps and All caps, and its Advanced tab controls the spacing between letters."
+          },
           {
             type: "paragraph",
-            text: "After applying alignment, case changes, font adjustments, color, highlighting, and emphasis, your completed document should look like this:"
+            text: "If formatting has piled up and you want to start over, select the text and click Clear All Formatting (the A with an eraser). Ctrl+Space removes character formatting, such as font changes and bold, but keeps paragraph settings like alignment."
           }
         ]
       },
@@ -350,6 +636,32 @@ export const wordModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a notice that was typed with no formatting at all."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Make the title 24 point, bold and centered, in a different font from the body. Change it to UPPERCASE with Change Case, not by retyping.",
+          "Make the subtitle italic and centered.",
+          "Make every heading line 14 point, bold and dark blue. Format the first one by hand, then use Format Painter (double-click it) to copy the look to the others.",
+          "The body text was typed with Caps Lock on in one paragraph. Fix it with tOGGLE cASE or Sentence case.",
+          "Bold the one sentence a reader must not miss. Then explain, in a comment to yourself at the bottom of the page, why you chose that sentence.",
+          "Apply superscript where the notice uses ordinal numbers, such as the 1st or 15th.",
+          "Highlight the two details a coworker still needs to confirm, then right-align the \"Posted\" date line.",
+          "Clear All Formatting from the last line, then make it small caps using the Font dialog box."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Flu Season Notice.docx",
+        url: "/practice/word/formatting-text/Lakeside%20Flu%20Season%20Notice.docx"
       }
     ]
   },
@@ -415,42 +727,128 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Using Find (Ctrl + F)",
+        heading: "Find text with the Navigation pane",
         blocks: [
           {
-            type: "paragraph",
-            text: "The Find command allows you to search for specific words or phrases in a document. Press Ctrl + F or click Find in the Editing group on the Home tab."
+            type: "list",
+            ordered: true,
+            items: [
+              "Press Ctrl+F, or click Find in the Editing group at the right end of the Home tab. The Navigation pane opens on the left with a search box at the top.",
+              "Type the word or phrase you are looking for.",
+              "Word highlights every match in yellow and reports how many it found. The Results tab lists each match with a little of the text around it.",
+              "Click a result to jump to it, or use the up and down arrows under the search box to step through them."
+            ]
           },
           {
             type: "paragraph",
-            text: "The Navigation pane displays all matching results. Click any result to jump directly to that location in the document."
+            text: "Clear the search box, or close the pane, to remove the highlighting."
           }
         ]
       },
       {
-        heading: "Advanced Find Options",
+        heading: "Replace text",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Press Ctrl+H, or click Replace in the Editing group. The Find and Replace dialog box opens on the Replace tab.",
+              "In Find what, type the text to look for. In Replace with, type the new text.",
+              "Click Find Next, Replace or Replace All.",
+              "Click Close when you are finished."
+            ]
+          },
+          {
+            type: "list",
+            items: [
+              "**Find Next** moves to the next match without changing anything.",
+              "**Replace** changes the current match and moves to the next one.",
+              "**Replace All** changes every match at once and tells you how many it changed."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Click the dropdown arrow in the Navigation pane to access Advanced Find. This allows you to refine your search or locate specific elements such as tables, graphics, or footnotes."
+            text: "Replace one at a time when the word can mean different things in different places. Use Replace All only when you are sure every match should change, and read the count it reports. A surprisingly high number is a warning."
           }
         ]
       },
       {
-        heading: "Using Replace (Ctrl + H)",
+        heading: "Narrow the search with More options",
         blocks: [
           {
             type: "paragraph",
-            text: "The Replace command allows you to search for text and automatically replace it with new text. Press Ctrl + H or click Replace in the Editing group."
+            text: "Click More >> in the Find and Replace dialog box to see search options:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Option",
+              "What it does",
+              "Example"
+            ],
+            rows: [
+              [
+                "Match case",
+                "Finds only the exact capitalization you typed",
+                "Finds the name \"Hope\" but skips the word \"hope\""
+              ],
+              [
+                "Find whole words only",
+                "Skips matches that are part of a longer word",
+                "Finds \"art\" but skips \"start\" and \"party\""
+              ],
+              [
+                "Use wildcards",
+                "Lets you search with patterns",
+                "Advanced searches, such as any four-digit number"
+              ],
+              [
+                "Sounds like (English)",
+                "Finds words that sound similar",
+                "Searching \"Smith\" also finds \"Smyth\""
+              ],
+              [
+                "Ignore white-space characters",
+                "Treats extra spaces as if they were not there",
+                "Finds \"job site\" even if typed with two spaces"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Final Result",
+        heading: "Find and replace formatting and special characters",
         blocks: [
           {
             type: "paragraph",
-            text: "After using Replace All, every instance of the word is updated throughout the document instantly."
+            text: "The Format and Special buttons at the bottom of the expanded dialog box let you search for things that are not ordinary words."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in Find what. Leave it empty to search for formatting alone, or type text to find that text only when it has the formatting.",
+              "Click Format › Font and choose the formatting to find, such as Bold. It appears under the Find what box.",
+              "Click in Replace with and use Format again to set the new formatting.",
+              "Click Replace All."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Click No Formatting to clear a format setting before your next search."
+          },
+          {
+            type: "paragraph",
+            text: "Special lets you find characters you cannot type into the box, such as a paragraph mark (^p) or a tab (^t). Replacing two spaces with one is a classic cleanup: type two spaces in Find what, one space in Replace with, and click Replace All until Word reports 0 replacements."
+          }
+        ]
+      },
+      {
+        heading: "Jump to a page with Go To",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The Go To tab in the same dialog box (Ctrl+G) jumps to a page, section, line, heading or comment by number. It is the quickest way to answer \"can you check page 14?\""
           }
         ]
       },
@@ -476,6 +874,31 @@ export const wordModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a policy document that needs several updates."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Use the Navigation pane to find out how many times \"deposit\" appears. Write the number down.",
+          "The office manager has changed. Replace every \"Bell\" with \"Okafor\". Turn on Match case and Find whole words only first, and explain in one sentence what would have gone wrong without them.",
+          "Replace each \"e-mail\" with \"email\" one at a time, checking each match. Skip the one inside the web address.",
+          "Somebody typed two spaces after many periods. Replace two spaces with one until Word reports 0 replacements.",
+          "Use Format with Replace to change all underlined text to bold with no underline.",
+          "Use Go To to jump to page 3, and add a line at the top of it that reads \"Reviewed\" followed by the current month and year.",
+          "Write down how many replacements each Replace All made. Compare the numbers to your count from step 1 for any surprises."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Billing and Payment Policy.docx",
+        url: "/practice/word/find-and-replace/Lakeside%20Billing%20and%20Payment%20Policy.docx"
       }
     ]
   },
@@ -547,56 +970,96 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Creating a Bulleted List",
+        heading: "Bulleted or numbered?",
         blocks: [
           {
             type: "paragraph",
-            text: "Bulleted lists are useful when order does not matter. Select your text, then click the Bullets button in the Paragraph group on the Home tab."
+            text: "Use a numbered list when the order matters: steps in a procedure, ranked choices, items someone will refer to by number. Use a bulleted list when the order does not matter: supplies to bring, features to remember."
           }
         ]
       },
       {
-        heading: "Customizing Bullets",
+        heading: "Create a list",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the lines you want in the list. Each line must be its own paragraph, ending with Enter.",
+              "On the Home tab, in the Paragraph group, click Bullets or Numbering."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "You can customize bullets using symbols, fonts, or colors by selecting Define New Bullet from the dropdown menu."
+            text: "Or start a list as you type. Type an asterisk and a space (* ) for bullets, or 1. and a space for numbers. Word turns the line into a list item. Each time you press Enter a new item starts. Press Enter twice, or Backspace at the start of an empty item, to end the list."
+          },
+          {
+            type: "tip",
+            text: "Never type numbers by hand in a long procedure. Inserting a step in the middle means renumbering everything after it, and a list built with the Numbering button renumbers itself."
           }
         ]
       },
       {
-        heading: "Changing Bullet Color",
+        heading: "Choose a bullet or number style",
         blocks: [
           {
             type: "paragraph",
-            text: "Bullet colors can be changed independently from text color using the Font option inside Define New Bullet."
+            text: "Click the arrow beside Bullets or Numbering for the library of styles, such as check marks and squares, or 1), a. and i."
+          },
+          {
+            type: "paragraph",
+            text: "To make your own bullet, click Bullets › Define New Bullet:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Symbol** picks any character from any font, such as a check mark from Wingdings.",
+              "**Picture** uses a small image.",
+              "**Font** changes the bullet's size and color without changing the text."
+            ]
           }
         ]
       },
       {
-        heading: "Creating a Numbered List",
+        heading: "Indent items to build levels",
         blocks: [
           {
             type: "paragraph",
-            text: "Numbered lists are used when order matters. Select your text and click the Numbering button in the Paragraph group."
+            text: "Press Tab at the start of a list item to demote it one level. It moves right and takes a different bullet or number style. Shift+Tab promotes it back to the left. The Increase Indent and Decrease Indent buttons in the Paragraph group do the same."
+          },
+          {
+            type: "paragraph",
+            text: "A multilevel list gives each level its own style, such as 1. then a. then i. To choose a scheme, select the list and click Multilevel List in the Paragraph group."
           }
         ]
       },
       {
-        heading: "Restarting or Continuing Numbering",
+        heading: "Restart or continue numbering",
         blocks: [
           {
             type: "paragraph",
-            text: "Right-click a numbered list to restart numbering at 1 or continue numbering from a previous list."
+            text: "Word guesses whether a new list continues the last one. When it guesses wrong:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Right-click the first number of the list you want to fix.",
+              "Choose Restart at 1 to begin again, or Continue Numbering to pick up where the last list stopped."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "To start at any other number, right-click and choose Set Numbering Value, then type the number."
           }
         ]
       },
       {
-        heading: "Multilevel Lists",
+        heading: "Fix list spacing and alignment",
         blocks: [
           {
             type: "paragraph",
-            text: "Multilevel lists allow sub-items under main items. Use the Increase Indent and Decrease Indent buttons to change levels."
+            text: "Lists use the paragraph spacing of your document. To tighten a long list, select it, open Line and Paragraph Spacing in the Paragraph group, and remove the space after paragraphs. To change how far the bullets sit from the text, right-click a bullet or number and choose Adjust List Indents."
           }
         ]
       },
@@ -622,6 +1085,31 @@ export const wordModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a new front desk employee guide where every list was typed as plain lines."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Format the \"First day\" steps as a numbered list using the 1) style.",
+          "Format \"What to bring\" as a bulleted list. Define a new bullet using a symbol from the Wingdings font, and make the bullets dark green.",
+          "The \"Who to ask\" section has a person on each line followed by the topics they handle. Turn it into a two-level list: each person at level 1 and their topics demoted to level 2.",
+          "The \"First week\" steps should continue the numbering from \"First day\". Make them continue instead of restarting.",
+          "Change the \"Emergency procedure\" list to start at 1 and use the A. B. C. style.",
+          "Remove the space between the items in the \"What to bring\" list so it fits on fewer lines.",
+          "Add one more item to the middle of the \"First day\" list and confirm the numbers below it update on their own."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside New Employee Guide.docx",
+        url: "/practice/word/lists/Lakeside%20New%20Employee%20Guide.docx"
       }
     ]
   },
@@ -667,56 +1155,84 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Inserting a Hyperlink",
+        heading: "Insert a link",
         blocks: [
           {
-            type: "paragraph",
-            text: "To insert a hyperlink, select the text you want to turn into a link. Then go to the Insert tab and click the Link button."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the text that should become the link. Choose words that say where the link goes, such as \"Pay your invoice online\", not \"click here\".",
+              "Press Ctrl+K, or go to Insert › Links › Link. The Insert Hyperlink dialog box opens with your text in the Text to display box.",
+              "Under Link to, choose the kind of link, then fill in the address (see the list below).",
+              "Click ScreenTip to add a short note that appears when someone points at the link.",
+              "Click OK. The text turns blue and underlined."
+            ]
+          },
+          {
+            type: "list",
+            items: [
+              "**Existing File or Web Page:** type or paste the full web address, starting with https://.",
+              "**Place in This Document:** pick a heading or bookmark to jump to inside the same document.",
+              "**E-mail Address:** type an email address and, if you like, a subject line. Clicking the link opens a new email."
+            ]
           }
         ]
       },
       {
-        heading: "Following a Hyperlink",
+        heading: "Follow a link",
         blocks: [
           {
             type: "paragraph",
-            text: "To follow a hyperlink in Word, hold the Ctrl key and click the link. This opens the webpage in your browser."
+            text: "Point at the link to see its address. To open it, hold Ctrl and click. Word requires the Ctrl key so that clicking a link while editing does not jump you away from your work. That setting lives in File › Options › Advanced, under Use Ctrl+Click to follow hyperlink."
           }
         ]
       },
       {
-        heading: "Editing a Hyperlink",
+        heading: "Edit a link",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Right-click the link and choose Edit Link.",
+              "Change the Text to display, the address, or both.",
+              "Click OK."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "To edit an existing hyperlink, right-click the link and choose Edit Hyperlink. You can change the display text or the web address."
+            text: "You can also change a link's words by typing over them in the document, as long as you do not select the whole link and delete it."
           }
         ]
       },
       {
-        heading: "Removing a Hyperlink",
+        heading: "Remove a link",
         blocks: [
           {
             type: "paragraph",
-            text: "To remove a hyperlink but keep the text, right-click the link and select Remove Hyperlink."
+            text: "Right-click the link and choose Remove Link. The words stay, but they are no longer clickable and lose the blue underline. To remove the link and the text, select it and press Delete."
           }
         ]
       },
       {
-        heading: "Automatic Hyperlinks",
+        heading: "Automatic links",
         blocks: [
           {
             type: "paragraph",
-            text: "Word automatically converts web addresses (like www.poolsafely.gov) into clickable hyperlinks when you press Enter or Space."
+            text: "When you type a web address or email address and press Space or Enter, Word turns it into a link automatically. If you did not want that, press Ctrl+Z immediately. The link goes away but the text stays."
+          },
+          {
+            type: "paragraph",
+            text: "To stop automatic links completely, go to File › Options › Proofing › AutoCorrect Options. On the AutoFormat As You Type tab, clear Internet and network paths with hyperlinks."
           }
         ]
       },
       {
-        heading: "Final Result",
+        heading: "Link to a place in the same document",
         blocks: [
           {
             type: "paragraph",
-            text: "When you are finished, your page should look something like this."
+            text: "Long documents are easier to use when a summary at the top links to the sections below. For the target to appear under Place in This Document, it must use a heading style such as Heading 1, or have a bookmark. To make a bookmark, select the text, go to Insert › Links › Bookmark, type a name with no spaces, and click Add."
           }
         ]
       },
@@ -742,6 +1258,31 @@ export const wordModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a resource sheet for patients."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Turn \"Lakeside online portal\" into a link to https://portal.lakesidemedical.example with a ScreenTip that reads \"Sign in with your account number\".",
+          "Make \"email our office\" a link that opens an email to office@lakesidemedical.example with the subject line \"Question about my appointment\".",
+          "The \"Jump to\" list at the top names three sections. Link each one to its heading in the same document. Ctrl+click each link to test it.",
+          "Two links in the \"Useful websites\" section say \"click here\". Edit each one so its text says where it goes, without changing the address.",
+          "One web address in the file was typed incorrectly. Ctrl+click each link to test it, then fix the broken one.",
+          "Remove the link from \"our front door\", which is directions, not a web page.",
+          "Type the address https://www.ready.gov at the end of the document and press Enter, then undo only the automatic link so the address stays as plain text."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Patient Resource Sheet.docx",
+        url: "/practice/word/hyperlinks/Lakeside%20Patient%20Resource%20Sheet.docx"
       }
     ]
   },
@@ -814,65 +1355,121 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Opening the Print Pane",
+        heading: "Open the Print pane",
         blocks: [
           {
             type: "paragraph",
-            text: "To print a document, click the File tab and then select Print. This opens the Print pane where you can preview and adjust settings before printing."
+            text: "Press Ctrl+P, or go to File › Print. The Print pane has settings on the left and a preview of your document on the right. Nothing prints until you click the Print button at the top."
+          },
+          {
+            type: "paragraph",
+            text: "Use the arrows under the preview to page through the document, and the zoom slider at the bottom-right to look closer. The preview is your last chance to catch a stray blank page or a table split across two pages."
           }
         ]
       },
       {
-        heading: "Selecting a Printer",
+        heading: "Choose a printer and number of copies",
         blocks: [
           {
-            type: "paragraph",
-            text: "Use the Printer dropdown menu to choose which printer to send your document to. Word displays the printer status (Ready, Offline, etc.)."
+            type: "list",
+            ordered: true,
+            items: [
+              "Open the Printer list and choose a printer. Printer Properties, under the list, opens the printer's own settings, such as paper tray and print quality.",
+              "Type the number of copies in the Copies box."
+            ]
+          },
+          {
+            type: "tip",
+            text: "To save a document as a PDF without paper, choose Microsoft Print to PDF as the printer. It is also a good way to practice print settings on a computer with no printer attached."
           }
         ]
       },
       {
-        heading: "Choosing the Number of Copies",
+        heading: "Print only some pages",
         blocks: [
           {
             type: "paragraph",
-            text: "Use the Copies box to specify how many copies of the document you want to print."
+            text: "Under Settings, the first box decides how much of the document prints:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Print All Pages.** The whole document.",
+              "**Print Selection.** Only the text you selected before opening the Print pane.",
+              "**Print Current Page.** The page your insertion point is on.",
+              "**Custom Print.** The pages you type in the Pages box."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "In the Pages box, use commas and hyphens. \"1-3, 5\" prints pages 1, 2, 3 and 5. \"4-\" prints from page 4 to the end. Typing page numbers in the Pages box switches the setting to Custom Print on its own."
           }
         ]
       },
       {
-        heading: "Adjusting Print Settings",
+        heading: "Choose sides, collation, orientation and paper",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Setting",
+              "Choices",
+              "Notes"
+            ],
+            rows: [
+              [
+                "Sides",
+                "Print One Sided, Print on Both Sides (flip on long edge or short edge), Manually Print on Both Sides",
+                "Long edge is for portrait pages bound on the side. Manual duplex prompts you to turn the stack over."
+              ],
+              [
+                "Collation",
+                "Collated or Uncollated",
+                "Collated prints complete sets: 1, 2, 3, then 1, 2, 3. Uncollated prints all copies of page 1, then all of page 2."
+              ],
+              [
+                "Orientation",
+                "Portrait or Landscape",
+                "This changes the document's page setup, not just the printout."
+              ],
+              [
+                "Paper size",
+                "Letter, Legal and others",
+                "Match the paper actually in the printer."
+              ],
+              [
+                "Margins",
+                "Normal, Narrow, Wide and others",
+                "Also changes the document itself"
+              ],
+              [
+                "Pages per sheet",
+                "1, 2, 4, 6, 8 or 16",
+                "Shrinks several pages onto one sheet, such as a pocket copy"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Under Settings, you can choose to print all pages, specific pages, one-sided or double-sided, portrait or landscape orientation, margins, and more."
+            text: "Changes to orientation, paper size and margins in the Print pane change your document. Check the preview after each one."
           }
         ]
       },
       {
-        heading: "Printing Specific Pages",
+        heading: "Print and check",
         blocks: [
           {
-            type: "paragraph",
-            text: "To print specific pages, select Custom Print and enter page numbers separated by commas (e.g., 2,5) or ranges (e.g., 1-3)."
-          }
-        ]
-      },
-      {
-        heading: "Print Preview",
-        blocks: [
+            type: "list",
+            ordered: true,
+            items: [
+              "Check the page count in the preview against what you expect.",
+              "Click Print.",
+              "Collect the pages and check the first copy before printing a large batch."
+            ]
+          },
           {
             type: "paragraph",
-            text: "The preview pane shows exactly how your document will look when printed. Use the zoom slider to adjust the view before printing."
-          }
-        ]
-      },
-      {
-        heading: "Final Result",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After selecting your printer, adjusting settings, and reviewing the preview, click the Print button to send your document to the printer."
+            text: "When something prints differently from the screen, the usual causes are a mismatched paper size, margins narrower than the printer can handle, or a blank page made by an extra paragraph mark at the end. Turn on Show/Hide ¶ on the Home tab to spot stray paragraph marks."
           }
         ]
       },
@@ -898,6 +1495,30 @@ export const wordModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, an orientation packet. Use Microsoft Print to PDF as your printer if you do not have a real one."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open the Print pane and page through the preview. One page holds almost nothing. Close the Print pane, turn on Show/Hide ¶, find what pushes that text onto its own page, and fix it so the page disappears.",
+          "Print only pages 2 and 4 to a PDF named \"Packet Pages 2 and 4\".",
+          "Select the contact table on the last page and print only the selection.",
+          "Set up the print settings for 25 complete, two-sided copies of the whole packet, flipped on the long edge. Write down each setting you chose instead of printing all 25.",
+          "Print the whole packet with 2 pages per sheet to a PDF named \"Pocket Packet\". Open the PDF and judge whether the text is still readable.",
+          "Change the orientation to Landscape in the Print pane, look at the preview, then explain in one sentence why you changed it back."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Orientation Packet.docx",
+        url: "/practice/word/printing-documents/Lakeside%20Orientation%20Packet.docx"
       }
     ]
   }

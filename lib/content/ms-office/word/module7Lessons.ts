@@ -79,56 +79,125 @@ export const wordModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Are Styles?",
+        heading: "What a style is",
         blocks: [
           {
             type: "paragraph",
-            text: "A style is a saved collection of formatting settings — font, size, color, spacing, and more — that can be applied to text in a single click. Using styles ensures consistent formatting throughout your document and makes updates fast and easy."
+            text: "A style is a saved set of formatting with a name. Heading 1, for example, might mean a particular font, 16 point, dark blue, with space above and Keep with next turned on. Apply the style and the paragraph gets all of that at once. Change the style later and every paragraph that uses it changes too."
+          },
+          {
+            type: "paragraph",
+            text: "Formatting applied directly with the Font group, such as clicking Bold, is called direct formatting. It is fine for a word or two. For anything that repeats, such as headings, notes or captions, a style saves time and keeps the document consistent."
           }
         ]
       },
       {
-        heading: "The Styles Gallery",
+        heading: "Apply a style from the gallery",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in the paragraph, or select the text.",
+              "On the Home tab, point at styles in the Styles gallery. Your text previews each one.",
+              "Click a style to apply it. Click the More arrow at the bottom-right of the gallery to see every style in it."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "The Styles gallery is located on the Home tab in the Styles group. It displays a row of preset styles such as Normal, Heading 1, Heading 2, Title, and more. Hover over any style to see a live preview before applying it."
+            text: "Keyboard shortcuts: Ctrl+Alt+1, Ctrl+Alt+2 and Ctrl+Alt+3 apply Heading 1, 2 and 3. Ctrl+Shift+N applies Normal."
           }
         ]
       },
       {
-        heading: "Applying a Style",
+        heading: "Paragraph styles and character styles",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Kind",
+              "Applies to",
+              "Examples"
+            ],
+            rows: [
+              [
+                "Paragraph style",
+                "The whole paragraph, including alignment, spacing and indents",
+                "Normal, Title, Heading 1, Quote, List Paragraph"
+              ],
+              [
+                "Character style",
+                "Only the selected characters",
+                "Emphasis, Strong, Subtle Reference, Book Title"
+              ],
+              [
+                "Linked style",
+                "The whole paragraph if nothing is selected, or just the selection",
+                "Most headings behave this way"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Click inside the paragraph you want to format (or select specific text for a character style), then click the style name in the gallery. The formatting is applied instantly."
+            text: "In the Styles pane, a ¶ symbol marks a paragraph style, an a marks a character style, and ¶a marks a linked style."
           }
         ]
       },
       {
-        heading: "Paragraph vs. Character Styles",
+        heading: "What heading styles do beyond looks",
         blocks: [
           {
             type: "paragraph",
-            text: "Paragraph styles (marked with a ¶ symbol) apply formatting to an entire paragraph. Character styles (marked with an a symbol) apply formatting only to selected text within a paragraph."
+            text: "Heading styles do more than make text big and bold:"
+          },
+          {
+            type: "list",
+            items: [
+              "They appear in the Navigation pane, so you can jump around a long document and drag sections to rearrange them.",
+              "They build an automatic table of contents.",
+              "They let screen reader users move from heading to heading instead of listening to every line.",
+              "They have Keep with next on, so a heading is never stranded at the bottom of a page."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Making text big and bold by hand gives none of these."
           }
         ]
       },
       {
-        heading: "Opening the Styles Pane",
+        heading: "Open the Styles pane",
         blocks: [
           {
             type: "paragraph",
-            text: "Click the small launcher arrow at the bottom-right corner of the Styles group to open the Styles pane. This gives you access to all available styles, not just those shown in the gallery."
+            text: "Click the small arrow at the bottom-right of the Styles group, or press Ctrl+Alt+Shift+S. The Styles pane lists the styles in the document and highlights the one at your insertion point."
+          },
+          {
+            type: "list",
+            items: [
+              "Check Show Preview to see each style name drawn in its own formatting.",
+              "Point at a style to see a description of its settings.",
+              "Right-click a style and choose Select All instances to select every paragraph that uses it, which is a quick way to check or change them together.",
+              "Options, at the bottom, chooses which styles the pane lists."
+            ]
           }
         ]
       },
       {
-        heading: "Clearing a Style",
+        heading: "Find out what formatting is applied",
         blocks: [
           {
             type: "paragraph",
-            text: "To remove formatting applied by a style, select the text and click Clear All in the Styles pane, or choose Normal from the Styles gallery to reset to the default paragraph style."
+            text: "To see exactly what is formatting a paragraph, click in it and press Shift+F1. The Reveal Formatting pane lists the font, paragraph and section settings, and separates what comes from the style from what was added directly."
+          }
+        ]
+      },
+      {
+        heading: "Clear a style",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "To return text to plain body text, select it and choose Clear Formatting from the bottom of the Styles gallery. It removes direct formatting and applies Normal. Ctrl+Space removes only the character formatting and leaves the paragraph's style."
           }
         ]
       },
@@ -154,6 +223,31 @@ export const wordModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. Every heading in it was formatted by hand."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Apply the Title style to the first line and the Subtitle style to the second.",
+          "Apply Heading 1 to the main section headings and Heading 2 to the subsections. Use the keyboard shortcuts for at least two of them.",
+          "Open the Navigation pane and confirm every heading appears. Fix any heading that is missing.",
+          "Apply the Quote style to the patient quotation and the Strong character style to the one phrase in the policy section that must not be missed.",
+          "Open the Styles pane with Show Preview on. Right-click Heading 2 and select all instances; write down how many there are.",
+          "Click in the paragraph that looks different from the other body text and use Reveal Formatting to find out why. Then clear its formatting.",
+          "Explain in two sentences why the hand-formatted headings would not have worked in a table of contents."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Policy Manual Excerpt.docx",
+        url: "/practice/word/working-with-styles/Lakeside%20Policy%20Manual%20Excerpt.docx"
       }
     ]
   },
@@ -195,56 +289,112 @@ export const wordModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Modify Styles?",
+        heading: "Two ways to change a style",
         blocks: [
           {
             type: "paragraph",
-            text: "Instead of manually reformatting every heading or paragraph, you can modify the underlying style. Every paragraph using that style updates automatically — saving time and ensuring consistency throughout the document."
+            text: "When the look of a style needs to change, change the style itself rather than the paragraphs. Every paragraph that uses it updates at once."
+          },
+          {
+            type: "list",
+            items: [
+              "**Update to match selection:** format one paragraph the way you want, then copy that look into its style.",
+              "**Modify:** open a dialog box and set the style's formatting directly."
+            ]
           }
         ]
       },
       {
-        heading: "Update a Style to Match Selection",
+        heading: "Update a style to match a paragraph",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Format one paragraph that uses the style, for example a Heading 1, with the new font, size or color.",
+              "Keep the insertion point in that paragraph.",
+              "In the Styles gallery, right-click the style's name and choose Update Heading 1 to Match Selection."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Apply manual formatting to one paragraph, then right-click the style name in the gallery and choose Update [Style Name] to Match Selection. All text using that style updates to match."
+            text: "Every Heading 1 in the document now looks like the one you formatted."
           }
         ]
       },
       {
-        heading: "Modifying a Style with the Modify Dialog",
+        heading: "Modify a style with the dialog box",
         blocks: [
           {
-            type: "paragraph",
-            text: "Right-click a style in the gallery or Styles pane and choose Modify. The Modify Style dialog box gives you complete control over font, paragraph settings, borders, numbering, and more."
+            type: "list",
+            ordered: true,
+            items: [
+              "Right-click the style in the Styles gallery or the Styles pane and choose Modify.",
+              "Use the controls under Formatting to set the font, size, emphasis, color, alignment, line spacing and indents.",
+              "For anything else, click Format at the bottom-left. Font, Paragraph, Tabs, Border, Numbering and Shortcut key each open the full set of options for that part of the style.",
+              "Click OK."
+            ]
           }
         ]
       },
       {
-        heading: "Formatting Options in the Modify Dialog",
+        heading: "Settings at the top and bottom of the Modify dialog box",
         blocks: [
           {
-            type: "paragraph",
-            text: "Inside the Modify Style dialog, use the Format button at the bottom-left to access advanced settings like Font, Paragraph, Tabs, Borders, and Numbering."
+            type: "table",
+            columns: [
+              "Setting",
+              "What it means"
+            ],
+            rows: [
+              [
+                "Style based on",
+                "The style this one starts from. Change the Normal style's font and every style based on Normal changes too, unless it sets its own font."
+              ],
+              [
+                "Style for following paragraph",
+                "The style the next paragraph gets when you press Enter. Headings are usually followed by Normal."
+              ],
+              [
+                "Add to the Styles gallery",
+                "Shows the style in the gallery on the Home tab"
+              ],
+              [
+                "Automatically update",
+                "Updates the style every time you format a paragraph that uses it. Leave this off; it causes surprise changes."
+              ],
+              [
+                "Only in this document",
+                "Changes this document only. This is the safe choice."
+              ],
+              [
+                "New documents based on this template",
+                "Also changes the template, usually Normal, so every new document uses the new look"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Updating Automatically vs. This Document Only",
+        heading: "Create a new style",
         blocks: [
           {
-            type: "paragraph",
-            text: "In the Modify Style dialog you can choose whether to apply the change to this document only or to new documents based on the current template. For most cases, choose Only in this document."
-          }
-        ]
-      },
-      {
-        heading: "Creating a New Style",
-        blocks: [
+            type: "list",
+            ordered: true,
+            items: [
+              "Format a paragraph the way you want the new style to look.",
+              "In the Styles gallery, click More, then Create a Style.",
+              "Type a name that describes the job, such as \"Warning Note\" or \"Caption\".",
+              "Click Modify to set the style type, the following-paragraph style and anything else, or click OK to create it as it is."
+            ]
+          },
           {
             type: "paragraph",
-            text: "To save a custom combination as a new style, format a paragraph the way you want, then open the Styles pane and click New Style (the first icon at the bottom). Give it a name and set the type to Paragraph or Character."
+            text: "The new style appears in the gallery and the Styles pane, ready to apply anywhere in the document."
+          },
+          {
+            type: "tip",
+            text: "Name styles after what the text is, not what it looks like. \"Warning Note\" still makes sense after you change its color; \"Red Italic\" does not."
           }
         ]
       },
@@ -270,6 +420,30 @@ export const wordModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. It already uses styles, so every change you make to a style should show up everywhere."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Change the first Heading 1 to a different font, 18 point, in a theme color. Update Heading 1 to match it and check that every main heading changed.",
+          "Use the Modify dialog box to give Heading 2 12 points of space before and 4 after, and make it italic.",
+          "Modify the Normal style to use a different body font and 1.15 line spacing, Only in this document. Note which other styles changed with it and explain why.",
+          "Create a new paragraph style named \"Privacy Note\": bold text, light shading, a left border, and Normal as the style for the following paragraph. Apply it to the two notes in the document.",
+          "Change the shading of your new style and confirm both notes update.",
+          "Open the Modify dialog box for your new style and give it a keyboard shortcut. Use the shortcut to apply it to one more paragraph."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Front Desk Handbook Draft.docx",
+        url: "/practice/word/modifying-styles/Lakeside%20Front%20Desk%20Handbook%20Draft.docx"
       }
     ]
   },
@@ -311,47 +485,75 @@ export const wordModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is a Style Set?",
+        heading: "What a style set is",
         blocks: [
           {
             type: "paragraph",
-            text: "A Style Set is a coordinated collection of heading, body, and paragraph style definitions. Switching Style Sets changes the fonts, sizes, and spacing used by all built-in styles at once — without removing the styles themselves."
+            text: "A style set is a coordinated group of style definitions: one look for Title, the headings, Normal and the rest, designed to work together. Switching style sets restyles every built-in style in the document at once, so a whole report can change from plain to polished in one click."
+          },
+          {
+            type: "paragraph",
+            text: "Style sets work on the styles, so they only affect text that uses styles. Text formatted by hand keeps its hand formatting."
           }
         ]
       },
       {
-        heading: "Accessing Style Sets",
+        heading: "Apply a style set",
         blocks: [
           {
-            type: "paragraph",
-            text: "Go to the Design tab and look at the Document Formatting group. The row of thumbnails at the top represents the available Style Sets. Hover over any thumbnail to preview the effect on your document."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to the Design tab.",
+              "In the Document Formatting group, point at each style set in the gallery. The whole document previews it.",
+              "Click the one you want. Click the More arrow to see the full gallery."
+            ]
           }
         ]
       },
       {
-        heading: "Applying a Style Set",
+        heading: "Fine-tune with paragraph spacing, colors and fonts",
         blocks: [
           {
             type: "paragraph",
-            text: "Click a Style Set thumbnail to apply it. Word updates all heading and body styles throughout the document to match the new set."
+            text: "The Document Formatting group also has these controls, which apply on top of the style set:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Paragraph Spacing:** preset spacing for the whole document, from No Paragraph Space to Double.",
+              "**Colors** and **Fonts:** change the theme's colors and fonts, which most style sets use. The Using Themes lesson covers these."
+            ]
           }
         ]
       },
       {
-        heading: "Restoring to the Default Style Set",
+        heading: "Go back to the default",
         blocks: [
           {
             type: "paragraph",
-            text: "To return to Word's original default styles, go to Design, click the More arrow in the Document Formatting group, and choose Reset to the Default Style Set."
+            text: "Open the style set gallery and choose Reset to the Default Style Set. The document returns to the style set from its template, normally the Word default."
           }
         ]
       },
       {
-        heading: "Saving a Custom Style Set",
+        heading: "Save your own style set",
         blocks: [
           {
             type: "paragraph",
-            text: "After customizing styles, you can save them as a new Style Set. Click the More arrow in the Document Formatting group to expand the gallery, then choose Save as a New Style Set. Name it and click Save."
+            text: "After you have adjusted a style set and the individual styles until the document looks right, save the result so you can use it again."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Open the style set gallery and choose Save as a New Style Set.",
+              "Type a name and click Save."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Your style set appears in the Custom section at the top of the gallery, in every document. To make it the starting look for all new documents, click Set as Default in the Document Formatting group, but only on your own computer."
           }
         ]
       },
@@ -377,6 +579,30 @@ export const wordModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a report that uses built-in styles throughout."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Point at at least five style sets and pick the two that suit a report for a patient. Apply each one and take note of what changed: fonts, colors, spacing or heading decoration.",
+          "Find the one paragraph that does not change when you switch style sets. Explain why, then fix it so it does.",
+          "Apply your final choice of style set, then set the paragraph spacing to Compact.",
+          "Modify the Heading 1 style so it suits Lakeside better.",
+          "Save the look as a new style set named \"Lakeside Reports\".",
+          "Reset to the default style set, then apply your saved style set from the Custom section to confirm it works."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Year-End Report.docx",
+        url: "/practice/word/style-sets/Lakeside%20Year-End%20Report.docx"
       }
     ]
   },
@@ -417,56 +643,96 @@ export const wordModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is a Theme?",
+        heading: "What a theme controls",
         blocks: [
           {
             type: "paragraph",
-            text: "A theme is a coordinated set of colors, fonts, and graphic effects applied to a document. Themes are different from Style Sets — a theme defines the color palette and typefaces available, while a Style Set defines how those elements are used in headings and body text."
+            text: "A theme sets three things for the whole document:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Part",
+              "Controls"
+            ],
+            rows: [
+              [
+                "Theme colors",
+                "A palette of 12 colors used by headings, tables, charts, SmartArt and shapes"
+              ],
+              [
+                "Theme fonts",
+                "One font for headings and one for body text"
+              ],
+              [
+                "Theme effects",
+                "The look of shapes and graphics: shadows, outlines, bevels and fills"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Change the theme and everything that uses theme colors, theme fonts and theme effects changes with it. Themes are shared across Word, Excel and PowerPoint, so a brand look can match in all three."
           }
         ]
       },
       {
-        heading: "Applying a Theme",
+        heading: "Apply a theme",
         blocks: [
           {
             type: "paragraph",
-            text: "Go to the Design tab and click the Themes button (far left in the Document Formatting group). A gallery of built-in themes appears. Hover over any theme to preview it live, then click to apply."
+            text: "Go to Design › Themes and point at a theme to preview it on your document, then click to apply it. Office is the default theme."
           }
         ]
       },
       {
-        heading: "Changing Theme Colors",
+        heading: "Change one part of the theme",
         blocks: [
           {
             type: "paragraph",
-            text: "Click Colors in the Document Formatting group to choose a different color palette independently of the full theme. This lets you mix colors from one theme with fonts from another."
+            text: "The Colors, Fonts and Effects buttons in the Document Formatting group change just that part, leaving the rest of the theme alone. Each has a gallery to point at and preview."
+          },
+          {
+            type: "paragraph",
+            text: "To build your own:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Colors › Customize Colors** lets you choose each of the 12 theme colors and name the set.",
+              "**Fonts › Customize Fonts** lets you choose a heading font and a body font and name the pair."
+            ]
           }
         ]
       },
       {
-        heading: "Changing Theme Fonts",
+        heading: "Theme colors versus fixed colors",
         blocks: [
           {
             type: "paragraph",
-            text: "Click Fonts in the Document Formatting group to choose a different font pairing. Each entry shows a Heading font and Body font combination."
+            text: "In any color palette, such as Font Color or Shape Fill, the top section shows Theme Colors and the row below shows Standard Colors. A theme color changes when the theme changes. A standard color, or any color picked with More Colors, never changes."
+          },
+          {
+            type: "paragraph",
+            text: "Use theme colors for anything that should follow the brand. Use standard colors only when a color must stay exactly the same no matter what, which is rare."
           }
         ]
       },
       {
-        heading: "Changing Theme Effects",
+        heading: "Save a theme for reuse",
         blocks: [
           {
-            type: "paragraph",
-            text: "Click Effects to apply a different visual style to shapes, SmartArt, and charts in the document. Effects control shadows, reflections, and 3D formatting."
-          }
-        ]
-      },
-      {
-        heading: "Saving a Custom Theme",
-        blocks: [
+            type: "list",
+            ordered: true,
+            items: [
+              "Set the theme, colors, fonts and effects you want.",
+              "Go to Design › Themes › Save Current Theme.",
+              "Type a name and click Save. Word saves a .thmx file."
+            ]
+          },
           {
             type: "paragraph",
-            text: "After mixing colors, fonts, and effects to your liking, save the combination as a custom theme: click Themes → Save Current Theme. Give it a name so it is available for future documents."
+            text: "The saved theme appears in the Custom section of the Themes gallery in Word, Excel and PowerPoint. Share the .thmx file with coworkers so everyone's documents match. Themes › Reset to Theme from Template returns to the original theme."
           }
         ]
       },
@@ -492,6 +758,31 @@ export const wordModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a one-page flyer with headings and a table."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Add a shape with one of the Shape Styles and a small column chart at the bottom, so you can watch them change too. Then apply three different themes and note which parts of the flyer change and which do not.",
+          "One heading stays the same color no matter which theme you choose. Find it and fix it so it follows the theme.",
+          "Choose a theme you like, then customize its colors so Accent 1 is a color that fits Lakeside. Name the color set \"Lakeside Colors\".",
+          "Customize the fonts with a heading font and a body font that pair well. Name the pair \"Lakeside Fonts\".",
+          "Change the theme effects and look at what happens to the shape.",
+          "Save the current theme as \"Lakeside Brand\". Open a new blank document and apply your saved theme to check that it is there.",
+          "Reset the flyer to the theme from its template, then apply \"Lakeside Brand\" again."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Health Fair Flyer.docx",
+        url: "/practice/word/using-themes/Lakeside%20Health%20Fair%20Flyer.docx"
       }
     ]
   },
@@ -553,56 +844,104 @@ export const wordModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "How an Automatic TOC Works",
+        heading: "How an automatic table of contents works",
         blocks: [
           {
             type: "paragraph",
-            text: "Word builds an automatic Table of Contents by reading the heading styles (Heading 1, Heading 2, Heading 3) applied throughout your document. Each heading becomes a TOC entry with a page number. You must apply heading styles before inserting the TOC."
+            text: "An automatic table of contents is built from the headings in the document. Word looks for paragraphs with Heading 1, Heading 2 and Heading 3 styles, lists them in order with their page numbers, and makes each entry a link to its heading. Text that only looks like a heading, because someone made it big and bold, will not appear."
           }
         ]
       },
       {
-        heading: "Applying Heading Styles",
+        heading: "Prepare the headings",
         blocks: [
           {
-            type: "paragraph",
-            text: "Click inside each section title and apply the appropriate heading style from the Home tab. Use Heading 1 for main sections, Heading 2 for subsections, and Heading 3 for sub-subsections."
+            type: "list",
+            ordered: true,
+            items: [
+              "Apply Heading 1 to each main section title and Heading 2 to each subsection.",
+              "Open the Navigation pane (View › Navigation Pane, or Ctrl+F and then Headings). The outline there is exactly what the table of contents will show. Fix any missing or misplaced heading before you insert the table."
+            ]
           }
         ]
       },
       {
-        heading: "Inserting a Table of Contents",
+        heading: "Insert the table of contents",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click where the table should go, usually on its own page after the title page.",
+              "Go to References › Table of Contents.",
+              "Choose Automatic Table 1 or Automatic Table 2. Each inserts a heading and lists your headings with page numbers."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Place your cursor at the location where you want the TOC (typically the beginning of the document). Go to References → Table of Contents and choose from the built-in Automatic Table styles."
+            text: "Manual Table, in the same gallery, inserts placeholders you type yourself. It does not update, so avoid it."
           }
         ]
       },
       {
-        heading: "Navigating the Document Using the TOC",
+        heading: "Customize the table of contents",
         blocks: [
           {
             type: "paragraph",
-            text: "Hold Ctrl and click any entry in the TOC to jump directly to that section. This works in both editing mode and read-only view."
+            text: "References › Table of Contents › Custom Table of Contents opens a dialog box:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Show levels:** how many heading levels to include. Two levels is enough for most documents.",
+              "**Tab leader:** dots, dashes or a line between the entry and its page number.",
+              "**Formats:** different overall looks.",
+              "**Options:** include other styles as table of contents levels."
+            ]
           }
         ]
       },
       {
-        heading: "Updating the Table of Contents",
+        heading: "Update the table of contents",
         blocks: [
           {
             type: "paragraph",
-            text: "After editing your document, click anywhere inside the TOC and click Update Table. Choose Update page numbers only to refresh page numbers, or Update entire table to rebuild the TOC with any new headings."
+            text: "The table does not change by itself when you edit the document. After adding headings or when page numbers shift:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in the table of contents and click Update Table at its top, or go to References › Update Table.",
+              "Choose Update page numbers only if you have only added or removed text, or Update entire table if you have added, removed or renamed headings.",
+              "Click OK."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Update it once more just before you print or share the document."
           }
         ]
       },
       {
-        heading: "Removing the Table of Contents",
+        heading: "Use the table of contents and the Navigation pane",
         blocks: [
           {
             type: "paragraph",
-            text: "Go to References → Table of Contents → Remove Table of Contents to delete it from the document. This does not remove the heading styles from your text."
+            text: "Hold Ctrl and click an entry to jump to that heading. In the Navigation pane, click a heading to jump to it, click the small arrow beside it to collapse its subsections, or drag it up or down to move the whole section, text and all."
+          },
+          {
+            type: "paragraph",
+            text: "To add an existing paragraph to the table without retyping it, click in it and choose References › Add Text, then pick a level."
+          }
+        ]
+      },
+      {
+        heading: "Remove the table of contents",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Go to References › Table of Contents › Remove Table of Contents."
           }
         ]
       },
@@ -628,6 +967,30 @@ export const wordModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a long staff handbook with no table of contents."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open the Navigation pane. Some section titles are missing because they were formatted by hand. Apply the correct heading styles so every section and subsection shows up.",
+          "After the title page, insert a custom table of contents that shows two levels with a dot leader.",
+          "Ctrl+click two entries to test the links.",
+          "In the Navigation pane, drag the \"Breaks and Lunch\" section so it comes right after \"Hours and Attendance\". Then update the table of contents. Decide whether to update page numbers only or the entire table, and explain your choice.",
+          "Add a new section called \"Remote Work\" at the end with the References › Add Text command instead of the Styles gallery, and update the table again.",
+          "Remove the table of contents and insert Automatic Table 2 in its place."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Employee Handbook.docx",
+        url: "/practice/word/table-of-contents/Lakeside%20Employee%20Handbook.docx"
       }
     ]
   }

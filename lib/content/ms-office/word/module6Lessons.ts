@@ -69,65 +69,119 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Changing Margins",
+        heading: "Margins",
         blocks: [
           {
             type: "paragraph",
-            text: "Margins control the space between your text and the edge of the page. To change margins, go to the Layout tab and click Margins."
+            text: "Margins are the empty borders between the text and the edge of the paper. Go to Layout › Margins and choose a preset:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Preset",
+              "Top and bottom",
+              "Left and right",
+              "Good for"
+            ],
+            rows: [
+              [
+                "Normal",
+                "1 inch",
+                "1 inch",
+                "Most letters, reports and forms"
+              ],
+              [
+                "Narrow",
+                "0.5 inch",
+                "0.5 inch",
+                "Fitting a table or schedule on one page"
+              ],
+              [
+                "Moderate",
+                "1 inch",
+                "0.75 inch",
+                "A little more room without looking cramped"
+              ],
+              [
+                "Wide",
+                "1 inch",
+                "2 inches",
+                "Short documents, or leaving room for handwritten notes"
+              ],
+              [
+                "Mirrored",
+                "1 inch",
+                "1.25 inside, 1 outside",
+                "Two-sided documents bound like a book"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Check what your printer can handle before going below half an inch. Many printers cannot print right to the edge of the paper."
           }
         ]
       },
       {
-        heading: "Custom Margins",
+        heading: "Custom margins and binding",
         blocks: [
           {
-            type: "paragraph",
-            text: "For precise control, click Custom Margins to open the Page Setup dialog box. Here you can manually adjust top, bottom, left, and right margins."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Layout › Margins › Custom Margins. The Page Setup dialog box opens on the Margins tab.",
+              "Type exact values for Top, Bottom, Left and Right.",
+              "For a document that will be bound or hole-punched, set a Gutter. The gutter adds extra space on the binding side, so the binding or punch does not eat into the text.",
+              "For two-sided printing, set Multiple pages to Mirror margins. The margins become Inside and Outside, and the gutter stays on the binding edge of both odd and even pages.",
+              "Under Apply to, choose Whole document, or This point forward to change only the pages from the insertion point on.",
+              "Click OK."
+            ]
           }
         ]
       },
       {
-        heading: "Changing Page Orientation",
+        heading: "Orientation",
         blocks: [
           {
             type: "paragraph",
-            text: "Orientation determines whether your document prints vertically (Portrait) or horizontally (Landscape)."
+            text: "Layout › Orientation switches between Portrait (taller than wide) and Landscape (wider than tall). Portrait suits almost every text document. Landscape suits wide tables, schedules with many columns, certificates and slide-style handouts."
+          },
+          {
+            type: "paragraph",
+            text: "Orientation applies to the whole section. To turn only one page sideways, the page needs to be in its own section; the Breaks lesson shows how."
           }
         ]
       },
       {
-        heading: "Changing Paper Size",
+        heading: "Paper size",
         blocks: [
           {
             type: "paragraph",
-            text: "You can change the paper size from the Layout tab by clicking Size. Word provides preset sizes such as Letter, Legal, and A4."
+            text: "Layout › Size lists common sizes. Letter (8.5 by 11 inches) is standard in the United States and Legal is 8.5 by 14 inches. A4, slightly narrower and taller than Letter, is used in most other countries. More Paper Sizes at the bottom lets you type any size, such as 5 by 7 inches for a card."
+          },
+          {
+            type: "paragraph",
+            text: "Match the paper size to the paper actually in the printer, or the printer may scale the page or ask for different paper."
           }
         ]
       },
       {
-        heading: "Custom Paper Size",
+        heading: "The Page Setup dialog box",
         blocks: [
           {
             type: "paragraph",
-            text: "To define a custom paper size, click More Paper Sizes to open the Page Setup dialog box and manually enter width and height."
-          }
-        ]
-      },
-      {
-        heading: "Using the Page Setup Dialog Box",
-        blocks: [
+            text: "Click the small arrow at the bottom-right of the Page Setup group to open the full dialog box. Besides margins and paper, it has a Layout tab with two useful settings:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Vertical alignment** places the text at the top, center or bottom of the page. Center works well for a cover page or a short letter.",
+              "**Headers and footers** distances and the Different first page option."
+            ]
+          },
           {
             type: "paragraph",
-            text: "The Page Setup launcher provides full control over margins, paper size, orientation, and layout options in one place."
-          }
-        ]
-      },
-      {
-        heading: "Final Result",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After adjusting margins, orientation, and paper size, your completed document should look like this:"
+            text: "The Set As Default button at the bottom changes the settings for every new document you create. Use it only on your own computer, and only when you are sure."
           }
         ]
       },
@@ -153,6 +207,30 @@ export const wordModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a staff handbook that will be printed on both sides and put in a binder."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Apply the Moderate margin preset, then open the margin settings and note the exact measurements it used.",
+          "Set custom margins for binding: 1 inch top and bottom, 0.75 inch inside and outside, a 0.5-inch gutter, and Mirror margins.",
+          "The cover page should have its text centered between top and bottom. Use the Page Setup dialog box to do that, then explain in one sentence why the other pages look strange now.",
+          "Undo the vertical centering. Put the cover page in its own section (Layout › Breaks › Next Page after the cover), then center only the cover page.",
+          "The equipment list table near the end is too wide. Put it in its own section and make only that section Landscape.",
+          "Change the paper size to Legal, look at how the page count changes, then change it back to Letter."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Staff Handbook.docx",
+        url: "/practice/word/page-layout/Lakeside%20Staff%20Handbook.docx"
       }
     ]
   },
@@ -229,56 +307,172 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Using the Ruler",
+        heading: "Indents versus tabs",
         blocks: [
           {
             type: "paragraph",
-            text: "The ruler allows you to visually control indents and tab stops. If it is not visible, go to the View tab and check Ruler."
+            text: "An indent moves a whole paragraph, or part of it, away from the margin. A tab stop sets a point that the insertion point jumps to when you press Tab, so text can line up in columns within a line. Both replace pressing the spacebar to push text over. Spaces change width with the font, so text lined up with spaces falls out of line as soon as the font changes."
           }
         ]
       },
       {
-        heading: "Adjusting Indents",
+        heading: "Read the indent markers on the ruler",
         blocks: [
           {
             type: "paragraph",
-            text: "Indentation moves text inward from the margin. You can adjust the left indent, right indent, first-line indent, or hanging indent using the ruler or the Layout tab."
+            text: "Turn on the ruler with View › Ruler. The markers at the left end of the ruler control the paragraph your insertion point is in:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Marker",
+              "Shape",
+              "Controls"
+            ],
+            rows: [
+              [
+                "First Line Indent",
+                "Top triangle, pointing down",
+                "Where the first line starts"
+              ],
+              [
+                "Hanging Indent",
+                "Bottom triangle, pointing up",
+                "Where the second and later lines start"
+              ],
+              [
+                "Left Indent",
+                "Small rectangle under the triangles",
+                "The whole paragraph; moves both triangles together"
+              ],
+              [
+                "Right Indent",
+                "Triangle at the right end",
+                "Where every line ends"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Select several paragraphs first to adjust them all at once."
           }
         ]
       },
       {
-        heading: "First-Line Indent",
+        heading: "Indent a whole paragraph",
         blocks: [
           {
-            type: "paragraph",
-            text: "A first-line indent moves only the first line of a paragraph inward. This is commonly used in essays and formal writing."
+            type: "list",
+            items: [
+              "Click Increase Indent or Decrease Indent in the Paragraph group on the Home tab to move the paragraph half an inch at a time.",
+              "Or drag the Left Indent rectangle on the ruler.",
+              "For a block quotation, indent from both sides: drag the Left Indent and the Right Indent marker inward."
+            ]
           }
         ]
       },
       {
-        heading: "Hanging Indent",
+        heading: "First-line and hanging indents",
         blocks: [
           {
             type: "paragraph",
-            text: "A hanging indent moves all lines except the first inward. This format is commonly used for Works Cited or reference pages."
+            text: "A **first-line indent** starts the first line of each paragraph a little to the right, a traditional way of marking new paragraphs in books and letters."
+          },
+          {
+            type: "paragraph",
+            text: "A **hanging indent** does the opposite: the first line starts at the margin and the lines below it are indented. It is the required format for reference lists in MLA and APA style, and it makes alphabetical lists easy to scan."
+          },
+          {
+            type: "paragraph",
+            text: "The precise way to set either one:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in the paragraph, or select several.",
+              "Click the small arrow at the bottom-right of the Paragraph group to open the Paragraph dialog box.",
+              "Under Indentation, open Special and choose First line or Hanging.",
+              "Type the distance in By, such as 0.5\", and click OK."
+            ]
+          },
+          {
+            type: "tip",
+            text: "Pressing Tab at the start of a paragraph adds a first-line indent automatically. Press Backspace right away if you meant a tab character instead."
           }
         ]
       },
       {
-        heading: "Using Tab Stops",
+        heading: "Set tab stops",
         blocks: [
           {
             type: "paragraph",
-            text: "Tab stops allow you to align text precisely. You can set left, center, right, or decimal tabs using the tab selector and ruler."
+            text: "Word has a default tab stop every half inch. Custom tab stops let you choose exactly where text lines up and how."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click the tab selector at the far left end of the ruler until it shows the type you want (see the table below).",
+              "Click on the ruler where the stop should be. A tab marker appears.",
+              "Press Tab before the text you want to line up at that stop."
+            ]
+          },
+          {
+            type: "table",
+            columns: [
+              "Tab stop",
+              "Lines up"
+            ],
+            rows: [
+              [
+                "Left",
+                "The text's left edge at the stop"
+              ],
+              [
+                "Center",
+                "The middle of the text on the stop"
+              ],
+              [
+                "Right",
+                "The text's right edge at the stop, good for page numbers or amounts at the margin"
+              ],
+              [
+                "Decimal",
+                "Numbers on their decimal point"
+              ],
+              [
+                "Bar",
+                "Draws a vertical line at the stop instead of positioning text"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "To move a tab stop, drag its marker. To remove one, drag it down off the ruler."
           }
         ]
       },
       {
-        heading: "Real-World Example",
+        heading: "The Tabs dialog box and leaders",
         blocks: [
           {
             type: "paragraph",
-            text: "Below is an example of a professionally formatted resume section using indents and tab stops."
+            text: "For exact positions and dotted lines, open the Paragraph dialog box and click Tabs at the bottom."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Type a position, such as 6\".",
+              "Choose the alignment.",
+              "Choose a Leader: dots, dashes or a solid line that fills the space before the tab stop, as in a table of contents or a phone list.",
+              "Click Set, then OK."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Clear and Clear All remove stops you no longer need."
           }
         ]
       },
@@ -304,6 +498,32 @@ export const wordModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. Everything in it was lined up with spaces."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Turn on the ruler and Show/Hide ¶ so you can see what was used.",
+          "Give the two body paragraphs a 0.5-inch first-line indent using the Paragraph dialog box.",
+          "Indent the quotation 0.75 inch from both the left and right margins.",
+          "Format the three references with a 0.5-inch hanging indent.",
+          "The price list uses spaces between the item and its price. Replace the spaces with one tab each, then set a decimal tab stop at 5.5 inches so the prices line up on the decimal point.",
+          "Format the after-hours phone list with a right tab stop at 6.5 inches and a dot leader.",
+          "Center the three-part line at the bottom (Care, Respect, Privacy) with a center tab at 3.25 inches, then add a left tab and a right tab so the words sit at the left margin, the center and the right margin.",
+          "Use the Tabs dialog box to clear all tab stops from the price list, then undo."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Training Packet Excerpt.docx",
+        url: "/practice/word/indents-and-tabs/Lakeside%20Training%20Packet%20Excerpt.docx"
       }
     ]
   },
@@ -375,38 +595,122 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Using the Line Spacing Menu",
+        heading: "Line spacing and paragraph spacing",
         blocks: [
           {
             type: "paragraph",
-            text: "You can quickly change line spacing from the Line and Paragraph Spacing button in the Paragraph group on the Home tab."
+            text: "Two different settings control vertical space:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Line spacing** is the space between the lines inside a paragraph.",
+              "**Paragraph spacing** is the space added above or below a whole paragraph."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Both belong to the paragraph, so you only need to click in it, or select several paragraphs, before changing them. Using spacing settings instead of pressing Enter twice means you can tighten or loosen a whole document in one step."
           }
         ]
       },
       {
-        heading: "Opening Line Spacing Options",
+        heading: "Change line spacing",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in the paragraph or select several.",
+              "On the Home tab, click Line and Paragraph Spacing in the Paragraph group.",
+              "Choose a value: 1.0 is single spacing, 2.0 is double spacing, and values in between add a little air."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "For advanced spacing control, open the Paragraph dialog box and use the Line spacing dropdown menu."
+            text: "Shortcuts: Ctrl+1 for single, Ctrl+5 for 1.5 lines, Ctrl+2 for double."
           }
         ]
       },
       {
-        heading: "Spacing Before and After Paragraphs",
+        heading: "Add space before and after paragraphs",
         blocks: [
           {
             type: "paragraph",
-            text: "Paragraph spacing adds space before or after entire paragraphs. This creates cleaner documents without using extra blank lines."
+            text: "The same menu has Add Space Before Paragraph and Remove Space After Paragraph, which add or remove a standard amount. For exact amounts, use the Layout tab: in the Paragraph group, type points in the Before and After boxes. Six points is about half a line of 12-point text."
           }
         ]
       },
       {
-        heading: "Professional Example",
+        heading: "Line Spacing Options",
         blocks: [
           {
             type: "paragraph",
-            text: "Proper spacing improves readability and gives letters and resumes a clean, professional look."
+            text: "Line and Paragraph Spacing › Line Spacing Options opens the Paragraph dialog box with every spacing setting:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Setting",
+              "What it does"
+            ],
+            rows: [
+              [
+                "Before and After",
+                "Space above and below the paragraph, in points"
+              ],
+              [
+                "Single, 1.5 lines, Double",
+                "Line spacing based on the font size"
+              ],
+              [
+                "Multiple",
+                "Any multiple of single spacing, such as 1.15 or 3"
+              ],
+              [
+                "At least",
+                "A minimum line height that grows for large text or pictures"
+              ],
+              [
+                "Exactly",
+                "A fixed line height that never changes, even if tall text gets cut off"
+              ],
+              [
+                "Don't add space between paragraphs of the same style",
+                "Removes paragraph spacing inside a run of list items or address lines"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Spacing for the whole document",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Design › Paragraph Spacing applies a preset to every paragraph in the document at once: No Paragraph Space, Compact, Tight, Open, Relaxed or Double. Point at each one to preview it. It is the fastest way to tighten or loosen an entire document."
+          }
+        ]
+      },
+      {
+        heading: "Keep headings with their text",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The Line and Page Breaks tab of the Paragraph dialog box controls how paragraphs split across pages:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Widow/Orphan control** stops a single line of a paragraph from sitting alone at the top or bottom of a page. It is on by default.",
+              "**Keep with next** keeps a paragraph on the same page as the one after it. Headings use it so they are never stranded at the bottom of a page.",
+              "**Keep lines together** stops a paragraph from splitting across two pages.",
+              "**Page break before** always starts the paragraph on a new page."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Built-in heading styles already have Keep with next turned on, which is one more reason to use them."
           }
         ]
       },
@@ -432,6 +736,31 @@ export const wordModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file. Its spacing was made by pressing Enter over and over."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Turn on Show/Hide ¶ and delete every empty paragraph that is being used as spacing.",
+          "Apply the Open paragraph spacing preset from the Design tab, then try Compact. Keep whichever is easier to read and explain why in one sentence.",
+          "Set the visit notes section to double spacing for a reviewer who wants to write between the lines.",
+          "Give each heading 18 points before and 6 points after.",
+          "Turn on Don't add space between paragraphs of the same style for the address block at the top, so its lines sit together.",
+          "Set the signature line to Exactly 14 pt, then make the font 20 pt and see what happens. Change it to At least 14 pt and compare.",
+          "The headings in this report are bold body text, not heading styles. Select each heading and turn on Keep with next so none can be stranded at the bottom of a page. In one sentence, explain why a built-in heading style would have done this for you."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Quality Review Report.docx",
+        url: "/practice/word/line-paragraph-spacing/Lakeside%20Quality%20Review%20Report.docx"
       }
     ]
   },
@@ -513,74 +842,111 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Understanding Breaks",
+        heading: "Why breaks matter",
         blocks: [
           {
             type: "paragraph",
-            text: "Breaks allow you to control how content flows in your document. You can force text onto a new page, start a new column, or create a new section with different formatting."
+            text: "A break tells Word to stop the current page, column or section and start a new one. Pressing Enter until text moves to the next page seems to work until something above it changes; then the text lands in the wrong place. A break holds its position no matter what changes before it."
           }
         ]
       },
       {
-        heading: "Inserting a Page Break",
+        heading: "See the breaks you already have",
         blocks: [
           {
             type: "paragraph",
-            text: "A page break forces content to begin on the next page. Go to the Insert tab and click Page Break, or press Ctrl + Enter."
+            text: "Turn on Show/Hide ¶ in the Paragraph group of the Home tab (Ctrl+Shift+8). Breaks appear as dotted lines labeled Page Break, Column Break or Section Break, along with paragraph marks and tab arrows. Turn it off again when you are done; the marks never print."
           }
         ]
       },
       {
-        heading: "Inserting a Section Break",
+        heading: "Page breaks",
         blocks: [
           {
             type: "paragraph",
-            text: "Section breaks allow different formatting in different parts of the document, such as changing columns, margins, or orientation."
+            text: "A page break starts the next text at the top of a new page."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click at the start of the text that should begin the new page.",
+              "Press Ctrl+Enter, or go to Insert › Page Break, or Layout › Breaks › Page."
+            ]
           }
         ]
       },
       {
-        heading: "Types of Section Breaks",
+        heading: "Section breaks",
         blocks: [
           {
             type: "paragraph",
-            text: "Word provides several types of section breaks: Next Page, Continuous, Even Page, and Odd Page. Continuous section breaks are useful when changing formatting without starting a new page."
+            text: "A section is a part of the document that can have its own margins, orientation, paper size, columns, page numbering and headers and footers. A section break starts a new section."
+          },
+          {
+            type: "table",
+            columns: [
+              "Section break",
+              "The new section starts"
+            ],
+            rows: [
+              [
+                "Next Page",
+                "On a new page. Use it to change orientation or margins from a certain page on."
+              ],
+              [
+                "Continuous",
+                "On the same page. Use it to switch to columns partway down a page."
+              ],
+              [
+                "Even Page",
+                "On the next even-numbered page, adding a blank page if needed"
+              ],
+              [
+                "Odd Page",
+                "On the next odd-numbered page. Chapters of a printed book traditionally start on a right-hand, odd page."
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Insert one from Layout › Breaks, under Section Breaks. Click at the place where the new section should start first."
+          },
+          {
+            type: "paragraph",
+            text: "To give one page a different layout, put a Next Page break before it and another after it. That page is now its own section, and changing its orientation does not affect the rest of the document."
           }
         ]
       },
       {
-        heading: "Column Breaks",
+        heading: "Column breaks and text wrapping breaks",
         blocks: [
           {
             type: "paragraph",
-            text: "A column break forces text to move to the next column. This is useful when working with multi-column layouts."
+            text: "**Column** (Ctrl+Shift+Enter) ends a column and moves the text after it to the top of the next column. It only does something visible in a section with more than one column."
+          },
+          {
+            type: "paragraph",
+            text: "**Text Wrapping** ends the current line and continues on the next line below a picture or other object. It is mostly used to place a caption under a floating picture."
           }
         ]
       },
       {
-        heading: "Viewing Breaks with Show/Hide",
+        heading: "Delete a break",
         blocks: [
           {
-            type: "paragraph",
-            text: "Breaks are invisible by default. Click the Show/Hide ¶ button on the Home tab to display formatting marks and see where breaks are located."
-          }
-        ]
-      },
-      {
-        heading: "Deleting a Break",
-        blocks: [
+            type: "list",
+            ordered: true,
+            items: [
+              "Turn on Show/Hide ¶.",
+              "Click just before the break's dotted line, or select it.",
+              "Press Delete."
+            ]
+          },
           {
-            type: "paragraph",
-            text: "To delete a break, place your cursor directly before it and press Delete. Removing a section break may change formatting in your document."
-          }
-        ]
-      },
-      {
-        heading: "Final Result",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After inserting and managing breaks correctly, your document should have clean page transitions and properly formatted sections."
+            type: "callout",
+            variant: "warning",
+            text: "A section break stores the formatting of the section above it. When you delete one, the text above takes on the formatting of the section below. If margins or orientation suddenly change after deleting a section break, press Ctrl+Z."
           }
         ]
       },
@@ -606,6 +972,30 @@ export const wordModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a short annual report that needs its layout fixed."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Turn on Show/Hide ¶ and find every place where empty paragraphs push a heading onto a new page. Replace each run of empty paragraphs with a single page break.",
+          "Insert a Continuous section break before the \"Staff News\" section and another after it, then put only that section in two columns.",
+          "Put the wide budget table on a page of its own in Landscape, using Next Page section breaks, while every other page stays Portrait.",
+          "Make the appendix start on an odd-numbered page with the right section break.",
+          "Delete the section break you added after the two-column section, look at what happens to the text below it, then undo.",
+          "Insert a page break with the keyboard shortcut before \"Thank You\", then remove it."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Annual Report.docx",
+        url: "/practice/word/breaks/Lakeside%20Annual%20Report.docx"
       }
     ]
   },
@@ -651,68 +1041,72 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Adding Columns",
+        heading: "Add columns",
         blocks: [
           {
-            type: "paragraph",
-            text: "Columns allow text to flow from top to bottom in one column, then continue at the top of the next column—similar to newspapers or newsletters."
+            type: "list",
+            ordered: true,
+            items: [
+              "To put the whole document in columns, click anywhere in it. To put only part of it in columns, select that text.",
+              "Go to Layout › Columns.",
+              "Choose One, Two, Three, Left or Right. Left and Right make two columns of different widths, with the narrow one on that side."
+            ]
           },
           {
             type: "paragraph",
-            text: "To add columns, select your text, go to the Layout tab, and click Columns. Then choose Two, Three, or another preset option."
+            text: "When you apply columns to selected text, Word adds Continuous section breaks before and after it automatically, so the rest of the document stays in one column."
           }
         ]
       },
       {
-        heading: "Inserting a Column Break",
+        heading: "Customize columns",
         blocks: [
           {
             type: "paragraph",
-            text: "A column break forces text to move to the top of the next column immediately."
+            text: "Layout › Columns › More Columns opens the Columns dialog box:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Number of columns:** any number your page width allows.",
+              "**Width and spacing:** the width of each column and the gap between them. Clear Equal column width to set each column separately.",
+              "**Line between:** draws a thin vertical rule between columns.",
+              "**Apply to:** Whole document, Selected text, or This point forward to start columns at the insertion point."
+            ]
           },
           {
             type: "paragraph",
-            text: "Place your insertion point where you want the new column to begin. Then go to Layout → Breaks → Column."
+            text: "The Preview box shows the result before you click OK."
           }
         ]
       },
       {
-        heading: "Customizing Columns",
+        heading: "Control where a column ends",
         blocks: [
           {
             type: "paragraph",
-            text: "To adjust column width or spacing, click Columns and choose More Columns."
+            text: "Text flows to the bottom of one column before it starts the next. To start the next column early, click where the new column should begin and go to Layout › Breaks › Column, or press Ctrl+Shift+Enter."
           },
           {
             type: "paragraph",
-            text: "From the Columns dialog box, you can change the number of columns, adjust spacing, and add a line between columns."
+            text: "To make two columns end at the same height, insert a Continuous section break at the end of the columned text. Word balances the text between the columns."
           }
         ]
       },
       {
-        heading: "Removing Columns",
+        heading: "Remove columns or a column break",
         blocks: [
           {
             type: "paragraph",
-            text: "To remove columns, select the text and go to Layout → Columns → One."
-          }
-        ]
-      },
-      {
-        heading: "Removing a Column Break",
-        blocks: [
+            text: "To go back to a single column, click in the columned text and choose Layout › Columns › One. If Word left extra section breaks, you can delete them with Show/Hide ¶ turned on."
+          },
           {
             type: "paragraph",
-            text: "To delete a column break, turn on Show/Hide (¶) to reveal formatting marks. Then place your insertion point before the break and press Delete."
-          }
-        ]
-      },
-      {
-        heading: "Final Result",
-        blocks: [
+            text: "To remove a column break, turn on Show/Hide ¶, click just before the Column Break line and press Delete."
+          },
           {
-            type: "paragraph",
-            text: "After applying columns and adjusting spacing properly, your newsletter should look clean, balanced, and professionally formatted."
+            type: "tip",
+            text: "Columns shorten line length, which makes text easier to read in newsletters and flyers. In an ordinary letter or report, full-width text is easier to edit and read on screen."
           }
         ]
       },
@@ -738,6 +1132,31 @@ export const wordModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice file, a newsletter with three short articles."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Put only the first article in three columns. Check that the title above it stays full width.",
+          "Put the second article in the Left preset, with the narrow column on the left.",
+          "Open More Columns for the second article, clear Equal column width, and set the first column to 1.75 inches with 0.4 inch spacing. Add a line between.",
+          "Start a new column at the paragraph that begins with the word \"Remember\" using a column break.",
+          "Put the third article in two columns. Its columns end at very different heights; make them end at the same height.",
+          "Click at the start of the last section, \"Contact Us\", and use This point forward to put everything from there on in one column.",
+          "Remove the column break from step 4 and turn the first article back into one column."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Patient Newsletter.docx",
+        url: "/practice/word/columns/Lakeside%20Patient%20Newsletter.docx"
       }
     ]
   }
