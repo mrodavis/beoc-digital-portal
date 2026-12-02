@@ -75,38 +75,146 @@ export const excelModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Understanding Cells and Ranges",
+        heading: "Select cells and ranges",
         blocks: [
           {
-            type: "paragraph",
-            text: "A cell is the intersection of a row and column. A range is a group of selected cells."
+            type: "list",
+            items: [
+              "Click a cell to select it. It gets a green border and becomes the active cell.",
+              "Drag across cells, or click the first and Shift+click the last, to select a range.",
+              "Hold Ctrl and click or drag to add separate cells or ranges to the selection.",
+              "Click a column letter or row number to select the whole column or row.",
+              "Press Ctrl+A to select the whole block of data around the active cell; press it again for the entire sheet."
+            ]
           }
         ]
       },
       {
-        heading: "Insert and Delete Cells",
+        heading: "Enter and edit content",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select a cell and type. What you type appears in the cell and in the formula bar.",
+              "Press Enter to finish and move down, or Tab to finish and move right. Esc cancels."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "You can insert new cells or delete existing ones to reorganize worksheet data."
+            text: "To change part of an entry rather than retype it, double-click the cell or press F2, then edit inside the cell. Or click in the formula bar and edit there."
+          },
+          {
+            type: "paragraph",
+            text: "Excel decides as you type whether an entry is a number, a date or text. By default numbers and dates line up on the right of the cell and text on the left, which is a quick way to spot a number that Excel has stored as text."
+          },
+          {
+            type: "tip",
+            text: "To keep an entry exactly as typed, such as the part number 03-4521 that Excel would turn into a date, type an apostrophe first: '03-4521. The apostrophe does not show in the cell."
           }
         ]
       },
       {
-        heading: "Cut, Copy & Paste",
+        heading: "Clear versus delete",
         blocks: [
           {
             type: "paragraph",
-            text: "Use Cut, Copy, and Paste to move or duplicate data."
+            text: "Pressing Delete clears the contents of the selected cells but leaves the cells and their formatting in place. Home › Clear offers more: Clear All, Clear Formats, Clear Contents, Clear Comments and Notes, and Clear Hyperlinks."
+          },
+          {
+            type: "paragraph",
+            text: "Deleting cells is different: it removes the cells themselves and shifts the cells around them to fill the gap. Right-click and choose Delete, then pick Shift cells left, Shift cells up, Entire row or Entire column. Insert works the same way in reverse."
           }
         ]
       },
       {
-        heading: "Using the Fill Handle",
+        heading: "Cut, copy and paste",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the cells and press Ctrl+C to copy or Ctrl+X to cut. A moving dashed border marks them.",
+              "Click the top-left cell of where they should go.",
+              "Press Ctrl+V."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The dashed border stays after a copy so you can paste again; press Esc to clear it."
+          },
+          {
+            type: "paragraph",
+            text: "To move cells by dragging, point at the edge of the selection until the pointer becomes a four-headed arrow, then drag. Hold Ctrl while you drop to copy instead."
+          }
+        ]
+      },
+      {
+        heading: "Paste only what you need",
         blocks: [
           {
             type: "paragraph",
-            text: "The fill handle allows you to quickly copy data or create series."
+            text: "After pasting, the Paste Options button offers choices. Or use Home › Paste › Paste Special (Ctrl+Alt+V) for the full list:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Option",
+              "Pastes"
+            ],
+            rows: [
+              [
+                "Values",
+                "Results only, without formulas or formatting. Use it to freeze numbers before sending them on."
+              ],
+              [
+                "Formulas",
+                "The formulas, adjusted for their new position, without formatting"
+              ],
+              [
+                "Formatting",
+                "Only the look: fonts, fills, borders and number formats"
+              ],
+              [
+                "Transpose",
+                "Rows turned into columns and columns into rows"
+              ],
+              [
+                "Keep Source Column Widths",
+                "The contents plus the original column widths"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        heading: "The fill handle",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The small square at the bottom-right corner of a selection is the fill handle."
+          },
+          {
+            type: "list",
+            items: [
+              "Drag it to copy a cell's content into the cells you drag across.",
+              "Select two cells that start a pattern, such as 1 and 2, or Monday and Tuesday, and drag to continue the pattern.",
+              "Months, weekdays and dates continue automatically from a single cell.",
+              "Double-click the fill handle to fill down as far as the column next to it has data."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "After filling, the Auto Fill Options button lets you switch between Copy Cells, Fill Series and Fill Formatting Only."
+          }
+        ]
+      },
+      {
+        heading: "Flash Fill",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "When you type a pattern next to existing data, such as first names pulled out of a column of full names, Excel can finish it for you. Type the first one or two examples, then press Ctrl+E or choose Data › Flash Fill. Check the results; Flash Fill guesses from examples and can guess wrong on unusual entries."
           }
         ]
       },
@@ -132,6 +240,32 @@ export const excelModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, an order log that needs to be finished."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Order numbers stop at row 6. Continue the series down to the last order with the fill handle.",
+          "The first order date is filled in. Drag its fill handle down the Date column, then use Auto Fill Options to switch to Fill Weekdays.",
+          "In the Part No. column, enter the part number shown in the note at the top so Excel keeps it exactly as typed.",
+          "Clear only the formatting from the yellow cells, leaving the numbers in place. Then clear the contents of the cancelled order's quantity and price without deleting the cells.",
+          "Insert two blank rows above the row marked \"Rush\", then delete the empty column F between Quantity and Price.",
+          "Copy the totals column and paste it as values in the Billing column, then copy the header formatting onto the new header with Paste Special › Formats.",
+          "Copy the small table of vendors on the right and paste it transposed below the order log.",
+          "In the First Name column, type the first two first names from the Contact column, then use Flash Fill to finish the rest."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Order Log.xlsx",
+        url: "/practice/excel/cell-basics/Lakeside%20Order%20Log.xlsx"
       }
     ]
   },
@@ -177,83 +311,120 @@ export const excelModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Resizing Columns",
+        heading: "Change column width",
         blocks: [
           {
+            type: "list",
+            items: [
+              "Drag the right edge of a column's letter heading. A tip shows the width as you drag.",
+              "Double-click the right edge to AutoFit the column to its longest entry.",
+              "For an exact width, select the column and go to Home › Format › Column Width, then type a number."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "You can manually resize columns by dragging the boundary between column headers or use AutoFit to automatically adjust the width."
+            text: "Select several columns first to size them all at once. A cell filled with #### means the column is too narrow to show its number or date; widen it."
           }
         ]
       },
       {
-        heading: "Resizing Rows",
+        heading: "Change row height",
         blocks: [
           {
             type: "paragraph",
-            text: "Row height can be adjusted manually or through the Row Height command."
+            text: "Drag the bottom edge of a row number, double-click it to AutoFit, or use Home › Format › Row Height. Rows usually adjust themselves to fit the font, but a row you sized by hand stays that size until you AutoFit it."
           }
         ]
       },
       {
-        heading: "Wrap Text",
+        heading: "Wrap text",
         blocks: [
           {
             type: "paragraph",
-            text: "Wrap Text allows content to appear on multiple lines within a single cell instead of expanding the column width."
+            text: "Long text spills into the next cell if it is empty and is cut off if it is not. Select the cells and click Home › Wrap Text to break the text into lines inside the cell. The row grows to fit. To start a new line at an exact spot inside a cell, press Alt+Enter while typing."
           }
         ]
       },
       {
-        heading: "Inserting Rows and Columns",
+        heading: "Insert and delete rows and columns",
         blocks: [
           {
+            type: "list",
+            items: [
+              "Right-click a row number and choose Insert to add a row above it, or Delete to remove it.",
+              "Right-click a column letter and choose Insert to add a column to its left, or Delete to remove it.",
+              "Select several rows or columns first to insert or delete that many at once.",
+              "Home › Insert and Home › Delete do the same."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "You can insert new rows or columns using the Insert command from the Home tab."
+            text: "Formulas that refer to cells in a moved row or column adjust automatically. A formula that pointed at a deleted cell shows #REF!."
           }
         ]
       },
       {
-        heading: "Deleting Rows and Columns",
+        heading: "Hide and unhide",
         blocks: [
           {
             type: "paragraph",
-            text: "Rows and columns can be deleted using the Delete command or right-click menu."
+            text: "Right-click a column letter or row number and choose Hide. The column or row disappears, and a doubled line marks where it was. To bring it back, select the columns or rows on both sides of the hidden one, right-click and choose Unhide."
+          },
+          {
+            type: "paragraph",
+            text: "Hidden data is still in the file and still counts in formulas. Hiding is for tidying a view, not for keeping a secret."
           }
         ]
       },
       {
-        heading: "Hiding and Unhiding Rows and Columns",
+        heading: "Move rows and columns",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the row or column and press Ctrl+X.",
+              "Right-click the row or column where it should go and choose Insert Cut Cells."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Rows and columns can be hidden to temporarily remove them from view without deleting data."
+            text: "The cut row or column slides in, and the others move over to make room. Or hold Shift and drag the selection's border to the new spot."
           }
         ]
       },
       {
-        heading: "Moving Rows and Columns",
+        heading: "Merge cells, or center across them",
         blocks: [
           {
             type: "paragraph",
-            text: "Rows and columns can be moved using Cut and Insert Cut Cells."
+            text: "Merge & Center joins cells into one and centers the content. It is tempting for titles, but merged cells get in the way of sorting, filtering, copying and selecting columns."
+          },
+          {
+            type: "paragraph",
+            text: "A better choice for a title over a table is Center Across Selection:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the title cell and the cells it should span.",
+              "Press Ctrl+1 to open Format Cells and go to the Alignment tab.",
+              "Set Horizontal to Center Across Selection and click OK."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The title looks centered but every cell stays separate."
           }
         ]
       },
       {
-        heading: "Merge & Center vs Center Across Selection",
+        heading: "Select the whole sheet",
         blocks: [
           {
             type: "paragraph",
-            text: "Merge & Center combines cells into one. Center Across Selection centers text without merging cells."
-          }
-        ]
-      },
-      {
-        heading: "Selecting All Cells",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Click the Select All button to highlight the entire worksheet at once."
+            text: "Click the triangle in the top-left corner where the column letters meet the row numbers, or press Ctrl+A twice. Useful for setting one column width across the whole sheet or clearing all formatting."
           }
         ]
       },
@@ -279,6 +450,32 @@ export const excelModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, an inventory list that is hard to read."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "AutoFit every column at once, then set the Description column to a width of exactly 40.",
+          "Wrap the text in the Notes column so every note is fully visible. Add a line break with Alt+Enter after the first sentence of the longest note.",
+          "The title at the top is merged across the table. Unmerge it and use Center Across Selection instead.",
+          "Insert a column before Unit Cost titled \"Location\" and fill in \"Shelf A\" for the first three items.",
+          "Delete the Old Code column and the row marked \"Discontinued\".",
+          "Move the last row so it sits right under the header row, using Insert Cut Cells.",
+          "Hide the Unit Cost column. Write the total of that column using the status bar, then unhide it.",
+          "Set the header row's height to 28 and center its text vertically."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Inventory List.xlsx",
+        url: "/practice/excel/modifying-columns-rows-and-cells/Lakeside%20Inventory%20List.xlsx"
       }
     ]
   },
@@ -319,83 +516,107 @@ export const excelModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Changing Font Type",
+        heading: "Font, size and emphasis",
         blocks: [
           {
             type: "paragraph",
-            text: "You can change the font type from the Font group on the Home tab."
+            text: "Select the cells, then use the Font group on the Home tab: font, size, Increase Font Size and Decrease Font Size, Bold (Ctrl+B), Italic (Ctrl+I) and Underline (Ctrl+U). Formatting applies to everything in the selected cells."
           }
         ]
       },
       {
-        heading: "Changing Font Size",
+        heading: "Font color and fill color",
         blocks: [
           {
             type: "paragraph",
-            text: "You can choose a font size from the dropdown or use the Increase and Decrease Font Size buttons."
+            text: "**Font Color** colors the text. **Fill Color** (the paint bucket) shades the cell behind it. Choose from Theme Colors so the colors follow the workbook's theme, or Standard Colors for colors that never change. No Fill removes shading."
+          },
+          {
+            type: "paragraph",
+            text: "Keep fills light enough for dark text to read clearly, and remember that a worksheet printed in black and white turns every color gray."
           }
         ]
       },
       {
-        heading: "Bold, Italic, and Underline",
+        heading: "Borders",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the cells.",
+              "Open the arrow beside the Borders button in the Font group.",
+              "Choose a border such as Bottom Border, All Borders, Outside Borders or Thick Box Border."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Use Bold, Italic, and Underline to emphasize important text."
+            text: "More Borders opens the Border tab of Format Cells, where you choose line style and color first, then click the edges to apply them. The gray gridlines you see on screen do not print unless you turn on Print under Gridlines on the Page Layout tab."
           }
         ]
       },
       {
-        heading: "Changing Font Color",
+        heading: "Alignment",
         blocks: [
           {
             type: "paragraph",
-            text: "Font color can be changed using Theme Colors or Standard Colors."
+            text: "The Alignment group controls where content sits in its cell:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Control",
+              "Choices"
+            ],
+            rows: [
+              [
+                "Horizontal",
+                "Align Left, Center, Align Right"
+              ],
+              [
+                "Vertical",
+                "Top Align, Middle Align, Bottom Align"
+              ],
+              [
+                "Orientation",
+                "Angle text or turn it sideways, useful for narrow column headers"
+              ],
+              [
+                "Indent",
+                "Increase Indent or Decrease Indent moves content in from the edge"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Numbers read best right-aligned so the place values line up. Headers usually look best centered over their column."
           }
         ]
       },
       {
-        heading: "Applying Fill Color",
+        heading: "Cell styles",
         blocks: [
           {
             type: "paragraph",
-            text: "Fill color changes the background color of selected cells."
+            text: "Home › Cell Styles offers named formatting such as Title, Heading 1, Total, Good, Bad, Neutral, Input and Note. Like styles in Word, they keep a workbook consistent; right-click a style and choose Modify to change it everywhere it is used."
           }
         ]
       },
       {
-        heading: "Applying Borders",
+        heading: "Format Painter and the Format Cells dialog",
         blocks: [
           {
             type: "paragraph",
-            text: "Borders help define data tables and improve readability."
-          }
-        ]
-      },
-      {
-        heading: "Using Cell Styles",
-        blocks: [
+            text: "**Format Painter** copies the look of one cell to others: select the cell, click Format Painter, then drag across the target cells. Double-click it to paint several ranges, and press Esc to stop."
+          },
           {
             type: "paragraph",
-            text: "Excel provides built-in cell styles for quick formatting."
-          }
-        ]
-      },
-      {
-        heading: "Horizontal Alignment",
-        blocks: [
+            text: "**Format Cells** (Ctrl+1) holds every formatting option in one dialog box, on the Number, Alignment, Font, Border, Fill and Protection tabs."
+          },
           {
-            type: "paragraph",
-            text: "Horizontal alignment positions text left, center, or right within a cell."
-          }
-        ]
-      },
-      {
-        heading: "Vertical Alignment",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Vertical alignment positions text at the top, middle, or bottom of a cell."
+            type: "callout",
+            variant: "warning",
+            text: "Never let color alone carry meaning. If red fill means over budget, also add a word such as \"Over\" or a symbol in a status column, so the message survives printing in black and white and reaches readers who cannot tell red from green."
           }
         ]
       },
@@ -421,6 +642,32 @@ export const excelModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a monthly budget with no formatting."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Apply the Title cell style to the title and the Heading 2 style to the subtitle.",
+          "Make the header row bold, give it a light theme-color fill, and center it horizontally and vertically.",
+          "Turn the long header \"Budgeted Amount This Month\" to an angle so the column can be narrower.",
+          "Give the table thin inside borders and a thick outside border, using More Borders to make the outside border dark blue.",
+          "Apply the Total cell style to the totals row.",
+          "Indent the item names under each category one step.",
+          "Two rows are over budget. Add the word \"Over\" in the Status column for each, and give those rows a light fill. Use Format Painter to copy the first row's formatting to the second.",
+          "Print preview the sheet in black and white, if your printer settings allow, and check that the over-budget rows are still clear."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Monthly Budget.xlsx",
+        url: "/practice/excel/formatting-cells/Lakeside%20Monthly%20Budget.xlsx"
       }
     ]
   },
@@ -498,65 +745,123 @@ export const excelModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "General Format vs Specific Formats",
+        heading: "Stored value versus displayed value",
         blocks: [
           {
             type: "paragraph",
-            text: "By default, Excel uses the General format. This does not apply any special formatting such as currency symbols, percentage signs, or date styling."
+            text: "A number format changes how a value looks, not what it is. If a cell holds 18.4567 and is formatted to show no decimals, it displays 18, but calculations still use 18.4567. Click the cell and look at the formula bar to see the stored value."
           }
         ]
       },
       {
-        heading: "Applying Date Formats",
+        heading: "Apply a number format",
         blocks: [
           {
             type: "paragraph",
-            text: "Dates can be formatted as Short Date, Long Date, or customized through the Format Cells dialog box."
+            text: "Select the cells, then open the Number Format list in the Number group on the Home tab:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Format",
+              "Shows 1234.5 as",
+              "Use it for"
+            ],
+            rows: [
+              [
+                "General",
+                "1234.5",
+                "No specific format. Excel's default."
+              ],
+              [
+                "Number",
+                "1234.50",
+                "Quantities and measurements"
+              ],
+              [
+                "Currency",
+                "$1,234.50",
+                "Money, with the symbol next to the number"
+              ],
+              [
+                "Accounting",
+                "$ 1,234.50",
+                "Money in columns, with symbols lined up at the left edge and zeros shown as dashes"
+              ],
+              [
+                "Short Date / Long Date",
+                "5/18/1903 / Monday, May 18, 1903",
+                "Dates (this number happens to be a date in 1903)"
+              ],
+              [
+                "Percentage",
+                "123450.00%",
+                "Rates and shares, where 0.15 means 15%"
+              ],
+              [
+                "Text",
+                "1234.5",
+                "Codes and ID numbers that should never be calculated"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The buttons below the list apply Accounting, Percent Style and Comma Style in one click. Increase Decimal and Decrease Decimal show more or fewer decimal places."
           }
         ]
       },
       {
-        heading: "Currency and Accounting Formats",
+        heading: "How dates work",
         blocks: [
           {
             type: "paragraph",
-            text: "Currency format adds a currency symbol and decimal places. Accounting format aligns currency symbols and decimal points for professional financial reports."
+            text: "Excel stores a date as a whole number counting days from January 1, 1900, and a time as a fraction of a day. That is why you can subtract one date from another to get the number of days between them. If a date suddenly shows as a number like 46357, its format was changed to General or Number; apply a date format to see it as a date again."
           }
         ]
       },
       {
-        heading: "Decimal Places and Rounding",
+        heading: "Percentages",
         blocks: [
           {
             type: "paragraph",
-            text: "Use Increase Decimal and Decrease Decimal to control how many decimal places are displayed."
+            text: "Percentage format multiplies the stored value by 100 for display. So 0.075 shows as 7.5%. Two common surprises:"
+          },
+          {
+            type: "list",
+            items: [
+              "Formatting a cell that already holds 7.5 as a percentage shows 750%. The stored value was 7.5, not 0.075.",
+              "Typing 7.5 into a cell that is already formatted as a percentage shows 7.5%, because Excel divides by 100 for you as you type."
+            ]
           }
         ]
       },
       {
-        heading: "Understanding Percentage Format",
+        heading: "Rounding: display versus math",
         blocks: [
           {
             type: "paragraph",
-            text: "Percentage format multiplies a value by 100 and adds a percent symbol. For example, typing 0.05 and applying Percentage becomes 5%."
+            text: "Decrease Decimal only changes the display. A column of amounts that each display as whole dollars can add up to a total that looks a few dollars off, because the hidden cents still count. When the math itself needs rounded numbers, use the ROUND function: =ROUND(C4,0) rounds C4 to a whole number, and =ROUND(C4,2) to cents."
           }
         ]
       },
       {
-        heading: "How Formatting Affects Calculations",
+        heading: "Custom formats and leading zeros",
         blocks: [
           {
             type: "paragraph",
-            text: "Formatting changes how data is displayed, but it does not change the underlying value. Understanding this is critical for accurate calculations."
-          }
-        ]
-      },
-      {
-        heading: "Real-World Example: Customer Invoice",
-        blocks: [
+            text: "Excel drops leading zeros from numbers, so the account number 004417 becomes 4417. Two fixes:"
+          },
+          {
+            type: "list",
+            items: [
+              "Format the cells as Text before typing, so Excel stores exactly what you type.",
+              "Or keep it a number and use a custom format. Press Ctrl+1, choose Custom, and type 000000 as the type. Every number shows with six digits, padded with zeros."
+            ]
+          },
           {
             type: "paragraph",
-            text: "In professional documents like invoices, proper number formatting ensures totals, tax rates, and currency values are displayed correctly."
+            text: "Custom formats can also add words: 0 \"boxes\" shows 12 as 12 boxes while the cell still holds the number 12."
           }
         ]
       },
@@ -582,6 +887,31 @@ export const excelModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, an invoice list where every number is in General format."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Format the report date at the top as Long Date.",
+          "Most invoice dates show as dates, but a few show as five-digit numbers. Format the whole column as Short Date, and explain in one sentence why those few looked that way.",
+          "Format the amounts in Accounting format and the balance column in Currency.",
+          "The discount column holds decimals like 0.075. Format it as a percentage with one decimal place.",
+          "One discount was typed as 10 instead of 0.10. Find it, fix the stored value, and check that it displays as 10.0%.",
+          "The account numbers lost their leading zeros. Use a custom format so every account number shows six digits.",
+          "Show the amounts with no decimals, then compare the total shown to the sum on the status bar. Add a column that uses ROUND so the rounded amounts are what gets totaled."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Invoice List.xlsx",
+        url: "/practice/excel/understanding-number-formats/Lakeside%20Invoice%20List.xlsx"
       }
     ]
   },
@@ -684,77 +1014,152 @@ export const excelModule2Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is a Formula?",
+        heading: "What a formula is",
         blocks: [
           {
             type: "paragraph",
-            text: "A formula is an equation that performs calculations in a worksheet. All formulas in Excel must begin with an equals sign (=)."
+            text: "A formula is a calculation in a cell. It always starts with an equal sign. The cell shows the result; the formula bar shows the formula."
+          },
+          {
+            type: "table",
+            columns: [
+              "Operator",
+              "Meaning",
+              "Example"
+            ],
+            rows: [
+              [
+                "+",
+                "Add",
+                "=C2+D2"
+              ],
+              [
+                "-",
+                "Subtract",
+                "=C2-D2"
+              ],
+              [
+                "*",
+                "Multiply",
+                "=C2*D2"
+              ],
+              [
+                "/",
+                "Divide",
+                "=C2/D2"
+              ],
+              [
+                "^",
+                "Raise to a power",
+                "=C2^2"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Excel can add, subtract, multiply, divide, and calculate exponents using standard mathematical operators."
+            text: "Excel calculates in the standard order: anything in parentheses first, then powers, then multiplication and division, then addition and subtraction. =2+3*4 is 14; =(2+3)*4 is 20."
           }
         ]
       },
       {
-        heading: "Understanding Cell References",
+        heading: "Use cell references, not typed numbers",
         blocks: [
           {
             type: "paragraph",
-            text: "Instead of typing numbers directly into formulas, Excel typically uses cell references. A cell reference identifies the location of data in the worksheet, such as A1 or D10."
+            text: "=C2*D2 multiplies whatever is in C2 by whatever is in D2. If either number changes, the result updates automatically. A formula with typed numbers, such as =12*4.5, never updates; it is just a calculator result that has been saved. Put each number in its own cell and refer to the cell."
+          }
+        ]
+      },
+      {
+        heading: "Build a formula by pointing",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the cell for the result and type =.",
+              "Click the first cell you want to use. Its address appears in the formula, and the cell gets a colored border.",
+              "Type an operator, such as *.",
+              "Click the next cell.",
+              "Press Enter."
+            ]
           },
           {
             type: "paragraph",
-            text: "Using references allows formulas to automatically update when the referenced data changes."
+            text: "Pointing avoids typing mistakes like C12 when you meant C21."
           }
         ]
       },
       {
-        heading: "Creating a Basic Formula",
+        heading: "Edit a formula",
         blocks: [
           {
             type: "paragraph",
-            text: "To create a formula, select the cell where you want the result to appear, type an equals sign (=), then enter the cell references and operator."
+            text: "Double-click the cell or press F2 to edit it in the cell, or click in the formula bar. The cells the formula uses are outlined in color. Drag an outline to a different cell to change that reference. Press Enter to save the change or Esc to cancel it."
+          }
+        ]
+      },
+      {
+        heading: "Copy a formula down a column",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the cell with the formula.",
+              "Drag the fill handle down, or double-click it to fill as far as the data next to it goes."
+            ]
           },
           {
             type: "paragraph",
-            text: "In this example, we calculate a total budget by adding two cells together."
+            text: "Excel adjusts the references for each row: =C2*D2 in row 2 becomes =C3*D3 in row 3. These are called relative references; the Relative and Absolute Cell References lesson shows how to stop a reference from changing."
           }
         ]
       },
       {
-        heading: "Editing a Formula",
+        heading: "Check your formulas",
         blocks: [
           {
             type: "paragraph",
-            text: "To modify a formula, select the cell and click inside the formula bar, or double-click the cell to edit directly."
+            text: "Formulas › Show Formulas, or Ctrl+` (the key above Tab), switches the whole sheet to show formulas instead of results. Use it to scan for typed numbers and inconsistent formulas. Press it again to go back."
           }
         ]
       },
       {
-        heading: "Using the Point-and-Click Method",
+        heading: "Common error values",
         blocks: [
           {
-            type: "paragraph",
-            text: "Instead of typing cell addresses manually, you can click the cells you want to include in the formula. This reduces errors and increases accuracy."
-          }
-        ]
-      },
-      {
-        heading: "Copying Formulas with the Fill Handle",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Formulas can be copied to adjacent cells using the fill handle. This small square appears in the bottom-right corner of a selected cell."
-          }
-        ]
-      },
-      {
-        heading: "Practical Invoice Example",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "In real-world spreadsheets, formulas are often used to calculate totals such as invoices, budgets, or payroll."
+            type: "table",
+            columns: [
+              "Error",
+              "Usually means"
+            ],
+            rows: [
+              [
+                "#####",
+                "The column is too narrow to show the result. Widen it."
+              ],
+              [
+                "#DIV/0!",
+                "The formula divides by zero or by an empty cell"
+              ],
+              [
+                "#VALUE!",
+                "The formula uses text where it needs a number"
+              ],
+              [
+                "#NAME?",
+                "Excel does not recognize a name, often a misspelled function"
+              ],
+              [
+                "#REF!",
+                "A cell the formula used was deleted"
+              ],
+              [
+                "#N/A",
+                "A lookup could not find what it was looking for"
+              ]
+            ]
           }
         ]
       },
@@ -780,6 +1185,31 @@ export const excelModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a supply order with no formulas yet."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "In the first Line Total cell, build a formula by pointing that multiplies quantity by unit price. Copy it down the column with a double-click on the fill handle.",
+          "Build a Subtotal formula that adds the line totals. Do not use a function yet; use + between cells, then check your answer against the status bar.",
+          "Calculate the delivery fee using the rate in the yellow cell, and add a Total formula.",
+          "The cell next to \"Discount\" holds a typed number instead of a formula. Replace it with a formula that takes 5 percent of the subtotal.",
+          "Change two unit prices and confirm every total updates.",
+          "Use Show Formulas to check your work. Every total on the sheet should be a formula, not a typed number.",
+          "The Average Cost per Item cell shows an error value. Write down which error it is and what caused it, then fix it by entering the number of items in the Number of items cell."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Supply Order.xlsx",
+        url: "/practice/excel/intro-to-formulas/Lakeside%20Supply%20Order.xlsx"
       }
     ]
   }

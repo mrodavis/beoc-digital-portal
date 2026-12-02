@@ -42,132 +42,95 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Introduction",
+        heading: "Why use more than one sheet",
         blocks: [
           {
             type: "paragraph",
-            text: "Every workbook contains at least one worksheet by default. When working with large amounts of data, you can create multiple worksheets to better organize your information and make it easier to manage."
+            text: "Separate sheets keep different kinds of information apart: raw data on one, calculations on another, a summary or chart on a third. A common layout is one sheet per month or per location, with a summary sheet that pulls the totals together. Nobody has to wonder which block of cells is the real data."
+          }
+        ]
+      },
+      {
+        heading: "Add, rename and color sheets",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Add:** click the plus sign to the right of the sheet tabs. The new sheet appears after the current one. Shift+F11 inserts one before it.",
+              "**Rename:** double-click the tab, type a new name and press Enter. Short, clear names like \"Jan\" or \"Summary\" make formulas easier to read.",
+              "**Color:** right-click the tab and choose Tab Color. Use color to group related sheets, such as all the monthly sheets in one color."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Move and copy sheets",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Drag a tab left or right to move the sheet. A small black triangle shows where it will land.",
+              "Hold Ctrl while you drag to drop a copy instead.",
+              "Right-click a tab and choose Move or Copy for more control. Pick the position from the list, check Create a copy if you want a duplicate, and use To book to send the sheet to a different open workbook."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Hide and delete sheets",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Right-click a tab and choose Hide to tuck a sheet away, or Unhide to bring a hidden sheet back. Hidden sheets are still in the file and anyone can unhide them."
           },
           {
             type: "paragraph",
-            text: "You can also group worksheets together to make changes to multiple sheets at the same time."
+            text: "Right-click a tab and choose Delete to remove a sheet. Excel asks for confirmation if the sheet has data. Deleting a sheet cannot be undone with Ctrl+Z, so check twice."
           }
         ]
       },
       {
-        heading: "Insert a New Worksheet",
-        blocks: [
-          {
-            type: "list",
-            ordered: true,
-            items: [
-              "Select the New Sheet (+) button just to the right of the sheet tabs at the bottom of the window.",
-              "A new blank worksheet will appear."
-            ]
-          }
-        ]
-      },
-      {
-        heading: "Copy a Worksheet",
+        heading: "Move between sheets",
         blocks: [
           {
             type: "paragraph",
-            text: "Excel allows you to duplicate an existing worksheet without copying and pasting content manually."
-          },
-          {
-            type: "list",
-            ordered: true,
-            items: [
-              "Right-click the worksheet you want to copy.",
-              "Select Move or Copy.",
-              "Choose where the sheet should appear.",
-              "Check Create a copy and click OK."
-            ]
+            text: "Click a tab, or press Ctrl+Page Down and Ctrl+Page Up. When there are too many tabs to see, right-click the arrows at the left end of the tab bar for a list of every sheet, and pick one."
           }
         ]
       },
       {
-        heading: "Rename a Worksheet",
-        blocks: [
-          {
-            type: "list",
-            ordered: true,
-            items: [
-              "Right-click the worksheet tab.",
-              "Select Rename.",
-              "Type the desired name and press Enter."
-            ]
-          }
-        ]
-      },
-      {
-        heading: "Move a Worksheet",
-        blocks: [
-          {
-            type: "list",
-            ordered: true,
-            items: [
-              "Click and drag the worksheet tab.",
-              "Release when the black arrow appears in the desired location."
-            ]
-          }
-        ]
-      },
-      {
-        heading: "Change Worksheet Tab Color",
-        blocks: [
-          {
-            type: "list",
-            ordered: true,
-            items: [
-              "Right-click the worksheet tab.",
-              "Hover over Tab Color.",
-              "Select the desired color."
-            ]
-          }
-        ]
-      },
-      {
-        heading: "Delete a Worksheet",
-        blocks: [
-          {
-            type: "list",
-            ordered: true,
-            items: [
-              "Right-click the worksheet tab.",
-              "Select Delete."
-            ]
-          }
-        ]
-      },
-      {
-        heading: "Switching Between Worksheets",
+        heading: "Group sheets to edit them together",
         blocks: [
           {
             type: "paragraph",
-            text: "You can click worksheet tabs to switch between sheets. For large workbooks, right-click the scroll arrows in the lower-left corner to see a list of all worksheets."
-          }
-        ]
-      },
-      {
-        heading: "Grouping and Ungrouping Worksheets",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Grouping worksheets allows you to make changes to multiple sheets at the same time."
+            text: "When several sheets share the same layout, you can change them all at once."
           },
           {
             type: "list",
             ordered: true,
             items: [
-              "Hold the Ctrl key.",
-              "Click each worksheet tab you want to group.",
-              "Release Ctrl once selected."
+              "Click the first tab, then Shift+click the last tab to select the sheets between them, or Ctrl+click to pick individual sheets.",
+              "The title bar shows Group. Anything you type or format now happens on every grouped sheet, in the same cells.",
+              "To ungroup, click any tab that is not in the group, or right-click a tab and choose Ungroup Sheets."
             ]
           },
           {
+            type: "callout",
+            variant: "warning",
+            text: "Always ungroup as soon as you finish. While sheets are grouped, typing on one sheet overwrites the same cells on all the others."
+          }
+        ]
+      },
+      {
+        heading: "Refer to other sheets in formulas",
+        blocks: [
+          {
             type: "paragraph",
-            text: "To ungroup worksheets, right-click any grouped tab and select Ungroup Sheets."
+            text: "A formula can use a cell from another sheet. Type = and then click the other sheet's tab and the cell, and press Enter. Excel writes a reference like =Jan!B8. A sheet name with spaces is written in single quotes: ='Jan Orders'!B8."
+          },
+          {
+            type: "paragraph",
+            text: "To add the same cell across a run of sheets, use a 3-D reference: =SUM(Jan:Mar!B8) adds B8 on Jan, Mar and every sheet between them."
           }
         ]
       },
@@ -193,6 +156,31 @@ export const excelModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook. It has a sheet for each of three months, a Summary sheet and an old sheet nobody uses."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Group the three monthly sheets and, in one step, make their header rows bold with a light fill. Ungroup them and check each sheet.",
+          "Rename the monthly sheets \"Jan\", \"Feb\" and \"Mar\", and give all three the same tab color.",
+          "Use Move or Copy to make a copy of the Mar sheet at the end, rename it \"Apr\", and clear its numbers while keeping the headers and formulas.",
+          "On the Summary sheet, show each month's total with a formula that refers to the total cell on that month's sheet.",
+          "Add a Quarter Total on the Summary sheet with a 3-D SUM across Jan to Mar.",
+          "Move the Summary sheet so it is the first tab.",
+          "Hide the Old Notes sheet, then decide whether it should be deleted instead. Delete it if nothing on it is needed, and explain your decision in one sentence."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Quarterly Supply Tracker.xlsx",
+        url: "/practice/excel/working-with-multiple-worksheets/Lakeside%20Quarterly%20Supply%20Tracker.xlsx"
       }
     ]
   },
@@ -234,55 +222,99 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Use Find & Replace?",
+        heading: "Find data",
         blocks: [
           {
-            type: "paragraph",
-            text: "When working with large datasets, manually scanning for errors or repeated values can be time-consuming. Excel’s Find and Replace tools allow you to quickly locate and update content across a worksheet or an entire workbook."
-          }
-        ]
-      },
-      {
-        heading: "Using the Find Command",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To locate specific content, go to the Home tab, click Find & Select, then choose Find. You can also press Ctrl + F on your keyboard."
+            type: "list",
+            ordered: true,
+            items: [
+              "Press Ctrl+F, or go to Home › Find & Select › Find.",
+              "Type what you are looking for in Find what.",
+              "Click Find Next to jump to each match in turn, or Find All to list every match at the bottom of the box, with the sheet, cell, value and formula for each. Click a result to go to that cell."
+            ]
           },
           {
             type: "paragraph",
-            text: "Enter the text you want to search for in the Find what field. Click Find Next to locate one instance at a time or Find All to display every match."
+            text: "To search only part of a sheet, select that range before you open Find."
           }
         ]
       },
       {
-        heading: "Advanced Search Options",
+        heading: "Search options",
         blocks: [
           {
             type: "paragraph",
-            text: "Click Options to expand advanced search settings such as Match Case, Match Entire Cell Contents, and choosing whether to search within the current sheet or the entire workbook."
-          }
-        ]
-      },
-      {
-        heading: "Using Replace",
-        blocks: [
+            text: "Click Options in the Find and Replace box:"
+          },
           {
-            type: "paragraph",
-            text: "If you need to correct repeated mistakes or update values, use Replace. From the Home tab, click Find & Select, then choose Replace."
+            type: "table",
+            columns: [
+              "Option",
+              "What it does"
+            ],
+            rows: [
+              [
+                "Within",
+                "Sheet searches the current sheet; Workbook searches every sheet"
+              ],
+              [
+                "Search",
+                "Goes across By Rows or down By Columns"
+              ],
+              [
+                "Look in",
+                "Formulas searches what is typed in cells, including formulas; Values searches the results you see; Notes and Comments search those"
+              ],
+              [
+                "Match case",
+                "Matches capital and small letters exactly"
+              ],
+              [
+                "Match entire cell contents",
+                "Finds only cells that contain exactly what you typed and nothing else"
+              ],
+              [
+                "Format",
+                "Finds cells with particular formatting, such as red text or a yellow fill"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Enter the text to find in the Find what field and the replacement text in the Replace with field. Use Replace to update one instance at a time."
+            text: "Wildcards help when you are not sure of the exact text: an asterisk stands for any number of characters (Bay* finds Bay Fasteners and Bayside) and a question mark for one character (gr?y finds gray and grey). To find an actual asterisk or question mark, put a tilde before it: ~*."
           }
         ]
       },
       {
-        heading: "Using Replace All",
+        heading: "Replace data",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Press Ctrl+H, or go to Home › Find & Select › Replace.",
+              "Type the old text in Find what and the new text in Replace with.",
+              "Set the options you need, such as Match entire cell contents.",
+              "Click Find Next and Replace to change matches one at a time, or Replace All to change them all at once."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Replace All tells you how many changes it made. Read the number: if it is higher than you expected, press Ctrl+Z and narrow the search."
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "Replace also changes text inside formulas. Replacing \"Q1\" with \"Quarter 1\", for example, can break a formula that refers to a sheet named Q1. Check with Find All before you replace."
+          }
+        ]
+      },
+      {
+        heading: "When Find and Replace is the wrong tool",
         blocks: [
           {
             type: "paragraph",
-            text: "Replace All updates every matching instance automatically. Use this option carefully, as it does not allow you to review changes individually."
+            text: "Find and Replace fixes text that is consistently wrong. It is not good at messy data, such as names typed in five different ways or extra spaces at the end of entries. For those, the cleanup functions such as TRIM and PROPER, Flash Fill, or a drop-down list made with data validation work better, and data validation stops the mess from coming back."
           }
         ]
       },
@@ -308,6 +340,31 @@ export const excelModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a vendor and order list kept by several people over a year."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Use Find All to list every cell that contains \"Supply\" anywhere in the workbook. Write down how many sheets they are on.",
+          "Use a wildcard to find every vendor whose name starts with the same first word as the first vendor on the list.",
+          "The abbreviation \"NS\" should become \"North Shore\", but only where a cell contains exactly \"NS\". Replace it without changing cells like \"NS-204\".",
+          "Replace \"e-mail\" with \"email\" one match at a time with Find Next and Replace, skipping the one that is part of a website address.",
+          "Find every cell with red text using Format, and replace the formatting with black text and a yellow fill.",
+          "The Summary sheet refers to a sheet named \"Old\". Rename that sheet and use Find with Look in set to Formulas to confirm the formulas updated by themselves.",
+          "Write down the count from each Replace All and compare it with what you expected."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Vendor and Order List.xlsx",
+        url: "/practice/excel/find-and-replace/Lakeside%20Vendor%20and%20Order%20List.xlsx"
       }
     ]
   },
@@ -348,64 +405,109 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Use Spell Check?",
+        heading: "Run spell check",
         blocks: [
           {
-            type: "paragraph",
-            text: "Before sharing a workbook, it’s important to check for spelling errors. Excel includes a built-in Spell Check tool that scans your worksheet for misspelled words."
-          },
-          {
-            type: "paragraph",
-            text: "Unlike Microsoft Word, Excel does not check grammar or spelling as you type. Spell Check must be run manually."
-          }
-        ]
-      },
-      {
-        heading: "Running Spell Check",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To begin spell check, go to the Review tab and click Spelling."
-          },
-          {
-            type: "paragraph",
-            text: "The Spelling dialog box will appear. Excel will highlight words that are not found in the dictionary and provide suggestions."
-          }
-        ]
-      },
-      {
-        heading: "Correcting Spelling Errors",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Select the correct spelling from the Suggestions list and click Change to fix the error. Use Change All to correct every instance of that word in the worksheet."
-          }
-        ]
-      },
-      {
-        heading: "Ignoring or Adding Words",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Spell Check may flag names or brand terms that are actually correct. You can choose Ignore Once, Ignore All, or Add to Dictionary."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in cell A1 so the check starts at the top. (It starts at the active cell and wraps around.)",
+              "Go to Review › Spelling, or press F7.",
+              "For each word Excel questions, choose one of the buttons described below.",
+              "Excel tells you when the check is complete."
+            ]
           },
           {
             type: "list",
-            ordered: false,
             items: [
-              "Ignore Once – Skips this instance.",
-              "Ignore All – Skips all instances in the worksheet.",
-              "Add to Dictionary – Saves the word so Excel won’t flag it again."
+              "**Change** uses the selected suggestion; **Change All** fixes every copy of the word.",
+              "**Ignore Once** or **Ignore All** leaves it as it is.",
+              "**Add to Dictionary** is for a correct word Excel does not know, such as a product or company name, so it is never flagged again.",
+              "**AutoCorrect** fixes the word now and every time you mistype it the same way in future."
             ]
+          },
+          {
+            type: "paragraph",
+            text: "Spell check covers the active sheet only. To check several sheets, group them first by Ctrl+clicking their tabs, then run it."
+          },
+          {
+            type: "paragraph",
+            text: "Spell check reads text in cells, comments and charts, but not inside formulas."
           }
         ]
       },
       {
-        heading: "Spell Check Complete",
+        heading: "What spell check cannot catch",
         blocks: [
           {
             type: "paragraph",
-            text: "After Excel finishes reviewing the worksheet, a confirmation message will appear."
+            text: "Every word in a workbook can be spelled correctly while the numbers are badly wrong: a quantity of 1200 instead of 120, a date in the wrong year, a price in the wrong column. Spell check knows nothing about numbers. Data validation does."
+          }
+        ]
+      },
+      {
+        heading: "Limit what can be typed with data validation",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Data validation lets you set rules for a cell, so wrong entries are refused before they cause trouble."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the cells, such as a quantity column.",
+              "Go to Data › Data Validation.",
+              "On the Settings tab, choose what to Allow:"
+            ]
+          },
+          {
+            type: "table",
+            columns: [
+              "Allow",
+              "Use it for"
+            ],
+            rows: [
+              [
+                "Whole number",
+                "Quantities, with a minimum and maximum"
+              ],
+              [
+                "Decimal",
+                "Prices or measurements"
+              ],
+              [
+                "List",
+                "A drop-down menu of choices, typed with commas or taken from a range of cells"
+              ],
+              [
+                "Date",
+                "Dates within a sensible range"
+              ],
+              [
+                "Text length",
+                "Codes that must be a certain number of characters"
+              ]
+            ]
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "On the Input Message tab, type a short message that appears when someone selects the cell, such as \"Enter 1 to 500.\"",
+              "On the Error Alert tab, choose a style and write the message for a wrong entry. Stop refuses the entry; Warning and Information let the person keep it after a warning.",
+              "Click OK."
+            ],
+            start: 4
+          }
+        ]
+      },
+      {
+        heading: "Find mistakes that are already there",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Validation only checks new entries. To find existing values that break the rule, go to Data › Data Validation › Circle Invalid Data. Excel draws red circles around them. Clear Validation Circles removes the circles once you have fixed the values."
           }
         ]
       },
@@ -431,6 +533,31 @@ export const excelModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a supply request with spelling mistakes on two sheets and a few impossible numbers."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Group both sheets and run spell check once to check them together. Correct the real mistakes.",
+          "One word is a correct product name that Excel flags. Add it to the dictionary.",
+          "One mistake appears several times. Fix it with Change All, and add an AutoCorrect entry so it fixes itself if anyone types it again.",
+          "Add data validation to the Quantity column: whole numbers from 1 to 250, with an input message and a Stop error alert you write yourself.",
+          "Make the Department column a drop-down list using the department names in the Lists sheet.",
+          "Use Circle Invalid Data to find the quantities that were already wrong. Fix them and clear the circles.",
+          "Restrict the Needed By column to dates from today forward, with a Warning alert. Try typing yesterday's date to test it."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Supply Request.xlsx",
+        url: "/practice/excel/checking-spelling/Lakeside%20Supply%20Request.xlsx"
       }
     ]
   },
@@ -503,74 +630,108 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Accessing the Print Pane",
+        heading: "Preview before you print",
         blocks: [
           {
             type: "paragraph",
-            text: "To begin printing in Excel, select the File tab to open Backstage View, then choose Print. The Print pane allows you to preview and configure all print settings."
+            text: "Press Ctrl+P, or go to File › Print. The preview on the right shows exactly what will print, page by page; the page count is at the bottom. Excel sheets often print badly by default, with columns split across pages and headers only on the first page, so always check here first."
           }
         ]
       },
       {
-        heading: "Choosing What to Print",
+        heading: "Choose what to print",
         blocks: [
           {
             type: "paragraph",
-            text: "From the Settings section, you can choose to print Active Sheets, the Entire Workbook, or a Selection. Always verify the preview before printing."
+            text: "The first setting under Settings chooses:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Print Active Sheets:** the sheet or grouped sheets you are on.",
+              "**Print Entire Workbook:** every sheet.",
+              "**Print Selection:** only the cells you selected."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "To print the same range every time, set a print area: select the range and choose Page Layout › Print Area › Set Print Area. Clear Print Area removes it. Ignore Print Area, in the Print pane, prints everything once without removing it."
           }
         ]
       },
       {
-        heading: "Setting a Print Area",
+        heading: "Fit the sheet to the page",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Setting",
+              "Where",
+              "Effect"
+            ],
+            rows: [
+              [
+                "Orientation",
+                "Page Layout › Orientation, or the Print pane",
+                "Landscape fits more columns on a page"
+              ],
+              [
+                "Margins",
+                "Page Layout › Margins",
+                "Narrow margins give more room for data"
+              ],
+              [
+                "Scaling",
+                "Print pane, under Settings",
+                "Fit Sheet on One Page, Fit All Columns on One Page, or Fit All Rows on One Page"
+              ],
+              [
+                "Scale to Fit",
+                "Page Layout tab, Scale to Fit group",
+                "Set Width to 1 page and Height to Automatic for a sheet that is tall but should be one page wide"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "To define exactly what prints, select the desired cells, go to the Page Layout tab, click Print Area, and choose Set Print Area."
+            text: "Fit All Columns on One Page is usually the best choice for a long list: every column fits across, and the rows continue onto as many pages as they need. Fit Sheet on One Page can shrink a big sheet until it is unreadable."
           }
         ]
       },
       {
-        heading: "Changing Page Orientation",
+        heading: "Repeat headers on every page",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to Page Layout › Print Titles.",
+              "Click in Rows to repeat at top, then click the header row on the sheet. Excel fills in something like $1:$1.",
+              "For a wide sheet, use Columns to repeat at left to repeat a column of names on every page.",
+              "Click OK."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Excel offers Portrait (vertical) and Landscape (horizontal) orientation. Landscape is best for wide data tables."
+            text: "On the same Sheet tab of Page Setup you can choose to print gridlines and the row and column headings, which helps readers find their place in a dense sheet."
           }
         ]
       },
       {
-        heading: "Using Scaling Options",
+        heading: "Control page breaks",
         blocks: [
           {
             type: "paragraph",
-            text: "If your worksheet content is cut off, use scaling options such as 'Fit All Columns on One Page' or 'Fit Sheet on One Page'. Be aware that scaling reduces text size."
+            text: "View › Page Break Preview shows each page with a blue border and a gray page number. Drag a blue line to move a page break. To force a break, select the row below where the page should end and choose Page Layout › Breaks › Insert Page Break. Reset All Page Breaks undoes manual breaks."
           }
         ]
       },
       {
-        heading: "Adjusting Margins",
+        heading: "Headers, footers and centering",
         blocks: [
           {
             type: "paragraph",
-            text: "Margins control the spacing between your worksheet content and the page edge. Choose presets like Normal, Wide, or Narrow, or manually adjust margins in the preview pane."
-          }
-        ]
-      },
-      {
-        heading: "Using Print Titles",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Use Print Titles to repeat header rows or columns on every printed page. Go to Page Layout → Print Titles and specify rows to repeat at top and columns to repeat at left."
-          }
-        ]
-      },
-      {
-        heading: "Adjusting Page Breaks",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Switch to Page Break Preview to manually control where printed pages divide. Drag the blue lines to reposition page breaks."
+            text: "Insert › Header & Footer switches to Page Layout view with header and footer boxes. Use the Header & Footer tab to add the page number, number of pages, sheet name, file name or date, which update by themselves. In Page Setup, the Margins tab has Center on page: Horizontally, which centers a narrow table between the side margins."
           }
         ]
       },
@@ -596,6 +757,31 @@ export const excelModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a long and wide visit log that prints on far too many pages."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open the Print pane and write down how many pages it would print today.",
+          "Change to Landscape and set Fit All Columns on One Page. Write down the new page count.",
+          "Set print titles so the header row repeats at the top and the first column repeats on the left.",
+          "Add a footer that shows \"Page 1 of 4\" style numbering and a header with the sheet name.",
+          "In Page Break Preview, add a page break so each month starts on a new page.",
+          "Turn on printed gridlines and center the sheet horizontally.",
+          "Set a print area that leaves out the notes at the bottom, then print only the first page to a PDF with Microsoft Print to PDF."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Visit Log 2026.xlsx",
+        url: "/practice/excel/page-layout-and-printing/Lakeside%20Visit%20Log%202026.xlsx"
       }
     ]
   },
@@ -637,82 +823,112 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Sharing a Workbook",
+        heading: "Comments and notes are different",
         blocks: [
           {
             type: "paragraph",
-            text: "To collaborate with others, click the Share button in the top-right corner of Excel."
+            text: "Excel has two kinds of cell annotation:"
+          },
+          {
+            type: "table",
+            columns: [
+              "",
+              "Comments",
+              "Notes"
+            ],
+            rows: [
+              [
+                "Purpose",
+                "A conversation: questions, answers and @mentions",
+                "A sticky note that explains a cell"
+              ],
+              [
+                "Replies",
+                "Yes, in a thread",
+                "No"
+              ],
+              [
+                "Can be resolved",
+                "Yes",
+                "No"
+              ],
+              [
+                "Insert",
+                "Review › New Comment, or Ctrl+Alt+M",
+                "Review › Notes › New Note, or Shift+F2"
+              ],
+              [
+                "Marked by",
+                "A purple corner on the cell",
+                "A red triangle in the corner of the cell"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Upload the workbook to OneDrive if prompted. Then enter the recipient’s email address and choose whether they Can edit or Can view."
+            text: "Use a note to record why a number is what it is. Use a comment when you need someone to answer or act."
           }
         ]
       },
       {
-        heading: "Adding Comments",
+        heading: "Add, reply to and resolve comments",
         blocks: [
           {
-            type: "paragraph",
-            text: "Comments allow you to leave feedback without changing the contents of a cell. Select a cell, go to the Review tab, and click New Comment (or right-click the cell and choose New Comment). Type your comment and select Post."
+            type: "list",
+            ordered: true,
+            items: [
+              "Select a cell and press Ctrl+Alt+M.",
+              "Type the comment. To notify a coworker, type @ and their name; they get an email with a link to the comment.",
+              "Post it with the arrow button or Ctrl+Enter."
+            ]
           },
           {
             type: "paragraph",
-            text: "A cell with a comment shows a small indicator in its upper-right corner. Point to the cell to read the comment. Others can reply in the same thread."
+            text: "Point at a cell with a comment to read it, and type in the Reply box to answer. When the discussion is finished, open More thread actions (the three dots) and choose Resolve thread. Delete thread removes it completely."
           }
         ]
       },
       {
-        heading: "Editing Comments",
+        heading: "View all comments and notes",
         blocks: [
           {
             type: "paragraph",
-            text: "To edit a comment, point to it or click it, then select Edit. You can edit only comments you wrote; on someone else's comment you can reply instead."
+            text: "Review › Show Comments opens a pane listing every comment on the sheet. Review › Notes › Show All Notes displays every note on the sheet at once. Previous and Next buttons step through them one at a time."
+          },
+          {
+            type: "paragraph",
+            text: "Older workbooks may hold notes that were comments in earlier versions of Excel. Review › Notes › Convert to Comments turns them into threaded comments."
+          }
+        ]
+      },
+      {
+        heading: "Co-author a workbook",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "When a workbook is saved in OneDrive or SharePoint and shared with editing permission, several people can work in it at the same time."
+          },
+          {
+            type: "list",
+            items: [
+              "Each person's selected cell shows a colored outline, and their picture or initials appear at the top of the window.",
+              "AutoSave must be on; changes appear for everyone within seconds.",
+              "**Sheet View** (on the View tab) lets you sort or filter just for yourself without rearranging the sheet for everyone else. Choose Exit when you are done."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Restore an earlier version",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "File › Info › Version History lists earlier saves. Open one to compare, then restore it or copy the cells you need back into the current version."
           },
           {
             type: "callout",
-            variant: "version",
-            text: "In Excel for Microsoft 365, Comments and Notes are separate. The yellow sticky-note boxes with an Edit Comment button that older versions showed are now Notes, found under Review > Notes. Threaded comments have a white background; notes have a yellow one."
-          }
-        ]
-      },
-      {
-        heading: "Showing All Comments",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To see every comment at once, click Show Comments on the Review tab. The Comments pane opens on the right and lists each comment with its replies. Click a comment in the pane to jump to its cell."
-          },
-          {
-            type: "tip",
-            text: "Notes have their own commands: Review > Notes > Show All Notes displays every note on the sheet."
-          }
-        ]
-      },
-      {
-        heading: "Deleting Comments",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To remove a comment, right-click the cell and choose Delete Comment, or select the cell and click Delete in the Comments group on the Review tab."
-          }
-        ]
-      },
-      {
-        heading: "Real-Time Co-authoring",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When a workbook is shared through OneDrive, multiple users can edit at the same time. Each collaborator appears with a unique color indicator."
-          }
-        ]
-      },
-      {
-        heading: "Restoring a Previous Version",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If changes were made that you want to undo, click the file name at the top of the Excel window and select Version history (File > Info > Version History also works). Select a version to open it in a separate window, and select Restore if you want to go back to it."
+            variant: "warning",
+            text: "Comments and notes travel with the file. Never write anything in them that you would not want the whole team, or someone outside the company, to read, such as remarks about a coworker or private details about a patient."
           }
         ]
       },
@@ -738,6 +954,31 @@ export const excelModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a budget forecast with old-style notes left by the last person who edited it."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Show all notes on the sheet and read them. Write down which one explains the biggest change in the budget.",
+          "Convert the notes to comments.",
+          "Reply to the comment that asks a question.",
+          "Add a note to the cell with the largest increase that explains it in one sentence, the way a coworker reading it in a year would need.",
+          "Add a comment that @mentions a classmate (or yourself) asking them to confirm one number.",
+          "Resolve the thread whose question is answered, and delete the comment that is out of date.",
+          "If you can, save the workbook to OneDrive, share it with a partner, and both sort the data in Sheet View at the same time. Then open Version History."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Budget Forecast.xlsx",
+        url: "/practice/excel/comments-and-coauthoring/Lakeside%20Budget%20Forecast.xlsx"
       }
     ]
   },
@@ -800,54 +1041,80 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Inspect and Protect a Workbook?",
+        heading: "Inspect before you share",
         blocks: [
           {
             type: "paragraph",
-            text: "Before sharing a workbook, you should remove hidden personal information and discourage unwanted editing. Excel provides tools such as Document Inspector and Protect Workbook to help finalize your file."
+            text: "The Document Inspector finds information that travels with a workbook without being obvious: comments and notes, hidden rows, columns and sheets, document properties with your name, and more."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Save a copy of the workbook. Removing items cannot be undone.",
+              "Go to File › Info › Check for Issues › Inspect Document.",
+              "Click Inspect.",
+              "Click Remove All beside each kind of item you want removed."
+            ]
           }
         ]
       },
       {
-        heading: "Using Document Inspector",
+        heading: "Lock formulas so they cannot be overwritten",
         blocks: [
           {
             type: "paragraph",
-            text: "Click the File tab to open Backstage view. From the Info pane, select Check for Issues and then click Inspect Document."
+            text: "Protecting a sheet stops people from changing locked cells. Every cell is locked by default, but the lock does nothing until the sheet is protected, so you unlock the cells people should type in first."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the cells where people enter data.",
+              "Press Ctrl+1, go to the Protection tab, clear Locked, and click OK.",
+              "Go to Review › Protect Sheet.",
+              "Choose what people may still do, such as Select unlocked cells, Format columns or Sort.",
+              "Type a password if you want one, then click OK."
+            ]
           },
           {
             type: "paragraph",
-            text: "Excel may prompt you to save your file before continuing. Click Yes to proceed."
+            text: "Now typing works in the unlocked cells and Excel refuses changes everywhere else. Review › Unprotect Sheet turns protection off."
           },
           {
-            type: "paragraph",
-            text: "Leave all inspection options selected and click Inspect."
+            type: "tip",
+            text: "Give unlocked cells a light fill so everyone can see where to type. A protected sheet with no visual cue just feels broken."
           }
         ]
       },
       {
-        heading: "Removing Hidden Information",
+        heading: "Protect the workbook structure",
         blocks: [
           {
             type: "paragraph",
-            text: "If the inspector finds comments or personal information, click Remove All next to each category."
-          },
-          {
-            type: "paragraph",
-            text: "When finished, click Close to return to your workbook."
+            text: "Review › Protect Workbook protects the structure: nobody can add, delete, rename, move, hide or unhide sheets. It does not stop editing inside the sheets; use Protect Sheet for that."
           }
         ]
       },
       {
-        heading: "Protecting the Workbook",
+        heading: "Know the limits of protection",
         blocks: [
           {
             type: "paragraph",
-            text: "To discourage editing, go to File → Info → Protect Workbook and choose Mark as Final."
+            text: "Sheet and workbook protection are guardrails against accidents, not security. Their passwords are not strong encryption, and the data is still visible to anyone who opens the file."
           },
           {
             type: "paragraph",
-            text: "When a workbook is marked as final, a banner appears indicating that editing is discouraged."
+            text: "To stop people from opening a file at all, use File › Info › Protect Workbook › Encrypt with Password. This is real encryption: without the password, the file cannot be opened, and Microsoft cannot recover a forgotten password. Store the password somewhere safe."
+          }
+        ]
+      },
+      {
+        heading: "Mark as Final",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "File › Info › Protect Workbook › Mark as Final makes the workbook read-only and shows a bar telling readers it is finished. Anyone can click Edit Anyway, so it is a signal, not a lock."
           }
         ]
       },
@@ -873,6 +1140,32 @@ export const excelModule3Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a tracker that three people update every day."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Unlock the cells where people type quantities and dates, and give them a light fill.",
+          "Protect the sheet with no password, allowing users to select unlocked cells and format columns.",
+          "Try typing over a formula and over an entry cell, and write down what happens each time.",
+          "Protect the workbook structure, then try to delete a sheet.",
+          "Unprotect both, and use Allow Edit Ranges (Review tab) to name the entry range, then protect the sheet again.",
+          "Save a copy named \"Tracker - Outgoing\" and run the Document Inspector on it, removing comments and personal information.",
+          "Mark the outgoing copy as final.",
+          "In two sentences, explain to a coworker the difference between protecting a sheet and encrypting the file with a password."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Daily Tracker.xlsx",
+        url: "/practice/excel/inspecting-and-protecting-workbooks/Lakeside%20Daily%20Tracker.xlsx"
       }
     ]
   }

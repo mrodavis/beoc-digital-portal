@@ -72,98 +72,148 @@ export const excelModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Tables Matter",
+        heading: "What an Excel table is",
         blocks: [
           {
             type: "paragraph",
-            text: "Excel tables transform ordinary cell ranges into structured datasets. Once data is converted into a table, Excel automatically enables sorting, filtering, and consistent formatting."
+            text: "An Excel table is a range that Excel knows is one set of data. Turning a range into a table gives it:"
+          },
+          {
+            type: "list",
+            items: [
+              "Banded formatting and filter buttons, turned on automatically.",
+              "Automatic growth: a row or column typed right next to the table becomes part of it, and charts, formulas and PivotTables built on the table follow along.",
+              "Formulas that copy themselves down the whole column.",
+              "Readable formulas that use column names instead of cell addresses.",
+              "A total row that only counts the rows a filter is showing."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Create a table",
+        blocks: [
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click any cell in the data. It should have one header row and no blank rows.",
+              "Press Ctrl+T, or go to Insert › Table.",
+              "Check that the range is right and that My table has headers is checked.",
+              "Click OK."
+            ]
           },
           {
             type: "paragraph",
-            text: "Tables are widely used in financial reports, inventory lists, employee records, and sales tracking because they keep large datasets organized."
+            text: "Home › Format as Table does the same thing and lets you pick a style first."
           }
         ]
       },
       {
-        heading: "Formatting Data as a Table",
+        heading: "Name the table",
         blocks: [
           {
             type: "paragraph",
-            text: "To create a table, first select any cell inside your dataset. Excel will automatically detect the surrounding data range."
+            text: "Click in the table and go to the Table Design tab. Type a short name with no spaces, such as Orders, in the Table Name box at the left and press Enter. Formulas, charts and PivotTables can then refer to the table by name."
+          }
+        ]
+      },
+      {
+        heading: "Add and remove rows and columns",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Type in the row directly below the table, or press Tab in the last cell of the last row, to add a row.",
+              "Type a header in the column directly to the right to add a column.",
+              "To delete rows, select a cell in each, right-click and choose Delete › Table Rows.",
+              "Table Design › Resize Table changes the range by hand."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Calculated columns and structured references",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Type a formula in the first cell of an empty table column and press Enter. Excel fills it down the whole column, and new rows get it too."
           },
           {
             type: "paragraph",
-            text: "Next, go to the Home tab and click Format as Table."
+            text: "Click cells while you build the formula and Excel writes structured references:"
           },
           {
-            type: "paragraph",
-            text: "Choose one of the available table styles from the gallery."
+            type: "table",
+            columns: [
+              "Reference",
+              "Means"
+            ],
+            rows: [
+              [
+                "[@Qty]",
+                "The Qty value in this row"
+              ],
+              [
+                "=[@Qty]*[@Price]",
+                "Qty times Price for this row"
+              ],
+              [
+                "Orders[Cost]",
+                "The whole Cost column of the table named Orders"
+              ],
+              [
+                "=SUM(Orders[Cost])",
+                "The total of that column, from anywhere in the workbook"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Confirm the Table Range",
+        heading: "Table Design options",
         blocks: [
           {
-            type: "paragraph",
-            text: "After selecting a table style, Excel displays the Create Table dialog box where you confirm the selected range."
-          },
-          {
-            type: "paragraph",
-            text: "If your dataset contains column headers, make sure the My Table Has Headers option is checked."
+            type: "table",
+            columns: [
+              "Option",
+              "What it does"
+            ],
+            rows: [
+              [
+                "Header Row, Banded Rows, First Column",
+                "Turn parts of the style on or off"
+              ],
+              [
+                "Total Row",
+                "Adds a row at the bottom. Click a cell in it to pick Sum, Average, Count, Max and others. Totals ignore rows hidden by a filter."
+              ],
+              [
+                "Filter Button",
+                "Shows or hides the header arrows"
+              ],
+              [
+                "Insert Slicer",
+                "Adds clickable filter buttons for a column, easier to use than drop-downs"
+              ],
+              [
+                "Remove Duplicates",
+                "Deletes rows that repeat values in the columns you choose"
+              ],
+              [
+                "Convert to Range",
+                "Turns the table back into ordinary cells, keeping the formatting"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Table Style Applied",
+        heading: "When a table is not needed",
         blocks: [
           {
             type: "paragraph",
-            text: "After confirming the dialog box, Excel converts the dataset into a formatted table."
-          },
-          {
-            type: "paragraph",
-            text: "Table styles include alternating row colors, filter dropdowns, and consistent formatting across the dataset."
-          }
-        ]
-      },
-      {
-        heading: "Using the Table Design Tab",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Once a table is created, Excel adds a Table Design tab to the ribbon. This tab contains tools for customizing the table."
-          },
-          {
-            type: "paragraph",
-            text: "You can use the Table Styles section to quickly apply a new visual style."
-          }
-        ]
-      },
-      {
-        heading: "Adding New Rows",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "One powerful feature of Excel tables is automatic expansion. When you add new rows directly below the table, Excel automatically includes them in the table structure."
-          }
-        ]
-      },
-      {
-        heading: "Deleting Rows from a Table",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Rows inside a table can be deleted just like normal rows. Excel automatically adjusts the table size after deletion."
-          }
-        ]
-      },
-      {
-        heading: "Convert Table Back to a Range",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you no longer need table functionality, you can convert the table back to a standard cell range."
+            text: "A small range that never grows, or a sheet laid out as a form or report rather than a list, gains little from being a table. Tables also block a few features, such as Subtotal and merged cells. For any list that grows over time, a table is almost always worth it."
           }
         ]
       },
@@ -189,6 +239,32 @@ export const excelModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a purchase order list."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Turn the data into a table and name it \"Orders\".",
+          "Add a calculated column called Line Total that multiplies quantity by unit price using structured references.",
+          "Add two new orders by typing directly below the table. Check that Line Total filled in by itself.",
+          "Turn on the Total Row. Show the sum of Line Total and the average of Qty.",
+          "Insert a slicer for the Vendor column and use it to show one vendor at a time. Watch the total row change.",
+          "Use Remove Duplicates to remove the order that was entered twice. Note how many rows Excel removed.",
+          "On the Summary sheet, write =SUM(Orders[Line Total]) and confirm it matches the table's total when no filter is applied.",
+          "Convert a copy of the table back to a range and note what changes in the formulas."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Purchase Orders.xlsx",
+        url: "/practice/excel/working-with-tables/Lakeside%20Purchase%20Orders.xlsx"
       }
     ]
   },
@@ -271,83 +347,116 @@ export const excelModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Charts Matter",
+        heading: "Choose the chart for the question",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Question",
+              "Chart"
+            ],
+            rows: [
+              [
+                "How do categories compare?",
+                "Column, or Bar for long category names"
+              ],
+              [
+                "How did something change over time?",
+                "Line"
+              ],
+              [
+                "What share of the whole is each part?",
+                "Pie, for a single series of five or six parts at most"
+              ],
+              [
+                "How do two measurements relate?",
+                "Scatter"
+              ],
+              [
+                "How does a total break down by category over time?",
+                "Stacked column"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Charts turn raw numbers into something your brain can understand in two seconds. They help you spot trends, compare categories, and present data clearly in reports."
+            text: "If you are not sure, Insert › Recommended Charts suggests charts based on your data and previews each one."
           }
         ]
       },
       {
-        heading: "Common Chart Types",
+        heading: "Create a chart",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the data, including the header row and the labels column. Or click one cell in a clean range.",
+              "Go to Insert and choose a chart type from the Charts group, or Recommended Charts.",
+              "Excel places the chart on the sheet. Drag it to move it and drag a corner to resize it."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Excel offers many chart types. The key is choosing the one that matches your goal: compare categories, show change over time, or show parts of a whole."
+            text: "Two shortcuts: Alt+F1 inserts the default chart on the same sheet, and F11 puts it on its own chart sheet."
           }
         ]
       },
       {
-        heading: "Step 1: Select Your Data",
+        heading: "Titles and chart elements",
         blocks: [
           {
             type: "paragraph",
-            text: "Before inserting a chart, select the full range of data you want Excel to chart, including headings. Excel uses headings for the legend and axis labels."
+            text: "Click the plus button (Chart Elements) beside the chart to turn on Chart Title, Axis Titles, Data Labels, Legend and Gridlines. Click the title on the chart to type your own."
+          },
+          {
+            type: "tip",
+            text: "Make the title say what the chart shows, such as \"Fuel costs rose every quarter\", rather than just naming the data. Readers see the finding before they read the axes."
           }
         ]
       },
       {
-        heading: "Step 2: Insert a Chart",
+        heading: "Style, layout and colors",
         blocks: [
           {
             type: "paragraph",
-            text: "Go to the Insert tab. You can use Recommended Charts to let Excel suggest the best chart, or pick a chart type directly from the Charts group."
+            text: "The Chart Design tab has Quick Layout (preset arrangements of titles and legends), Change Colors and the Chart Styles gallery. The brush button beside the chart offers the same styles and colors. To format one part, such as a single bar or the axis numbers, click it and use the Format tab or double-click it to open the Format pane."
           }
         ]
       },
       {
-        heading: "Quick Layout",
+        heading: "Change what the chart shows",
         blocks: [
           {
-            type: "paragraph",
-            text: "Quick Layout is the fastest way to make a chart look presentable. It adds titles, labels, and legend arrangements with one click."
+            type: "list",
+            items: [
+              "**Switch Row/Column** swaps what runs along the horizontal axis and what appears in the legend.",
+              "**Select Data** adds, removes or edits series, or changes the range the chart uses.",
+              "**Change Chart Type** switches to another type, keeping the data.",
+              "**Chart Filters** (the funnel button) hides series or categories without deleting them."
+            ]
           }
         ]
       },
       {
-        heading: "Add Chart Title and Elements",
+        heading: "Move a chart to its own sheet",
         blocks: [
           {
             type: "paragraph",
-            text: "Use the + button (Chart Elements) to add a Chart Title, Axis Titles, Data Labels, and more."
+            text: "Chart Design › Move Chart › New sheet puts the chart on a chart sheet of its own, useful for printing or presenting. Type a name for the sheet and click OK."
           }
         ]
       },
       {
-        heading: "Change Chart Type",
+        heading: "Charts that mislead",
         blocks: [
           {
             type: "paragraph",
-            text: "If you pick the wrong chart type, no problem. Select the chart → Chart Design → Change Chart Type."
-          }
-        ]
-      },
-      {
-        heading: "Switch Row/Column",
-        blocks: [
+            text: "A vertical axis that starts well above zero makes small differences look huge. Excel sometimes chooses such an axis automatically. Double-click the axis, and in the Format Axis pane set the Minimum bound to 0 for column and bar charts. Line charts can start above zero, but say so in the title or axis label."
+          },
           {
             type: "paragraph",
-            text: "If your chart looks backwards (wrong categories/series), use Switch Row/Column to flip how Excel reads the data."
-          }
-        ]
-      },
-      {
-        heading: "Move Chart to a New Sheet",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To make charts cleaner and easier to present, move them onto their own chart sheet: Chart Design → Move Chart."
+            text: "Sometimes a small table says more than a chart. With only two or three numbers to compare, a sentence or table is often clearer."
           }
         ]
       },
@@ -373,6 +482,31 @@ export const excelModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, quarterly spending by category."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Use Recommended Charts to insert a clustered column chart of all four quarters.",
+          "Give the chart a title that states the main finding, and add a vertical axis title.",
+          "Switch Row/Column and decide which version answers \"how did each category change over the year?\" Keep that version.",
+          "Change the chart to a line chart, then back. Keep the type that suits the question and explain why in one sentence.",
+          "Make a pie chart of a single quarter. Use Select Data or Chart Filters so it has no more than five slices.",
+          "On the column chart, set the vertical axis minimum to 2,000 and look at how the chart changes. Set it back to 0 and write one sentence about why that matters.",
+          "Move the column chart to its own chart sheet named \"Spending Chart\"."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Quarterly Spending.xlsx",
+        url: "/practice/excel/charts/Lakeside%20Quarterly%20Spending.xlsx"
       }
     ]
   },
@@ -445,90 +579,111 @@ export const excelModule6Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why PivotTables Are Powerful",
+        heading: "What a PivotTable does",
         blocks: [
           {
             type: "paragraph",
-            text: "When a worksheet contains many rows of data, calculating totals manually becomes difficult. PivotTables automatically summarize and analyze large datasets."
-          }
-        ]
-      },
-      {
-        heading: "Step 1: Select Your Data",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Select the entire dataset including the column headers. These headers will become the fields used in the PivotTable."
-          }
-        ]
-      },
-      {
-        heading: "Step 2: Insert the PivotTable",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Go to the Insert tab and click PivotTable."
+            text: "A PivotTable summarizes a large list in seconds: totals by department, counts by vendor, averages by month. You drag field names into place, and Excel builds the summary. Nothing in the original data changes."
           },
           {
             type: "paragraph",
-            text: "Excel will open the Create PivotTable dialog box."
+            text: "The data needs the clean layout from Basic Tips: one header row, one record per row, no blanks or subtotals. Converting it to an Excel table first means new rows are included every time you refresh."
           }
         ]
       },
       {
-        heading: "Step 3: Understanding the PivotTable Fields Panel",
+        heading: "Create a PivotTable",
         blocks: [
-          {
-            type: "paragraph",
-            text: "A blank PivotTable and the PivotTable Fields panel will appear in a new worksheet."
-          }
-        ]
-      },
-      {
-        heading: "Step 4: Add Fields to Build the PivotTable",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To calculate total sales by salesperson:"
-          },
           {
             type: "list",
             ordered: true,
             items: [
-              "Add Salesperson to the Rows area",
-              "Add Order Amount to the Values area"
+              "Click a cell in the data.",
+              "Go to Insert › PivotTable.",
+              "Check the range or table name, choose New Worksheet, and click OK."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Excel adds a new sheet with an empty PivotTable on the left and the PivotTable Fields pane on the right. Insert › Recommended PivotTables offers ready-made summaries if you want a starting point."
+          }
+        ]
+      },
+      {
+        heading: "Build the summary",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The Fields pane lists every column header. Drag fields into the four areas at the bottom of the pane:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Area",
+              "Does",
+              "Example"
+            ],
+            rows: [
+              [
+                "Rows",
+                "Lists each unique value down the side",
+                "Department"
+              ],
+              [
+                "Columns",
+                "Lists each unique value across the top",
+                "Month"
+              ],
+              [
+                "Values",
+                "Calculates numbers for each row and column",
+                "Sum of Amount"
+              ],
+              [
+                "Filters",
+                "Adds a drop-down above the PivotTable to narrow everything",
+                "Vendor"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Checking a field's box also places it: number fields go to Values and text fields to Rows. Drag a field out of an area, or clear its box, to remove it. Drag fields between areas to look at the data a different way."
+          }
+        ]
+      },
+      {
+        heading: "Change how values are calculated",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Number fields in Values add up by default; text fields count. To change it, click the field in the Values area and choose Value Field Settings:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Summarize Values By** chooses Sum, Count, Average, Max, Min and others.",
+              "**Show Values As** shows each value as a % of Grand Total, % of Column Total, and more.",
+              "**Number Format** applies currency or another format to the whole field, which stays in place when the PivotTable changes."
             ]
           }
         ]
       },
       {
-        heading: "Adding Columns to Analyze More Data",
+        heading: "Sort and filter",
         blocks: [
           {
             type: "paragraph",
-            text: "You can analyze the data further by dragging the Month field into the Columns area."
+            text: "Click the arrow beside Row Labels to sort or filter the rows. To sort by the numbers instead of the labels, right-click a value and choose Sort › Sort Largest to Smallest."
           }
         ]
       },
       {
-        heading: "Changing the PivotTable Perspective",
+        heading: "Refresh after the data changes",
         blocks: [
           {
             type: "paragraph",
-            text: "PivotTables allow you to reorganize (pivot) the data to answer different questions."
-          },
-          {
-            type: "paragraph",
-            text: "For example, remove Salesperson and instead add Region to see total sales by region."
-          }
-        ]
-      },
-      {
-        heading: "Sorting and Filtering",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PivotTables allow sorting and filtering so you can analyze your data more easily."
+            text: "A PivotTable does not update by itself. After editing the source data, click in the PivotTable and choose PivotTable Analyze › Refresh (Alt+F5). Refresh All (Ctrl+Alt+F5) updates every PivotTable in the workbook. If the source is a plain range and you added rows below it, use Change Data Source to include them, or convert the data to a table so it happens automatically."
           }
         ]
       },
@@ -554,6 +709,32 @@ export const excelModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, six months of spending records. The data is already an Excel table."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Create a PivotTable on a new sheet that shows the total amount for each department.",
+          "Add Month to Columns, then move it to Filters and show a single month.",
+          "Put Month back in Columns. Add Amount to Values a second time and change it to a count, so you see both the total and the number of purchases.",
+          "Change the first Amount field to show % of Grand Total. Write down which department takes the largest share.",
+          "Format the total amounts as currency with Value Field Settings.",
+          "Replace Department in Rows with Vendor and sort vendors from largest total to smallest.",
+          "On the data sheet, add three new purchases at the bottom of the table. Refresh the PivotTable and confirm the new purchases appear.",
+          "Try Recommended PivotTables and describe one summary it offered that you had not thought of."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Spending Records.xlsx",
+        url: "/practice/excel/pivot-tables/Lakeside%20Spending%20Records.xlsx"
       }
     ]
   }

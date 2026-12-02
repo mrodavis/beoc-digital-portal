@@ -75,93 +75,132 @@ export const excelModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Order of Operations (PEMDAS)",
+        heading: "The order Excel calculates in",
         blocks: [
           {
             type: "paragraph",
-            text: "When a formula includes multiple operators, Excel follows an order of operations. PEMDAS stands for Parentheses, Exponents, Multiplication, Division, Addition, and Subtraction."
+            text: "When a formula has more than one operator, Excel does not simply work left to right. It follows a fixed order:"
           },
-          {
-            type: "paragraph",
-            text: "If a result looks incorrect, it is often because Excel evaluated a part of the formula in a different order than you expected."
-          },
-          {
-            type: "paragraph",
-            text: "Excel evaluates expressions inside parentheses first before moving on to other operations."
-          },
-          {
-            type: "paragraph",
-            text: "After parentheses, Excel evaluates exponents if present."
-          },
-          {
-            type: "paragraph",
-            text: "Multiplication and division are evaluated next, working from left to right."
-          },
-          {
-            type: "paragraph",
-            text: "Finally, Excel performs addition and subtraction from left to right."
-          }
-        ]
-      },
-      {
-        heading: "Building a Subtotal Formula",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "A subtotal often involves adding multiple calculations together. In this example, we multiply Unit Price by Quantity for each item, then add the results."
-          },
-          {
-            type: "paragraph",
-            text: "Click the subtotal cell first, then type an equals sign (=) to begin entering your formula."
-          },
-          {
-            type: "paragraph",
-            text: "By adding parentheses, Excel performs the multiplication steps first before summing the results. If your subtotal seems too large or too small, check whether parentheses are controlling the order properly."
-          }
-        ]
-      },
-      {
-        heading: "Calculating Tax Correctly",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To calculate tax, you typically add totals first, then multiply by the tax rate. Parentheses ensure Excel performs the addition before multiplying."
-          },
-          {
-            type: "paragraph",
-            text: "If your tax calculation is incorrect, check whether Excel multiplied something before completing the addition."
-          }
-        ]
-      },
-      {
-        heading: "Key Takeaways",
-        blocks: [
           {
             type: "list",
-            ordered: false,
+            ordered: true,
             items: [
-              "Excel follows PEMDAS automatically.",
-              "Use parentheses to control the order of calculations.",
-              "Multiplication and division happen before addition and subtraction.",
-              "If totals look wrong, check parentheses first."
+              "Parentheses, innermost first.",
+              "Exponents (^).",
+              "Multiplication and division, left to right.",
+              "Addition and subtraction, left to right."
             ]
+          },
+          {
+            type: "paragraph",
+            text: "Many people remember it as PEMDAS. So =10+20*3 is 70, because the multiplication happens first, while =(10+20)*3 is 90."
           }
         ]
       },
       {
-        heading: "Understanding Excel's Order of Operations (PEMDAS)",
+        heading: "Use parentheses to say what you mean",
         blocks: [
           {
             type: "paragraph",
-            text: "Excel calculates complex formulas using a specific hierarchy known as the Order of Operations. If you do not understand this hierarchy, your formulas may return unexpected results."
+            text: "Parentheses are the only way to make Excel add before it multiplies. They also make a formula easier for the next person to read, even when they are not strictly needed."
+          },
+          {
+            type: "table",
+            columns: [
+              "You want",
+              "Write",
+              "Not"
+            ],
+            rows: [
+              [
+                "8% tax on the item cost plus shipping",
+                "=(C2+D2)*8%",
+                "=C2+D2*8%"
+              ],
+              [
+                "The average of two numbers",
+                "=(B2+C2)/2",
+                "=B2+C2/2"
+              ],
+              [
+                "A 15% discount off a total",
+                "=D8*(1-15%)",
+                "=D8*1-15%"
+              ],
+              [
+                "Profit as a share of sales",
+                "=(Sales-Cost)/Sales",
+                "=Sales-Cost/Sales"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Excel follows PEMDAS: Parentheses, Exponents, Multiplication, Division, Addition, and Subtraction."
+            text: "Excel shows matching pairs of parentheses in matching colors while you type, so you can check that every opening parenthesis has a closing one."
+          }
+        ]
+      },
+      {
+        heading: "Break long formulas into steps",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A single formula that calculates a subtotal, a discount, tax and shipping all at once is hard to check and easy to get wrong. Spread it over several labeled cells instead:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Label",
+              "Formula"
+            ],
+            rows: [
+              [
+                "Subtotal",
+                "=SUM(D3:D6)"
+              ],
+              [
+                "Discount",
+                "=D7*10%"
+              ],
+              [
+                "After discount",
+                "=D7-D8"
+              ],
+              [
+                "Tax",
+                "=D9*7.5%"
+              ],
+              [
+                "Total",
+                "=D9+D10"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "When operators share the same priority level—such as multiplication and division—Excel evaluates them from left to right."
+            text: "Each step can be checked by eye, and when a rate changes you change one cell. Better still, put each rate in its own labeled cell and refer to it."
+          }
+        ]
+      },
+      {
+        heading: "Watch Excel work through a formula",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Formulas › Evaluate Formula steps through a formula one calculation at a time."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the cell with the formula.",
+              "Go to Formulas › Evaluate Formula.",
+              "Click Evaluate repeatedly. Excel underlines the part it will calculate next, then replaces it with the result."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "It is the clearest way to see why a formula gives an unexpected answer. Trace Precedents, in the same group, draws arrows from the cells a formula uses, which helps you check you pointed at the right ones."
           }
         ]
       },
@@ -187,6 +226,30 @@ export const excelModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, an order calculation with some formulas that give the wrong answer."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Before using Excel, write down what you think each of the five formulas in the Predict section will return. Then type them into the yellow cells and compare.",
+          "The tax formula multiplies before it adds. Rewrite it with parentheses so tax is charged on the item cost plus shipping.",
+          "Break the one-cell \"Grand total\" formula into labeled steps: subtotal, discount, amount after discount, tax and total. Check that the final result matches what the long formula should have given.",
+          "Move the discount rate and tax rate into their own labeled cells and change your formulas to refer to them.",
+          "Use Evaluate Formula on the original long formula and write down the step where it went wrong.",
+          "Use Trace Precedents on your new total to confirm it uses the right cells, then remove the arrows."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Order Calculations.xlsx",
+        url: "/practice/excel/complex-formulas-order-of-operations/Lakeside%20Order%20Calculations.xlsx"
       }
     ]
   },
@@ -258,117 +321,94 @@ export const excelModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Understanding Relative References",
+        heading: "Relative references move when you copy",
         blocks: [
           {
             type: "paragraph",
-            text: "Relative references are Excel’s default behavior. When a formula is copied, the row and column references adjust automatically."
-          },
-          {
-            type: "paragraph",
-            text: "Click cell D4 first, then type an equals sign (=) to begin entering your formula."
-          },
-          {
-            type: "paragraph",
-            text: "Enter the formula =B4*C4 to multiply Unit Price by Quantity."
-          },
-          {
-            type: "paragraph",
-            text: "Use the fill handle to copy the formula downward."
-          },
-          {
-            type: "paragraph",
-            text: "Notice how each row now references the corresponding unit price and quantity automatically."
-          },
-          {
-            type: "paragraph",
-            text: "Because the references were relative, Excel adjusted the row numbers automatically as the formula was copied."
+            text: "A normal reference such as B4 is relative. When you copy a formula, Excel shifts the references by the same number of rows and columns. =B4*C4 in row 4, copied down, becomes =B5*C5 in row 5. That is exactly what you want when each row has its own numbers."
           }
         ]
       },
       {
-        heading: "Locking a Cell with Absolute References",
+        heading: "Absolute references stay put",
         blocks: [
           {
             type: "paragraph",
-            text: "If a formula uses a value that should not change — such as a tax rate — we must lock the reference."
+            text: "Sometimes every row needs the same cell, such as one tax rate in E1. A relative reference to E1 would slide to E2, E3 and so on as the formula is copied, pointing at empty cells. Lock it with dollar signs: $E$1. Copied anywhere, it still points at E1."
           },
           {
             type: "paragraph",
-            text: "Without locking the tax rate in E2, copying the formula causes incorrect results."
-          },
-          {
-            type: "paragraph",
-            text: "Because the reference was not locked, Excel shifted the tax rate cell as the formula was copied."
-          },
-          {
-            type: "paragraph",
-            text: "If you ever see your tax rate changing as you copy a formula, it usually means the reference was not locked."
-          },
-          {
-            type: "paragraph",
-            text: "Add dollar signs to lock the reference. $E$2 locks both the column and row. You can also click the cell reference and press F4 to insert the dollar signs automatically."
-          },
-          {
-            type: "paragraph",
-            text: "Now copy the formula down using the fill handle."
+            text: "=C4*$E$1 copied down becomes =C5*$E$1, =C6*$E$1, and so on."
           }
         ]
       },
       {
-        heading: "Final Result with Absolute Reference Applied",
+        heading: "Switch reference types with F4",
         blocks: [
           {
             type: "paragraph",
-            text: "After locking the tax rate and copying the formula down, every row calculates correctly."
+            text: "While editing a formula, click in a reference or just after it and press F4. Each press cycles through the four types:"
           },
           {
-            type: "paragraph",
-            text: "The tax rate remains fixed while unit prices and quantities adjust normally."
-          }
-        ]
-      },
-      {
-        heading: "Mixed References",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Excel allows partial locking of either rows or columns. This is called a mixed reference."
-          },
-          {
-            type: "paragraph",
-            text: "Mixed references are commonly used when building structured financial models or multiplication tables."
-          },
-          {
-            type: "list",
-            ordered: false,
-            items: [
-              "$A$2 → Fully absolute (row and column locked)",
-              "A$2 → Row locked, column relative",
-              "$A2 → Column locked, row relative",
-              "A2 → Fully relative"
+            type: "table",
+            columns: [
+              "Press F4",
+              "Reference",
+              "When copied"
+            ],
+            rows: [
+              [
+                "Once",
+                "$E$1",
+                "Neither column nor row changes"
+              ],
+              [
+                "Twice",
+                "E$1",
+                "The row stays; the column changes"
+              ],
+              [
+                "Three times",
+                "$E1",
+                "The column stays; the row changes"
+              ],
+              [
+                "Four times",
+                "E1",
+                "Both change (back to relative)"
+              ]
             ]
           }
         ]
       },
       {
-        heading: "Referencing Cells Across Worksheets",
+        heading: "Mixed references for grids",
         blocks: [
           {
             type: "paragraph",
-            text: "You can reference cells from another worksheet using the format SheetName!CellAddress."
+            text: "A mixed reference locks only the column or only the row. It is what makes one formula fill a whole table where values run across the top and down the side, such as hours down the side and pay rates across the top."
           },
           {
             type: "paragraph",
-            text: "When referencing another worksheet, Excel automatically inserts the sheet name followed by an exclamation point."
-          },
+            text: "In the top-left result cell, =$A3*B$2 multiplies the hours in column A (column locked) by the rate in row 2 (row locked). Copy it across and down, and every cell multiplies its own row's hours by its own column's rate."
+          }
+        ]
+      },
+      {
+        heading: "Names: a readable alternative",
+        blocks: [
           {
             type: "paragraph",
-            text: "If the sheet name contains spaces, Excel will wrap it in single quotation marks. Example: ='Paper Goods'!E13"
-          },
+            text: "Instead of $E$1 you can give the cell a name. Select it, click in the Name Box, type a name such as TaxRate and press Enter. Now =C4*TaxRate works anywhere in the workbook and stays fixed when copied, and the formula explains itself."
+          }
+        ]
+      },
+      {
+        heading: "References to other sheets",
+        blocks: [
           {
             type: "paragraph",
-            text: "If the referenced sheet or cells are later deleted, the formula shows a #REF! error; if you type a sheet name that does not exist, Excel opens a dialog asking you to find a file."
+            text: "To use a cell from another sheet, type =, click the other sheet's tab, click the cell and press Enter. Excel writes =Rates!B2. References to other sheets follow the same relative and absolute rules, so lock them with F4 when needed."
           }
         ]
       },
@@ -394,6 +434,30 @@ export const excelModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook. It has a price list, a pay grid and a Rates sheet."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "On the Price List sheet, calculate the sale price for the first item using the markup percentage in the yellow cell. Copy the formula down. Every result except the first is wrong; explain why in one sentence, then fix the formula with an absolute reference and copy it again.",
+          "Change the markup percentage and confirm every sale price updates.",
+          "Give the markup cell the name Markup and rewrite the formula to use the name.",
+          "On the Pay Grid sheet, write one formula in the top-left cell that multiplies the hours in column A by the rate in row 2. Use mixed references so the same formula can be filled across and down to complete the whole grid.",
+          "Show formulas and check three cells in different corners of the grid.",
+          "On the Price List sheet, add a delivery charge column that refers to the delivery fee on the Rates sheet, locked so it can be copied down."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Pricing and Pay.xlsx",
+        url: "/practice/excel/relative-and-absolute-cell-references/Lakeside%20Pricing%20and%20Pay.xlsx"
       }
     ]
   },
@@ -476,93 +540,143 @@ export const excelModule4Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "What Is a Function?",
+        heading: "How a function is written",
         blocks: [
           {
             type: "paragraph",
-            text: "A function is a predefined formula that performs calculations using specific values in a particular order."
+            text: "A function is a built-in formula with a name. It is written as the name followed by its inputs, called arguments, in parentheses:"
           },
           {
             type: "paragraph",
-            text: "Excel includes many common functions that can quickly calculate totals, averages, counts, maximum values, and minimum values."
+            text: "=SUM(D2:D20)"
+          },
+          {
+            type: "paragraph",
+            text: "Arguments are separated by commas: =ROUND(C4,2). As you type a function, Excel shows a ScreenTip with its arguments; the one you are on is bold, and optional arguments are in square brackets."
           }
         ]
       },
       {
-        heading: "Understanding Function Syntax",
+        heading: "Functions everyone uses",
         blocks: [
           {
-            type: "paragraph",
-            text: "Functions must follow proper syntax: an equals sign (=), the function name, and one or more arguments inside parentheses."
+            type: "table",
+            columns: [
+              "Function",
+              "Returns",
+              "Example"
+            ],
+            rows: [
+              [
+                "SUM",
+                "The total",
+                "=SUM(D2:D20)"
+              ],
+              [
+                "AVERAGE",
+                "The mean",
+                "=AVERAGE(B3:E3)"
+              ],
+              [
+                "COUNT",
+                "How many cells contain numbers",
+                "=COUNT(B2:B40)"
+              ],
+              [
+                "COUNTA",
+                "How many cells are not empty, whatever they contain",
+                "=COUNTA(A2:A40)"
+              ],
+              [
+                "MIN and MAX",
+                "The smallest and largest number",
+                "=MAX(F2:F40)"
+              ],
+              [
+                "MEDIAN",
+                "The middle value, less affected by a few extreme numbers than AVERAGE",
+                "=MEDIAN(F2:F40)"
+              ],
+              [
+                "ROUND",
+                "A number rounded to a set number of digits",
+                "=ROUND(C4,0)"
+              ],
+              [
+                "TODAY",
+                "Today's date, updated each day",
+                "=TODAY()"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Example: =SUM(A1:A20)"
-          },
-          {
-            type: "paragraph",
-            text: "Arguments can refer to individual cells or cell ranges. Multiple arguments are separated by commas."
+            text: "Functions that take a range keep working when you insert a row inside that range, which is the big advantage over adding cells one by one with +."
           }
         ]
       },
       {
-        heading: "Using the AutoSum Command",
+        heading: "AutoSum",
         blocks: [
           {
-            type: "paragraph",
-            text: "The AutoSum command automatically inserts common functions such as SUM, AVERAGE, COUNT, MAX, and MIN."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click the empty cell just below a column of numbers, or just to the right of a row.",
+              "Click Home › AutoSum, or press Alt+=.",
+              "Excel guesses the range and outlines it. Check it, adjust it by dragging if needed, and press Enter."
+            ]
           },
           {
             type: "paragraph",
-            text: "Select the cell that will contain the function, choose AutoSum, and Excel will automatically suggest a range."
-          },
-          {
-            type: "paragraph",
-            text: "You can also press Alt + = as a shortcut to quickly insert AutoSum."
+            text: "The arrow beside AutoSum offers Average, Count Numbers, Max and Min, which work the same way."
           }
         ]
       },
       {
-        heading: "Entering a Function Manually",
+        heading: "The Function Library and Insert Function",
         blocks: [
           {
             type: "paragraph",
-            text: "If you know the function name, you can type it directly."
+            text: "The Formulas tab groups functions by type: Financial, Logical, Text, Date & Time, Lookup & Reference, Math & Trig and More Functions. Choose one to open a box with a field for each argument and a description of what it needs."
           },
           {
             type: "paragraph",
-            text: "Click a cell, type =AVERAGE, and enter the range inside parentheses."
+            text: "If you do not know a function's name, click Insert Function (or press Shift+F3), describe what you want, such as \"count days\", and click Go."
           }
         ]
       },
       {
-        heading: "The Function Library",
+        heading: "Make a decision with IF",
         blocks: [
           {
             type: "paragraph",
-            text: "The Function Library on the Formulas tab organizes functions into categories such as Financial, Logical, Text, Date & Time, Lookup & Reference, and Math & Trig."
-          }
-        ]
-      },
-      {
-        heading: "Using COUNTA",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "COUNTA counts the number of non-empty cells in a range. Unlike COUNT, it counts text as well as numbers."
-          }
-        ]
-      },
-      {
-        heading: "Using Insert Function & NETWORKDAYS",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Insert Function command allows you to search for functions using keywords."
+            text: "IF returns one result when a condition is true and another when it is false:"
           },
           {
             type: "paragraph",
-            text: "In this example, we use NETWORKDAYS to calculate business days between two dates."
+            text: "=IF(B2<C2,\"Reorder\",\"OK\")"
+          },
+          {
+            type: "paragraph",
+            text: "reads as: if On Hand in B2 is less than the Reorder Level in C2, show \"Reorder\"; otherwise show \"OK\". Text results go in double quotes. The comparison can use = (equal), <> (not equal), <, >, <= or >=."
+          }
+        ]
+      },
+      {
+        heading: "Count working days with NETWORKDAYS",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "NETWORKDAYS counts the weekdays between two dates, including both ends and skipping Saturdays and Sundays:"
+          },
+          {
+            type: "paragraph",
+            text: "=NETWORKDAYS(B2,C2)"
+          },
+          {
+            type: "paragraph",
+            text: "Add a third argument pointing at a list of holiday dates to skip those too: =NETWORKDAYS(B2,C2,H2:H8). It answers questions such as how many working days a job or a request took."
           }
         ]
       },
@@ -588,6 +702,31 @@ export const excelModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook. It has an inventory sheet and a requests sheet."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "On the Inventory sheet, use AutoSum to total the On Hand column, then use the AutoSum arrow to find the average and the maximum.",
+          "Count how many items have a number in the On Hand column, and how many items are on the list at all. Explain in one sentence why the two counts are different.",
+          "Find the median unit cost and compare it with the average unit cost. Which one better describes a typical item on this list, and why?",
+          "Write an IF formula in the Status column that shows \"Reorder\" when On Hand is at or below the Reorder Level and \"OK\" otherwise. Copy it down.",
+          "Insert a new row in the middle of the list and add an item. Check that your SUM and COUNT formulas include it without being edited.",
+          "On the Requests sheet, use NETWORKDAYS to count the working days between each request date and the date it was filled, skipping the holidays listed on the sheet.",
+          "Use Insert Function to find a function that returns today's date, and put it in the \"Report date\" cell."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Inventory and Requests.xlsx",
+        url: "/practice/excel/excel-functions/Lakeside%20Inventory%20and%20Requests.xlsx"
       }
     ]
   }

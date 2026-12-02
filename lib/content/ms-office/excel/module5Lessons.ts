@@ -75,119 +75,89 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Introduction",
+        heading: "Lay out data the way Excel expects",
         blocks: [
           {
             type: "paragraph",
-            text: "Excel workbooks are designed to store a large amount of information. Whether you are working with 20 rows or 20,000, Excel includes powerful tools to help you organize your data and quickly find what you need."
+            text: "Excel's data tools (sorting, filtering, subtotals, tables, PivotTables and charts) all assume a simple layout. When the layout breaks the rules, the tools quietly give wrong results."
+          },
+          {
+            type: "table",
+            columns: [
+              "Rule",
+              "Why it matters"
+            ],
+            rows: [
+              [
+                "One header row, directly above the data",
+                "Excel uses it to name each column and to keep headers out of a sort"
+              ],
+              [
+                "One row per record, such as one order or one visit",
+                "Every tool treats a row as one thing"
+              ],
+              [
+                "One column per field, such as Date, Vendor or Amount",
+                "Filters and PivotTables work column by column"
+              ],
+              [
+                "No blank rows or columns inside the data",
+                "Excel stops at the first blank row and misses everything after it"
+              ],
+              [
+                "No merged cells",
+                "Merged cells block sorting and confuse selection"
+              ],
+              [
+                "No totals or subtotals mixed in with the records",
+                "They get sorted, filtered and counted as if they were records"
+              ],
+              [
+                "One kind of value per column",
+                "A number typed as text, or a note typed in a date column, breaks math and sorting"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Instead of manually scanning thousands of cells, you can use built-in features like freezing panes, sorting, filtering, subtotals, tables, charts, and conditional formatting to work smarter."
+            text: "Titles, notes and totals belong above, below or on another sheet, separated from the data by at least one blank row or column."
           }
         ]
       },
       {
-        heading: "Freezing Rows and Columns",
+        heading: "Store values, not descriptions of them",
         blocks: [
           {
-            type: "paragraph",
-            text: "When working with large datasets, header rows can scroll off the screen. Freezing panes keeps important rows or columns visible while you scroll."
-          },
-          {
-            type: "paragraph",
-            text: "This is especially useful for date headers, employee names, or product categories."
+            type: "list",
+            items: [
+              "Put the month in its own column instead of as a heading over each block of rows. Then sorting and filtering by month just works.",
+              "Type dates as real dates and amounts as plain numbers. Let number formats handle dollar signs and commas.",
+              "Spell repeated entries the same way every time. \"Bay Fasteners\", \"Bay Fasteners Inc\" and \"bay fastners\" are three different vendors to Excel. A drop-down list made with data validation keeps them consistent."
+            ]
           }
         ]
       },
       {
-        heading: "Sorting Data",
+        heading: "The tools this module covers",
         blocks: [
           {
             type: "paragraph",
-            text: "Sorting reorganizes your worksheet so that data appears in a specific order. You can sort alphabetically, numerically, by date, or even by color."
+            text: "Once data is laid out well, these tools are each a few clicks away:"
           },
           {
-            type: "paragraph",
-            text: "For example, you might sort a customer list by last name or sales data from highest to lowest."
-          }
-        ]
-      },
-      {
-        heading: "Filtering Data",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Filters allow you to narrow down a worksheet to display only the information that meets certain criteria."
+            type: "list",
+            items: [
+              "**Freeze Panes** keeps headers visible while you scroll.",
+              "**Sort** puts rows in a useful order.",
+              "**Filter** shows only the rows you need.",
+              "**Subtotal and Group** summarize and collapse sections.",
+              "**Conditional Formatting** colors cells based on their values, so patterns stand out.",
+              "**Tables, Charts and PivotTables** (Module 6) organize, show and summarize the data."
+            ]
           },
           {
-            type: "paragraph",
-            text: "Instead of deleting rows, filtering temporarily hides data that does not match your selection."
-          }
-        ]
-      },
-      {
-        heading: "Summarizing Data with Subtotals",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Subtotal command automatically groups data and calculates totals for each category."
-          },
-          {
-            type: "paragraph",
-            text: "This is useful when analyzing grouped information such as sales by region or inventory by category."
-          }
-        ]
-      },
-      {
-        heading: "Formatting Data as a Table",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Formatting data as a table improves both appearance and functionality. Tables include built-in filtering and sorting, and they automatically expand when new data is added."
-          },
-          {
-            type: "paragraph",
-            text: "Excel includes predefined table styles that make formatting fast and consistent."
-          }
-        ]
-      },
-      {
-        heading: "Visualizing Data with Charts",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Large datasets can be difficult to interpret at a glance. Charts transform raw numbers into visual comparisons and trends."
-          },
-          {
-            type: "paragraph",
-            text: "Charts are useful for identifying patterns, growth, declines, and performance differences."
-          }
-        ]
-      },
-      {
-        heading: "Conditional Formatting",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Conditional formatting automatically changes the appearance of cells based on their values."
-          },
-          {
-            type: "paragraph",
-            text: "You can apply color scales, data bars, or icons to quickly highlight trends and outliers."
-          }
-        ]
-      },
-      {
-        heading: "Using Find and Replace",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When working with large worksheets, locating specific information can be time-consuming."
-          },
-          {
-            type: "paragraph",
-            text: "The Find feature searches your workbook instantly. Replace allows you to modify multiple instances of text at once."
+            type: "tip",
+            text: "Before you clean up a messy sheet, make a copy of it with Move or Copy. If a fix goes wrong you still have the original."
           }
         ]
       },
@@ -213,6 +183,31 @@ export const excelModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a supply log that breaks most of the rules above."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Make a copy of the Log sheet before you change anything.",
+          "List every rule from this lesson that the Log sheet breaks, with one example of each.",
+          "Unmerge the merged headings and replace the month headings with a Month column, filled in for every row.",
+          "Delete the blank separator rows and the subtotal rows inside the data. Put one grand total below the data, separated by a blank row.",
+          "Find the amounts stored as text and the vendor names spelled more than one way, and fix them.",
+          "Add a drop-down list to the Vendor column so future entries are spelled the same way.",
+          "Test your work: sort by Amount and filter by one vendor. If anything goes wrong, find out which rule is still broken."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Supply Log (messy).xlsx",
+        url: "/practice/excel/basic-tips-working-with-data/Lakeside%20Supply%20Log%20(messy).xlsx"
       }
     ]
   },
@@ -280,74 +275,91 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Freeze Panes and View Tools Matter",
+        heading: "Freeze the header row or first column",
         blocks: [
           {
             type: "paragraph",
-            text: "As spreadsheets grow larger, important information like headers and identifiers can disappear when scrolling. Excel provides Freeze Panes, Split, and New Window tools to improve navigation and comparison."
+            text: "In a long sheet, the header row scrolls out of sight and you lose track of which column is which. Freezing keeps rows or columns in place while the rest of the sheet scrolls."
+          },
+          {
+            type: "paragraph",
+            text: "Go to View › Freeze Panes and choose:"
+          },
+          {
+            type: "list",
+            items: [
+              "**Freeze Top Row** to keep row 1 visible.",
+              "**Freeze First Column** to keep column A visible."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "A thin line marks the edge of the frozen area."
           }
         ]
       },
       {
-        heading: "Freeze the Top Row",
+        heading: "Freeze several rows and columns",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click the cell just below the last row and just to the right of the last column you want to keep visible. To keep rows 1 to 3 and columns A and B, click C4.",
+              "Go to View › Freeze Panes › Freeze Panes."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "If your headers are in Row 1, use Freeze Top Row to keep them visible while scrolling."
+            text: "Everything above and to the left of the cell you clicked stays put. To freeze rows only, click a cell in column A."
           }
         ]
       },
       {
-        heading: "Freeze Multiple Rows",
+        heading: "Unfreeze",
         blocks: [
           {
             type: "paragraph",
-            text: "To freeze more than one row, select the row below the rows you want frozen, then choose Freeze Panes."
+            text: "View › Freeze Panes › Unfreeze Panes. You have to unfreeze before you can freeze a different set of rows or columns."
           }
         ]
       },
       {
-        heading: "Freeze Columns",
+        heading: "Split the window",
         blocks: [
           {
             type: "paragraph",
-            text: "To freeze columns, select the column to the right of the columns you want frozen."
+            text: "Split divides the sheet into two or four panes that scroll separately, so you can compare rows 10 and 900 without scrolling back and forth."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click the cell where the split should be. Splits appear above and to the left of it.",
+              "Go to View › Split.",
+              "Drag the split bars to adjust them, and scroll each pane independently.",
+              "Click Split again to remove it."
+            ]
           }
         ]
       },
       {
-        heading: "Unfreeze Panes",
+        heading: "A second window on the same workbook",
         blocks: [
           {
             type: "paragraph",
-            text: "To remove any freeze settings, go to View → Freeze Panes → Unfreeze Panes."
-          }
-        ]
-      },
-      {
-        heading: "Open a New Window",
-        blocks: [
+            text: "View › New Window opens another window showing the same workbook. The title bars show the file name with :1 and :2. Each window can show a different sheet or a different part of the same sheet, and an edit in one appears in both, because it is the same file."
+          },
+          {
+            type: "list",
+            items: [
+              "**Arrange All** places the open windows side by side, stacked or tiled.",
+              "**View Side by Side** puts two windows next to each other, and **Synchronous Scrolling** makes them scroll together, which is useful for comparing two similar sheets row by row."
+            ]
+          },
           {
             type: "paragraph",
-            text: "Excel allows you to open a second window of the same workbook for comparison."
-          }
-        ]
-      },
-      {
-        heading: "Arrange All Windows",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Use Arrange All to automatically tile workbook windows for comparison."
-          }
-        ]
-      },
-      {
-        heading: "Split a Worksheet",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "The Split command divides your worksheet into panes that scroll independently."
+            text: "Close the extra window when you are done; the workbook stays open in the first one."
           }
         ]
       },
@@ -373,6 +385,30 @@ export const excelModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook. It has two years of data on two sheets, too long and too wide to see at once."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Freeze the panes on the 2026 sheet so the header row and the first two columns stay visible. Scroll down and right to test it.",
+          "Unfreeze, then freeze only the top row. Explain in one sentence when you would choose each setup.",
+          "Split the 2026 sheet so you can see January's rows in the top pane and December's in the bottom pane.",
+          "Remove the split. Open a new window on the workbook, show the 2025 sheet in one window and 2026 in the other, and use View Side by Side.",
+          "Turn on Synchronous Scrolling and scroll to compare the same month in both years. Write down one difference you find.",
+          "Close the extra window and check that the workbook is still open."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Two-Year Supply Data.xlsx",
+        url: "/practice/excel/freezing-panes-view-options/Lakeside%20Two-Year%20Supply%20Data.xlsx"
       }
     ]
   },
@@ -418,118 +454,88 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Understanding Sorting in Excel",
+        heading: "Never sort a single column",
         blocks: [
           {
             type: "paragraph",
-            text: "Sorting reorganizes your dataset based on the values in one or more columns. Instead of manually rearranging rows, Excel automatically moves entire records together so your data remains aligned."
+            text: "Click any single cell inside the data before sorting, not a whole column. Excel then sorts the whole block of data together, keeping each row intact. If you select just one column, Excel may sort only that column and pull every value away from the rest of its row. When Excel shows a Sort Warning, choose Expand the selection."
           },
           {
-            type: "paragraph",
-            text: "You can sort alphabetically, numerically, by date, or by a custom logical order such as T-shirt sizes."
+            type: "tip",
+            text: "Before sorting a list you might want back in its original order, add a column of row numbers (1, 2, 3 with the fill handle). Sorting by that column restores the original order at any time."
           }
         ]
       },
       {
-        heading: "Step 1: Select a Cell Inside Your Dataset",
+        heading: "Quick sorts",
         blocks: [
           {
-            type: "paragraph",
-            text: "Before sorting, click anywhere inside your dataset. Excel will automatically detect the surrounding data range."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click a cell in the column you want to sort by.",
+              "Go to Data › Sort A to Z or Sort Z to A. The same buttons are under Home › Sort & Filter."
+            ]
           },
           {
             type: "paragraph",
-            text: "If you select only one column instead of the entire dataset, you risk misaligning rows and corrupting your data."
+            text: "For numbers, A to Z means smallest to largest; for dates, oldest to newest."
           }
         ]
       },
       {
-        heading: "Step 2: Locate the Sort Commands",
+        heading: "Sort by more than one column",
         blocks: [
           {
-            type: "paragraph",
-            text: "Sorting tools are located on the Data tab inside the Sort & Filter group."
-          },
-          {
-            type: "paragraph",
-            text: "There are two quick-sort buttons (A–Z and Z–A) and a full Sort button for advanced options."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click a cell in the data and go to Data › Sort.",
+              "Check My data has headers.",
+              "In the first level, choose the column to Sort by, what to Sort On (usually Cell Values) and the Order.",
+              "Click Add Level for the next column, such as Department first and then Amount within each department.",
+              "Use the arrows to change the priority of levels, and click OK."
+            ]
           }
         ]
       },
       {
-        heading: "Basic Sorting: A to Z",
+        heading: "Sort by color",
         blocks: [
           {
             type: "paragraph",
-            text: "The A–Z button sorts text alphabetically (A to Z), numbers from smallest to largest, and dates from oldest to newest."
-          },
-          {
-            type: "paragraph",
-            text: "After clicking A–Z, Excel reorganizes the entire dataset based on the selected column."
+            text: "If cells or text are colored, by hand or by conditional formatting, the Sort On box can be set to Cell Color, Font Color or Conditional Formatting Icon. Choose the color and whether it goes On Top or On Bottom. Add more levels to sort several colors in order."
           }
         ]
       },
       {
-        heading: "Basic Sorting: Z to A",
+        heading: "Custom sort orders",
         blocks: [
           {
             type: "paragraph",
-            text: "The Z–A button reverses the order. It sorts text from Z to A, numbers from largest to smallest, and dates from newest to oldest."
+            text: "Some lists have an order that is not alphabetical, such as High, Medium, Low or a set of days of the week."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "In the Sort dialog box, open the Order box and choose Custom List.",
+              "Pick an existing list, such as the days of the week, or type your own entries in order, one per line, and click Add.",
+              "Click OK twice."
+            ]
           },
           {
             type: "paragraph",
-            text: "This is useful when identifying top performers, highest values, or most recent entries."
+            text: "Lists you add stay available in every workbook on that computer."
           }
         ]
       },
       {
-        heading: "Using the Sort Dialog for More Control",
+        heading: "When a sort goes wrong",
         blocks: [
           {
             type: "paragraph",
-            text: "For advanced sorting, click the Sort button instead of the A–Z icons."
-          },
-          {
-            type: "paragraph",
-            text: "The Sort dialog box allows you to choose specific columns and define custom sorting rules."
-          },
-          {
-            type: "paragraph",
-            text: "If your dataset includes headers, ensure 'My data has headers' is checked so Excel recognizes column names."
-          }
-        ]
-      },
-      {
-        heading: "Multi-Level Sorting",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Multi-level sorting allows you to sort by more than one column. Excel sorts by the first column, then breaks ties using the second column."
-          },
-          {
-            type: "paragraph",
-            text: "For example, you could sort by Homeroom number first, then by Last Name."
-          },
-          {
-            type: "paragraph",
-            text: "Use Add Level to introduce another sorting rule. You can adjust priority using Move Up or Move Down."
-          }
-        ]
-      },
-      {
-        heading: "Sorting with Custom Lists",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Alphabetical order is not always logical. For example, T-shirt sizes should follow Small, Medium, Large, X-Large — not alphabetical order."
-          },
-          {
-            type: "paragraph",
-            text: "To create a logical order, use Custom Lists."
-          },
-          {
-            type: "paragraph",
-            text: "Enter your logical sequence (Small, Medium, Large, X-Large) and click Add."
+            text: "Press Ctrl+Z right away. If the workbook has been saved and closed since, use the row number column if you added one, or Version History if the file is in OneDrive."
           }
         ]
       },
@@ -555,6 +561,30 @@ export const excelModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a list of open requests."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Add a column of row numbers so you can restore the original order later.",
+          "Sort the list by Date Received, oldest first, with one click.",
+          "Use the Sort dialog box to sort by Department A to Z, then by Priority using a custom list in the order High, Medium, Low, then by Amount largest to smallest.",
+          "Some rows are highlighted yellow because a patient has called about them. Sort so the yellow rows come first, keeping your other levels underneath.",
+          "Select only the Amount column and sort it on purpose. Read the Sort Warning and choose the option that keeps rows together.",
+          "Restore the original order using your row number column."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Open Requests.xlsx",
+        url: "/practice/excel/sorting-data/Lakeside%20Open%20Requests.xlsx"
       }
     ]
   },
@@ -595,160 +625,108 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Filters Matter",
+        heading: "Turn on filters",
         blocks: [
           {
-            type: "paragraph",
-            text: "When a worksheet has a lot of rows, it’s hard (and honestly pointless) to scroll forever hunting for what you need. Filters let you temporarily hide rows that don’t match your criteria—without deleting anything."
+            type: "list",
+            ordered: true,
+            items: [
+              "Click any cell in the data. Make sure the data has a single header row.",
+              "Go to Data › Filter, or press Ctrl+Shift+L."
+            ]
           },
           {
             type: "paragraph",
-            text: "Filters are perfect for finding items by category, narrowing to specific dates, or showing only records that meet a numeric requirement (like loan amounts over $100)."
+            text: "A drop-down arrow appears in each header. Filtering hides the rows that do not match; it does not delete anything."
           }
         ]
       },
       {
-        heading: "Before You Filter: Make Sure You Have Headers",
+        heading: "Filter with checkboxes and search",
         blocks: [
           {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click the arrow in a column's header.",
+              "Clear (Select All), then check the values you want to see. Or type in the Search box to narrow the list, then click OK."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Filtering works best when your data has a clear header row (column names like ID#, Type, Item Description, etc.). Excel uses these headers to label each filter dropdown."
+            text: "The arrow changes to a funnel to show the column is filtered, the row numbers of the visible rows turn blue, and the status bar shows something like \"12 of 80 records found.\""
+          },
+          {
+            type: "paragraph",
+            text: "Filters on several columns stack: each one narrows what the others leave."
           }
         ]
       },
       {
-        heading: "Turn Filters On",
+        heading: "Text, number and date filters",
         blocks: [
           {
             type: "paragraph",
-            text: "To enable filtering, go to the Data tab and click the Filter button. Excel adds a dropdown arrow to each header cell."
+            text: "The filter menu adds a specialized submenu depending on the kind of data in the column:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Submenu",
+              "Examples"
+            ],
+            rows: [
+              [
+                "Text Filters",
+                "Equals, Begins With, Contains, Does Not Contain"
+              ],
+              [
+                "Number Filters",
+                "Greater Than, Between, Top 10, Above Average"
+              ],
+              [
+                "Date Filters",
+                "Today, This Month, Last Month, Between, Before, After"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "Once filters are on, every column header gets a dropdown arrow you can click to filter that column."
-          },
-          {
-            type: "paragraph",
-            text: "You can also access Filter from the Home tab under Sort & Filter (different path, same tool)."
+            text: "Filter by Color shows only cells with a certain fill or font color."
           }
         ]
       },
       {
-        heading: "Basic Filtering with Checkboxes",
+        heading: "Clear filters",
         blocks: [
           {
-            type: "paragraph",
-            text: "The simplest filter is the checkbox list. You open the filter dropdown, uncheck everything, then check only what you want to see."
+            type: "list",
+            items: [
+              "To clear one column, open its menu and choose Clear Filter From followed by the column name.",
+              "To clear every filter but keep the arrows, go to Data › Clear.",
+              "To turn filtering off completely, click Data › Filter again."
+            ]
           },
           {
             type: "paragraph",
-            text: "Example: Filter the Type column to show only Laptop and Projector."
-          },
-          {
-            type: "paragraph",
-            text: "First, uncheck Select All so you can start from a clean slate."
-          },
-          {
-            type: "paragraph",
-            text: "Then check only the values you want and click OK. Excel hides everything else."
+            text: "After changing data, Data › Reapply runs the current filters again."
           }
         ]
       },
       {
-        heading: "Applying Multiple Filters (Filters Stack)",
+        heading: "Totals and filtered rows",
         blocks: [
           {
             type: "paragraph",
-            text: "Filters are cumulative—meaning each new filter further narrows your results. This is how you go from “a lot of rows” to “exactly what I need.”"
+            text: "SUM adds every row, including the ones a filter has hidden. For a total that matches what you see, use SUBTOTAL:"
           },
           {
             type: "paragraph",
-            text: "Example: If you already filtered Type to Laptop + Projector, you can ALSO filter Checked Out to show only items checked out in August."
+            text: "=SUBTOTAL(9,E2:E80)"
           },
           {
             type: "paragraph",
-            text: "After applying that second filter, you’ll see a smaller subset that matches BOTH criteria."
-          }
-        ]
-      },
-      {
-        heading: "Clearing a Filter (Without Turning Filters Off)",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When you’re done with a filter, don’t panic-scroll. Just clear it."
-          },
-          {
-            type: "paragraph",
-            text: "Open the dropdown for the filtered column and choose Clear Filter From [Column Name]. That restores the hidden rows for that column’s filter."
-          },
-          {
-            type: "paragraph",
-            text: "If you want to remove ALL filters from the sheet at once, click Filter again on the Data tab to toggle filtering off."
-          }
-        ]
-      },
-      {
-        heading: "Filtering with Search",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Search is the fastest way to filter when you’re looking for one brand, keyword, or repeated term."
-          },
-          {
-            type: "paragraph",
-            text: "Open the filter dropdown for the column you want (like Equipment Detail), then type into the search box. Excel narrows the checkbox list automatically as you type."
-          },
-          {
-            type: "paragraph",
-            text: "Example: Type saris to show only Saris items."
-          }
-        ]
-      },
-      {
-        heading: "Advanced Text Filters (Contains / Does Not Contain)",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "When checkboxes and search aren’t specific enough, use Text Filters. These let you filter based on rules like Begins With, Ends With, Contains, or Does Not Contain."
-          },
-          {
-            type: "paragraph",
-            text: "Example: Exclude items that contain the word laptop."
-          },
-          {
-            type: "paragraph",
-            text: "This opens a Custom AutoFilter box where you type the word or phrase and confirm."
-          }
-        ]
-      },
-      {
-        heading: "Advanced Number Filters (Greater Than / Between)",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Number Filters are used for columns with numeric values like ID numbers, quantities, prices, or loan amounts."
-          },
-          {
-            type: "paragraph",
-            text: "You can filter values greater than, less than, between two numbers, top 10, above average, and more."
-          },
-          {
-            type: "paragraph",
-            text: "Example: Show only records with ID numbers between 3000 and 6000."
-          }
-        ]
-      },
-      {
-        heading: "Advanced Date Filters (This Month / Between Dates)",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Date filters are built for time-based data. You can filter by year, month, or use built-in ranges like Last Week, Next Month, or Between two dates."
-          },
-          {
-            type: "paragraph",
-            text: "Example: Filter Checked Out to show only items checked out between two specific dates."
+            text: "The 9 tells SUBTOTAL to add; 1 averages and 3 counts non-empty cells. SUBTOTAL ignores rows hidden by a filter. The status bar's Sum also counts only visible cells when a filter is on."
           }
         ]
       },
@@ -774,6 +752,31 @@ export const excelModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a year of orders."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Turn on filters and show only the two largest categories. Read the record count on the status bar.",
+          "Add a second filter to show only one vendor within those categories, then clear the vendor filter without clearing the category filter.",
+          "Clear all filters. Use a Number Filter to show the top 5 orders by amount.",
+          "Show only orders above average in amount, then only orders between $200 and $500.",
+          "Use a Date Filter to show orders from one quarter of the year.",
+          "Use a Text Filter to show items that contain a word of your choice, and filter by color to show the rows marked as returned.",
+          "The total under the data uses SUM. Add a SUBTOTAL total beside it, apply any filter, and explain in one sentence why the two totals differ."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Orders 2026.xlsx",
+        url: "/practice/excel/filtering-data/Lakeside%20Orders%202026.xlsx"
       }
     ]
   },
@@ -815,120 +818,80 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Groups and Subtotals Matter",
+        heading: "Group rows or columns",
         blocks: [
           {
             type: "paragraph",
-            text: "Large datasets can quickly become overwhelming. Groups and Subtotals allow you to organize data into collapsible sections and automatically calculate summaries such as totals, counts, or averages."
-          },
-          {
-            type: "paragraph",
-            text: "When subtotals are applied, Excel creates an outline structure that lets you expand or collapse levels of detail."
-          }
-        ]
-      },
-      {
-        heading: "Grouping Rows or Columns",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "You can manually group selected rows or columns to create collapsible sections."
+            text: "Grouping lets you collapse rows or columns you do not need to see, the way an outline collapses sections."
           },
           {
             type: "list",
             ordered: true,
             items: [
-              "Select the rows or columns you want to group.",
-              "Go to the Data tab.",
-              "Click the Group command in the Outline group."
+              "Select the rows (or columns) to group, such as the three months of a quarter.",
+              "Go to Data › Group.",
+              "A bar with a minus button appears beside the row numbers or above the column letters. Click it to collapse the group to a plus button; click the plus to expand it."
             ]
-          }
-        ]
-      },
-      {
-        heading: "Hide and Show Detail",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Once data is grouped, minus (-) and plus (+) buttons appear to the left of the worksheet."
           },
           {
             type: "paragraph",
-            text: "Click the minus sign to collapse (hide) detail. Click the plus sign to expand (show) detail."
+            text: "Data › Ungroup removes one group. Data › Ungroup › Clear Outline removes them all; the data is untouched."
           }
         ]
       },
       {
-        heading: "Important: Sort Before Using Subtotal",
+        heading: "Outline level buttons",
         blocks: [
           {
             type: "paragraph",
-            text: "Before creating subtotals, you must sort your data by the column you plan to group by."
-          },
-          {
-            type: "paragraph",
-            text: "For example, if you want to subtotal by T-Shirt Size, sort the worksheet by T-Shirt Size first."
+            text: "Numbered buttons (1, 2, 3) appear at the top-left of the sheet when there are groups. Level 1 shows only the highest summary, level 2 the next layer, and the highest number shows every row. They collapse or expand every group at once."
           }
         ]
       },
       {
-        heading: "Creating a Subtotal",
+        heading: "Sort before you subtotal",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The Subtotal command inserts a subtotal row every time the value in the chosen column changes from one row to the next. If the data is not sorted by that column, the same category appears in scattered runs and gets many separate subtotals. Sort first, by the column you will subtotal on."
+          }
+        ]
+      },
+      {
+        heading: "Insert subtotals",
         blocks: [
           {
             type: "list",
             ordered: true,
             items: [
-              "Sort your worksheet by the column you want to subtotal.",
-              "Go to the Data tab.",
-              "Click Subtotal."
+              "Sort the data by the column to group on, such as Category.",
+              "Click a cell in the data and go to Data › Subtotal.",
+              "Set At each change in to that column.",
+              "Choose the function to Use: Sum, Count, Average, Max, Min and others.",
+              "Under Add subtotal to, check each column to calculate.",
+              "Click OK."
             ]
           },
           {
             type: "paragraph",
-            text: "In the Subtotal dialog box:"
+            text: "Excel inserts a subtotal row under each group, a grand total at the end, and outline buttons to collapse the detail. The subtotal rows use the SUBTOTAL function, so subtotals inside the grand total are not counted twice."
           },
           {
             type: "paragraph",
-            text: "• At each change in: Select the grouping column (e.g., T-Shirt Size)\n• Use function: Choose COUNT, SUM, AVERAGE, etc.\n• Add subtotal to: Select the column to calculate"
+            text: "To add a second kind of subtotal, such as a count as well as a sum, run Subtotal again and clear Replace current subtotals."
           }
         ]
       },
       {
-        heading: "Understanding Outline Levels",
+        heading: "Remove subtotals",
         blocks: [
           {
             type: "paragraph",
-            text: "After applying subtotals, Excel creates outline levels on the left side of the worksheet."
+            text: "Click in the data, go to Data › Subtotal, and click Remove All. The subtotal rows and outline disappear and the data returns to a plain list."
           },
           {
-            type: "paragraph",
-            text: "Level 1 shows only the Grand Total.\nLevel 2 shows subtotal rows.\nLevel 3 shows all detailed data."
-          }
-        ]
-      },
-      {
-        heading: "Removing Subtotals",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To remove subtotals entirely:"
-          },
-          {
-            type: "list",
-            ordered: true,
-            items: [
-              "Go to Data → Subtotal.",
-              "Click Remove All."
-            ]
-          }
-        ]
-      },
-      {
-        heading: "Clearing Groups Without Removing Data",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "If you want to remove grouping but keep the data, use Clear Outline."
+            type: "tip",
+            text: "Subtotal does not work inside an Excel table. Convert the table to a range first (Table Design › Convert to Range), or use a PivotTable to summarize it instead."
           }
         ]
       },
@@ -954,6 +917,31 @@ export const excelModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a list of expenses that is not in any order."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Run Subtotal by Category without sorting first, look at the result, and write down how many subtotals appeared. Remove them.",
+          "Sort the data by Category, then by Vendor.",
+          "Add subtotals that sum the Amount at each change in Category.",
+          "Add a second set of subtotals that counts the number of expenses at each change in Category, without replacing the sums.",
+          "Use the outline level buttons to show only the category totals and the grand total, then expand just one category.",
+          "Remove all subtotals.",
+          "On the Monthly sheet, group the January to March columns and the April to June columns, collapse both, then clear the outline."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Expenses.xlsx",
+        url: "/practice/excel/groups-and-subtotals/Lakeside%20Expenses.xlsx"
       }
     ]
   },
@@ -1052,78 +1040,99 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Why Conditional Formatting Matters",
+        heading: "What conditional formatting does",
         blocks: [
           {
             type: "paragraph",
-            text: "When working with large datasets, it can be difficult to identify trends and performance issues just by reading numbers. Conditional Formatting automatically applies visual styling based on cell values so patterns become instantly visible."
-          }
-        ]
-      },
-      {
-        heading: "Step 1: Select the Desired Cells",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Before applying Conditional Formatting, select the range of cells you want to evaluate."
-          }
-        ]
-      },
-      {
-        heading: "Highlight Cells Greater Than a Value",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "To highlight values greater than a specific number, use the Highlight Cells Rules option."
+            text: "Conditional formatting changes how a cell looks based on its value, and it updates by itself when the value changes. Formatting by hand goes stale; a rule does not."
           },
           {
             type: "paragraph",
-            text: "Enter the comparison value (e.g., 4000) and choose a preset style such as Green Fill with Dark Green Text."
+            text: "Select the cells first, then go to Home › Conditional Formatting."
           }
         ]
       },
       {
-        heading: "Using Color Scales",
+        heading: "Highlight cells and top or bottom values",
         blocks: [
           {
+            type: "table",
+            columns: [
+              "Menu",
+              "Choices"
+            ],
+            rows: [
+              [
+                "Highlight Cells Rules",
+                "Greater Than, Less Than, Between, Equal To, Text that Contains, A Date Occurring, Duplicate Values"
+              ],
+              [
+                "Top/Bottom Rules",
+                "Top 10 Items, Top 10%, Bottom 10 Items, Bottom 10%, Above Average, Below Average"
+              ]
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Color Scales apply a gradient based on cell values. Highest values receive one color, lowest receive another, and middle values are blended between them."
+            text: "Each opens a small box where you set the value and choose a format. The numbers in Top 10 are adjustable, so Top 10 Items can be the top 3."
           }
         ]
       },
       {
-        heading: "Using Data Bars",
+        heading: "Data bars, color scales and icon sets",
         blocks: [
           {
+            type: "list",
+            items: [
+              "**Data Bars** draw a bar in each cell sized by its value, like a small bar chart inside the column.",
+              "**Color Scales** shade cells along a gradient, such as green for high and red for low.",
+              "**Icon Sets** place an icon, such as arrows or traffic lights, beside each value based on where it falls in the range."
+            ]
+          },
+          {
             type: "paragraph",
-            text: "Data Bars visually represent values inside each cell using horizontal bars, similar to a mini bar chart."
+            text: "By default these split the range by percentages. To set your own thresholds, edit the rule in Manage Rules."
           }
         ]
       },
       {
-        heading: "Using Icon Sets",
+        heading: "Rules based on a formula",
         blocks: [
           {
             type: "paragraph",
-            text: "Icon Sets add symbols such as arrows, circles, or indicators based on value ranges. These are useful for performance dashboards."
+            text: "For conditions the menus do not cover, such as coloring a whole row, write a formula:"
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the whole range to format, such as A2:F40, starting from the top-left cell.",
+              "Go to Conditional Formatting › New Rule › Use a formula to determine which cells to format.",
+              "Write a formula that is true for the top-left cell, such as =$C2<$D2 (On Hand below Reorder Level).",
+              "Click Format, choose the formatting, and click OK twice."
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The dollar sign before the column letters keeps every cell in a row looking at columns C and D, so the whole row is colored. Leaving the row number unlocked lets each row test its own values."
           }
         ]
       },
       {
-        heading: "Managing and Editing Rules",
+        heading: "Manage and clear rules",
         blocks: [
           {
             type: "paragraph",
-            text: "Use Manage Rules to edit, delete, or prioritize formatting rules applied to a worksheet."
-          }
-        ]
-      },
-      {
-        heading: "Clearing Conditional Formatting",
-        blocks: [
+            text: "Conditional Formatting › Manage Rules lists the rules for the selection or the whole sheet. From there you can edit a rule, change the range it Applies to, delete it, or change the order. When rules conflict, the one higher in the list wins. Check Stop If True to prevent the rules below it from being applied to a cell that matches."
+          },
           {
             type: "paragraph",
-            text: "To remove formatting, click Conditional Formatting → Clear Rules, then choose whether to clear from selected cells or the entire sheet."
+            text: "Conditional Formatting › Clear Rules removes rules from the selected cells or the entire sheet."
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "Pair color with a word or symbol for anything important, such as a Status column that says \"Reorder.\" Color alone disappears in black-and-white printing and is hard for some readers to see."
           }
         ]
       },
@@ -1149,6 +1158,32 @@ export const excelModule5Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a stock list with expiration dates."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Highlight duplicate item codes so you can find the two that were entered twice.",
+          "Highlight items whose expiration date occurs next month.",
+          "Add data bars to the Stock Value column and an icon set to On Hand.",
+          "Edit the icon set rule so the green icon means 50 or more, yellow 20 to 49, and red below 20.",
+          "Write a formula rule that colors the entire row when On Hand is below the Reorder Level.",
+          "Add a rule that highlights Unit Cost values above average. Use Manage Rules to put the row rule first and turn on Stop If True for it; describe what changes.",
+          "Add a Status column with a formula that says \"Reorder\" or \"OK\", so the information does not depend on color.",
+          "Clear the rules from the Unit Cost column only."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Stock List.xlsx",
+        url: "/practice/excel/conditional-formatting/Lakeside%20Stock%20List.xlsx"
       }
     ]
   }

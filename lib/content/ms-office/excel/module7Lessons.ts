@@ -43,77 +43,129 @@ export const excelModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Filtering PivotTables",
+        heading: "Filter a PivotTable three ways",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Report filter:** drag a field to the Filters area, then use the drop-down above the PivotTable. Check Select Multiple Items to show more than one value.",
+              "**Row and column filters:** click the arrow beside Row Labels or Column Labels. Besides checking items, Label Filters match text (such as begins with) and Value Filters match the numbers, including Top 10, which can show just the top 3 vendors by total.",
+              "**Slicers and timelines:** clickable filter panels, described below."
+            ]
+          }
+        ]
+      },
+      {
+        heading: "Slicers",
         blocks: [
           {
             type: "paragraph",
-            text: "PivotTables allow you to filter data to focus on specific information. You can filter by fields such as Salesperson, Region, or Month to quickly analyze subsets of your dataset."
+            text: "A slicer is a panel of buttons, one for each value in a field. Click a button to filter; it is the easiest filter for anyone to use."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Click in the PivotTable and go to PivotTable Analyze › Insert Slicer.",
+              "Check one or more fields and click OK.",
+              "Click a button to show only that value. Hold Ctrl and click to choose several, or turn on the Multi-Select button at the top of the slicer.",
+              "Click Clear Filter (the funnel with a red X) at the top-right of the slicer to show everything again."
+            ]
           },
           {
             type: "paragraph",
-            text: "To filter a PivotTable, drag a field such as Salesperson into the Filters area of the PivotTable Fields panel."
+            text: "The Slicer tab sets the slicer's style and the number of button columns."
           }
         ]
       },
       {
-        heading: "Filtering Multiple Items",
+        heading: "One slicer for several PivotTables",
         blocks: [
           {
             type: "paragraph",
-            text: "You can filter multiple values from a PivotTable field. Select the filter dropdown, enable Select Multiple Items, and choose the items you want to analyze."
+            text: "Two PivotTables built from the same data can share a slicer, so one click filters both."
+          },
+          {
+            type: "list",
+            ordered: true,
+            items: [
+              "Select the slicer.",
+              "Go to Slicer › Report Connections.",
+              "Check every PivotTable it should control, and click OK."
+            ]
           }
         ]
       },
       {
-        heading: "Using Slicers for Visual Filtering",
+        heading: "Timelines for dates",
         blocks: [
           {
             type: "paragraph",
-            text: "Slicers provide a visual way to filter PivotTable data. Instead of dropdown menus, slicers use clickable buttons that allow you to filter data quickly."
+            text: "PivotTable Analyze › Insert Timeline adds a slider for a date field. Choose whether it steps by years, quarters, months or days, then drag across the periods you want. It is the clearest way to filter by date range."
+          }
+        ]
+      },
+      {
+        heading: "Group dates and numbers",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "**Dates:** in a PivotTable, Excel often groups a date field into years, quarters and months automatically. To choose yourself, right-click a date in the PivotTable and choose Group, then select Months, Quarters, Years or Days.",
+              "**Numbers:** right-click a number used as a row label, such as Amount, choose Group, and set Starting at, Ending at and By. Grouping amounts by 500 shows how many purchases fall in each band.",
+              "**Items:** select several row labels, right-click and choose Group to combine them into a named group."
+            ]
           },
           {
             type: "paragraph",
-            text: "To insert a slicer, select the PivotTable and go to PivotTable Analyze → Insert Slicer."
+            text: "Right-click a group and choose Ungroup to undo it."
           }
         ]
       },
       {
-        heading: "Filtering with Slicers",
+        heading: "Show values as percentages or running totals",
         blocks: [
           {
             type: "paragraph",
-            text: "You can click individual buttons in the slicer to filter the PivotTable instantly. Hold Ctrl to select multiple items."
-          }
-        ]
-      },
-      {
-        heading: "Creating PivotCharts",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "PivotCharts allow you to visualize PivotTable data in a chart format. When the PivotTable changes, the chart updates automatically."
+            text: "Click a field in the Values area, choose Value Field Settings, and open the Show Values As tab:"
           },
           {
-            type: "paragraph",
-            text: "Select the PivotTable and go to Insert → PivotChart."
+            type: "table",
+            columns: [
+              "Choice",
+              "Shows"
+            ],
+            rows: [
+              [
+                "% of Grand Total",
+                "Each value's share of everything"
+              ],
+              [
+                "% of Column Total / % of Row Total",
+                "Each value's share within its column or row"
+              ],
+              [
+                "Running Total In",
+                "A cumulative total down a field, such as month by month"
+              ],
+              [
+                "Difference From",
+                "The change from a chosen item, such as the previous month"
+              ],
+              [
+                "Rank Largest to Smallest",
+                "Each item's rank"
+              ]
+            ]
           }
         ]
       },
       {
-        heading: "Interacting with PivotCharts",
+        heading: "PivotCharts",
         blocks: [
           {
             type: "paragraph",
-            text: "PivotCharts remain connected to their PivotTables. When filters or slicers change, the chart updates automatically."
-          }
-        ]
-      },
-      {
-        heading: "Final Result",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After applying filters, slicers, and charts, you can quickly analyze patterns in your dataset. PivotTables and PivotCharts together provide powerful tools for summarizing and visualizing data."
+            text: "Click in the PivotTable and choose PivotTable Analyze › PivotChart. Pick a chart type and click OK. The chart is tied to the PivotTable: filtering or rearranging one changes the other. The gray field buttons on the chart work as filters too; right-click any of them to hide them before printing or presenting."
           }
         ]
       },
@@ -139,6 +191,31 @@ export const excelModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook, a year of spending records in a table."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Build two PivotTables on one new sheet: total Amount by Department, and total Amount by Vendor.",
+          "Insert one Category slicer and connect it to both PivotTables with Report Connections. Click two categories at once and check that both tables change.",
+          "Insert a timeline for the Date field and use it to show only the third quarter.",
+          "In the Department PivotTable, add Date to Rows and group it by Quarters and Months.",
+          "In a third PivotTable, group Amount into bands of 500 and count how many purchases fall in each band.",
+          "Show the Vendor PivotTable as a percentage of the grand total, then use a Top 10 value filter to show only the top 3 vendors.",
+          "Insert a PivotChart from the Department PivotTable and filter it with the chart's field buttons."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Spending 2026.xlsx",
+        url: "/practice/excel/doing-more-with-pivottables/Lakeside%20Spending%202026.xlsx"
       }
     ]
   },
@@ -202,212 +279,104 @@ export const excelModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Understanding What-If Analysis",
+        heading: "What-if analysis asks the question backward",
         blocks: [
           {
             type: "paragraph",
-            text: "What-If Analysis is a powerful Excel feature that allows you to experiment with different values in formulas to see how the results change. Instead of manually changing numbers repeatedly, Excel can automatically calculate the impact of different inputs."
+            text: "A worksheet normally works forward: you enter inputs and formulas give a result. What-if analysis works with the same formulas to answer other questions: what input gives the result I need, how do these three plans compare, what happens across a whole range of values. The tools live under Data › What-If Analysis."
           },
           {
             type: "paragraph",
-            text: "This is extremely useful in business, finance, and data analysis. For example, you may want to know how many units must be sold to reach a target revenue, what grade you need on a final exam to pass a class, or how many guests you can invite to an event while staying within a fixed budget."
-          },
-          {
-            type: "paragraph",
-            text: "Excel provides three primary What-If Analysis tools:"
-          },
-          {
-            type: "list",
-            ordered: false,
-            items: [
-              "Goal Seek – finds the required input value needed to reach a desired result.",
-              "Scenario Manager – compares multiple sets of values for different scenarios.",
-              "Data Tables – shows the results of formulas when one or two variables change."
-            ]
+            text: "All three tools need a model built with formulas and cell references, with each input in its own cell."
           }
         ]
       },
       {
-        heading: "Example: Calculating a Final Grade",
+        heading: "Goal Seek: find the input for a target",
         blocks: [
           {
             type: "paragraph",
-            text: "In this example, we want to determine the grade needed on a final exam to achieve a passing average in a course."
-          },
-          {
-            type: "paragraph",
-            text: "The worksheet contains grades for four assignments: Paper 1, Paper 2, Quiz, and Lab. The final exam grade has not yet been entered, but we already created a formula to calculate the overall average."
-          },
-          {
-            type: "paragraph",
-            text: "The formula used is:"
-          },
-          {
-            type: "paragraph",
-            text: "=AVERAGE(B2:B6)"
-          },
-          {
-            type: "paragraph",
-            text: "Because the final exam grade has not yet been entered, the calculated final grade currently shows 65."
-          }
-        ]
-      },
-      {
-        heading: "Opening Goal Seek",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Goal Seek allows Excel to calculate what value must be entered into a specific cell in order to produce a desired result."
-          },
-          {
-            type: "paragraph",
-            text: "To open Goal Seek:"
+            text: "Goal Seek changes one input until a formula reaches the value you want."
           },
           {
             type: "list",
             ordered: true,
             items: [
-              "Click the Data tab on the Excel ribbon.",
-              "Locate the Forecast or Data Tools section.",
-              "Click What-If Analysis.",
-              "Select Goal Seek from the dropdown menu."
+              "Go to Data › What-If Analysis › Goal Seek.",
+              "**Set cell:** the cell with the formula whose result you want to control, such as the total cost.",
+              "**To value:** the target number, such as 85000.",
+              "**By changing cell:** the input Excel may change, such as cost per job. It must be a typed value, not a formula.",
+              "Click OK. Excel shows the solution. Click OK to keep it or Cancel to put the original value back."
             ]
+          },
+          {
+            type: "paragraph",
+            text: "Goal Seek changes only one cell and finds one answer. If the target cannot be reached, it tells you."
           }
         ]
       },
       {
-        heading: "Using the Goal Seek Dialog Box",
+        heading: "Scenario Manager: compare whole plans",
         blocks: [
           {
             type: "paragraph",
-            text: "When Goal Seek opens, a dialog box will appear with three input fields that define the calculation."
+            text: "A scenario is a named set of values for several input cells, such as a slow year, an expected year and a busy year."
           },
           {
             type: "list",
             ordered: true,
             items: [
-              "Set Cell – the cell containing the formula result you want to control.",
-              "To Value – the target value you want the formula to equal.",
-              "By Changing Cell – the input value Excel will modify to reach the target."
+              "Go to Data › What-If Analysis › Scenario Manager and click Add.",
+              "Name the scenario and select the changing cells (up to 32). Click OK.",
+              "Type the values for this scenario and click OK.",
+              "Add the other scenarios the same way.",
+              "Select a scenario and click Show to put its values into the sheet.",
+              "Click Summary, choose the result cells, and click OK. Excel builds a new sheet comparing every scenario side by side."
             ]
           },
           {
             type: "paragraph",
-            text: "In our example we want the Final Grade to equal 70."
+            text: "Name the input cells first (with the Name Box) so the summary shows names instead of cell addresses."
+          }
+        ]
+      },
+      {
+        heading: "Data tables: many answers at once",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A data table calculates a formula for a list of different input values and shows all the results together."
           },
           {
             type: "paragraph",
-            text: "We set the dialog as follows:"
+            text: "**One input:**"
           },
           {
             type: "list",
-            ordered: false,
+            ordered: true,
             items: [
-              "Set cell: B7 (Final Grade)",
-              "To value: 70",
-              "By changing cell: B6 (Final Exam)"
-            ]
-          }
-        ]
-      },
-      {
-        heading: "Goal Seek Finds the Required Grade",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "After clicking OK, Excel automatically adjusts the value in the Final Exam cell until the average grade becomes exactly 70."
-          },
-          {
-            type: "paragraph",
-            text: "A confirmation dialog appears indicating that Goal Seek successfully found a solution."
-          },
-          {
-            type: "paragraph",
-            text: "In this case, Excel determines that a score of 90 is required on the final exam in order to reach the target average of 70."
-          }
-        ]
-      },
-      {
-        heading: "Example 2: Event Budget Planning",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Goal Seek can also be used in financial and planning scenarios."
-          },
-          {
-            type: "paragraph",
-            text: "In this example, we are planning an event with a reservation fee and a cost per guest."
-          },
-          {
-            type: "paragraph",
-            text: "The formula used to calculate the total cost is:"
-          },
-          {
-            type: "paragraph",
-            text: "=B2 + B3 * B4"
-          },
-          {
-            type: "paragraph",
-            text: "This formula adds the fixed reservation fee and the variable cost per guest."
-          },
-          {
-            type: "paragraph",
-            text: "We want to determine how many guests we can invite while keeping the total cost under $500."
-          },
-          {
-            type: "paragraph",
-            text: "Using Goal Seek, we set:"
-          },
-          {
-            type: "list",
-            ordered: false,
-            items: [
-              "Set Cell: B5 (Total Budget)",
-              "To Value: 500",
-              "By Changing Cell: B4 (Number of Guests)"
+              "Type the input values down a column, such as cost per job from 40 to 60.",
+              "In the cell above and one column to the right of the first value, enter a formula that refers to the model's result cell, such as =B7.",
+              "Select the whole block: the input values and the formula column.",
+              "Go to Data › What-If Analysis › Data Table, enter the model's input cell as the Column input cell, and click OK."
             ]
           },
           {
             type: "paragraph",
-            text: "Excel calculates that approximately 18.62 guests can be invited."
+            text: "**Two inputs:** put one set of input values down a column and the other across a row, with the formula in the top-left corner where they meet. In the Data Table box, set both the Row input cell and the Column input cell."
           },
           {
             type: "paragraph",
-            text: "Since the number of guests must be a whole number, the value must be rounded down to 18 guests to stay within budget."
+            text: "The results form a single array, so you cannot edit one cell of a data table; select the whole result area to clear it."
           }
         ]
       },
       {
-        heading: "Scenario Manager",
+        heading: "What these tools cannot tell you",
         blocks: [
           {
             type: "paragraph",
-            text: "Scenario Manager allows you to compare different possible situations by storing multiple sets of values."
-          },
-          {
-            type: "paragraph",
-            text: "For example, you might compare different venues for an event, each with a different reservation fee and price per guest."
-          },
-          {
-            type: "paragraph",
-            text: "Each scenario stores a different combination of input values that can be applied to the worksheet instantly."
-          }
-        ]
-      },
-      {
-        heading: "Using Data Tables",
-        blocks: [
-          {
-            type: "paragraph",
-            text: "Data Tables allow you to evaluate formulas using many different input values at the same time."
-          },
-          {
-            type: "paragraph",
-            text: "In the example below, Excel calculates loan payments for multiple combinations of interest rates and loan terms."
-          },
-          {
-            type: "paragraph",
-            text: "This allows analysts to quickly see how different financial conditions impact the payment amount."
+            text: "What-if answers are only as good as the model. Goal Seek can tell you the cost per job needed to hit a budget; it cannot tell you whether that cost is realistic. Check the answer against what you know before you build a plan on it."
           }
         ]
       },
@@ -433,6 +402,31 @@ export const excelModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook. The Budget sheet is a simple model: number of visits, cost per visit, fixed costs and a total."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Use Goal Seek to find the cost per visit that brings the total to the target in the yellow cell. Write down the answer and whether it seems realistic.",
+          "Cancel, then use Goal Seek to find how many visits the budget could cover at the current cost.",
+          "Name the input cells, then create three scenarios: Slow, Expected and Busy, each changing the number of visits and the cost per visit.",
+          "Show each scenario, then create a scenario summary report.",
+          "On the Pricing sheet, build a one-input data table that shows the total for costs per visit from 40 to 60 in steps of 5.",
+          "Build a two-input data table that shows the total for every combination of three volumes and five costs.",
+          "In two sentences, explain one thing the model leaves out that could make its answers wrong."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Budget Model.xlsx",
+        url: "/practice/excel/what-if-analysis/Lakeside%20Budget%20Model.xlsx"
       }
     ]
   },
@@ -473,94 +467,113 @@ export const excelModule7Lessons: Lesson[] = [
         ]
       },
       {
-        heading: "Understanding Reference Styles",
+        heading: "Two ways to name a cell",
         blocks: [
           {
             type: "paragraph",
-            text: "Every Excel spreadsheet is organized into rows and columns. Rows are identified by numbers (1, 2, 3, etc.), while columns are typically identified by letters (A, B, C, etc.). This common labeling system is known as the A1 reference style."
+            text: "Excel can show cell references in two styles:"
+          },
+          {
+            type: "table",
+            columns: [
+              "Style",
+              "Columns are",
+              "A cell is named",
+              "Example"
+            ],
+            rows: [
+              [
+                "A1 (default)",
+                "Letters",
+                "Column letter, then row number",
+                "C5"
+              ],
+              [
+                "R1C1",
+                "Numbers",
+                "R and the row number, then C and the column number",
+                "R5C3"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "In the A1 reference style, the column letter appears first and the row number appears second. For example, the cell located in column A and row 1 is called A1."
-          },
-          {
-            type: "paragraph",
-            text: "Excel also supports an alternative reference format called R1C1 reference style. In this format, both rows and columns are identified by numbers. The letter R represents the row number, while C represents the column number."
-          },
-          {
-            type: "paragraph",
-            text: "For example, the cell that would normally be called A1 becomes R1C1 when using this reference system."
+            text: "Both styles point at the same cells. Only the display changes; switching back and forth does not change any formula or result."
           }
         ]
       },
       {
-        heading: "A1 vs R1C1 Reference Styles",
+        heading: "Read R1C1 references",
         blocks: [
           {
             type: "paragraph",
-            text: "The A1 reference style is the default format used in Excel and is the style most people are familiar with. However, some advanced users prefer the R1C1 reference style when working with complex formulas because it makes relative references easier to understand in certain situations."
+            text: "R1C1 shows the difference between absolute and relative references plainly:"
+          },
+          {
+            type: "table",
+            columns: [
+              "R1C1",
+              "Means",
+              "A1 equivalent, in a formula in E5"
+            ],
+            rows: [
+              [
+                "R1C7",
+                "Row 1, column 7, always",
+                "$G$1"
+              ],
+              [
+                "RC[-1]",
+                "Same row, one column to the left",
+                "D5"
+              ],
+              [
+                "R[-1]C",
+                "One row up, same column",
+                "E4"
+              ],
+              [
+                "R[2]C[-3]",
+                "Two rows down, three columns left",
+                "B7"
+              ],
+              [
+                "R5C[-2]",
+                "Row 5 always, two columns left",
+                "C$5"
+              ]
+            ]
           },
           {
             type: "paragraph",
-            text: "The image below shows the difference between the two reference styles."
-          },
-          {
-            type: "paragraph",
-            text: "In the image on the left, the column headers are numbered instead of labeled with letters. This indicates that the worksheet is using the R1C1 reference style."
-          },
-          {
-            type: "paragraph",
-            text: "In the image on the right, the columns are labeled with letters such as A, B, and C. This is the standard A1 reference style that Excel uses by default."
-          },
-          {
-            type: "paragraph",
-            text: "In most situations you will want to use the A1 reference style because it is easier to read and matches the way Excel tutorials and documentation describe cell references."
+            text: "Square brackets mean an offset from the formula's own cell; numbers without brackets mean a fixed row or column."
           }
         ]
       },
       {
-        heading: "Accessing Excel Options",
+        heading: "Why R1C1 is useful",
         blocks: [
           {
             type: "paragraph",
-            text: "If your spreadsheet is currently using the R1C1 reference style, you can switch back to the standard A1 style using Excel Options."
-          },
-          {
-            type: "paragraph",
-            text: "To access the Excel Options menu, begin by clicking the File tab located in the top-left corner of the Excel window."
-          },
-          {
-            type: "paragraph",
-            text: "Clicking the File tab will open the Backstage view. This screen contains several options for managing your workbook, including saving, printing, exporting, and accessing account settings."
-          },
-          {
-            type: "paragraph",
-            text: "At the bottom of the Backstage view menu, click Options. This will open the Excel Options dialog box where you can customize many settings related to formulas, calculations, and interface preferences."
+            text: "In A1 style, a formula copied down a column looks different in every row: =D2*$G$1, =D3*$G$1, =D4*$G$1. In R1C1 style, every copy looks exactly the same: =RC[-1]*R1C7. That makes R1C1 handy for checking a column of formulas: any row that reads differently is the one that was typed by hand or broken. People who write VBA macros also meet R1C1, because macros often build formulas that way."
           }
         ]
       },
       {
-        heading: "Turning Off R1C1 Reference Style",
+        heading: "Switch reference styles",
         blocks: [
           {
-            type: "paragraph",
-            text: "Once the Excel Options dialog box appears, select the Formulas category from the list on the left side of the window."
+            type: "list",
+            ordered: true,
+            items: [
+              "Go to File › Options › Formulas.",
+              "Under Working with formulas, check R1C1 reference style to turn it on, or clear it to go back to A1.",
+              "Click OK."
+            ]
           },
           {
             type: "paragraph",
-            text: "Inside the Formulas section, you will see an option labeled R1C1 reference style."
-          },
-          {
-            type: "paragraph",
-            text: "If this box is checked, Excel will display columns as numbers instead of letters. To switch back to the standard reference style, simply uncheck the R1C1 reference style box."
-          },
-          {
-            type: "paragraph",
-            text: "After unchecking the box, click OK. Excel will immediately return to the standard A1 reference style."
-          },
-          {
-            type: "paragraph",
-            text: "You will now see column letters again at the top of the worksheet, such as A, B, C, and D, instead of numbers."
+            text: "The setting applies to Excel as a whole, not just one workbook, and Excel remembers it. If you open Excel and see numbers across the top instead of letters, this is the setting to change."
           }
         ]
       },
@@ -586,6 +599,30 @@ export const excelModule7Lessons: Lesson[] = [
             ]
           }
         ]
+      }
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Download the practice workbook. One formula in the Tax column was typed by hand and is wrong."
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Switch Excel to R1C1 reference style. Note what happened to the column headings.",
+          "Click through the Tax column and compare the formulas. Find the row whose formula reads differently from the others, and write down both versions.",
+          "Select the cell at R4C2 and write down what it holds.",
+          "The rate cell is referred to as an absolute reference. Write down its R1C1 address and its A1 address.",
+          "Switch back to A1 style and fix the broken formula by copying a correct one over it.",
+          "Explain in two sentences why the broken formula was easier to spot in R1C1 style."
+        ]
+      }
+    ],
+    practiceFiles: [
+      {
+        name: "Lakeside Tax Sheet.xlsx",
+        url: "/practice/excel/reference-styles/Lakeside%20Tax%20Sheet.xlsx"
       }
     ]
   }
