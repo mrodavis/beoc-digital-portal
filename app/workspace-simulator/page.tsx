@@ -12,7 +12,7 @@ import {
 export const metadata: Metadata = {
   title: "Workspace Simulator · BEOC Digital Skills Portal",
   description:
-    "How to join your class in the Workspace Simulator, what you will practice on task boards and in a CRM, how scenarios are graded, and what to do when something goes wrong.",
+    "How to join your class in the Workspace Simulator, what you will practice on task boards, in a CRM, an inbox and a calendar, how scenarios are graded, and what to do when something goes wrong.",
 };
 
 const host = WORKSPACE_SIMULATOR_URL.replace(/^https?:\/\//, "");
@@ -45,6 +45,10 @@ const TOOLS = [
     name: "Inbox",
     body: "Customers, vendors and coworkers email you during a scenario. Read, reply and archive. New messages arrive in response to what you do.",
   },
+  {
+    name: "Calendar",
+    body: "A shared company calendar with week and month views. Schedule, move and cancel events, invite coworkers, book rooms, and check someone's day before you offer a time. Double-bookings are flagged.",
+  },
 ];
 
 const COMPANIES = [
@@ -69,7 +73,7 @@ const FAQ = [
   },
   {
     q: "I forgot my password.",
-    a: "There is no email reset. Ask your instructor for a temporary password. After you sign in with it, open Your account and choose a new one.",
+    a: "Choose Forgot password? on the sign-in page and enter your email. The reset link works once, for 1 hour; check your spam folder if it doesn't arrive. If you can't get to your email, your instructor can set a temporary password for you.",
   },
   {
     q: "It says I've made too many attempts.",
@@ -78,6 +82,10 @@ const FAQ = [
   {
     q: "I made a mess of a scenario. Can I start over?",
     a: "Yes. While an attempt is in progress, choose Start over in the yellow bar at the top. You get a fresh copy of the company, and only your work after the restart is scored. Your instructor can still see everything.",
+  },
+  {
+    q: "Can I use the simulator in Spanish?",
+    a: "Yes. Choose Español on the sign-in page, in the top bar or at the bottom of the workspace menu. The screens switch to Spanish; the emails and records inside each scenario stay in English, as they would at an English-speaking office.",
   },
   {
     q: "Which device should I use?",
@@ -176,9 +184,9 @@ export default function WorkspaceSimulatorGuidePage() {
           What you will practice
         </h2>
         <p className="mb-6 max-w-3xl text-gray-600">
-          Three tools that show up in almost every office, whatever the industry.
+          Four tools that show up in almost every office, whatever the industry.
         </p>
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {TOOLS.map((tool) => (
             <div key={tool.name} className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
               <h3 className="mb-2 text-xl font-bold text-gray-900">{tool.name}</h3>
@@ -357,8 +365,13 @@ export default function WorkspaceSimulatorGuidePage() {
             student&rsquo;s best score. Select a score for the rule-by-rule result and the step-by-step timeline.
           </li>
           <li>
-            From an attempt, you can reopen it for a fresh try. From the roster, you can set a temporary password for
-            a student who is locked out.
+            From an attempt, you can open the student&rsquo;s workspace read only to see exactly what they did, or
+            reopen the attempt for a fresh try. From the roster, you can set a temporary password for a student who
+            can&rsquo;t reach their email.
+          </li>
+          <li>
+            Download the roster&rsquo;s results as a spreadsheet, or as a file you can import straight into
+            Brightspace grades. The steps are on the class page.
           </li>
         </ol>
         <a

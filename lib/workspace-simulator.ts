@@ -77,6 +77,14 @@ export const WORKSPACE_SCENARIOS: WorkspaceScenario[] = [
     summary: "Handle an unhappy past customer: find her record, open a ticket, call back, dispatch the repair and confirm.",
   },
   {
+    id: "hl-reschedule",
+    title: "Calendar: reschedule a site visit",
+    company: "Harborline Builders",
+    focus: "Calendar and CRM",
+    minutes: 15,
+    summary: "Move a customer's site visit to a time that works for her and the estimator, without double-booking anyone.",
+  },
+  {
     id: "bw-onboarding",
     title: "New hire onboarding card",
     company: "Brightwater Family Medicine",
@@ -99,5 +107,13 @@ export const WORKSPACE_SCENARIOS: WorkspaceScenario[] = [
     focus: "Boards and CRM",
     minutes: 25,
     summary: "Chase a vendor about a short delivery with a ticket, a logged call and a follow-up, while keeping the board current.",
+  },
+  {
+    id: "bw-lunch-learn",
+    title: "Calendar: book a lunch and learn",
+    company: "Brightwater Family Medicine",
+    focus: "Calendar and CRM",
+    minutes: 20,
+    summary: "Find an open Tuesday or Thursday lunch in April, book the room and the right people, and confirm with the visitor.",
   },
 ];
