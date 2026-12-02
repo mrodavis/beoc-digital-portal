@@ -30,7 +30,7 @@ export default function Navbar() {
             <span className="font-display text-[19px] font-bold tracking-tight">BEOC Digital</span>
           </Link>
 
-          <div className="hidden items-center gap-1 lg:flex">
+          <div className="hidden items-center gap-1 xl:flex">
             {links.map((l) => {
               const active = pathname.startsWith(l.match);
               return (
@@ -47,7 +47,7 @@ export default function Navbar() {
             })}
           </div>
 
-          <div className="hidden items-center gap-2.5 lg:flex">
+          <div className="hidden items-center gap-2.5 xl:flex">
             <a
               href="https://ehr.beocdigital.org"
               className="rounded-xl bg-primary-600 px-4 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-primary-700"
@@ -61,7 +61,7 @@ export default function Navbar() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            className="grid h-11 w-11 place-items-center rounded-xl border border-ink-line bg-white lg:hidden"
+            className="grid h-11 w-11 place-items-center rounded-xl border border-ink-line bg-white xl:hidden"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B1B33" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
               {open ? <path d="M6 6l12 12M18 6 6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
@@ -71,7 +71,7 @@ export default function Navbar() {
       </div>
 
       {open && (
-        <div className="border-t border-ink-line bg-white lg:hidden">
+        <div className="border-t border-ink-line bg-white xl:hidden">
           <div className="container-x flex flex-col gap-1 py-4">
             {links.map((l) => (
               <Link key={l.href} href={l.href} className="rounded-xl px-3 py-3 text-base font-medium text-ink hover:bg-[#F0F2F5]">
