@@ -7,7 +7,7 @@ import { WORKSPACE_SIMULATOR_GUIDE_PATH, workspaceSignInUrl, workspaceSignUpUrl 
  */
 export default function WorkspaceSimulatorCallout({
   heading = "Practice in the Workspace Simulator",
-  text = "Work the task boards, CRM and inbox that offices run on, at two practice companies: a remodeling contractor and a family medicine practice's business office. Graded scenarios show your instructor every step you took.",
+  text = "Work the task boards, CRM and inbox that offices run on, at two practice companies: a general contractor and a family medicine practice's business office. Graded scenarios show your instructor every step you took.",
   className = "",
 }: {
   heading?: string;

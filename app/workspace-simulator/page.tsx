@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import {
+  WORKSPACE_OPEN_CLASS_CODE,
   WORKSPACE_PATHS,
   WORKSPACE_SCENARIOS,
   WORKSPACE_SIMULATOR_URL,
@@ -49,7 +50,7 @@ const TOOLS = [
 const COMPANIES = [
   {
     name: "Harborline Builders",
-    body: "A residential remodeling contractor. You run the front office: new leads, job schedules, suppliers and customer follow-up.",
+    body: "A general contractor in Freeport, NY. You run the front office: new leads, job schedules, suppliers and customer follow-up.",
   },
   {
     name: "Brightwater Family Medicine",
@@ -146,6 +147,24 @@ export default function WorkspaceSimulatorGuidePage() {
             </li>
           ))}
         </ol>
+        <div className="mt-6 flex flex-col gap-4 rounded-xl border border-gray-200 bg-white p-6 shadow-sm md:flex-row md:items-center md:justify-between">
+          <div>
+            <h3 className="text-lg font-semibold text-gray-900">Not in a class? Practice on your own.</h3>
+            <p className="mt-1 max-w-2xl leading-relaxed text-gray-600">
+              Join the open BEOCdigital class with code{" "}
+              <span className="font-mono font-semibold text-gray-900">{WORKSPACE_OPEN_CLASS_CODE}</span>. Every scenario
+              is assigned, with up to 10 attempts each.
+            </p>
+          </div>
+          <a
+            href={workspaceSignUpUrl(WORKSPACE_OPEN_CLASS_CODE)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 rounded-lg bg-primary-600 px-5 py-2.5 text-center font-semibold text-white transition-colors hover:bg-primary-700"
+          >
+            Join the open class
+          </a>
+        </div>
         <p className="mt-6 rounded-xl border-l-4 border-blue-400 bg-blue-50 p-4 leading-relaxed text-gray-800">
           After the first time, just sign in with your email and password. You can change your password any time
           under <span className="font-semibold">Your account</span> in the simulator.

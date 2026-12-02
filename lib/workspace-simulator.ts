@@ -14,6 +14,12 @@ export const WORKSPACE_SIMULATOR_URL = (
   process.env.NEXT_PUBLIC_WORKSPACE_SIMULATOR_URL ?? "https://workspace.beocdigital.org"
 ).replace(/\/+$/, "");
 
+/**
+ * The open, self-paced BEOCdigital class: every scenario assigned, for
+ * learners who aren't in an instructor-led class.
+ */
+export const WORKSPACE_OPEN_CLASS_CODE = "JHUH-MT63";
+
 /** The portal's own student guide. */
 export const WORKSPACE_SIMULATOR_GUIDE_PATH = "/workspace-simulator";
 
