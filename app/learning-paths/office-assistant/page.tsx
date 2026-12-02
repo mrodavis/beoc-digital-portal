@@ -6,6 +6,7 @@ import { officeAppsModules } from "@/lib/content/office-assistant/office-apps/mo
 import { introDatabaseModules } from "@/lib/content/office-assistant/intro-database/modules";
 import { modernOfficeModules } from "@/lib/content/office-assistant/modern-office/modules";
 import Monogram from "@/components/Monogram";
+import WorkspaceSimulatorCallout from "@/components/WorkspaceSimulatorCallout";
 
 export default function OfficeAssistantPage() {
   return (
@@ -61,6 +62,8 @@ export default function OfficeAssistantPage() {
           </div>
         </div>
       </div>
+
+      <WorkspaceSimulatorCallout className="mb-12" />
 
       {/* Career Path Flow */}
       <div className="bg-white rounded-[22px] border border-ink-line p-8 mb-12">

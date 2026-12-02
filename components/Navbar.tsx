@@ -8,6 +8,7 @@ const links = [
   { href: "/#programs", label: "Programs", match: "/learning-paths" },
   { href: "/#academic", label: "Academics", match: "/eng" },
   { href: "/ehr-simulator", label: "EHR Simulator", match: "/ehr-simulator" },
+  { href: "/workspace-simulator", label: "Workspace", match: "/workspace-simulator" },
   { href: "/typing-lab", label: "Typing Lab", match: "/typing-lab" },
   { href: "/progress", label: "My Progress", match: "/progress" },
 ];

@@ -35,6 +35,7 @@ export default function Footer() {
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               <Link href="/ehr-simulator" className="rounded-full border border-white/15 px-3.5 py-2 text-sm text-white hover:bg-white/10">EHR Simulator</Link>
+              <Link href="/workspace-simulator" className="rounded-full border border-white/15 px-3.5 py-2 text-sm text-white hover:bg-white/10">Workspace Simulator</Link>
               <Link href="/typing-lab" className="rounded-full border border-white/15 px-3.5 py-2 text-sm text-white hover:bg-white/10">Typing Lab</Link>
               <Link href="/progress" className="rounded-full border border-white/15 px-3.5 py-2 text-sm text-white hover:bg-white/10">My Progress</Link>
             </div>
