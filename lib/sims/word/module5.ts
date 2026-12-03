@@ -254,50 +254,20 @@ export const wordModule5Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Change the supply spending chart to a Line chart so it shows the trend over time.",
-          hint: "Click the chart. Chart Design tab › Type group › Change Chart Type › Line.",
-          steps: [
-            {
-              action: { kind: "command", id: "chart.type", value: "Line" },
-              requires: { selection: "ch1" },
-              selectHint: "Click the supply spending chart first.",
-            },
-          ],
-        },
-        {
-          instruction: "Change the chart title to “Monthly Supply Spending, April to September 2026”.",
-          hint: "Double-click the chart title to select its text, type the new title to replace it, and press Enter.",
-          steps: [{ action: { kind: "type", target: "ch1", value: "Monthly Supply Spending, April to September 2026" } }],
-        },
-        {
-          instruction: "Add data labels to the line chart so each month's total is shown.",
-          hint: "Click the chart. Chart Design tab › Chart Layouts group › Add Chart Element › Data Labels.",
-          steps: [
-            {
-              action: { kind: "command", id: "chart.addElement", value: "Data Labels" },
-              requires: { selection: "ch1" },
-              selectHint: "Click the line chart first.",
-            },
-          ],
-        },
-        {
-          instruction: "Apply chart Style 4 to the line chart.",
-          hint: "With the chart selected: Chart Design tab › Chart Styles gallery › Style 4.",
-          steps: [
-            {
-              action: { kind: "command", id: "chart.style", value: "Style 4" },
-              requires: { selection: "ch1" },
-              selectHint: "Click the line chart first.",
-            },
-          ],
-        },
-        {
-          instruction: "Below the paragraph that begins “Primary care saw”, insert a Clustered Column chart. (The department visit counts are filled in for you.)",
+          instruction: "Below the paragraph that begins “Primary care saw”, insert a Clustered Column chart comparing the crews. (The department visit counts are filled in for you.)",
           hint: "Click the paragraph that begins “Primary care saw”. Insert tab › Illustrations group › Chart › Clustered Column › OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "insertChart", values: { type: "Clustered Column" } },
-              requires: { selection: "p6" },
+              action: {
+                kind: "dialog",
+                id: "insertChart",
+                values: {
+                  type: "Clustered Column"
+                }
+              },
+              requires: {
+                selection: "p6"
+              },
               selectHint: "Click the paragraph that begins “Primary care saw” first.",
               effects: [
                 {
@@ -306,28 +276,110 @@ export const wordModule5Sims: Record<string, SimDefinition[]> = {
                   value: {
                     title: "Patient Visits by Department, Q3 2026",
                     series: [
-                      { label: "Primary Care", value: 2140 },
-                      { label: "Pediatrics", value: 1385 },
-                      { label: "Women's Health", value: 960 },
-                      { label: "Behavioral Health", value: 610 },
-                    ],
-                  },
-                },
-              ],
-            },
-          ],
+                      {
+                        label: "Primary Care",
+                        value: 2140
+                      },
+                      {
+                        label: "Pediatrics",
+                        value: 1385
+                      },
+                      {
+                        label: "Women's Health",
+                        value: 960
+                      },
+                      {
+                        label: "Behavioral Health",
+                        value: 610
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-          instruction: "Change the new chart to a Clustered Bar chart so the long department names are easier to read.",
+          instruction: "The crew names are long and crowded under the columns. Change the new chart to a Clustered Bar chart.",
           hint: "Click the new chart. Chart Design tab › Type group › Change Chart Type › Clustered Bar.",
           steps: [
             {
-              action: { kind: "command", id: "chart.type", value: "Clustered Bar" },
-              requires: { selection: "ch2" },
-              selectHint: "Click the new department chart first.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "chart.type",
+                value: "Clustered Bar"
+              },
+              requires: {
+                selection: "ch2"
+              },
+              selectHint: "Click the new department chart first."
+            }
+          ]
         },
+        {
+          instruction: "Now fix the first chart: it is a pie chart, which cannot show change over time. Change it to a Line chart.",
+          hint: "Click the chart. Chart Design tab › Type group › Change Chart Type › Line.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "chart.type",
+                value: "Line"
+              },
+              requires: {
+                selection: "ch1"
+              },
+              selectHint: "Click the supply spending chart first."
+            }
+          ]
+        },
+        {
+          instruction: "Add axis titles to the line chart so readers know what each axis measures.",
+          hint: "Click the chart. Chart Design tab › Chart Layouts group › Add Chart Element › Axis Titles.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "chart.addElement",
+                value: "Axis Titles"
+              },
+              requires: {
+                selection: "ch1"
+              },
+              selectHint: "Click the line chart first."
+            }
+          ]
+        },
+        {
+          instruction: "Apply chart Style 2 to the line chart.",
+          hint: "With the chart selected: Chart Design tab › Chart Styles gallery › Style 2.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "chart.style",
+                value: "Style 2"
+              },
+              requires: {
+                selection: "ch1"
+              },
+              selectHint: "Click the line chart first."
+            }
+          ]
+        },
+        {
+          instruction: "Change the chart title to “Monthly Supply Spending, April to September 2026”.",
+          hint: "Double-click the chart title to select its text, type the new title to replace it, and press Enter.",
+          steps: [
+            {
+              action: {
+                kind: "type",
+                target: "ch1",
+                value: "Monthly Supply Spending, April to September 2026"
+              }
+            }
+          ]
+        }
       ],
     },
   ],

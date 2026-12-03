@@ -429,65 +429,102 @@ export const wordModule3Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Select the four numbered step boxes and align them to the left.",
-          hint: "Click “1. Referral ordered”, then Shift+click “4. Visit notes received” (or Ctrl+click each box). Shape Format tab › Arrange group › Align › Align Left.",
+          instruction: "Open the Selection Pane so you can see every object on the page and which one is on top.",
+          hint: "Shape Format tab (or Layout tab) › Arrange group › Selection Pane.",
           steps: [
             {
-              action: { kind: "command", id: "object.align", value: "Align Left" },
-              requires: { selection: STEP_BOXES },
-              selectHint: "Select all four numbered boxes first: click the first box, then Shift+click the fourth.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "object.selectionPane"
+              }
+            }
+          ]
         },
         {
-          instruction: "With the four boxes still selected, distribute them vertically so the spacing between them is even.",
-          hint: "Shape Format tab › Arrange group › Align › Distribute Vertically.",
-          steps: [
-            {
-              action: { kind: "command", id: "object.align", value: "Distribute Vertically" },
-              requires: { selection: STEP_BOXES },
-              selectHint: "Select all four numbered boxes first.",
-            },
-          ],
-        },
-        {
-          instruction: "Group the four step boxes so they move and resize as one object.",
-          hint: "With all four selected: Shape Format tab › Arrange group › Group › Group (or right-click › Group).",
-          steps: [
-            {
-              action: { kind: "command", id: "object.group", value: "Group" },
-              requires: { selection: STEP_BOXES },
-              selectHint: "Select all four numbered boxes first.",
-            },
-          ],
-        },
-        {
-          instruction: "The green arrow points back toward the start. Flip it horizontally.",
-          hint: "Click the arrow. Shape Format tab › Arrange group › Rotate › Flip Horizontal.",
-          steps: [
-            {
-              action: { kind: "command", id: "shape.rotate", value: "Flip Horizontal" },
-              requires: { selection: "arr1" },
-              selectHint: "Click the green arrow first.",
-            },
-          ],
-        },
-        {
-          instruction: "Send the light blue background panel to the back, behind every other object.",
+          instruction: "The light blue background panel is covering the steps. Send it to the back.",
           hint: "Click the light blue panel. Shape Format tab › Arrange group › Send Backward arrow › Send to Back.",
           steps: [
             {
-              action: { kind: "command", id: "object.sendBackward", value: "Send to Back" },
-              requires: { selection: "bg1" },
-              selectHint: "Click the light blue background panel first.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "object.sendBackward",
+                value: "Send to Back"
+              },
+              requires: {
+                selection: "bg1"
+              },
+              selectHint: "Click the light blue background panel first."
+            }
+          ]
         },
         {
-          instruction: "Open the Selection Pane to check the stacking order of the objects.",
-          hint: "Shape Format tab (or Layout tab) › Arrange group › Selection Pane.",
-          steps: [{ action: { kind: "command", id: "object.selectionPane" } }],
+          instruction: "Select the four numbered step boxes and line up their centers.",
+          hint: "Click the first box, then Shift+click the others. Shape Format tab › Arrange group › Align › Align Center.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "object.align",
+                value: "Align Center"
+              },
+              requires: {
+                selection: "shp1,shp2,shp3,shp4"
+              },
+              selectHint: "Select all four numbered boxes first: click the first box, then Shift+click the fourth."
+            }
+          ]
         },
+        {
+          instruction: "Space the four boxes evenly from top to bottom.",
+          hint: "Shape Format tab › Arrange group › Align › Distribute Vertically.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "object.align",
+                value: "Distribute Vertically"
+              },
+              requires: {
+                selection: "shp1,shp2,shp3,shp4"
+              },
+              selectHint: "Select all four numbered boxes first."
+            }
+          ]
+        },
+        {
+          instruction: "Turn the green arrow around so it points toward the last step.",
+          hint: "Click the arrow. Shape Format tab › Arrange group › Rotate › Flip Horizontal.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "shape.rotate",
+                value: "Flip Horizontal"
+              },
+              requires: {
+                selection: "arr1"
+              },
+              selectHint: "Click the green arrow first."
+            }
+          ]
+        },
+        {
+          instruction: "Group the four boxes so the diagram stays lined up when someone moves it.",
+          hint: "With all four selected: Shape Format tab › Arrange group › Group › Group (or right-click › Group).",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "object.group",
+                value: "Group"
+              },
+              requires: {
+                selection: "shp1,shp2,shp3,shp4"
+              },
+              selectHint: "Select all four numbered boxes first."
+            }
+          ]
+        }
       ],
     },
   ],

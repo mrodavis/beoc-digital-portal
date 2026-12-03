@@ -237,42 +237,85 @@ export const wordModule7Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "The heading “Questions?” was colored with a fixed Red. Change its font color to Automatic so it follows the theme like the other headings.",
+          instruction: "Apply the Facet theme and watch which headings change.",
+          hint: "Design tab › Document Formatting group › Themes › Facet.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "design.theme",
+                value: "Facet"
+              }
+            }
+          ]
+        },
+        {
+          instruction: "Change the theme colors to Slipstream, keeping the rest of the Facet theme.",
+          hint: "Design tab › Document Formatting group › Colors › Slipstream.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "design.colors",
+                value: "Slipstream"
+              }
+            }
+          ]
+        },
+        {
+          instruction: "Change the theme fonts to Georgia for headings and body text.",
+          hint: "Design tab › Document Formatting group › Fonts › Georgia (Georgia / Georgia).",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "design.fonts",
+                value: "Georgia"
+              }
+            }
+          ]
+        },
+        {
+          instruction: "One heading, “Questions?”, kept its old color through every change because it was colored by hand. Set its font color to Automatic so it follows the theme.",
           hint: "Click the heading. Home tab › Font Color arrow › Automatic.",
           steps: [
             {
-              action: { kind: "command", id: "home.fontColor", value: "Automatic" },
-              alt: [{ kind: "dialog", id: "font", values: { color: "Automatic" } }],
-              requires: { selection: "p7" },
-              selectHint: "Click the heading “Questions?” first.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "home.fontColor",
+                value: "Automatic"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "font",
+                  values: {
+                    color: "Automatic"
+                  }
+                }
+              ],
+              requires: {
+                selection: "p7"
+              },
+              selectHint: "Click the heading “Questions?” first."
+            }
+          ]
         },
         {
-          instruction: "Apply the Ion theme.",
-          hint: "Design tab › Document Formatting group › Themes › Ion.",
-          steps: [{ action: { kind: "command", id: "design.theme", value: "Ion" } }],
-        },
-        {
-          instruction: "Change the theme colors to Blue Warm without changing the rest of the theme.",
-          hint: "Design tab › Document Formatting group › Colors › Blue Warm.",
-          steps: [{ action: { kind: "command", id: "design.colors", value: "Blue Warm" } }],
-        },
-        {
-          instruction: "Change the theme fonts to Calibri for both headings and body text.",
-          hint: "Design tab › Document Formatting group › Fonts › Calibri (Calibri / Calibri).",
-          steps: [{ action: { kind: "command", id: "design.fonts", value: "Calibri" } }],
-        },
-        {
-          instruction: "Change the theme effects to Subtle Solids.",
-          hint: "Design tab › Document Formatting group › Effects › Subtle Solids.",
-          steps: [{ action: { kind: "command", id: "design.effects", value: "Subtle Solids" } }],
-        },
-        {
-          instruction: "Save the current theme as “Lakeside Brand” so every new handout can use it.",
-          hint: "Design tab › Themes › Save Current Theme… › File name: Lakeside Brand › Save.",
-          steps: [{ action: { kind: "dialog", id: "saveTheme", values: { name: "Lakeside Brand" } } }],
-        },
+          instruction: "Save the current theme as “Lakeside Handouts” so every future handout can use it.",
+          hint: "Design tab › Themes › Save Current Theme… › File name: Lakeside Handouts › Save.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "saveTheme",
+                values: {
+                  name: "Lakeside Handouts"
+                }
+              }
+            }
+          ]
+        }
       ],
     },
   ],

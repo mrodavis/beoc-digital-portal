@@ -49,53 +49,131 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Change the page orientation to Landscape so the seven-day table fits across the page.",
+          instruction: "The seven day columns do not fit across a portrait page. Change the orientation to Landscape.",
           hint: "Layout tab › Page Setup group › Orientation › Landscape.",
           steps: [
             {
-              action: { kind: "command", id: "layout.orientation", value: "Landscape" },
-              alt: [{ kind: "dialog", id: "pageSetup", values: { orientation: "Landscape" } }],
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "layout.orientation",
+                value: "Landscape"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "pageSetup",
+                  values: {
+                    orientation: "Landscape"
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-          instruction: "Change the paper size to Legal.",
+          instruction: "Try the Moderate margin preset to give the table a little more room.",
+          hint: "Layout tab › Page Setup group › Margins › Moderate.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "layout.margins",
+                value: "Moderate"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "customMargins",
+                  values: {
+                    top: 1,
+                    bottom: 1,
+                    left: 0.75,
+                    right: 0.75
+                  }
+                },
+                {
+                  kind: "dialog",
+                  id: "pageSetup",
+                  values: {
+                    top: 1,
+                    bottom: 1,
+                    left: 0.75,
+                    right: 0.75
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          instruction: "For the binder copy, set all four margins to 0.75 inch and add a 0.5-inch gutter so the hole punch misses the text.",
+          hint: "Layout tab › Margins › Custom Margins… › Top, Bottom, Left and Right 0.75\" › Gutter 0.5\" › OK.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "customMargins",
+                values: {
+                  top: 0.75,
+                  bottom: 0.75,
+                  left: 0.75,
+                  right: 0.75,
+                  gutter: 0.5
+                }
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "pageSetup",
+                  values: {
+                    top: 0.75,
+                    bottom: 0.75,
+                    left: 0.75,
+                    right: 0.75,
+                    gutter: 0.5
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          instruction: "Center the schedule between the top and bottom of the page.",
+          hint: "Layout tab › Page Setup group › dialog box launcher (the small arrow) › Layout tab › Vertical alignment: Center › OK.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "pageSetup",
+                values: {
+                  vAlign: "Center"
+                }
+              }
+            }
+          ]
+        },
+        {
+          instruction: "The posted copy will print on legal paper. Change the paper size to Legal.",
           hint: "Layout tab › Page Setup group › Size › Legal.",
           steps: [
             {
-              action: { kind: "command", id: "layout.size", value: "Legal" },
-              alt: [{ kind: "dialog", id: "pageSetup", values: { size: "Legal" } }],
-            },
-          ],
-        },
-        {
-          instruction: "Apply Narrow margins to the front desk copy.",
-          hint: "Layout tab › Page Setup group › Margins › Narrow.",
-          steps: [
-            {
-              action: { kind: "command", id: "layout.margins", value: "Narrow" },
+              action: {
+                kind: "command",
+                id: "layout.size",
+                value: "Legal"
+              },
               alt: [
-                { kind: "dialog", id: "customMargins", values: { top: 0.5, bottom: 0.5, left: 0.5, right: 0.5 } },
-                { kind: "dialog", id: "pageSetup", values: { top: 0.5, bottom: 0.5, left: 0.5, right: 0.5 } },
-              ],
-            },
-          ],
-        },
-        {
-          instruction: "Now prepare the binder copy: set custom margins of 0.75 inch on the top, bottom, and right, and 1.25 inches on the left.",
-          hint: "Layout tab › Page Setup group › Margins › Custom Margins… › Top 0.75, Bottom 0.75, Left 1.25, Right 0.75 › OK.",
-          steps: [
-            {
-              action: { kind: "dialog", id: "customMargins", values: { top: 0.75, bottom: 0.75, left: 1.25, right: 0.75 } },
-              alt: [{ kind: "dialog", id: "pageSetup", values: { top: 0.75, bottom: 0.75, left: 1.25, right: 0.75 } }],
-            },
-          ],
-        },
-        {
-          instruction: "Center the schedule vertically on the page.",
-          hint: "Layout tab › Page Setup group › dialog box launcher (the small arrow) › Layout tab › Vertical alignment: Center › OK.",
-          steps: [{ action: { kind: "dialog", id: "pageSetup", values: { vAlign: "Center" } } }],
-        },
+                {
+                  kind: "dialog",
+                  id: "pageSetup",
+                  values: {
+                    size: "Legal"
+                  }
+                }
+              ]
+            }
+          ]
+        }
       ],
     },
   ],
@@ -328,72 +406,169 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Show the formatting marks so you can see the empty paragraphs and the breaks.",
-          hint: "Home tab › Paragraph group › Show/Hide ¶ (or press Ctrl+Shift+8).",
-          steps: [{ action: { kind: "command", id: "home.showMarks" } }],
-        },
-        {
-          instruction: "Delete the three empty paragraphs above the heading “Monthly Revenue”.",
-          hint: "Click each empty line (each shows only a ¶ mark) and press Delete.",
-          anyOrder: true,
-          steps: [
-            { action: { kind: "command", id: "edit.delete" }, requires: { selection: "p5" }, selectHint: "Click one empty line at a time, then press Delete." },
-            { action: { kind: "command", id: "edit.delete" }, requires: { selection: "p6" }, selectHint: "Click one empty line at a time, then press Delete." },
-            { action: { kind: "command", id: "edit.delete" }, requires: { selection: "p7" }, selectHint: "Click one empty line at a time, then press Delete." },
-          ],
-        },
-        {
-          instruction: "Make “Monthly Revenue” start at the top of a new page by inserting a page break before it.",
-          hint: "Click at the start of the heading “Monthly Revenue”. Insert tab › Pages group › Page Break (or press Ctrl+Enter).",
-          steps: [
-            {
-              action: { kind: "command", id: "insert.pageBreak" },
-              alt: [{ kind: "command", id: "layout.breaks", value: "Page" }],
-              requires: { selection: "p8" },
-              selectHint: "Click the heading “Monthly Revenue” first.",
-            },
-          ],
-        },
-        {
-          instruction: "Insert a Next Page section break before the heading “Budget Detail”.",
+          instruction: "The budget table needs a landscape page of its own. Start by inserting a Next Page section break before the heading “Budget Detail”.",
           hint: "Click at the start of the heading “Budget Detail”. Layout tab › Page Setup group › Breaks › Section Breaks › Next Page.",
           steps: [
             {
-              action: { kind: "command", id: "layout.breaks", value: "Next Page" },
-              requires: { selection: "p10" },
-              selectHint: "Click the heading “Budget Detail” first.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "layout.breaks",
+                value: "Next Page"
+              },
+              requires: {
+                selection: "p10"
+              },
+              selectHint: "Click the heading “Budget Detail” first."
+            }
+          ]
         },
         {
-          instruction: "Change only the Budget Detail section to Landscape orientation.",
+          instruction: "Now close off that page: insert a Next Page section break before the heading “Staff Recognition”.",
+          hint: "Click the heading “Staff Recognition”. Layout tab › Page Setup group › Breaks › Next Page.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "layout.breaks",
+                value: "Next Page"
+              },
+              requires: {
+                selection: "p11"
+              },
+              selectHint: "Click the heading “Staff Recognition” first."
+            }
+          ]
+        },
+        {
+          instruction: "Change only the Budget Detail section to Landscape. The pages before and after it should stay Portrait.",
           hint: "Click in the Budget Detail section (the heading or the table). Layout tab › Page Setup group › Orientation › Landscape. Only this section turns.",
           steps: [
             {
-              action: { kind: "command", id: "layout.orientation", value: "Landscape" },
-              alt: [{ kind: "dialog", id: "pageSetup", values: { orientation: "Landscape", applyTo: "This section" } }],
-              requires: { selection: ["p10", ...anyCell("tbl1", 3, 8)] },
-              selectHint: "Click the heading “Budget Detail” or the budget table first.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "layout.orientation",
+                value: "Landscape"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "pageSetup",
+                  values: {
+                    orientation: "Landscape",
+                    applyTo: "This section"
+                  }
+                }
+              ],
+              requires: {
+                selection: [
+                  "p10",
+                  "tbl1.r0c0",
+                  "tbl1.r1c0",
+                  "tbl1.r1c1",
+                  "tbl1.r1c2",
+                  "tbl1.r1c3",
+                  "tbl1.r1c4",
+                  "tbl1.r1c5",
+                  "tbl1.r1c6",
+                  "tbl1.r1c7",
+                  "tbl1.r1c8",
+                  "tbl1.r2c0",
+                  "tbl1.r2c1",
+                  "tbl1.r2c2",
+                  "tbl1.r2c3",
+                  "tbl1.r2c4",
+                  "tbl1.r2c5",
+                  "tbl1.r2c6",
+                  "tbl1.r2c7",
+                  "tbl1.r2c8",
+                  "tbl1.r3c0",
+                  "tbl1.r3c1",
+                  "tbl1.r3c2",
+                  "tbl1.r3c3",
+                  "tbl1.r3c4",
+                  "tbl1.r3c5",
+                  "tbl1.r3c6",
+                  "tbl1.r3c7",
+                  "tbl1.r3c8",
+                  "tbl1.r0c1",
+                  "tbl1.r0c2",
+                  "tbl1.r0c3",
+                  "tbl1.r0c4",
+                  "tbl1.r0c5",
+                  "tbl1.r0c6",
+                  "tbl1.r0c7",
+                  "tbl1.r0c8"
+                ]
+              },
+              selectHint: "Click the heading “Budget Detail” or the budget table first."
+            }
+          ]
         },
         {
-          instruction: "Insert a Next Page section break before “Staff Recognition”, then set that new section back to Portrait.",
-          hint: "Click at the start of “Staff Recognition”. Layout tab › Breaks › Next Page. Then, with the insertion point still there, Layout tab › Orientation › Portrait.",
+          instruction: "Turn on the formatting marks to look for anything else that controls the page flow.",
+          hint: "Home tab › Paragraph group › Show/Hide ¶ (or press Ctrl+Shift+8).",
           steps: [
             {
-              action: { kind: "command", id: "layout.breaks", value: "Next Page" },
-              requires: { selection: "p11" },
-              selectHint: "Click the heading “Staff Recognition” first.",
+              action: {
+                kind: "command",
+                id: "home.showMarks"
+              }
+            }
+          ]
+        },
+        {
+          instruction: "Three empty paragraphs push “Monthly Revenue” down the page. Delete them, then insert a page break before the heading instead.",
+          hint: "Click each empty line and press Delete. Then click the heading and use Insert › Page Break (or Ctrl+Enter).",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "edit.delete"
+              },
+              requires: {
+                selection: "p5"
+              },
+              selectHint: "Click one empty line at a time, then press Delete."
             },
             {
-              action: { kind: "command", id: "layout.orientation", value: "Portrait" },
-              alt: [{ kind: "dialog", id: "pageSetup", values: { orientation: "Portrait", applyTo: "This section" } }],
-              requires: { selection: ["p11", "p12"] },
-              selectHint: "Click in the Staff Recognition section, then choose Portrait.",
+              action: {
+                kind: "command",
+                id: "edit.delete"
+              },
+              requires: {
+                selection: "p6"
+              },
+              selectHint: "Click one empty line at a time, then press Delete."
             },
-          ],
-        },
+            {
+              action: {
+                kind: "command",
+                id: "edit.delete"
+              },
+              requires: {
+                selection: "p7"
+              },
+              selectHint: "Click one empty line at a time, then press Delete."
+            },
+            {
+              action: {
+                kind: "command",
+                id: "insert.pageBreak"
+              },
+              alt: [
+                {
+                  kind: "command",
+                  id: "layout.breaks",
+                  value: "Page"
+                }
+              ],
+              requires: {
+                selection: "p8"
+              },
+              selectHint: "Click the heading “Monthly Revenue” first."
+            }
+          ]
+        }
       ],
     },
   ],
@@ -428,62 +603,114 @@ export const wordModule6Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Format the five reminders, from “Flu Shot Saturdays” through “New phone line”, into two columns.",
-          hint: "Select the five reminders (click the first, then Shift+click the last). Layout tab › Page Setup group › Columns › Two. Word adds section breaks around the selection for you.",
+          instruction: "Put the five reminders, from “Flu Shot Saturdays” through “New phone line”, into three columns.",
+          hint: "Select the five reminders (click the first, then Shift+click the last). Layout tab › Page Setup group › Columns › Three.",
           steps: [
             {
-              action: { kind: "command", id: "layout.columns", value: "Two" },
-              alt: [{ kind: "dialog", id: "columns", values: { num: 2 } }, { kind: "dialog", id: "columns", values: { preset: "Two" } }],
-              requires: { selection: REMINDERS.join(",") },
-              selectHint: "Select all five reminders first: click “Flu Shot Saturdays…”, then Shift+click “New phone line…”.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "layout.columns",
+                value: "Three"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "columns",
+                  values: {
+                    num: 3
+                  }
+                },
+                {
+                  kind: "dialog",
+                  id: "columns",
+                  values: {
+                    preset: "Three"
+                  }
+                }
+              ],
+              requires: {
+                selection: "p6,p7,p8,p9,p10"
+              },
+              selectHint: "Select all five reminders first: click “Flu Shot Saturdays…”, then Shift+click “New phone line…”."
+            }
+          ]
         },
         {
-          instruction: "Insert a column break before “Portal tip” so the second column starts with it.",
-          hint: "Click at the start of “Portal tip”. Layout tab › Page Setup group › Breaks › Column.",
+          instruction: "Three columns squeeze the reminders too much. Switch them to the Left preset: two columns, with the narrow one on the left.",
+          hint: "Click in one of the reminders. Layout tab › Page Setup group › Columns › Left.",
           steps: [
             {
-              action: { kind: "command", id: "layout.breaks", value: "Column" },
-              requires: { selection: "p8" },
-              selectHint: "Click the reminder that begins “Portal tip” first.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "layout.columns",
+                value: "Left"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "columns",
+                  values: {
+                    preset: "Left"
+                  }
+                }
+              ],
+              requires: {
+                selection: [
+                  "p6",
+                  "p7",
+                  "p8",
+                  "p9",
+                  "p10",
+                  "p6,p7,p8,p9,p10"
+                ]
+              },
+              selectHint: "Click in one of the reminders first, so the change applies to that section."
+            }
+          ]
         },
         {
-          instruction: "Add a line between the two columns and set the spacing between them to 0.3 inch.",
-          hint: "Click in the reminders. Layout tab › Page Setup group › Columns › More Columns… › Spacing 0.3\" › check Line between › OK.",
+          instruction: "Widen the gap between the two columns to 0.4 inch.",
+          hint: "Click in the reminders. Layout tab › Page Setup group › Columns › More Columns… › Spacing 0.4\" › OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "columns", values: { line: true, spacing: 0.3 } },
-              requires: { selection: [...REMINDERS, REMINDERS.join(",")] },
-              selectHint: "Click in one of the reminders first, so the change applies to that section.",
-            },
-          ],
+              action: {
+                kind: "dialog",
+                id: "columns",
+                values: {
+                  spacing: 0.4
+                }
+              },
+              requires: {
+                selection: [
+                  "p6",
+                  "p7",
+                  "p8",
+                  "p9",
+                  "p10",
+                  "p6,p7,p8,p9,p10"
+                ]
+              },
+              selectHint: "Click in one of the reminders first."
+            }
+          ]
         },
         {
-          instruction: "Remove the column break you added.",
-          hint: "With Show/Hide ¶ on (Home tab › Paragraph group), click the Column Break line and press Delete.",
+          instruction: "Start the second column at “Holiday hours” with a column break.",
+          hint: "Click at the start of “Holiday hours”. Layout tab › Page Setup group › Breaks › Column.",
           steps: [
             {
-              action: { kind: "command", id: "edit.delete" },
-              requires: { selection: "br1" },
-              selectHint: "Turn on Show/Hide ¶ so the column break shows, then click the Column Break line.",
-            },
-          ],
-        },
-        {
-          instruction: "Change the reminders section back to one column.",
-          hint: "Click in the reminders. Layout tab › Page Setup group › Columns › One.",
-          steps: [
-            {
-              action: { kind: "command", id: "layout.columns", value: "One" },
-              alt: [{ kind: "dialog", id: "columns", values: { num: 1 } }, { kind: "dialog", id: "columns", values: { preset: "One" } }],
-              requires: { selection: [...REMINDERS, REMINDERS.join(",")] },
-              selectHint: "Click in one of the reminders first.",
-            },
-          ],
-        },
+              action: {
+                kind: "command",
+                id: "layout.breaks",
+                value: "Column"
+              },
+              requires: {
+                selection: "p9"
+              },
+              selectHint: "Click the reminder that begins “Holiday hours” first."
+            }
+          ]
+        }
       ],
     },
   ],
