@@ -452,6 +452,8 @@ export interface PptObject {
   color?: string;
   style?: string;
   rotate?: number;
+  /** Mirrored left to right (Arrange › Rotate › Flip Horizontal). */
+  flipH?: boolean;
   animation?: string | null;
   animationOrder?: number;
   rows?: string[][];

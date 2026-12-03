@@ -24,40 +24,112 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Apply the Push transition to slide 1.",
-          hint: "Click slide 1. Transitions tab › Transition to This Slide gallery › Push.",
-          steps: [{ action: { kind: "command", id: "transition.apply", value: "Push" }, requires: { slide: "s1" }, selectHint: "Click slide 1 in the thumbnails first." }],
+          instruction: "Start with slide 1: apply the Fade transition.",
+          hint: "Click slide 1 in the thumbnails. Transitions tab › Transition to This Slide gallery › Fade.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "transition.apply",
+                value: "Fade"
+              },
+              requires: {
+                slide: "s1"
+              },
+              selectHint: "Click slide 1 in the thumbnails first."
+            }
+          ]
         },
         {
-          instruction: "Change the effect so slide 1 pushes in from the right.",
-          hint: "Transitions tab › Effect Options › From Right.",
-          steps: [{ action: { kind: "command", id: "transition.effect", value: "From Right" }, requires: { slide: "s1" }, selectHint: "Click slide 1 in the thumbnails first." }],
+          instruction: "Set slide 1's transition to last 1 second.",
+          hint: "Transitions tab › Timing group › Duration: 01.00.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "transition.duration",
+                value: "01.00"
+              },
+              requires: {
+                slide: "s1"
+              },
+              selectHint: "Click slide 1 in the thumbnails first."
+            }
+          ]
         },
         {
-          instruction: "Set the transition duration on slide 1 to 0.5 seconds.",
-          hint: "Transitions tab › Timing group › Duration: type 00.50 (or 0.5) and press Enter.",
-          steps: [{ action: { kind: "command", id: "transition.duration", value: "00.50" }, requires: { slide: "s1" }, selectHint: "Click slide 1 in the thumbnails first." }],
-        },
-        {
-          instruction: "Set slide 1 to advance automatically after 3 seconds.",
-          hint: "Transitions tab › Timing group › After: type 00:03.00 (or 3) and press Enter.",
-          steps: [{ action: { kind: "command", id: "transition.advanceAfter", value: ["00:03.00", "3", "03.00", "3.00", "00:03", "0:03", "00:03.0"] }, requires: { slide: "s1" }, selectHint: "Click slide 1 in the thumbnails first." }],
-        },
-        {
-          instruction: "Use slide 1's transition and timing on every slide in the presentation.",
+          instruction: "Replace the spins, flips, and checkerboards on the other slides with slide 1's Fade.",
           hint: "With slide 1 selected: Transitions tab › Timing group › Apply To All.",
-          steps: [{ action: { kind: "command", id: "transition.applyAll" }, requires: { slide: "s1" }, selectHint: "Click slide 1 in the thumbnails first." }],
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "transition.applyAll"
+              },
+              requires: {
+                slide: "s1"
+              },
+              selectHint: "Click slide 1 in the thumbnails first."
+            }
+          ]
         },
         {
-          instruction: "Slide 4 starts the budget section. Change its transition to Fade so the section break stands out.",
-          hint: "Click slide 4. Transitions tab › Transition to This Slide gallery › Fade.",
-          steps: [{ action: { kind: "command", id: "transition.apply", value: "Fade" }, requires: { slide: "s4" }, selectHint: "Click slide 4, “Budget”, in the thumbnails first." }],
+          instruction: "Slide 4, “Budget”, starts a new section. Give it a Push transition that comes in from the bottom so the change of topic stands out.",
+          hint: "Click slide 4. Transitions tab › Push. Then Effect Options › From Bottom.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "transition.apply",
+                value: "Push"
+              },
+              requires: {
+                slide: "s4"
+              },
+              selectHint: "Click slide 4, “Budget”, in the thumbnails first."
+            },
+            {
+              action: {
+                kind: "command",
+                id: "transition.effect",
+                value: "From Bottom"
+              },
+              requires: {
+                slide: "s4"
+              },
+              selectHint: "Click slide 4, “Budget”, in the thumbnails first."
+            }
+          ]
         },
         {
-          instruction: "Preview the transition on slide 4.",
-          hint: "Transitions tab › Preview.",
-          steps: [{ action: { kind: "command", id: "transition.preview" } }],
+          instruction: "The closing slide, “Questions”, should simply appear. Remove its transition.",
+          hint: "Click slide 6. Transitions tab › Transition to This Slide gallery › None.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "transition.apply",
+                value: "None"
+              },
+              requires: {
+                slide: "s6"
+              },
+              selectHint: "Click slide 6, “Questions”, in the thumbnails first."
+            }
+          ]
         },
+        {
+          instruction: "Run the slide show from the beginning and judge whether the transitions now stay out of the way.",
+          hint: "Slide Show tab › From Beginning (or press F5).",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "slideshow.fromBeginning"
+              }
+            }
+          ]
+        }
       ],
     },
   ],
@@ -88,45 +160,227 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "On slide 2, apply the Fly In entrance animation to the title.",
-          hint: "Click the title on slide 2. Animations tab › Animation gallery › Fly In.",
-          steps: [{ action: { kind: "command", id: "animation.apply", value: "Fly In" }, alt: [{ kind: "command", id: "animation.add", value: "Fly In" }], requires: { slide: "s2", selection: "s2.title" }, selectHint: "Click the title “Four Stages of Check-In” first." }],
+          instruction: "On slide 2, apply the Wipe entrance animation to the bulleted list so the stages can be revealed one at a time.",
+          hint: "Click inside the list and press Ctrl+A. Animations tab › Animation gallery › Wipe.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "animation.apply",
+                value: "Wipe"
+              },
+              alt: [
+                {
+                  kind: "command",
+                  id: "animation.add",
+                  value: "Wipe"
+                }
+              ],
+              requires: {
+                slide: "s2",
+                selection: "s2.body"
+              },
+              selectHint: "Select the whole list placeholder on slide 2: click inside it and press Ctrl+A."
+            }
+          ]
         },
         {
-          instruction: "Make the title fly in from the left.",
-          hint: "With the title selected: Animations tab › Effect Options › From Left.",
-          steps: [{ action: { kind: "command", id: "animation.effect", value: "From Left" }, alt: [{ kind: "dialog", id: "animEffect", values: { direction: "From Left" } }], requires: { slide: "s2", selection: ["s2.title", "s2.title.anim"] }, selectHint: "Click the title “Four Stages of Check-In” first (or its effect in the Animation Pane)." }],
+          instruction: "Wipe starts from the bottom. Make it wipe in from the left, the direction people read.",
+          hint: "With the list selected: Animations tab › Effect Options › From Left.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "animation.effect",
+                value: "From Left"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "animEffect",
+                  values: {
+                    direction: "From Left"
+                  }
+                }
+              ],
+              requires: {
+                slide: "s2",
+                selection: [
+                  "s2.body",
+                  "s2.body.anim"
+                ]
+              },
+              selectHint: "Select the list placeholder (or its effect in the Animation Pane) first."
+            }
+          ]
         },
         {
-          instruction: "Apply the Fade entrance animation to the bulleted list on slide 2.",
-          hint: "Click the list (press Ctrl+A to select all of it). Animations tab › Animation gallery › Fade.",
-          steps: [{ action: { kind: "command", id: "animation.apply", value: "Fade" }, alt: [{ kind: "command", id: "animation.add", value: "Fade" }], requires: { slide: "s2", selection: "s2.body" }, selectHint: "Select the whole list placeholder on slide 2: click inside it and press Ctrl+A." }],
+          instruction: "Now give the slide title a Fade entrance.",
+          hint: "Click the title. Animations tab › Animation gallery › Fade.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "animation.apply",
+                value: "Fade"
+              },
+              alt: [
+                {
+                  kind: "command",
+                  id: "animation.add",
+                  value: "Fade"
+                }
+              ],
+              requires: {
+                slide: "s2",
+                selection: "s2.title"
+              },
+              selectHint: "Click the title “Four Stages of Check-In” first."
+            }
+          ]
         },
         {
-          instruction: "Set the list's animation to start automatically after the title's animation.",
-          hint: "With the list selected: Animations tab › Timing group › Start › After Previous.",
-          steps: [{ action: { kind: "command", id: "animation.start", value: "After Previous" }, alt: [{ kind: "dialog", id: "animTiming", values: { start: "After Previous" } }, { kind: "dialog", id: "animEffect", values: { start: "After Previous" } }], requires: { slide: "s2", selection: ["s2.body", "s2.body.anim"] }, selectHint: "Select the list placeholder on slide 2 first (or its effect in the Animation Pane)." }],
-        },
-        {
-          instruction: "Open the Animation Pane to check the order of the animations.",
+          instruction: "Open the Animation Pane. The title is listed after the stages, so it would appear last.",
           hint: "Animations tab › Advanced Animation group › Animation Pane.",
-          steps: [{ action: { kind: "command", id: "animation.pane" } }],
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "animation.pane"
+              }
+            }
+          ]
         },
         {
-          instruction: "Preview the animations on slide 2.",
-          hint: "Click Play All at the top of the Animation Pane (or Animations tab › Preview).",
-          steps: [{ action: { kind: "command", id: "animation.preview" } }],
+          instruction: "Move the title's animation earlier so it plays before the stages.",
+          hint: "Click the title's effect in the Animation Pane (or the title on the slide). Animations tab › Timing group › Move Earlier.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "animation.earlier"
+              },
+              requires: {
+                slide: "s2",
+                selection: [
+                  "s2.title",
+                  "s2.title.anim"
+                ]
+              },
+              selectHint: "Click the title (or its effect in the Animation Pane) first."
+            }
+          ]
         },
         {
-          instruction: "On slide 3, apply the Pulse emphasis animation to the red “Kiosks” arrow.",
-          hint: "Click the arrow on slide 3. Animations tab › Animation gallery › Pulse (in the Emphasis group; click the More arrow if you do not see it).",
-          steps: [{ action: { kind: "command", id: "animation.apply", value: "Pulse" }, alt: [{ kind: "command", id: "animation.add", value: "Pulse" }], requires: { slide: "s3", selection: "s3.o2" }, selectHint: "Click the red “Kiosks” arrow on slide 3 first." }],
+          instruction: "Make the title appear on its own as soon as the slide opens: set it to start After Previous.",
+          hint: "With the title selected: Animations tab › Timing group › Start › After Previous.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "animation.start",
+                value: "After Previous"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "animTiming",
+                  values: {
+                    start: "After Previous"
+                  }
+                },
+                {
+                  kind: "dialog",
+                  id: "animEffect",
+                  values: {
+                    start: "After Previous"
+                  }
+                }
+              ],
+              requires: {
+                slide: "s2",
+                selection: [
+                  "s2.title",
+                  "s2.title.anim"
+                ]
+              },
+              selectHint: "Click the title (or its effect in the Animation Pane) first."
+            }
+          ]
         },
         {
-          instruction: "Set the arrow's animation duration to 1 second.",
-          hint: "With the arrow selected: Animations tab › Timing group › Duration: type 01.00 (or 1) and press Enter.",
-          steps: [{ action: { kind: "command", id: "animation.duration", value: "01.00" }, alt: [{ kind: "dialog", id: "animTiming", values: { duration: 1 } }, { kind: "dialog", id: "animEffect", values: { duration: 1 } }], requires: { slide: "s3", selection: ["s3.o2", "s3.o2.anim"] }, selectHint: "Click the red “Kiosks” arrow on slide 3 first (or its effect in the Animation Pane)." }],
+          instruction: "On slide 3, add the Teeter emphasis animation to the red “Kiosks” arrow.",
+          hint: "Click the arrow. Animations tab › Animation gallery › Emphasis › Teeter.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "animation.apply",
+                value: "Teeter"
+              },
+              alt: [
+                {
+                  kind: "command",
+                  id: "animation.add",
+                  value: "Teeter"
+                }
+              ],
+              requires: {
+                slide: "s3",
+                selection: "s3.o2"
+              },
+              selectHint: "Click the red “Kiosks” arrow on slide 3 first."
+            }
+          ]
         },
+        {
+          instruction: "One wobble is easy to miss. Make the arrow teeter twice.",
+          hint: "In the Animation Pane, click the arrow's effect, open its menu, and choose Timing…. Set Repeat to 2, then click OK.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "animTiming",
+                values: {
+                  repeat: "2"
+                }
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "animEffect",
+                  values: {
+                    repeat: "2"
+                  }
+                }
+              ],
+              requires: {
+                slide: "s3",
+                selection: [
+                  "s3.o2",
+                  "s3.o2.anim"
+                ]
+              },
+              selectHint: "Click the red “Kiosks” arrow on slide 3 first (or its effect in the Animation Pane)."
+            }
+          ]
+        },
+        {
+          instruction: "Preview the animation on slide 3.",
+          hint: "Animations tab › Preview.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "animation.preview"
+              },
+              requires: {
+                slide: "s3"
+              },
+              selectHint: "Go to slide 3 first."
+            }
+          ]
+        }
       ],
     },
   ],
@@ -154,43 +408,107 @@ export const pptModule6Sims: Record<string, SimDefinition[]> = {
         {
           instruction: "On slide 1, insert the audio file waiting-room-music.mp3 from your computer.",
           hint: "Go to slide 1. Insert tab › Media group › Audio › Audio on My PC…, choose waiting-room-music.mp3, then click Insert.",
-          steps: [{ action: { kind: "dialog", id: "insertAudio", values: { file: "waiting-room-music.mp3" } }, requires: { slide: "s1" }, selectHint: "Go to slide 1 first." }],
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "insertAudio",
+                values: {
+                  file: "waiting-room-music.mp3"
+                }
+              },
+              requires: {
+                slide: "s1"
+              },
+              selectHint: "Go to slide 1 first."
+            }
+          ]
         },
         {
-          instruction: "Set the audio to start automatically.",
-          hint: "With the speaker icon selected: Playback tab › Audio Options › Start › Automatically.",
-          steps: [{ action: { kind: "command", id: "media.start", value: "Automatically" }, requires: { slide: "s1", selection: "s1.o1" }, selectHint: "Click the speaker icon on slide 1 first." }],
+          instruction: "Use Play in Background to turn on, in one click, the four settings a background track needs.",
+          hint: "Click the speaker icon. Playback tab › Audio Styles group › Play in Background.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "media.playInBackground"
+              },
+              requires: {
+                slide: "s1",
+                selection: "s1.o1"
+              },
+              selectHint: "Click the speaker icon on slide 1 first."
+            }
+          ]
         },
         {
-          instruction: "Keep the music playing as the slides advance.",
-          hint: "Playback tab › Audio Options › check Play Across Slides.",
-          steps: [{ action: { kind: "command", id: "media.playAcross" }, requires: { slide: "s1", selection: "s1.o1" }, selectHint: "Click the speaker icon on slide 1 first." }],
+          instruction: "The track runs longer than the display needs. Trim it so it plays only the first 20 seconds.",
+          hint: "Playback tab › Editing group › Trim Audio. Set End Time to 20 seconds, then click OK.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "trimAudio",
+                values: {
+                  end: 20
+                }
+              },
+              requires: {
+                slide: "s1",
+                selection: "s1.o1"
+              },
+              selectHint: "Click the speaker icon on slide 1 first."
+            }
+          ]
         },
         {
-          instruction: "Make the music repeat until the show is stopped.",
-          hint: "Playback tab › Audio Options › check Loop until Stopped.",
-          steps: [{ action: { kind: "command", id: "media.loop" }, requires: { slide: "s1", selection: "s1.o1" }, selectHint: "Click the speaker icon on slide 1 first." }],
-        },
-        {
-          instruction: "Hide the speaker icon while the show is running.",
-          hint: "Playback tab › Audio Options › check Hide During Show.",
-          steps: [{ action: { kind: "command", id: "media.hide" }, requires: { slide: "s1", selection: "s1.o1" }, selectHint: "Click the speaker icon on slide 1 first." }],
-        },
-        {
-          instruction: "Trim the audio so it stops at 30 seconds.",
-          hint: "Playback tab › Editing › Trim Audio. Set End Time to 30, then click OK.",
-          steps: [{ action: { kind: "dialog", id: "trimAudio", values: { end: 30 } }, requires: { slide: "s1", selection: "s1.o1" }, selectHint: "Click the speaker icon on slide 1 first." }],
+          instruction: "Fade the music out over 2 seconds so it does not stop abruptly.",
+          hint: "Playback tab › Editing group › Fade Out: 02.00.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "media.fadeOut",
+                value: "02.00"
+              },
+              requires: {
+                slide: "s1",
+                selection: "s1.o1"
+              },
+              selectHint: "Click the speaker icon on slide 1 first."
+            }
+          ]
         },
         {
           instruction: "Set the audio volume to Low so it does not compete with conversation.",
           hint: "Playback tab › Audio Options › Volume › Low.",
-          steps: [{ action: { kind: "command", id: "media.volume", value: "Low" }, requires: { slide: "s1", selection: "s1.o1" }, selectHint: "Click the speaker icon on slide 1 first." }],
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "media.volume",
+                value: "Low"
+              },
+              requires: {
+                slide: "s1",
+                selection: "s1.o1"
+              },
+              selectHint: "Click the speaker icon on slide 1 first."
+            }
+          ]
         },
         {
-          instruction: "Start the slide show from the beginning to check the audio.",
+          instruction: "Start the slide show from the beginning and check that the music keeps playing as the slides change.",
           hint: "Slide Show tab › From Beginning (or press F5).",
-          steps: [{ action: { kind: "command", id: "slideshow.fromBeginning" } }],
-        },
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "slideshow.fromBeginning"
+              }
+            }
+          ]
+        }
       ],
     },
   ],

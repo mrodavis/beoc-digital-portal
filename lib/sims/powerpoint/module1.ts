@@ -136,56 +136,158 @@ export const pptModule1Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m1-creating-opening-1",
       app: "powerpoint",
-      title: "Start from a template, then convert an old deck",
-      scenario: "You produce the monthly briefing at Lakeside Medical Associates. Start this month's deck from a theme template instead of rebuilding it, then bring an old front desk deck up to the current file format.",
+      title: "Convert an old deck, then start one from a template",
+      scenario: "You produce the monthly briefing at Lakeside Medical Associates. First bring an old front desk deck up to the current file format. Then start this month's deck from a theme template and save it as a template of your own.",
       fileName: "Presentation1.pptx",
       minutes: 5,
-      initial: { active: "s1", slides: [{ id: "s1", layout: "Title Slide" }] },
+      initial: {
+        active: "s1",
+        slides: [
+          {
+            id: "s1",
+            layout: "Title Slide"
+          }
+        ]
+      },
       tasks: [
         {
-          instruction: "Create a new presentation from the Facet template.",
-          hint: "File › New › Facet.",
-          steps: [{ action: { kind: "command", id: "file.new", value: "Facet" } }],
-        },
-        {
-          instruction: "On the title slide, type the title “November All-Staff Briefing”.",
-          hint: "Click “Click to add title”, type the title, then click outside the placeholder.",
-          steps: [{ action: { kind: "type", target: "s1.title", value: "November All-Staff Briefing" } }],
-        },
-        {
-          instruction: "Type the subtitle “Lakeside Medical Associates”.",
-          hint: "Click “Click to add subtitle”, type the subtitle, then click outside the placeholder.",
-          steps: [{ action: { kind: "type", target: "s1.subtitle", value: "Lakeside Medical Associates" } }],
-        },
-        {
-          instruction: "Add a new slide with the Title and Content layout.",
-          hint: "Home tab › Slides group › New Slide (or press Ctrl+M).",
-          steps: [{ action: { kind: "command", id: "slides.new", value: "Title and Content" } }],
-        },
-        {
-          instruction: "Open the presentation “Front Desk Procedures 2019.ppt” from your recent files.",
+          instruction: "A coworker asked you to update an old front desk deck. Open “Front Desk Procedures 2019.ppt” from your recent files and look at the title bar.",
           hint: "File › Open (or Ctrl+O) › Recent › Front Desk Procedures 2019.ppt.",
-          steps: [{
-            action: { kind: "command", id: "file.open", value: "Front Desk Procedures 2019.ppt" },
-            effects: [
-              { op: "set", path: "slides", value: [
-                { id: "s1", layout: "Title Slide", title: "Front Desk Procedures", subtitle: "Updated 2019" },
-                { id: "s2", layout: "Title and Content", title: "Checking In a Patient", body: ["Greet the patient by name", "Verify date of birth", "Scan the insurance card"] },
-                { id: "s3", layout: "Title and Content", title: "End-of-Day Checklist", body: ["Balance the cash drawer", "Print tomorrow's schedule", "Lock the records room"] },
-              ] },
-              { op: "set", path: "active", value: "s1" },
-              { op: "set", path: "theme", value: "Office Theme" },
-              { op: "set", path: "variant", value: 1 },
-              { op: "set", path: "saved", value: { name: "Front Desk Procedures 2019.ppt [Compatibility Mode]", location: "This PC › Documents › Archive", format: "PowerPoint 97-2003 Presentation (*.ppt)" } },
-            ],
-          }],
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "file.open",
+                value: "Front Desk Procedures 2019.ppt"
+              },
+              effects: [
+                {
+                  op: "set",
+                  path: "slides",
+                  value: [
+                    {
+                      id: "s1",
+                      layout: "Title Slide",
+                      title: "Front Desk Procedures",
+                      subtitle: "Updated 2019"
+                    },
+                    {
+                      id: "s2",
+                      layout: "Title and Content",
+                      title: "Checking In a Patient",
+                      body: [
+                        "Greet the patient by name",
+                        "Verify date of birth",
+                        "Scan the insurance card"
+                      ]
+                    },
+                    {
+                      id: "s3",
+                      layout: "Title and Content",
+                      title: "End-of-Day Checklist",
+                      body: [
+                        "Balance the cash drawer",
+                        "Print tomorrow's schedule",
+                        "Lock the records room"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  op: "set",
+                  path: "active",
+                  value: "s1"
+                },
+                {
+                  op: "set",
+                  path: "theme",
+                  value: "Office Theme"
+                },
+                {
+                  op: "set",
+                  path: "variant",
+                  value: 1
+                },
+                {
+                  op: "set",
+                  path: "saved",
+                  value: {
+                    name: "Front Desk Procedures 2019.ppt [Compatibility Mode]",
+                    location: "This PC › Documents › Archive",
+                    format: "PowerPoint 97-2003 Presentation (*.ppt)"
+                  }
+                }
+              ]
+            }
+          ]
         },
         {
-          instruction: "The file opened in Compatibility Mode. Convert it by saving it as a PowerPoint Presentation (.pptx) named “Front Desk Procedures”.",
-          hint: "File › Save As › This PC (or OneDrive). Type Front Desk Procedures, make sure the file type is PowerPoint Presentation (*.pptx), then click Save.",
-          steps: [{ action: { kind: "dialog", id: "file.saveAs", values: { name: "Front Desk Procedures", format: "PowerPoint Presentation (*.pptx)" } } }],
+          instruction: "The title bar says Compatibility Mode. Save a converted copy as a PowerPoint Presentation (.pptx) named “Front Desk Procedures (Updated)”. The original .ppt file stays as it was.",
+          hint: "File › Save As › This PC (or OneDrive). Type Front Desk Procedures (Updated), choose PowerPoint Presentation (*.pptx) as the file type, then click Save.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "file.saveAs",
+                values: {
+                  name: "Front Desk Procedures (Updated)",
+                  format: "PowerPoint Presentation (*.pptx)"
+                }
+              }
+            }
+          ]
         },
-      ],
+        {
+          instruction: "Now start this month's briefing from a template instead of a blank deck. Create a new presentation from the Retrospect template.",
+          hint: "File › New › Retrospect.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "file.new",
+                value: "Retrospect"
+              }
+            }
+          ]
+        },
+        {
+          instruction: "On the title slide, type the title “December All-Staff Briefing” and the subtitle “Lakeside Medical Associates”.",
+          hint: "Click “Click to add title” and type the title. Then click “Click to add subtitle” and type the subtitle.",
+          anyOrder: true,
+          steps: [
+            {
+              action: {
+                kind: "type",
+                target: "s1.title",
+                value: "December All-Staff Briefing"
+              }
+            },
+            {
+              action: {
+                kind: "type",
+                target: "s1.subtitle",
+                value: "Lakeside Medical Associates"
+              }
+            }
+          ]
+        },
+        {
+          instruction: "Save this deck as a PowerPoint Template named “Lakeside Monthly Update”, so next month's briefing can start from it.",
+          hint: "File › Save As. Type Lakeside Monthly Update, choose PowerPoint Template (*.potx) as the file type, then click Save.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "file.saveAs",
+                values: {
+                  name: "Lakeside Monthly Update",
+                  format: "PowerPoint Template (*.potx)"
+                }
+              }
+            }
+          ]
+        }
+      ]
     },
   ],
 

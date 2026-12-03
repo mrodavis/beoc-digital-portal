@@ -133,58 +133,180 @@ export const pptModule5Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m5-shapes-1",
       app: "powerpoint",
-      title: "Draw the stress relief callout",
-      scenario: "You are finishing the stress management workshop deck for Lakeside Medical Associates staff. The closing slide needs one bold callout that people remember.",
-      fileName: "Stress Management Workshop.pptx",
+      title: "Draw the refill request flowchart",
+      scenario: "New front desk staff keep asking what happens after a patient calls for a refill. Start a small flowchart on the last slide of the training deck, with a start shape and a decision, each styled so its job is clear at a glance.",
+      fileName: "Refill Request Training.pptx",
       minutes: 5,
       initial: {
         active: "s1",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Stress Management Workshop", subtitle: "Staff Wellness Series" },
-          { id: "s2", layout: "Title and Content", title: "Signs of Stress", body: ["Trouble sleeping", "Headaches or tight shoulders", "Short temper with coworkers"] },
-          { id: "s3", layout: "Title and Content", title: "Quick Resets at Work", body: ["Box breathing for one minute", "A five-minute walk", "Step away from the screen"] },
-          { id: "s4", layout: "Title and Content", title: "Build Better Habits", body: ["Protect your lunch break", "Move every day", "Keep a regular sleep schedule"] },
-          { id: "s5", layout: "Title and Content", title: "Where to Get Support", body: ["Employee Assistance Program: ext. 4500", "Talk with your supervisor"] },
-          { id: "s6", layout: "Title Only", title: "Make Time to Recharge" },
-        ],
+          {
+            id: "s1",
+            layout: "Title Slide",
+            title: "Refill Request Training",
+            subtitle: "Front Desk · Lakeside Medical Associates"
+          },
+          {
+            id: "s2",
+            layout: "Title and Content",
+            title: "Taking the Call",
+            body: [
+              "Get the patient's name and date of birth",
+              "Ask which medication and which pharmacy",
+              "Check when the patient was last seen"
+            ]
+          },
+          {
+            id: "s3",
+            layout: "Title and Content",
+            title: "Who Approves Refills",
+            body: [
+              "Routine refills: the patient's provider",
+              "Overdue for a visit: book an appointment first",
+              "Medication questions: the nurse on duty"
+            ]
+          },
+          {
+            id: "s4",
+            layout: "Title Only",
+            title: "How a Refill Request Moves"
+          }
+        ]
       },
       tasks: [
         {
-          instruction: "On slide 6, insert a Folded Corner shape.",
-          hint: "Go to slide 6. Insert tab › Illustrations › Shapes › Folded Corner.",
-          steps: [{ action: { kind: "command", id: "insert.shape", value: "Folded Corner" }, requires: { slide: "s6" }, selectHint: "Go to slide 6 first." }],
+          instruction: "On slide 4, insert a Rectangle: Rounded Corners shape for the first box of the flowchart.",
+          hint: "Go to slide 4. Insert tab › Illustrations group › Shapes › Rectangle: Rounded Corners.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "insert.shape",
+                value: "Rectangle: Rounded Corners"
+              },
+              requires: {
+                slide: "s4"
+              },
+              selectHint: "Go to slide 4 first."
+            }
+          ]
         },
         {
-          instruction: "Type “Make stress relief a priority!” inside the shape.",
-          hint: "With the shape selected, just start typing (or double-click the shape). Click outside the shape when you finish.",
-          steps: [{ action: { kind: "type", target: "s6.o1", value: "Make stress relief a priority!" } }],
+          instruction: "Type “Call received” in the shape.",
+          hint: "With the shape selected, just start typing. Click outside the shape when you finish.",
+          steps: [
+            {
+              action: {
+                kind: "type",
+                target: "s4.o1",
+                value: "Call received"
+              }
+            }
+          ]
         },
         {
-          instruction: "Change the shape fill to Gold, Accent 4.",
-          hint: "Shape Format tab › Shape Styles › Shape Fill › Gold, Accent 4 (top row of Theme Colors).",
-          steps: [{ action: { kind: "command", id: "shape.fill", value: "#FFC000" }, requires: { slide: "s6", selection: "s6.o1" }, selectHint: "Click the folded corner shape first." }],
+          instruction: "Apply the Colored Fill - Blue, Accent 1 shape style, so later boxes can match it.",
+          hint: "Click the shape. Shape Format tab › Shape Styles gallery › Colored Fill - Blue, Accent 1.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "shape.style",
+                value: "Colored Fill - Blue, Accent 1"
+              },
+              requires: {
+                slide: "s4",
+                selection: "s4.o1"
+              },
+              selectHint: "Click the first shape you drew first."
+            }
+          ]
         },
         {
-          instruction: "Remove the outline from the shape.",
-          hint: "Shape Format tab › Shape Outline › No Outline.",
-          steps: [{ action: { kind: "command", id: "shape.outline", value: "No Outline" }, requires: { slide: "s6", selection: "s6.o1" }, selectHint: "Click the folded corner shape first." }],
+          instruction: "Add a Shadow effect to the first box so it lifts off the slide.",
+          hint: "Click the first box. Shape Format tab › Shape Effects › Shadow.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "shape.effects",
+                value: "Shadow"
+              },
+              requires: {
+                slide: "s4",
+                selection: "s4.o1"
+              },
+              selectHint: "Click the first shape you drew first."
+            }
+          ]
         },
         {
-          instruction: "Apply a Glow effect to the shape so it stands out.",
-          hint: "Shape Format tab › Shape Effects › Glow.",
-          steps: [{ action: { kind: "command", id: "shape.effects", value: "Glow" }, requires: { slide: "s6", selection: "s6.o1" }, selectHint: "Click the folded corner shape first." }],
+          instruction: "Flowcharts mark the start of a process with an oval. Change the first box to an Oval without losing its text or formatting.",
+          hint: "Click the first box. Shape Format tab › Insert Shapes group › Edit Shape › Change Shape › Oval.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "shape.change",
+                value: "Oval"
+              },
+              requires: {
+                slide: "s4",
+                selection: "s4.o1"
+              },
+              selectHint: "Click the first shape you drew first."
+            }
+          ]
         },
         {
-          instruction: "Rotate the shape to 350° so it sits at a slight angle.",
-          hint: "Shape Format tab › Arrange › Rotate › More Rotation Options… (or the Size group launcher). Set Rotation to 350, then click OK.",
-          steps: [{ action: { kind: "dialog", id: "rotation", values: { degrees: 350 } }, requires: { slide: "s6", selection: "s6.o1" }, selectHint: "Click the folded corner shape first." }],
+          instruction: "Insert a Diamond for the decision, then drag it to the right of the oval.",
+          hint: "Insert tab › Shapes › Diamond. Then drag the new diamond by its edge so it sits to the right of the oval.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "insert.shape",
+                value: "Diamond"
+              },
+              requires: {
+                slide: "s4"
+              },
+              selectHint: "Go to slide 4 first."
+            }
+          ]
         },
         {
-          instruction: "Change the shape to a Rectangle: Rounded Corners without losing its text or formatting.",
-          hint: "Shape Format tab › Insert Shapes › Edit Shape › Change Shape › Rectangle: Rounded Corners.",
-          steps: [{ action: { kind: "command", id: "shape.change", value: "Rectangle: Rounded Corners" }, requires: { slide: "s6", selection: "s6.o1" }, selectHint: "Click the folded corner shape first." }],
+          instruction: "Type “Approved?” in the diamond.",
+          hint: "With the diamond selected, start typing.",
+          steps: [
+            {
+              action: {
+                kind: "type",
+                target: "s4.o2",
+                value: "Approved?"
+              }
+            }
+          ]
         },
-      ],
+        {
+          instruction: "Decisions should look different from steps. Give the diamond the Colored Fill - Orange, Accent 2 style.",
+          hint: "Click the diamond. Shape Format tab › Shape Styles gallery › Colored Fill - Orange, Accent 2.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "shape.style",
+                value: "Colored Fill - Orange, Accent 2"
+              },
+              requires: {
+                slide: "s4",
+                selection: "s4.o2"
+              },
+              selectHint: "Click the diamond first."
+            }
+          ]
+        }
+      ]
     },
   ],
 
@@ -192,66 +314,247 @@ export const pptModule5Sims: Record<string, SimDefinition[]> = {
     {
       id: "ppt-m5-aligning-1",
       app: "powerpoint",
-      title: "Line up the balanced day pictures",
-      scenario: "On the nutrition class slide, three meal pictures were placed by dragging and they sit at slightly different heights. Align and space them exactly, fix the layering, and group them so they stay put.",
-      fileName: "Nutrition Basics.pptx",
+      title: "Line up the refill process diagram",
+      scenario: "Someone built the refill process diagram by dragging boxes around. The steps sit at different heights, the arrows point backward, and a background panel covers everything. Fix the layers, line it up, turn the arrows around, and group it so it moves as one piece.",
+      fileName: "Front Desk Training.pptx",
       minutes: 5,
       initial: {
-        active: "s4",
+        active: "s3",
         slides: [
-          { id: "s1", layout: "Title Slide", title: "Nutrition Basics", subtitle: "Patient Class · Lakeside Medical Associates" },
-          { id: "s2", layout: "Title and Content", title: "What a Balanced Plate Looks Like", body: ["Half vegetables and fruit", "A quarter lean protein", "A quarter whole grains"] },
-          { id: "s3", layout: "Title and Content", title: "Smart Swaps", body: ["Water instead of soda", "Baked instead of fried", "Fruit instead of dessert"] },
           {
-            id: "s4",
-            layout: "Title Only",
-            title: "Build a Balanced Day",
-            objects: [
-              { id: "o1", kind: "image", label: "oatmeal-breakfast.jpg", glyph: "🥣", x: 6, y: 30, w: 24, h: 40 },
-              { id: "o4", kind: "shape", label: "Diamond", shape: "rect", fill: "#70AD47", x: 3, y: 25, w: 9, h: 16 },
-              { id: "o2", kind: "image", label: "salad-lunch.jpg", glyph: "🥗", x: 37, y: 38, w: 24, h: 40 },
-              { id: "o5", kind: "shape", label: "Diamond", shape: "rect", fill: "#70AD47", x: 34, y: 33, w: 9, h: 16 },
-              { id: "o3", kind: "image", label: "hamburger-dinner.jpg", glyph: "🍔", x: 69, y: 26, w: 24, h: 40 },
-              { id: "o6", kind: "shape", label: "Diamond", shape: "rect", fill: "#70AD47", x: 66, y: 21, w: 9, h: 16 },
-            ],
+            id: "s1",
+            layout: "Title Slide",
+            title: "Front Desk Training",
+            subtitle: "Lakeside Medical Associates"
           },
-        ],
+          {
+            id: "s2",
+            layout: "Title and Content",
+            title: "Your First Week",
+            body: [
+              "Shadow a senior receptionist",
+              "Learn the scheduling system",
+              "Take your first patient calls"
+            ]
+          },
+          {
+            id: "s3",
+            layout: "Title Only",
+            title: "How a Refill Request Moves",
+            objects: [
+              {
+                id: "o1",
+                kind: "shape",
+                label: "Rectangle: Rounded Corners",
+                shape: "rounded",
+                fill: "#2F5597",
+                text: "1. Call received",
+                props: {
+                  size: 13
+                },
+                x: 5,
+                y: 36,
+                w: 13,
+                h: 20
+              },
+              {
+                id: "o2",
+                kind: "shape",
+                label: "Rectangle: Rounded Corners",
+                shape: "rounded",
+                fill: "#2F5597",
+                text: "2. Chart checked",
+                props: {
+                  size: 13
+                },
+                x: 29,
+                y: 48,
+                w: 13,
+                h: 20
+              },
+              {
+                id: "o3",
+                kind: "shape",
+                label: "Rectangle: Rounded Corners",
+                shape: "rounded",
+                fill: "#2F5597",
+                text: "3. Provider approves",
+                props: {
+                  size: 13
+                },
+                x: 54,
+                y: 38,
+                w: 13,
+                h: 20
+              },
+              {
+                id: "o4",
+                kind: "shape",
+                label: "Rectangle: Rounded Corners",
+                shape: "rounded",
+                fill: "#2F5597",
+                text: "4. Pharmacy notified",
+                props: {
+                  size: 13
+                },
+                x: 82,
+                y: 52,
+                w: 13,
+                h: 20
+              },
+              {
+                id: "o5",
+                kind: "shape",
+                label: "Arrow: Right",
+                shape: "arrow",
+                fill: "#7F7F7F",
+                flipH: true,
+                x: 21,
+                y: 46,
+                w: 5,
+                h: 9
+              },
+              {
+                id: "o6",
+                kind: "shape",
+                label: "Arrow: Right",
+                shape: "arrow",
+                fill: "#7F7F7F",
+                flipH: true,
+                x: 46,
+                y: 52,
+                w: 5,
+                h: 9
+              },
+              {
+                id: "o7",
+                kind: "shape",
+                label: "Arrow: Right",
+                shape: "arrow",
+                fill: "#7F7F7F",
+                flipH: true,
+                x: 71,
+                y: 44,
+                w: 5,
+                h: 9
+              },
+              {
+                id: "o8",
+                kind: "shape",
+                label: "Background Panel",
+                shape: "rect",
+                fill: "#DEEBF7",
+                x: 3,
+                y: 26,
+                w: 94,
+                h: 64
+              }
+            ]
+          }
+        ]
       },
       tasks: [
         {
-          instruction: "Rotate the hamburger picture left 90°.",
-          hint: "Click the hamburger picture. Picture Format tab › Arrange › Rotate › Rotate Left 90°.",
-          steps: [{ action: { kind: "command", id: "object.rotate", value: "Rotate Left 90°" }, requires: { slide: "s4", selection: "s4.o3" }, selectHint: "Click the hamburger picture first." }],
-        },
-        {
-          instruction: "Select the three meal pictures (not the green diamonds) and align them to the middle of the slide.",
-          hint: "Click the first picture, then Shift+click the other two. Picture Format tab › Align › Align to Slide, then Align › Align Middle.",
+          instruction: "Open the Selection Pane. The background panel is at the top of the list, which means it sits in front of the diagram.",
+          hint: "Home tab › Editing group › Select › Selection Pane… (or press Alt+F10).",
           steps: [
-            { action: { kind: "command", id: "object.align", value: "Align to Slide" }, requires: { slide: "s4", selection: ["s4.o1.o2.o3", "s4.o1,s4.o2,s4.o3"] }, selectHint: "Select only the three meal pictures: click one, then Shift+click the other two." },
-            { action: { kind: "command", id: "object.align", value: "Align Middle" }, requires: { slide: "s4", selection: ["s4.o1.o2.o3", "s4.o1,s4.o2,s4.o3"] }, selectHint: "Keep only the three meal pictures selected." },
-          ],
+            {
+              action: {
+                kind: "command",
+                id: "view.selectionPane"
+              }
+            }
+          ]
         },
         {
-          instruction: "With the three pictures still selected, space them evenly across the slide.",
-          hint: "Picture Format tab › Arrange › Align › Distribute Horizontally.",
-          steps: [{ action: { kind: "command", id: "object.align", value: "Distribute Horizontally" }, requires: { slide: "s4", selection: ["s4.o1.o2.o3", "s4.o1,s4.o2,s4.o3"] }, selectHint: "Select the three meal pictures (Shift+click) first." }],
+          instruction: "Send the background panel to the back.",
+          hint: "Click Background Panel in the Selection Pane (or the light blue panel on the slide). Shape Format tab › Arrange group › Send Backward arrow › Send to Back.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "object.sendToBack"
+              },
+              requires: {
+                slide: "s3",
+                selection: "s3.o8"
+              },
+              selectHint: "Click the light blue background panel first."
+            }
+          ]
         },
         {
-          instruction: "Send the first green diamond behind the breakfast picture.",
-          hint: "Click the green diamond at the top left of the breakfast picture. Shape Format tab › Arrange › Send Backward (Send to Back also works).",
-          steps: [{ action: { kind: "command", id: "object.sendBackward" }, alt: [{ kind: "command", id: "object.sendToBack" }], requires: { slide: "s4", selection: "s4.o4" }, selectHint: "Click the green diamond next to the breakfast picture first." }],
+          instruction: "Select the four boxes and the three arrows, then line up their middles.",
+          hint: "Click one box, then Shift+click the other boxes and the arrows. Shape Format tab › Arrange group › Align › Align Middle.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "object.align",
+                value: "Align Middle"
+              },
+              requires: {
+                slide: "s3",
+                selection: "s3.o1,s3.o2,s3.o3,s3.o4,s3.o5,s3.o6,s3.o7"
+              },
+              selectHint: "Select the four boxes and the three arrows: click one, then Shift+click the others (not the background panel)."
+            }
+          ]
         },
         {
-          instruction: "Group the three meal pictures so they move together.",
-          hint: "Select the three pictures (click one, Shift+click the others). Picture Format tab › Arrange › Group › Group (or press Ctrl+G).",
-          steps: [{ action: { kind: "command", id: "object.group" }, requires: { slide: "s4", selection: ["s4.o1.o2.o3", "s4.o1,s4.o2,s4.o3"] }, selectHint: "Select only the three meal pictures (Shift+click) first." }],
+          instruction: "With all seven still selected, space them evenly from left to right.",
+          hint: "Shape Format tab › Align › Distribute Horizontally.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "object.align",
+                value: "Distribute Horizontally"
+              },
+              requires: {
+                slide: "s3",
+                selection: "s3.o1,s3.o2,s3.o3,s3.o4,s3.o5,s3.o6,s3.o7"
+              },
+              selectHint: "Select the four boxes and the three arrows: click one, then Shift+click the others (not the background panel)."
+            }
+          ]
         },
         {
-          instruction: "Open the Selection Pane to check the order of the objects on the slide.",
-          hint: "Home tab › Editing › Select › Selection Pane… (or Picture Format tab › Arrange › Selection Pane).",
-          steps: [{ action: { kind: "command", id: "view.selectionPane" } }],
+          instruction: "The arrows point backward. Select just the three arrows and flip them horizontally.",
+          hint: "Click one arrow, then Shift+click the other two. Shape Format tab › Arrange group › Rotate › Flip Horizontal.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "object.rotate",
+                value: "Flip Horizontal"
+              },
+              requires: {
+                slide: "s3",
+                selection: "s3.o5,s3.o6,s3.o7"
+              },
+              selectHint: "Select only the three arrows: click one, then Shift+click the other two."
+            }
+          ]
         },
-      ],
+        {
+          instruction: "Group the boxes and arrows so the diagram moves as one piece.",
+          hint: "Select the four boxes and three arrows again. Shape Format tab › Arrange group › Group › Group (or press Ctrl+G).",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "object.group"
+              },
+              requires: {
+                slide: "s3",
+                selection: "s3.o1,s3.o2,s3.o3,s3.o4,s3.o5,s3.o6,s3.o7"
+              },
+              selectHint: "Select the four boxes and the three arrows: click one, then Shift+click the others (not the background panel)."
+            }
+          ]
+        }
+      ]
     },
   ],
 };

@@ -515,8 +515,7 @@ export const excelModule5Sims: Record<string, SimDefinition[]> = {
       id: "excel-m5-subtotals-1",
       app: "excel",
       title: "Subtotal supply spending by department",
-      scenario:
-        "The practice manager wants four numbers, one per department, and the details behind each. Sort first so each department is one block, then let Subtotal build the outline.",
+      scenario: "The practice manager wants the department totals and a closer look at the department that spent the most. Sort the list so each department is one block, then let Subtotal build the outline you can open and close.",
       fileName: "Department Spending.xlsx",
       minutes: 5,
       initial: {
@@ -525,64 +524,478 @@ export const excelModule5Sims: Record<string, SimDefinition[]> = {
           {
             name: "Spending",
             rows: 24,
-            colWidths: { A: 120, B: 170, C: 124, D: 84 },
-            cells: grid(
-              "A1",
-              [
-                ["Department", "Item", "Vendor", "Amount"],
-                ["Pediatrics", "Nitrile gloves (S)", "McKesson", 145],
-                ["Cardiology", "ECG electrodes", "McKesson", 93.6],
-                ["Family Medicine", "Exam table paper", "Medline Industries", 222],
-                ["Radiology", "Lead apron cleaner", "Henry Schein", 64.5],
-                ["Pediatrics", "Tongue depressors", "McKesson", 54],
-                ["Family Medicine", "Alcohol prep pads", "Cardinal Health", 88],
-                ["Cardiology", "Holter monitor batteries", "Cardinal Health", 118.4],
-                ["Radiology", "Ultrasound gel", "Medline Industries", 76.8],
-                ["Family Medicine", "Patient gowns", "Medline Industries", 260],
-                ["Pediatrics", "Infant scale liners", "Medline Industries", 42.75],
-                ["Cardiology", "Defibrillator pads", "Cardinal Health", 189],
-                ["Family Medicine", "Gauze pads 4x4", "McKesson", 176.4],
-                ["Pediatrics", "Vaccine cooler packs", "Henry Schein", 98.25],
-                ["Radiology", "Positioning sponges", "Henry Schein", 133],
-              ],
-              { header: true, colFmt: { D: MONEY } },
-            ),
-          },
-        ],
+            colWidths: {
+              A: 120,
+              B: 170,
+              C: 124,
+              D: 84
+            },
+            cells: {
+              A1: {
+                v: "Department",
+                fmt: {
+                  bold: true,
+                  fill: "#D9E1F2",
+                  border: "bottom"
+                }
+              },
+              B1: {
+                v: "Item",
+                fmt: {
+                  bold: true,
+                  fill: "#D9E1F2",
+                  border: "bottom"
+                }
+              },
+              C1: {
+                v: "Vendor",
+                fmt: {
+                  bold: true,
+                  fill: "#D9E1F2",
+                  border: "bottom"
+                }
+              },
+              D1: {
+                v: "Amount",
+                fmt: {
+                  bold: true,
+                  fill: "#D9E1F2",
+                  border: "bottom"
+                }
+              },
+              A2: {
+                v: "Pediatrics"
+              },
+              B2: {
+                v: "Nitrile gloves (S)"
+              },
+              C2: {
+                v: "McKesson"
+              },
+              D2: {
+                v: 145,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A3: {
+                v: "Cardiology"
+              },
+              B3: {
+                v: "ECG electrodes"
+              },
+              C3: {
+                v: "McKesson"
+              },
+              D3: {
+                v: 93.6,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A4: {
+                v: "Family Medicine"
+              },
+              B4: {
+                v: "Exam table paper"
+              },
+              C4: {
+                v: "Medline Industries"
+              },
+              D4: {
+                v: 222,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A5: {
+                v: "Radiology"
+              },
+              B5: {
+                v: "Lead apron cleaner"
+              },
+              C5: {
+                v: "Henry Schein"
+              },
+              D5: {
+                v: 64.5,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A6: {
+                v: "Pediatrics"
+              },
+              B6: {
+                v: "Tongue depressors"
+              },
+              C6: {
+                v: "McKesson"
+              },
+              D6: {
+                v: 54,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A7: {
+                v: "Family Medicine"
+              },
+              B7: {
+                v: "Alcohol prep pads"
+              },
+              C7: {
+                v: "Cardinal Health"
+              },
+              D7: {
+                v: 88,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A8: {
+                v: "Cardiology"
+              },
+              B8: {
+                v: "Holter monitor batteries"
+              },
+              C8: {
+                v: "Cardinal Health"
+              },
+              D8: {
+                v: 118.4,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A9: {
+                v: "Radiology"
+              },
+              B9: {
+                v: "Ultrasound gel"
+              },
+              C9: {
+                v: "Medline Industries"
+              },
+              D9: {
+                v: 76.8,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A10: {
+                v: "Family Medicine"
+              },
+              B10: {
+                v: "Patient gowns"
+              },
+              C10: {
+                v: "Medline Industries"
+              },
+              D10: {
+                v: 260,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A11: {
+                v: "Pediatrics"
+              },
+              B11: {
+                v: "Infant scale liners"
+              },
+              C11: {
+                v: "Medline Industries"
+              },
+              D11: {
+                v: 42.75,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A12: {
+                v: "Cardiology"
+              },
+              B12: {
+                v: "Defibrillator pads"
+              },
+              C12: {
+                v: "Cardinal Health"
+              },
+              D12: {
+                v: 189,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A13: {
+                v: "Family Medicine"
+              },
+              B13: {
+                v: "Gauze pads 4x4"
+              },
+              C13: {
+                v: "McKesson"
+              },
+              D13: {
+                v: 176.4,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A14: {
+                v: "Pediatrics"
+              },
+              B14: {
+                v: "Vaccine cooler packs"
+              },
+              C14: {
+                v: "Henry Schein"
+              },
+              D14: {
+                v: 98.25,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              },
+              A15: {
+                v: "Radiology"
+              },
+              B15: {
+                v: "Positioning sponges"
+              },
+              C15: {
+                v: "Henry Schein"
+              },
+              D15: {
+                v: 133,
+                fmt: {
+                  numFmt: "Currency"
+                }
+              }
+            }
+          }
+        ]
       },
       tasks: [
         {
-          instruction: "Sort the data by Department from A to Z.",
-          hint: "Click any cell in the Department column. Data tab › Sort & Filter group › Sort A to Z.",
-          steps: [{ action: { kind: "command", id: "data.sortAsc" }, requires: { selection: colCells("A", 1, 15) }, selectHint: "Click one cell in the Department column first." }],
+          instruction: "Sort the list by Department, then by Vendor, both A to Z, so each department is one block with its vendors together.",
+          hint: "Click any cell in the list. Data tab › Sort & Filter group › Sort. Sort by Department, A to Z. Click Add Level, then Then by Vendor, A to Z. Click OK.",
+          steps: [
+            {
+              action: {
+                kind: "dialog",
+                id: "sort",
+                values: {
+                  sortBy: "Department",
+                  order: "A to Z",
+                  thenBy: "Vendor",
+                  thenOrder: "A to Z"
+                }
+              },
+              requires: {
+                selection: [
+                  "A1",
+                  "B1",
+                  "C1",
+                  "D1",
+                  "A2",
+                  "B2",
+                  "C2",
+                  "D2",
+                  "A3",
+                  "B3",
+                  "C3",
+                  "D3",
+                  "A4",
+                  "B4",
+                  "C4",
+                  "D4",
+                  "A5",
+                  "B5",
+                  "C5",
+                  "D5",
+                  "A6",
+                  "B6",
+                  "C6",
+                  "D6",
+                  "A7",
+                  "B7",
+                  "C7",
+                  "D7",
+                  "A8",
+                  "B8",
+                  "C8",
+                  "D8",
+                  "A9",
+                  "B9",
+                  "C9",
+                  "D9",
+                  "A10",
+                  "B10",
+                  "C10",
+                  "D10",
+                  "A11",
+                  "B11",
+                  "C11",
+                  "D11",
+                  "A12",
+                  "B12",
+                  "C12",
+                  "D12",
+                  "A13",
+                  "B13",
+                  "C13",
+                  "D13",
+                  "A14",
+                  "B14",
+                  "C14",
+                  "D14",
+                  "A15",
+                  "B15",
+                  "C15",
+                  "D15"
+                ]
+              },
+              selectHint: "Click any cell in the spending list first."
+            }
+          ]
         },
         {
-          instruction: "Add subtotals: at each change in Department, use the Sum function, and add the subtotal to Amount.",
+          instruction: "Add a subtotal under each department that sums the Amount column.",
           hint: "Click a cell in the data. Data tab › Outline group › Subtotal. At each change in: Department. Use function: Sum. Add subtotal to: Amount. OK.",
           steps: [
             {
-              action: { kind: "dialog", id: "subtotal", values: { atEachChange: "Department", fn: "Sum", addTo: "Amount" } },
-              requires: { selection: cells("A1:D15") },
-              selectHint: "Click a cell inside the data first.",
-            },
-          ],
+              action: {
+                kind: "dialog",
+                id: "subtotal",
+                values: {
+                  atEachChange: "Department",
+                  fn: "Sum",
+                  addTo: "Amount"
+                }
+              },
+              requires: {
+                selection: [
+                  "A1",
+                  "B1",
+                  "C1",
+                  "D1",
+                  "A2",
+                  "B2",
+                  "C2",
+                  "D2",
+                  "A3",
+                  "B3",
+                  "C3",
+                  "D3",
+                  "A4",
+                  "B4",
+                  "C4",
+                  "D4",
+                  "A5",
+                  "B5",
+                  "C5",
+                  "D5",
+                  "A6",
+                  "B6",
+                  "C6",
+                  "D6",
+                  "A7",
+                  "B7",
+                  "C7",
+                  "D7",
+                  "A8",
+                  "B8",
+                  "C8",
+                  "D8",
+                  "A9",
+                  "B9",
+                  "C9",
+                  "D9",
+                  "A10",
+                  "B10",
+                  "C10",
+                  "D10",
+                  "A11",
+                  "B11",
+                  "C11",
+                  "D11",
+                  "A12",
+                  "B12",
+                  "C12",
+                  "D12",
+                  "A13",
+                  "B13",
+                  "C13",
+                  "D13",
+                  "A14",
+                  "B14",
+                  "C14",
+                  "D14",
+                  "A15",
+                  "B15",
+                  "C15",
+                  "D15"
+                ]
+              },
+              selectHint: "Click a cell inside the data first."
+            }
+          ]
         },
         {
-          instruction: "Show only the department subtotals and the grand total.",
-          hint: "Click the 2 outline level button above the row numbers.",
-          steps: [{ action: { kind: "command", id: "outline.level", value: "2" } }],
+          instruction: "Start with the bottom line. Collapse the outline so only the grand total shows.",
+          hint: "Click the 1 button at the top of the outline bar, to the left of the column letters.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "outline.level",
+                value: "1"
+              }
+            }
+          ]
         },
         {
-          instruction: "Expand just the Pediatrics group to see its detail rows.",
-          hint: "Click the + button beside the Pediatrics Total row in the outline bar.",
-          steps: [{ action: { kind: "command", id: "outline.toggle", value: "11:14" } }],
+          instruction: "Open the outline one level so each department's total shows above the grand total.",
+          hint: "Click the 2 button in the outline bar.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "outline.level",
+                value: "2"
+              }
+            }
+          ]
         },
         {
-          instruction: "Show every detail row again.",
-          hint: "Click the 3 outline level button above the row numbers.",
-          steps: [{ action: { kind: "command", id: "outline.level", value: "3" } }],
+          instruction: "Which department spent the most? Expand only that department to see what it bought.",
+          hint: "Compare the four totals. Family Medicine has the largest, so click the + button beside the Family Medicine Total row.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "outline.toggle",
+                value: "6:9"
+              }
+            }
+          ]
         },
-      ],
+        {
+          instruction: "You have the details you need. Collapse that department again so the summary is ready to print.",
+          hint: "Click the − button beside the Family Medicine rows.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "outline.toggle",
+                value: "6:9"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       id: "excel-m5-groups-1",

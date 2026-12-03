@@ -389,74 +389,191 @@ export const excelModule2Sims: Record<string, SimDefinition[]> = {
       },
       tasks: [
         {
-          instruction: "Change the title in A1 to the Cambria font at size 16.",
-          hint: "Click A1. Home tab › Font group › Font box › Cambria, then Font Size box › 16.",
-          anyOrder: true,
-          steps: [
-            { action: { kind: "command", id: "home.fontName", value: "Cambria" }, requires: { selection: "A1" }, selectHint: "Click the title in A1 first." },
-            { action: { kind: "command", id: "home.fontSize", value: "16" }, requires: { selection: "A1" }, selectHint: "Click the title in A1 first." },
-          ],
-        },
-        {
-          instruction: "Change the title's font color to Dark Blue (Standard Colors).",
-          hint: "Click A1. Home tab › Font group › Font Color arrow › Dark Blue under Standard Colors.",
-          steps: [{ action: { kind: "command", id: "home.fontColor", value: "#002060" }, requires: { selection: "A1" }, selectHint: "Click the title in A1 first." }],
-        },
-        {
-          instruction: "Bold the column headers in A3:E3.",
-          hint: "Select A3:E3. Home tab › Font group › Bold (or Ctrl+B).",
+          instruction: "Apply the Title cell style to the title in A1 so it matches the other board reports.",
+          hint: "Click A1. Home tab › Styles group › Cell Styles › Title.",
           steps: [
             {
-              action: { kind: "command", id: "home.bold" },
-              alt: [{ kind: "dialog", id: "formatCells", values: { bold: true } }],
-              requires: { selection: "A3:E3" },
-              selectHint: "Select the headers in A3:E3 first.",
-            },
-          ],
+              action: {
+                kind: "command",
+                id: "home.cellStyle",
+                value: "Title"
+              },
+              requires: {
+                selection: "A1"
+              },
+              selectHint: "Click the title in A1 first."
+            }
+          ]
         },
         {
-          instruction: "Give the headers in A3:E3 a Gray fill (top row of Theme Colors).",
-          hint: "Select A3:E3. Home tab › Font group › Fill Color arrow › Gray in the first row of Theme Colors.",
-          steps: [{ action: { kind: "command", id: "home.fill", value: "#E7E6E6" }, requires: { selection: "A3:E3" }, selectHint: "Select the headers in A3:E3 first." }],
-        },
-        {
-          instruction: "Center the headers in A3:E3 horizontally and align them to the middle vertically.",
-          hint: "Select A3:E3. Home tab › Alignment group › Center, then Middle Align.",
+          instruction: "Make the headers in A3:E3 stand out on a black-and-white printout: bold, a Gray fill (top row of Theme Colors), and centered both across and top to bottom.",
+          hint: "Select A3:E3. Home tab › Bold, then Fill Color › Gray. In the Alignment group, click Center and Middle Align.",
           anyOrder: true,
           steps: [
             {
-              action: { kind: "command", id: "home.alignCenter" },
-              alt: [{ kind: "dialog", id: "formatCells", values: { horizontal: "Center" } }],
-              requires: { selection: "A3:E3" },
-              selectHint: "Select the headers in A3:E3 first.",
+              action: {
+                kind: "command",
+                id: "home.bold"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "formatCells",
+                  values: {
+                    bold: true
+                  }
+                }
+              ],
+              requires: {
+                selection: "A3:E3"
+              },
+              selectHint: "Select the headers in A3:E3 first."
             },
             {
-              action: { kind: "command", id: "home.alignMiddle" },
-              alt: [{ kind: "dialog", id: "formatCells", values: { vertical: "Center" } }],
-              requires: { selection: "A3:E3" },
-              selectHint: "Select the headers in A3:E3 first.",
+              action: {
+                kind: "command",
+                id: "home.fill",
+                value: "#E7E6E6"
+              },
+              requires: {
+                selection: "A3:E3"
+              },
+              selectHint: "Select the headers in A3:E3 first."
             },
-          ],
+            {
+              action: {
+                kind: "command",
+                id: "home.alignCenter"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "formatCells",
+                  values: {
+                    horizontal: "Center"
+                  }
+                }
+              ],
+              requires: {
+                selection: "A3:E3"
+              },
+              selectHint: "Select the headers in A3:E3 first."
+            },
+            {
+              action: {
+                kind: "command",
+                id: "home.alignMiddle"
+              },
+              alt: [
+                {
+                  kind: "dialog",
+                  id: "formatCells",
+                  values: {
+                    vertical: "Center"
+                  }
+                }
+              ],
+              requires: {
+                selection: "A3:E3"
+              },
+              selectHint: "Select the headers in A3:E3 first."
+            }
+          ]
         },
         {
-          instruction: "Add All Borders to the whole table, A3:E13.",
-          hint: "Select A3:E13. Home tab › Font group › Borders arrow › All Borders.",
-          steps: [{ action: { kind: "command", id: "home.borders", value: "All Borders" }, requires: { selection: "A3:E13" }, selectHint: "Select the whole table, A3:E13, first." }],
+          instruction: "The department names sit right against the cell edge. Indent A4:A12 one step.",
+          hint: "Select A4:A12. Home tab › Alignment group › Increase Indent.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "home.indentInc"
+              },
+              requires: {
+                selection: "A4:A12"
+              },
+              selectHint: "Select the department names in A4:A12 first."
+            }
+          ]
+        },
+        {
+          instruction: "Give the table, A3:E13, a border on every cell, then a thick border around the outside.",
+          hint: "Select A3:E13. Home tab › Font group › Borders arrow › All Borders. With the range still selected, choose Borders arrow › Thick Outside Borders.",
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "home.borders",
+                value: "All Borders"
+              },
+              requires: {
+                selection: "A3:E13"
+              },
+              selectHint: "Select the whole table, A3:E13, first."
+            },
+            {
+              action: {
+                kind: "command",
+                id: "home.borders",
+                value: "Thick Outside Borders"
+              },
+              requires: {
+                selection: "A3:E13"
+              },
+              selectHint: "Keep the whole table, A3:E13, selected."
+            }
+          ]
         },
         {
           instruction: "Apply the Total cell style to the totals row, A13:E13.",
           hint: "Select A13:E13. Home tab › Styles group › Cell Styles › Total.",
-          steps: [{ action: { kind: "command", id: "home.cellStyle", value: "Total" }, requires: { selection: "A13:E13" }, selectHint: "Select the totals row, A13:E13, first." }],
+          steps: [
+            {
+              action: {
+                kind: "command",
+                id: "home.cellStyle",
+                value: "Total"
+              },
+              requires: {
+                selection: "A13:E13"
+              },
+              selectHint: "Select the totals row, A13:E13, first."
+            }
+          ]
         },
         {
           instruction: "Laboratory is over budget. Type \"Over budget\" in E7, then use Format Painter to copy the formatting from E5 to E7.",
           hint: "Click E7, type Over budget, press Enter. Click E5, Home tab › Clipboard group › Format Painter, then click E7.",
           steps: [
-            { action: { kind: "type", target: "E7", value: "Over budget" } },
-            { action: { kind: "command", id: "home.formatPainter" }, requires: { selection: "E5" }, selectHint: "Click E5, the formatted status you want to copy, first." },
-            { action: { kind: "command", id: "home.formatPainter.apply" }, requires: { selection: "E7" }, selectHint: "With Format Painter on, click E7." },
-          ],
-        },
+            {
+              action: {
+                kind: "type",
+                target: "E7",
+                value: "Over budget"
+              }
+            },
+            {
+              action: {
+                kind: "command",
+                id: "home.formatPainter"
+              },
+              requires: {
+                selection: "E5"
+              },
+              selectHint: "Click E5, the formatted status you want to copy, first."
+            },
+            {
+              action: {
+                kind: "command",
+                id: "home.formatPainter.apply"
+              },
+              requires: {
+                selection: "E7"
+              },
+              selectHint: "With Format Painter on, click E7."
+            }
+          ]
+        }
       ],
     },
   ],
