@@ -8,6 +8,8 @@ interface LearningCardProps {
   icon?: string;
   abbr?: string;
   area?: string;
+  /** Shown during a search when lessons inside this program match, e.g. "3 matching lessons". */
+  matchNote?: string;
 }
 
 const tints: Record<string, { bg: string; fg: string }> = {
@@ -33,7 +35,7 @@ function monogram(title: string) {
     .join("");
 }
 
-export default function LearningCard({ title, description, href, status, abbr, area }: LearningCardProps) {
+export default function LearningCard({ title, description, href, status, abbr, area, matchNote }: LearningCardProps) {
   const isAvailable = status === "available";
   const tone = (area && tints[area]) || { bg: "#E8EDFF", fg: "#2F5BFF" };
 
@@ -61,6 +63,15 @@ export default function LearningCard({ title, description, href, status, abbr, a
       </div>
       <h3 className="font-display text-xl font-semibold leading-snug tracking-tight text-ink">{title}</h3>
       <p className="text-[15px] leading-relaxed text-ink-muted">{description}</p>
+      {matchNote && (
+        <p className="mt-auto flex items-center gap-1.5 pt-1 text-[13px] font-semibold text-primary-600">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          {matchNote}
+        </p>
+      )}
     </div>
   );
 
