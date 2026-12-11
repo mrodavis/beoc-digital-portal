@@ -131,7 +131,7 @@ export const technicalPrograms: CatalogItem[] = [
     area: "Healthcare",
     abbr: "MBC",
     description:
-      "Follow a clinical encounter through to a paid claim: the revenue cycle, medical terminology, ICD-10-CM and CPT coding, claim submission, denials and appeals, and the compliance rules governing all of it.",
+      "Follow a clinical encounter through to a paid claim: the revenue cycle, medical terminology, ICD-10-CM and CPT coding, claim submission, denials and appeals, the compliance rules governing all of it, and a career launch into the NYC revenue cycle job market.",
     href: "/learning-paths/programs/medical-billing-coding",
     status: "available",
     icon: "🗂️",

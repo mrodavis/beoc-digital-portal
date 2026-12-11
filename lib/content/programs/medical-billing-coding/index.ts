@@ -7,6 +7,7 @@ import { module5Lessons } from "./module5Lessons";
 import { module6Lessons } from "./module6Lessons";
 import { module7Lessons } from "./module7Lessons";
 import { module8Lessons } from "./module8Lessons";
+import { module9Lessons } from "./module9Lessons";
 
 export const medicalBillingCoding: Program = {
   slug: "medical-billing-coding",
@@ -32,12 +33,16 @@ export const medicalBillingCoding: Program = {
     "Complete a CMS-1500, distinguish a rejection from a denial, and post a remittance",
     "Prioritize a denial queue by deadline and recoverable value, and write an appeal",
     "Apply HIPAA's minimum necessary standard, and recognize the line between error and fraud",
+    "Read a revenue cycle job posting, match your skills to it, and present them in a resume, cover letter, LinkedIn profile, and interview",
+    "Work an Aged Trial Balance in Excel: sort, filter, summarize, and chart who owes what",
   ],
   careerRoles: [
     "Medical biller",
     "Medical coder",
     "Patient accounts representative",
     "Revenue cycle specialist",
+    "Patient access representative",
+    "Insurance verification specialist",
     "Medical office administrative assistant",
   ],
   credentialNote:
@@ -217,6 +222,26 @@ export const medicalBillingCoding: Program = {
       ],
       scenario:
         "A provider asks you to change a 99213 to a 99215 on a note that plainly does not support it, saying the visit 'felt like a level five' and the practice is behind on revenue. Refusing is uncomfortable. Complying would make you a participant in submitting a false claim — and 'my supervisor told me to' has never been a defense.",
+    },
+    {
+      moduleNumber: 9,
+      moduleSlug: "module-9",
+      title: "Career Launch",
+      emoji: "🚀",
+      description:
+        "The Revenue Cycle Playbook for the NYC healthcare market: map the employers, decode a real job description, build your resume, cover letter, and LinkedIn profile, work an Aged Trial Balance in Excel, and run your interviews and job search like a campaign.",
+      lessons: module9Lessons,
+      level: "Intermediate",
+      estimatedMinutes: 270,
+      whatYoullLearn: [
+        "Where Medical Billing graduates get hired in NYC, and how to get a foot in the door",
+        "Decoding a Revenue Cycle Specialist job description into a Candidate Alignment Scorecard",
+        "A one-page resume, a tailored cover letter, and a recruiter-ready LinkedIn profile",
+        "Working the A/R aging report from the EHR Simulator in Excel",
+        "The Interview Journey Map, mock interviews, and a weekly job search system",
+      ],
+      scenario:
+        "You finished your Medical Billing training and want a revenue cycle job. Hospitals are hard to get into, every posting reads like a legal document, and you have sent applications that went nowhere. This module turns the search into a plan: map the terrain, sharpen your materials, execute the campaign, and show you already understand the work.",
     },
   ],
 };

@@ -46,6 +46,7 @@ export const SIMULATOR_PATHS = {
   orders: "/ehr/orders",
   results: "/ehr/results",
   billing: "/ehr/billing",
+  billingAging: "/ehr/billing/aging",
   workflowTranslation: "/ehr/workflow-translation",
   account: "/ehr/account",
 } as const;
@@ -89,6 +90,22 @@ export const SIMULATOR_SCENARIOS: SimulatorScenario[] = [
     summary:
       "Capture the office visit and lab charges, point each to its diagnosis, clear the claim scrub, submit, read the payer's response, and post the payment.",
     programs: ["Electronic Health Records", "Medical Billing & Coding"],
+  },
+  {
+    title: "Front Desk Shift: Afternoon Arrivals",
+    role: "Front Desk / Registration",
+    minutes: 35,
+    summary:
+      "Run a 4:00 PM schedule of three patients: identity, insurance, then check-in for each. Add a new insurance plan as new coverage, register a walk-in, book a provider's follow-up, and apply the no-show policy while tasks and messages arrive mid-shift.",
+    programs: ["Medical Billing & Coding"],
+  },
+  {
+    title: "Billing Shift: Work the Queue",
+    role: "Billing / Coding",
+    minutes: 35,
+    summary:
+      "Bill yesterday's visits from their superbills, catch a plan that ended before the date of service, post payments, answer a patient's statement question from the A/R aging report, and export the report for the business office.",
+    programs: ["Medical Billing & Coding"],
   },
   {
     title: "Shift Start: Vital Signs and Fall Risk Screening",
