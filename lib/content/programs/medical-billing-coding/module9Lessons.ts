@@ -50,6 +50,14 @@ export const module9Lessons: Lesson[] = [
         src: `${SLIDES}/playbook-specialized-research.jpg`,
         alt: "Mapping the Employer Landscape, Specialized and Research: call centers, research organizations, and foundations compared on competitiveness, revenue cycle exposure, and advancement, with 61st Street Service Corporation and FlexStaff as NYC target profiles",
       },
+      {
+        src: `${SLIDES}/blueprint-ecosystem.jpg`,
+        alt: "Anatomy of the Revenue Cycle Ecosystem: Patient Registration and Admissions (the entry point), Insurance Verification (the clearance), Credit and Collections (the resolution), Patient Self-Pay (the direct pathway)",
+      },
+      {
+        src: `${SLIDES}/blueprint-adaptability.jpg`,
+        alt: "The Search Strategy Adaptability Matrix: high flexibility in job duties and in schedule and location is the foot in the door, the sweet spot for rapid employment",
+      },
     ],
     sections: [
       {
@@ -280,8 +288,32 @@ export const module9Lessons: Lesson[] = [
     ],
     slides: [
       {
+        src: `${SLIDES}/operator-competency-gap.jpg`,
+        alt: "The Competency Gap: textbook theory (knowing what a claim is, defining coordination of benefits, memorizing the golden rule) versus employer value (resolving claim rejections, dual-insurance math, compliant provider queries)",
+      },
+      {
         src: `${SLIDES}/playbook-decoding-job-description.jpg`,
         alt: "Decoding the Job Description: three highlighted phrases from the Healthcare Revenue Cycle Specialist description and the insight behind each, precision and compliance, soft skills in action, and systematic problem solving",
+      },
+      {
+        src: `${SLIDES}/blueprint-alignment-scorecard.jpg`,
+        alt: "The Candidate Alignment Scorecard: raw job description phrases decoded into tactical skills",
+      },
+      {
+        src: `${SLIDES}/blueprint-insurance-domain.jpg`,
+        alt: "Domain Expertise, Insurance Eligibility and Verification: the payer matrix (Medicare, Medicaid, commercial), real-time eligibility mastery, and a terminology decoder for co-pay, deductible, and co-insurance",
+      },
+      {
+        src: `${SLIDES}/operator-dual-insurance.jpg`,
+        alt: "The Dual Insurance Dilemma: patients often have two plans, and determining primary versus secondary correctly prevents claim denials",
+      },
+      {
+        src: `${SLIDES}/operator-sams-visit.jpg`,
+        alt: "Diagnostic Scenario, Sam's Asthma Treatment: a $300 office visit, John's plan primary with a $20 co-pay and 70/30 coinsurance, Mary's plan secondary with a $15 co-pay and 80/20 coinsurance",
+      },
+      {
+        src: `${SLIDES}/operator-adjudication-waterfall.jpg`,
+        alt: "The Adjudication Waterfall: $300 charge, $20 co-pay, primary pays $196, $84 to secondary, secondary pays $67.20, final guarantor responsibility $16.80",
       },
     ],
     sections: [
@@ -593,6 +625,10 @@ export const module9Lessons: Lesson[] = [
       {
         src: `${SLIDES}/playbook-career-flywheel.jpg`,
         alt: "The Career Growth Flywheel: strategic volunteering, expanding your skill inventory, leveraging references, and engineering the resume, each feeding the next",
+      },
+      {
+        src: `${SLIDES}/operator-progress-dashboard.jpg`,
+        alt: "Your Professional Progress Dashboard: certification progress for NHA, AAPC, and AHIMA, Microsoft Word, Excel, and PowerPoint through the SUNY ATTAIN labs, AAHAM and HFMA membership, and documented hours in insurance verification, patient registration, and claim scrubbing",
       },
     ],
     sections: [
@@ -1028,6 +1064,16 @@ export const module9Lessons: Lesson[] = [
       "Sort and filter the accounts in Excel",
       "Summarize the balance by payer and aging bucket, and chart it",
     ],
+    slides: [
+      {
+        src: `${SLIDES}/playbook-atb.jpg`,
+        alt: "Measuring Effectiveness, Demystifying the ATB: an Aged Trial Balance spreadsheet with the billed amount (charges), the recovery (payments and allowance), and the critical gap (balance equals charges minus payments minus allowance)",
+      },
+      {
+        src: `${SLIDES}/playbook-atb-prioritization.jpg`,
+        alt: "Prioritization, Navigating the ATB Ecosystem: payer rules, account age as the urgency metric, and the billing rep column as the measure of individual accountability",
+      },
+    ],
     sections: [
       {
         heading: "The most important report in the business office",
@@ -1248,6 +1294,10 @@ export const module9Lessons: Lesson[] = [
         src: `${SLIDES}/playbook-interview-journey.jpg`,
         alt: "The Interview Journey Map: Stage 1 Pre-Deployment (master the tech for Zoom, dress for success), Stage 2 Engagement (understand the audience, formal language, no slang), Stage 3 Post-Operation (immediate follow-up, express gratitude)",
       },
+      {
+        src: `${SLIDES}/blueprint-interview-timeline.jpg`,
+        alt: "The Interview Process Timeline: Phase 1 Preparation before, Phase 2 Execution during, Phase 3 Continuity after",
+      },
     ],
     sections: [
       {
@@ -1430,6 +1480,12 @@ export const module9Lessons: Lesson[] = [
       "Choose and build strong answers to revenue cycle questions",
       "Explain insurance terms clearly, as you would to a patient",
       "Demonstrate a billing task in the EHR Simulator",
+    ],
+    slides: [
+      {
+        src: `${SLIDES}/playbook-synthesis.jpg`,
+        alt: "Synthesis, the Bridge to the Mission: the job campaign skills (networking outside your comfort zone, precise resume formatting, interview communication) are the same skills as day one on the job (adapting to new EHR software, zero-defect patient registration, conducting sensitive financial screenings)",
+      },
     ],
     sections: [
       {
@@ -1619,6 +1675,10 @@ export const module9Lessons: Lesson[] = [
       {
         src: `${SLIDES}/playbook-networking.jpg`,
         alt: "Tactical Networking Deployment: the networking mindset, inconvenience yourself, with AAHAM and the HFMA Region 2 Metropolitan New York chapter as institutional targets",
+      },
+      {
+        src: `${SLIDES}/blueprint-employment-targets.jpg`,
+        alt: "Active Employment Ecosystem and Targets: 61st Street Service Corporation and FlexStaff, a temp-to-permanent hiring organization",
       },
       {
         src: `${SLIDES}/playbook-career-flywheel.jpg`,
