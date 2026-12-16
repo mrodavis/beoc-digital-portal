@@ -24,7 +24,11 @@ export default function Navbar() {
       <div className="container-x">
         <div className="flex h-[72px] items-center justify-between gap-4">
           <Link href="/" className="flex items-center gap-2.5 text-ink">
-            <span className="grid h-9 w-9 place-items-center rounded-[10px] bg-ink font-display text-lg font-bold text-white">
+            {/* The badge is decoration; without aria-hidden, screen readers read the logo as "B BEOC Digital". */}
+            <span
+              aria-hidden="true"
+              className="grid h-9 w-9 place-items-center rounded-[10px] bg-ink font-display text-lg font-bold text-white"
+            >
               B
             </span>
             <span className="font-display text-[19px] font-bold tracking-tight">BEOC Digital</span>
