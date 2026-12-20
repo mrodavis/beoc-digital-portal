@@ -1,5 +1,6 @@
 import { Lesson } from "@/types/lesson";
 import { Program } from "@/types/program";
+import { m2, m3, m4 } from "./moreModules";
 
 /** Tourism and Hospitality Operations. */
 
@@ -195,7 +196,7 @@ export const tourismHospitality: Program = {
   icon: "🏨",
   accent: "from-sky-700 to-sky-900",
   description:
-    "Guest service and the operational core of a property: service recovery, the guest cycle, overbooking, and the occupancy and revenue metrics the industry runs on.",
+    "Guest service and the operational core of a property: service recovery, the guest cycle, housekeeping and food service, group sales and events, distribution, guest safety, and hospitality careers.",
   overview:
     "Hospitality is judged on moments rather than averages, and the moment that matters most is usually the one where something went wrong. This coursework covers the recovery sequence that turns a complaint into a returning guest, and then the operations behind the desk — why properties overbook deliberately, what happens when the prediction is wrong, and why a property at 70% occupancy can out-earn one at 90%.",
   outcomes: [
@@ -206,6 +207,10 @@ export const tourismHospitality: Program = {
     "Explain why properties overbook and how a walk should be handled",
     "Calculate occupancy, ADR, and RevPAR, and interpret what each reveals",
     "Handle payment cards and identity documents appropriately",
+    "Read room status codes and calculate food cost and check average",
+    "Explain room blocks, cutoff dates and attrition, and read a banquet event order",
+    "Compare direct and OTA bookings and calculate what a property keeps",
+    "Protect guest privacy and safety, and present service skills to an employer",
   ],
   careerRoles: [
     "Front desk agent",
@@ -240,6 +245,63 @@ export const tourismHospitality: Program = {
       ],
       scenario:
         "A guest waited forty minutes for a room after a long flight. You cannot undo it, and the next three minutes decide what they tell people. Later that night the property is full and two more confirmed reservations walk through the door.",
+    },
+    {
+      moduleNumber: 2,
+      moduleSlug: "module-2",
+      title: "Housekeeping & Food and Beverage",
+      emoji: "🛏️",
+      description:
+        "Room status codes and what clean means, then table service, allergy safety, suggestive selling, food cost and check average.",
+      lessons: m2,
+      level: "Beginner",
+      estimatedMinutes: 50,
+      whatYoullLearn: [
+        "Room status codes and keeping housekeeping and the front desk in step",
+        "Out of order vs out of service",
+        "Table service steps and handling food allergies",
+        "Calculating food cost percentage and check average",
+      ],
+      scenario:
+        "Twelve guests are waiting at 3:10 PM and the system shows four clean rooms. In the restaurant, a mother tells you her son has a peanut allergy while your manager pushes to raise the check average.",
+    },
+    {
+      moduleNumber: 3,
+      moduleSlug: "module-3",
+      title: "Group Sales, Events & Distribution",
+      emoji: "📅",
+      description:
+        "Room blocks, cutoff dates and attrition, banquet event orders, the sectors of tourism, and how rooms are sold through direct and third-party channels.",
+      lessons: m3,
+      level: "Intermediate",
+      estimatedMinutes: 48,
+      whatYoullLearn: [
+        "Room blocks, pickup, cutoff dates and calculating attrition",
+        "What each department takes from a banquet event order",
+        "The sectors of tourism and where entry-level roles sit",
+        "Direct vs OTA bookings and the cost of commission",
+      ],
+      scenario:
+        "A nursing association booked 80 room nights and used 56. The planner asks whether the hotel will charge them, and you need to show the math.",
+    },
+    {
+      moduleNumber: 4,
+      moduleSlug: "module-4",
+      title: "Safety, Security & Careers",
+      emoji: "🔑",
+      description:
+        "Key control, guest privacy, emergencies and reporting concerns, then career paths, résumé lines and interview answers for hospitality jobs.",
+      lessons: m4,
+      level: "Beginner",
+      estimatedMinutes: 46,
+      whatYoullLearn: [
+        "Verifying identity before a replacement key and protecting room numbers",
+        "The front desk's role in fires, medical emergencies and outages",
+        "Career paths from entry-level hospitality roles",
+        "Résumé lines and STAR interview answers that show service skills",
+      ],
+      scenario:
+        "A man at the desk late at night says he is in room 412 and lost his key. His name is not on the room. What you say next protects a guest you have never met.",
     },
   ],
 };

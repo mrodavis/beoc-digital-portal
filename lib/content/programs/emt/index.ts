@@ -1,5 +1,6 @@
 import { Lesson } from "@/types/lesson";
 import { Program } from "@/types/program";
+import { m2, m3, m4 } from "./moreModules";
 
 /**
  * Emergency Medical Technician — CONCEPT PREPARATION ONLY.
@@ -245,7 +246,7 @@ export const emt: Program = {
   icon: "🚑",
   accent: "from-red-700 to-red-900",
   description:
-    "Concept preparation for EMT training: how the EMS system works, the certification pathway, and the patient assessment sequence that underpins everything else.",
+    "Concept preparation for EMT training: the EMS system and certification pathway, patient assessment, airway and bleeding control, medical emergencies, trauma, and the handoff.",
   overview:
     "This coursework prepares you for an approved EMT program rather than replacing one — the practical component cannot be delivered online and this course does not pretend otherwise. What it can do is give you the conceptual framework before you arrive, so classroom time is spent building skills rather than absorbing vocabulary. It is also honest about the role: physically demanding, psychologically costly, and often modestly paid at entry level, alongside being genuinely worth doing.",
   outcomes: [
@@ -257,6 +258,10 @@ export const emt: Program = {
     "Carry out a primary assessment in the correct order and say why the order is fixed",
     "Take a SAMPLE history",
     "Resist being pulled off sequence by a visually dramatic injury",
+    "Recognize inadequate breathing and choose the right way to open an airway",
+    "Control life-threatening bleeding and recognize early shock",
+    "Recognize cardiac arrest, stroke, low blood sugar and seizures, and describe EMT care",
+    "Splint, estimate burns, lift safely and give a clear handoff report",
   ],
   careerRoles: [
     "Emergency Medical Technician, once certified and licensed",
@@ -290,6 +295,63 @@ export const emt: Program = {
       ],
       scenario:
         "You arrive to find an obvious open fracture that draws every eye in the room, with family pointing at it. While everyone looks at the leg, the airway is compromising — and the injury you can see is rarely the one that kills first.",
+    },
+    {
+      moduleNumber: 2,
+      moduleSlug: "module-2",
+      title: "Airway, Breathing & Circulation",
+      emoji: "🫁",
+      description:
+        "Recognize a patient who is not breathing well, open the airway the right way, stop life-threatening bleeding and spot shock early.",
+      lessons: m2,
+      level: "Beginner",
+      estimatedMinutes: 52,
+      whatYoullLearn: [
+        "Signs of adequate and inadequate breathing, and what airway sounds mean",
+        "Head-tilt, chin-lift vs jaw-thrust, suction and the recovery position",
+        "Direct pressure, wound packing and tourniquets",
+        "Early and late signs of shock, and EMT care for it",
+      ],
+      scenario:
+        "An unresponsive man with a bump on his head is snoring on a laundromat floor, and a worker on a construction site is bleeding from a deep thigh wound. Both need you to act in the first minute.",
+    },
+    {
+      moduleNumber: 3,
+      moduleSlug: "module-3",
+      title: "Medical Emergencies",
+      emoji: "❤️",
+      description:
+        "Cardiac arrest and CPR, heart attacks that do not look like the movies, breathing emergencies, stroke, low blood sugar and seizures.",
+      lessons: m3,
+      level: "Intermediate",
+      estimatedMinutes: 54,
+      whatYoullLearn: [
+        "Recognizing cardiac arrest and the targets for high-quality CPR",
+        "Typical and atypical heart attack signs",
+        "Asthma, COPD and severe allergic reactions",
+        "BE-FAST, last known well, hypoglycemia and seizure care",
+      ],
+      scenario:
+        "A man collapses on a gym treadmill and is gasping. A bystander thinks that means he is breathing. Later, a confused woman at an office could be having a stroke, low blood sugar, or the aftermath of a seizure.",
+    },
+    {
+      moduleNumber: 4,
+      moduleSlug: "module-4",
+      title: "Trauma & Operations",
+      emoji: "🩹",
+      description:
+        "Mechanism of injury, splinting, burns and the rule of nines, safe lifting, patient care reports and the handoff.",
+      lessons: m4,
+      level: "Intermediate",
+      estimatedMinutes: 50,
+      whatYoullLearn: [
+        "Using the mechanism of injury to look for hidden injuries",
+        "Checking pulse, motor and sensation and splinting joint to joint",
+        "Estimating a burn with the rule of nines",
+        "Power lifting, objective documentation and a structured handoff",
+      ],
+      scenario:
+        "A cyclist with a badly bent forearm hit a car door hard enough to crack his helmet. He wants you to look only at his arm. Afterward, the ED nurse has 30 seconds to hear your report.",
     },
   ],
 };
