@@ -1,5 +1,6 @@
 import { Lesson } from "@/types/lesson";
 import { Program } from "@/types/program";
+import { scienceSocialLessons } from "./scienceSocialLessons";
 
 /**
  * High School Equivalency Preparation.
@@ -579,6 +580,9 @@ export const highSchoolEquivalency: Program = {
     "Plan and write an extended response to the rubric, with evidence from the sources",
     "Read graphs for axes, scale, and period before shape",
     "Distinguish correlation from causation, which is tested repeatedly",
+    "Identify the variables and control group in an experiment and calculate a mean",
+    "Explain checks and balances and the rights protected by key amendments",
+    "Use a map scale and predict price changes from shifts in supply and demand",
   ],
   careerRoles: [
     "High school equivalency credential",
@@ -634,13 +638,15 @@ export const highSchoolEquivalency: Program = {
       emoji: "🔬",
       description:
         "Both papers are mostly reading and data interpretation. Prepare for the test that exists rather than the one you are imagining.",
-      lessons: m3,
+      lessons: [...m3, ...scienceSocialLessons],
       level: "Intermediate",
-      estimatedMinutes: 22,
+      estimatedMinutes: 99,
       whatYoullLearn: [
         "Identifying the claim and the evidence in a scientific passage",
         "Reading a graph for axes, scale, and period before shape",
-        "The civics and economics concepts that recur",
+        "Variables, control groups and calculating a mean from a data table",
+        "Checks and balances, key amendments, map scales and supply and demand",
+        "A ten-question mixed practice set with explanations",
         "Why correlation-as-causation is the most common distractor on both papers",
       ],
       scenario:

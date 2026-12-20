@@ -1,5 +1,6 @@
 import { Lesson } from "@/types/lesson";
 import { Program } from "@/types/program";
+import { pathLessons } from "./pathLessons";
 
 /**
  * College Preparation — Academic Bridge.
@@ -567,7 +568,7 @@ export const collegePreparation: Program = {
   icon: "🎓",
   accent: "from-amber-700 to-amber-900",
   description:
-    "Everything college asks of you besides the coursework: reading a syllabus as a contract, navigating the institution, managing a term around a job, studying in ways that work, and understanding aid.",
+    "Everything college asks of you besides the coursework: reading a syllabus as a contract, navigating the institution, managing a term around a job, studying in ways that work, understanding aid, choosing a program, judging sources, and getting enrolled.",
   overview:
     "This course does not teach reading or writing — ENG0300 and ENGL0150 do that. It covers what surrounds them. The largest difference between high school and college is not that the work is harder; it is that tracking the work becomes your responsibility, and nobody announces the change. Students rarely leave college because they could not do the work. They leave because of a deadline nobody flagged, an office they did not know existed, a term planned around class hours alone, or an aid form filed three months too late.",
   outcomes: [
@@ -580,6 +581,9 @@ export const collegePreparation: Program = {
     "Study using retrieval and spacing rather than rereading",
     "Cite honestly, including paraphrase, and follow your course's AI policy",
     "File aid on the deadline that actually governs, and protect eligibility",
+    "Compare certificates and degrees, and protect credits for transfer",
+    "Find sources through the library and judge whether they can be trusted",
+    "Work through the steps from application to the first two weeks of class",
   ],
   careerRoles: [
     "Prepared for degree or certificate programs",
@@ -645,6 +649,25 @@ export const collegePreparation: Program = {
       ],
       scenario:
         "You rewrite a passage in your own words without citing it, because you did not know that counts. Separately, you file the FAFSA in July — and find that state and institutional grants ran out in March.",
+    },
+    {
+      moduleNumber: 4,
+      moduleSlug: "module-4",
+      title: "Choosing a Path & Getting Started",
+      emoji: "🗺️",
+      description:
+        "Pick the credential that fits your goal, research a career, find and judge sources for college work, and get from application to your first two weeks.",
+      lessons: pathLessons,
+      level: "Beginner",
+      estimatedMinutes: 74,
+      whatYoullLearn: [
+        "Certificates, AAS, AA or AS, and bachelor's degrees, and which one fits a goal",
+        "Asking about transfer and articulation agreements before you register",
+        "Using the library and four questions to judge any source",
+        "The steps from application to the first day, and a first-semester load you can finish",
+      ],
+      scenario:
+        "Jordan wants to be a nurse someday and is about to register for whatever fits around work. A few wrong choices now could mean a semester of credits that never count.",
     },
   ],
 };
