@@ -1,5 +1,6 @@
 import { Lesson } from "@/types/lesson";
 import { Program } from "@/types/program";
+import { m2, m3, m4 } from "./moreModules";
 
 /**
  * Security Guard Training — CONCEPT PREPARATION ONLY.
@@ -237,7 +238,7 @@ export const securityGuard: Program = {
   icon: "🛡️",
   accent: "from-slate-700 to-slate-900",
   description:
-    "Concept preparation for security guard work: the limits of a guard's authority, observe-and-report, writing reports that hold up, and verbal de-escalation.",
+    "Concept preparation for security guard work: the limits of a guard's authority, observe-and-report, report writing, emergencies, access control and patrol, communication, and New York's training path.",
   overview:
     "The central lesson of this coursework is the gap between instinct and authority. A guard's powers are generally those of a private citizen, so the response that feels right during an incident is frequently the one that creates legal exposure and personal risk. The job is deterrence, accurate observation, and reporting — and a report written in conclusions rather than observations is worth very little when it is read eighteen months later by someone looking for weaknesses.",
   outcomes: [
@@ -249,6 +250,9 @@ export const securityGuard: Program = {
     "Distinguish an observation from a conclusion, and write only the first",
     "Apply verbal de-escalation techniques",
     "Recognize that suspicion must rest on describable behavior, not appearance",
+    "Respond to fire, medical and threat emergencies according to the site plan",
+    "Run access control and patrols that hold up, and log them accurately",
+    "Communicate clearly with the public and on the radio, and follow New York's training path",
   ],
   careerRoles: [
     "Unarmed security officer",
@@ -281,6 +285,63 @@ export const securityGuard: Program = {
       ],
       scenario:
         "You see someone taking items from a vehicle at 3am. Every instinct says confront them — and you have no more authority than any private citizen, no legal protection, and no backup. Later, in a deposition, you are asked what you meant by writing that someone was 'acting suspiciously'.",
+    },
+    {
+      moduleNumber: 2,
+      moduleSlug: "module-2",
+      title: "Emergency Situations",
+      emoji: "🚨",
+      description:
+        "Fire, alarms and evacuation; medical emergencies; bomb threats, suspicious items and active threats.",
+      lessons: m2,
+      level: "Beginner",
+      estimatedMinutes: 52,
+      whatYoullLearn: [
+        "Knowing the site emergency plan before the alarm",
+        "RACE, extinguisher classes and PASS",
+        "A useful 911 call, and first aid within your training",
+        "Bomb threat calls, suspicious items, and Run, Hide, Fight",
+      ],
+      scenario:
+        "At 2:10 AM the alarm panel shows smoke on the 7th floor. You do not know who is in the building, which stairs to use, or where to meet the fire department, because you never read the plan.",
+    },
+    {
+      moduleNumber: 3,
+      moduleSlug: "module-3",
+      title: "Access Control & Patrol",
+      emoji: "🚪",
+      description:
+        "Control who gets in, stop tailgating, and patrol in a way that deters, notices and records.",
+      lessons: m3,
+      level: "Beginner",
+      estimatedMinutes: 46,
+      whatYoullLearn: [
+        "Checking credentials and running a visitor process",
+        "Tailgating, key control and deliveries",
+        "Unpredictable patrols that notice safety hazards as well as intruders",
+        "Patrol log entries someone else can act on",
+      ],
+      scenario:
+        "A friendly man in a delivery vest follows an employee through the turnstile. A week later, a car is broken into twenty minutes after your hourly patrol passed. Both happened because the routine was easy to predict.",
+    },
+    {
+      moduleNumber: 4,
+      moduleSlug: "module-4",
+      title: "Communications, Ethics & Licensing",
+      emoji: "📻",
+      description:
+        "Public relations and radio communication, the ethical pressures of the job, and New York's training and registration path.",
+      lessons: m4,
+      level: "Beginner",
+      estimatedMinutes: 44,
+      whatYoullLearn: [
+        "Helping the public and handling complaints without arguing",
+        "Radio procedure, plain language and the phonetic alphabet",
+        "Integrity when no one is watching",
+        "New York's 8-hour, 16-hour and annual training requirements",
+      ],
+      scenario:
+        "In ten minutes you help a lost shopper, calm a ticketed driver and radio about a lost child. Later a coworker asks you to sign his patrol log. How you handle each one decides whether you keep the job, and the registration.",
     },
   ],
 };

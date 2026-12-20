@@ -1,5 +1,6 @@
 import { Lesson } from "@/types/lesson";
 import { Program } from "@/types/program";
+import { m3, m4 } from "./moreModules";
 
 /**
  * OSHA 30 with Site Safety and Flagging — EXAM AND CONCEPT PREPARATION ONLY.
@@ -432,6 +433,9 @@ export const osha30: Program = {
     "Select PPE by hazard, and explain why respirators require fit testing",
     "Describe the five parts of a traffic control zone and what the buffer space is for",
     "State the standard flagging signals and what makes a station safe",
+    "Recognize silica, noise, heat and lead hazards and the controls for each",
+    "Set up and climb ladders safely, and know when a stairway is required",
+    "Use job hazard analysis and near-miss reporting, and inspect scaffolds and trenches before entry",
   ],
   careerRoles: [
     "Construction laborer and skilled trades",
@@ -485,6 +489,44 @@ export const osha30: Program = {
       ],
       scenario:
         "You are handed a decanted container nobody can identify. Later you are assigned to flag a two-lane road, protected by a vest, a sign, and drivers paying attention — and only two of those three are reliable.",
+    },
+    {
+      moduleNumber: 3,
+      moduleSlug: "module-3",
+      title: "Health Hazards, Stairways & Ladders",
+      emoji: "🪜",
+      description:
+        "Two required OSHA 30 topics: the health hazards that hurt you slowly (silica, noise, heat, lead) and safe use of ladders and stairways.",
+      lessons: m3,
+      level: "Intermediate",
+      estimatedMinutes: 52,
+      whatYoullLearn: [
+        "Safety hazards versus health hazards",
+        "Silica controls, noise limits and heat illness",
+        "Inspecting and setting up a ladder: 4-to-1 and 3 feet above",
+        "When OSHA requires a stairway or ladder for access",
+      ],
+      scenario:
+        "Your crew dry-cuts block in a hot basement and nobody gets hurt today. An hour later you need to reach a 12-foot roof, and the nearest ladder is a cracked 6-foot stepladder and a box to stand on.",
+    },
+    {
+      moduleNumber: 4,
+      moduleSlug: "module-4",
+      title: "Managing Safety, Scaffolds & Excavations",
+      emoji: "🏗️",
+      description:
+        "How good sites manage safety, plus two of the highest-risk kinds of work: scaffolds and trenches.",
+      lessons: m4,
+      level: "Intermediate",
+      estimatedMinutes: 74,
+      whatYoullLearn: [
+        "The core elements of a safety and health program, JHAs and near-miss reporting",
+        "What a competent person is and does",
+        "Scaffold capacity, planking, guardrails and access",
+        "Trench protective systems, egress, spoil piles and 811",
+      ],
+      scenario:
+        "A bundle slid off a forklift last week and nobody wrote it down. Today you are 25 feet up on a scaffold with a missing guardrail, and tomorrow the foreman wants someone to jump into a 6-foot trench with straight walls after a night of rain.",
     },
   ],
 };
