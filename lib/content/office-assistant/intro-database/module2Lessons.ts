@@ -7,6 +7,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Learn the rules for building a properly structured Excel data table — consistent headers, clean data types, one-record-per-row discipline, and no merged cells.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/Ji1oBGNmmk0",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -138,6 +139,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Find any record in seconds using Excel's sort, filter, and search tools — the core data retrieval skills that make a well-structured table actually useful.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/_mBtV_a1dFY",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -268,6 +270,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Write the data analysis functions — VLOOKUP, COUNTIF, SUMIF, and IFERROR — that transform raw appointment and billing data into actionable answers.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/snC3p0f-TEQ",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -413,6 +416,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Turn a data table into a professional, printable report using PivotTables, formatting, and charts — the output that managers and practice owners actually read.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/STUFdiz0qHE",
     sections: [
       {
         heading: "Real-World Scenario",

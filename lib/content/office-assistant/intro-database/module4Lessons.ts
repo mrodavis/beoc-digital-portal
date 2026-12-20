@@ -7,6 +7,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Build Access queries to find, filter, and analyze data — from simple select queries to multi-table joins and calculated fields.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/A2Jgz-ZYHdM",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -157,6 +158,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Build Access forms that make data entry fast, consistent, and error-resistant — replacing raw table editing with a professional interface for front-desk staff.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/NffeYp53uDw",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -304,6 +306,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Create professional Access reports that present data clearly for managers, print neatly on paper, and can be exported as PDFs for sharing.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/auFUIn4rlbo",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -452,6 +455,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Move data out of Access into Excel, CSV, or PDF formats so you can share reports, support staff who do not have Access, and integrate with other office systems.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/NlJ0dQqUG6U",
     sections: [
       {
         heading: "Real-World Scenario",

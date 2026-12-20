@@ -10,6 +10,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Move beyond SELECT: summarize data in a grid, and use queries that change data rather than just returning it.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/yFLrBvqiFWk",
     objectives: [
       "Build a crosstab query to summarize data across two dimensions",
       "Distinguish the four action query types and what each does",
@@ -153,6 +154,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Build reports that organize data into meaningful groups, with headers, footers, page numbering, and totals that print correctly.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/wRX8sepGcZw",
     objectives: [
       "Create a report with grouping and sorting",
       "Add headers, footers, and page numbering",

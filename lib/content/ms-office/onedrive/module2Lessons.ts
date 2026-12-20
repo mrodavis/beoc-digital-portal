@@ -17,6 +17,7 @@ export const onedriveModule2Lessons: Lesson[] = [
       "Name files and folders clearly and avoid characters OneDrive doesn't allow",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/g0WzxAslZUA",
     slides: slides("uploading-and-creating", [
       "Create or upload: one button for folders, new files, and uploads",
       "Plan folders by the work, not by the person",
@@ -191,6 +192,7 @@ export const onedriveModule2Lessons: Lesson[] = [
       "Delete files and know they go to the Recycle bin",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/LHh9Sr_yJ9M",
     slides: slides("moving-copying-renaming", [
       "Rename, Move to, Copy to, Delete: four commands that keep OneDrive tidy",
       "Move keeps one file; Copy makes a second, separate file",
@@ -346,6 +348,7 @@ export const onedriveModule2Lessons: Lesson[] = [
       "Add a shortcut to a shared folder to My files, and remove it",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/U9mDtuB4_zE",
     slides: slides("finding-files", [
       "Four ways to find a file: Search, Home, Shared, and Browse files by",
       "Favorites: the files you use every day, one click away",

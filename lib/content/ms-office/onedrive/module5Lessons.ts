@@ -17,6 +17,7 @@ export const onedriveModule5Lessons: Lesson[] = [
       "Recognize a sync problem and know where to look for the cause",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/_5DJURzBxRQ",
     slides: slides("the-sync-app", [
       "The sync app puts OneDrive in File Explorer",
       "The cloud icon and the activity center",
@@ -148,6 +149,7 @@ export const onedriveModule5Lessons: Lesson[] = [
       "Prepare files for work without an internet connection",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/JDWp9JM1oSc",
     slides: slides("files-on-demand", [
       "Files On-Demand: see everything, store only what you need",
       "Three status icons",
@@ -291,6 +293,7 @@ export const onedriveModule5Lessons: Lesson[] = [
       "Recognize when your organization manages folder backup for you",
     ],
     duration: "12 min",
+    videoUrl: "https://www.youtube.com/embed/Z7CQTK9hPbQ",
     slides: slides("backing-up-pc-folders", [
       "The desktop is the riskiest place to keep files",
       "Folder backup moves Desktop, Documents, and Pictures into OneDrive",

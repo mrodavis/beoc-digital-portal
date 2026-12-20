@@ -17,6 +17,7 @@ export const onedriveModule1Lessons: Lesson[] = [
       "Apply the rule that patient information stays in approved work locations and is never shared with an Anyone link",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/CxqeOAjwi70",
     slides: slides("what-is-onedrive", [
       "What OneDrive is: Microsoft's cloud storage for your files",
       "Five things OneDrive does for you at the front desk",
@@ -220,6 +221,7 @@ export const onedriveModule1Lessons: Lesson[] = [
       "Search for a file by name",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/BUWLPTISR40",
     slides: slides("the-onedrive-web-layout", [
       "Two ways to sign in: onedrive.com or the Microsoft 365 app launcher",
       "The OneDrive layout: header, left pane, command bar, file list, details pane",
@@ -398,6 +400,7 @@ export const onedriveModule1Lessons: Lesson[] = [
       "Remove a work file that ended up in a personal OneDrive",
     ],
     duration: "12 min",
+    videoUrl: "https://www.youtube.com/embed/Sa--kSeMcZs",
     slides: slides("work-and-personal-accounts", [
       "Two kinds of OneDrive: work or school, and personal",
       "How to tell which one you are in",

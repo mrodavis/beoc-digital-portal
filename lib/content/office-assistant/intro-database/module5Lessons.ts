@@ -7,6 +7,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Set up validation rules that prevent common data entry errors — enforcing correct date formats, value ranges, required fields, and consistent text patterns.",
     duration: "18 min",
+    videoUrl: "https://www.youtube.com/embed/eOdt-O1KQnI",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -136,6 +137,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Protect the database from hardware failure, accidental deletion, and file corruption — with practical backup strategies, file protection, and recovery procedures.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/wDCvyZ9_OOY",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -263,6 +265,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Understand how long to keep different types of records, what HIPAA and state law require, and how to build an organized archiving and deletion process.",
     duration: "18 min",
+    videoUrl: "https://www.youtube.com/embed/VsMJ_LbocIc",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -393,6 +396,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Put it all together — design a practical, sustainable data management system for a medical office that combines Excel and Access, enforces data quality, and keeps staff efficient.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/CPnCHUij3kw",
     sections: [
       {
         heading: "Real-World Scenario",

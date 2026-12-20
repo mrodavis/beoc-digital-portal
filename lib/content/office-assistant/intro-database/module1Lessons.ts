@@ -7,6 +7,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Define data, understand the difference between raw data and useful information, and recognize why structured data management is foundational to a well-run medical office.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/LGWfMP4e4Dw",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -138,6 +139,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Map the categories of records a medical office creates and manages — and understand the flow of data between them that makes the practice run.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/H0R3yVbhBcA",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -265,6 +267,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Learn the core concepts of database design — tables, records, fields, data types, and relationships — that underlie every digital data management system.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/PkWlpV4IR1c",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -393,6 +396,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Understand when to use Excel and when to use Access for office data management — making the right tool choice at the start prevents significant rework later.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/3cOenZyBFjY",
     sections: [
       {
         heading: "Real-World Scenario",

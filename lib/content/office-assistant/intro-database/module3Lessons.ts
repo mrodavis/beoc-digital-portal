@@ -7,6 +7,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Get oriented in the Microsoft Access environment, understand its core components, and learn how it differs from Excel for professional data management.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/RlFiN7Cv_y4",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -136,6 +137,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Design database tables in Access Design View — choose correct data types, set field properties, and configure the primary key for reliable, well-structured data storage.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/NSGL-RfS_8M",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -269,6 +271,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Enter, navigate, update, and delete records in Access tables efficiently and accurately — with the same attention to data quality that clinical records demand.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/Lt54_rqDgek",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -397,6 +400,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Define relationships between tables in Access using primary and foreign keys — connecting your data so that appointments always link to real patients and providers.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/hEH5Vtyj-B0",
     sections: [
       {
         heading: "Real-World Scenario",

@@ -17,6 +17,7 @@ export const onedriveModule3Lessons: Lesson[] = [
       "Share patient information only with named people, view-only unless editing is needed, and never with an Anyone link",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/vSY9MyynJjc",
     slides: slides("sharing-with-the-right-permission", [
       "Two ways to share: send to people, or copy a link",
       "Permissions: Can edit, Can view, Can review, Can't download",
@@ -194,6 +195,7 @@ export const onedriveModule3Lessons: Lesson[] = [
       "Remove a sharing link and stop sharing a file entirely",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/_eRwOA62WX4",
     slides: slides("managing-access", [
       "Sharing isn't one-and-done: review it",
       "Three ways to open Manage access",
@@ -349,6 +351,7 @@ export const onedriveModule3Lessons: Lesson[] = [
       "Switch between Editing, Reviewing, and Viewing modes",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/Rxl2rQSPh3c",
     slides: slides("co-authoring-and-comments", [
       "Co-authoring: everyone in the one real file",
       "Presence: see who is editing where",

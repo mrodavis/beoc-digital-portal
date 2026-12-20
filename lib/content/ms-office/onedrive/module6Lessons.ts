@@ -17,6 +17,7 @@ export const onedriveModule6Lessons: Lesson[] = [
       "Decide whether a file belongs in your OneDrive or in a team's library",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/9pnAhRb1LWg",
     slides: slides("onedrive-sharepoint-and-teams", [
       "One set of files, many doorways",
       "Teams chats: your OneDrive",
@@ -151,6 +152,7 @@ export const onedriveModule6Lessons: Lesson[] = [
       "Recognize when to attach a copy or use your office's secure method instead",
     ],
     duration: "12 min",
+    videoUrl: "https://www.youtube.com/embed/kdMSopl_zsI",
     slides: slides("sending-links-not-attachments", [
       "Attachments make copies. Links share the file",
       "Send from OneDrive: Share › Send, or Copy link",
@@ -286,6 +288,7 @@ export const onedriveModule6Lessons: Lesson[] = [
       "Open version history from the file name in an Office app's title bar",
     ],
     duration: "12 min",
+    videoUrl: "https://www.youtube.com/embed/FSxPmuxndNo",
     slides: slides("autosave-and-office-apps", [
       "Open in browser, or open in app",
       "AutoSave: on for files in OneDrive",

@@ -13,6 +13,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Use Access macros to automate repetitive work without writing code, and understand where automation genuinely pays off.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/CfqBVu1ngDA",
     objectives: [
       "Explain what an Access macro is and how it differs from VBA",
       "Build a macro that opens a form and applies a filter",
@@ -115,6 +116,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Write your first VBA procedures, and understand when code is the right tool and when a macro or a query is better.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/R0TDk5A92po",
     objectives: [
       "Explain what VBA is and where it lives in Access",
       "Write a simple Sub procedure and run it",

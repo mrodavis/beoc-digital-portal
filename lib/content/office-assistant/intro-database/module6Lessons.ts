@@ -14,6 +14,7 @@ export const module6Lessons: Lesson[] = [
     description:
       "Learn the language underneath every query, and read a SELECT statement well enough to know what a query actually does.",
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/RMJoOAbBi0E",
     objectives: [
       "Explain what SQL is and where it runs",
       "Read and write a basic SELECT statement",
@@ -174,6 +175,7 @@ ORDER BY LastName ASC;`,
     description:
       "Build queries that prompt for input and that compute values on the fly, so one query answers many questions.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/2FoidhxKL4g",
     objectives: [
       "Create a parameter query that prompts the user for a value",
       "Build a calculated field using an expression",

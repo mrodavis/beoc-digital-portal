@@ -17,6 +17,7 @@ export const onedriveModule4Lessons: Lesson[] = [
       "Explain how long versions are kept in personal and work or school accounts",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/k_zNCIkhdMs",
     slides: slides("version-history", [
       "Version history: every save is a step you can go back to",
       "Three ways to open version history",
@@ -163,6 +164,7 @@ export const onedriveModule4Lessons: Lesson[] = [
       "State how long work or school and personal accounts keep deleted items",
     ],
     duration: "12 min",
+    videoUrl: "https://www.youtube.com/embed/IbbVA3wWJhY",
     slides: slides("recycle-bin", [
       "Deleted doesn't mean gone: the Recycle bin",
       "How long OneDrive keeps deleted items",
@@ -307,6 +309,7 @@ export const onedriveModule4Lessons: Lesson[] = [
       "Explain what restoring does to files created after the restore point",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/-TcBkTHGlRY",
     slides: slides("restore-your-onedrive", [
       "When many files go wrong at once",
       "Signs of ransomware",
@@ -453,6 +456,7 @@ export const onedriveModule4Lessons: Lesson[] = [
       "Scan documents with the OneDrive mobile app now that Microsoft Lens is retired",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/h2gWqt5NLOk",
     slides: slides("account-security-and-personal-vault", [
       "Your account is the key to every file",
       "Spot a fake file-sharing email",
