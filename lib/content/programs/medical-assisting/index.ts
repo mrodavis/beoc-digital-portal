@@ -7,6 +7,9 @@ import { module5Lessons } from "./module5Lessons";
 import { module6Lessons } from "./module6Lessons";
 import { module7Lessons } from "./module7Lessons";
 import { module8Lessons } from "./module8Lessons";
+import { module9Lessons } from "./module9Lessons";
+import { module10Lessons } from "./module10Lessons";
+import { module1ExtraLessons, module8ExtraLessons } from "./moduleAdditions";
 
 export const medicalAssisting: Program = {
   slug: "medical-assisting",
@@ -30,6 +33,8 @@ export const medicalAssisting: Program = {
     "Apply the rights of medication administration and calculate dosages",
     "State the order of draw and identify errors that compromise a specimen",
     "Recognize a deteriorating patient and respond within your scope",
+    "Run the front office: phones, scheduling, supplies, correspondence and filing",
+    "Apply the basics of healthcare law, consent, patient rights and risk management",
   ],
   careerRoles: [
     "Clinical medical assistant",
@@ -70,14 +75,15 @@ export const medicalAssisting: Program = {
       emoji: "🧭",
       description:
         "What medical assistants do, where they sit in the care team, and the legal boundaries that vary by state.",
-      lessons: module1Lessons,
+      lessons: [...module1Lessons, ...module1ExtraLessons],
       level: "Beginner",
-      estimatedMinutes: 46,
+      estimatedMinutes: 70,
       whatYoullLearn: [
         "The administrative and clinical halves of the role",
         "How medical assisting differs legally from nursing",
         "Why scope of practice varies by state, and where to find yours",
         "How to respond when asked to work beyond your scope",
+        "The settings and specialties where MAs work, and the care models changing the job",
       ],
       scenario:
         "A provider running behind asks you to administer an immunization. In the state where you trained, medical assistants do this routinely under delegation. You have moved, and here the rules are different — and neither your training nor the provider's request changes what the law in this state permits.",
@@ -203,17 +209,58 @@ export const medicalAssisting: Program = {
       emoji: "🚨",
       description:
         "Recognize a deteriorating patient and respond within your scope, and communicate in ways that build trust.",
-      lessons: module8Lessons,
+      lessons: [...module8Lessons, ...module8ExtraLessons],
       level: "Intermediate",
-      estimatedMinutes: 48,
+      estimatedMinutes: 74,
       whatYoullLearn: [
         "Signs of emergency requiring immediate escalation",
         "How to respond without leaving a deteriorating patient",
         "Teach-back, and why 'does that make sense?' produces false agreement",
         "Working with interpreters, and de-escalating an angry patient",
+        "The communication cycle, nonverbal communication, and meeting patients where they are",
       ],
       scenario:
         "A patient in the waiting room becomes pale and sweaty and says the room feels far away. You are the only clinical staff member who has noticed, and what you do in the next sixty seconds matters more than anything that follows.",
+    },
+    {
+      moduleNumber: 9,
+      moduleSlug: "module-9",
+      title: "Front Office Operations",
+      emoji: "📞",
+      description:
+        "The administrative half of the job: phones, scheduling, opening and closing the office, supplies, business letters and mail, and medical records and filing.",
+      lessons: module9Lessons,
+      level: "Beginner",
+      estimatedMinutes: 126,
+      whatYoullLearn: [
+        "Answering, screening and routing calls, and taking a complete message",
+        "Booking the right appointment type and length, and using a schedule matrix",
+        "Opening and closing checklists, and keeping supplies stocked",
+        "Business letter formats and choosing the right mail service",
+        "Medical record sections, MRN and MPI, and alphabetic and terminal-digit filing",
+      ],
+      scenario:
+        "Monday at Lakeside Medical Associates: the phones are ringing before the doors open, a new patient is booked into a fifteen-minute slot, the vaccine refrigerator log has a gap, and a lab report is sitting in the mail tray. None of it is clinical, and all of it decides whether the day runs on time and safely.",
+    },
+    {
+      moduleNumber: 10,
+      moduleSlug: "module-10",
+      title: "Healthcare Law & Ethics",
+      emoji: "⚖️",
+      description:
+        "Where healthcare rules come from, contracts and consent, patient rights and the disclosures the law requires, and negligence and risk management.",
+      lessons: module10Lessons,
+      level: "Intermediate",
+      estimatedMinutes: 100,
+      whatYoullLearn: [
+        "Law versus ethics, criminal versus civil law, and the core ethical principles",
+        "Who can consent, and expressed, implied and informed consent",
+        "Patient rights, HIPAA disclosures without a signature, and mandated reports",
+        "Advance directives: living will, health care proxy, DNR and MOLST",
+        "Intentional torts, the four D's of negligence, and risk management",
+      ],
+      scenario:
+        "A coworker checks a neighbor's chart out of concern. A provider asks you to get a minor's signature before the procedure is explained. A father calls about his adult son's visit. Each request sounds reasonable, and each one is a legal question you answer at the front desk.",
     },
   ],
 };
