@@ -5,6 +5,7 @@ import { module3Lessons } from "./module3Lessons";
 import { module4Lessons } from "./module4Lessons";
 import { module5Lessons } from "./module5Lessons";
 import { module6Lessons } from "./module6Lessons";
+import { module1ExtraLessons, module2ExtraLessons } from "./moduleAdditions";
 
 export const patientCareTechnician: Program = {
   slug: "patient-care-technician",
@@ -29,6 +30,8 @@ export const patientCareTechnician: Program = {
     "Prevent pressure injury and recognize a stage 1 injury",
     "Assist with feeding safely, including aspiration precautions",
     "Recognize early clinical deterioration and escalate effectively",
+    "Respect consent, refusal and privacy at the bedside, and communicate therapeutically",
+    "Follow OSHA bloodborne pathogen rules and report incidents with facts only",
   ],
   careerRoles: [
     "Patient care technician",
@@ -65,14 +68,17 @@ export const patientCareTechnician: Program = {
       emoji: "🧭",
       description:
         "What PCTs do, the reporting relationship to nurses, and the rights that govern how patients are treated.",
-      lessons: module1Lessons,
+      lessons: [...module1Lessons, ...module1ExtraLessons],
       level: "Beginner",
-      estimatedMinutes: 46,
+      estimatedMinutes: 124,
       whatYoullLearn: [
         "PCT duties, and how the role differs from CNA and MA roles",
         "Working under nursing supervision and reporting accurately",
         "Fundamental patient rights, including the right to refuse care",
         "Recognizing and reporting abuse or neglect",
+        "The healthcare system, the care team, and where a PCT's scope ends",
+        "Torts, privacy and advance directives at the bedside",
+        "Therapeutic communication and de-escalation",
       ],
       scenario:
         "Over a twelve-hour shift you spend more time at the bedside than anyone else on the team. You notice a patient's breathing has changed and they seem quieter than this morning. At handoff you say they 'seemed a bit off' — and the oncoming nurse has nothing they can act on.",
@@ -84,14 +90,15 @@ export const patientCareTechnician: Program = {
       emoji: "🧼",
       description:
         "Standard Precautions and PPE during close patient contact, plus body mechanics and fall prevention.",
-      lessons: module2Lessons,
+      lessons: [...module2Lessons, ...module2ExtraLessons],
       level: "Beginner",
-      estimatedMinutes: 48,
+      estimatedMinutes: 74,
       whatYoullLearn: [
         "Hand hygiene moments and PPE sequences in direct care",
         "Preventing cross-contamination between dirty and clean tasks",
         "Body mechanics that prevent cumulative back injury",
         "Fall risk factors, prevention, and the limits on restraint use",
+        "OSHA, CLIA, EMTALA and the agencies behind the safety rules, and what to do after a needlestick",
       ],
       scenario:
         "A patient is sliding down in bed and asks to be pulled up. You are alone, the lift is on another unit, and getting help would take four minutes. You reach across, twist, and pull — and your back becomes the reason you leave this job in eighteen months.",
