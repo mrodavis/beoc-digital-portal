@@ -106,6 +106,29 @@ export const module5Lessons: Lesson[] = [
         ],
       },
     ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Add rules to your tables that stop the most common data entry mistakes.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Open the Patients table in Design View. On DateOfBirth, set the Validation Rule to <=Date() and the Validation Text to: Date of birth must be today or earlier.",
+          "Check that Phone has an input mask. If it does not, add the Phone Number mask with the Input Mask Wizard.",
+          "Set a Validation Rule on InsurancePlan that allows only your plan names, for example \"Plan A\" Or \"Plan B\" Or \"Self-Pay\" (use the names from your combo box). Write Validation Text that tells staff what to do.",
+          "In the Appointments table, confirm that PatientID and ProviderID are set to Required.",
+          "Test each rule in Datasheet View: enter a date of birth in the future, a plan that is not on the list, and an appointment with no ProviderID. Take a screenshot of each error message.",
+          "Make a short table with three columns (the rule, what it blocks, the message staff see) and list every rule you set.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "success",
+        text: "Done when: each test entry is refused with a clear message, and your table lists every rule. Keep your files in your practice folder. If you are working through this as part of a class, your instructor will tell you how to hand them in.",
+      },
+    ],
   },
   {
     slug: "backing-up-data",
@@ -209,6 +232,28 @@ export const module5Lessons: Lesson[] = [
             correctIndex: 1,
           },
         ],
+      },
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Back up your database, prove the backup works, and write a backup plan.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "In the original database, copy the Patients table and paste it in the Navigation Pane as Patients_Test (structure and data).",
+          "Use File > Save As > Back Up Database. Keep the date Access adds to the file name, and save the copy somewhere other than the original, such as your OneDrive folder or a USB drive.",
+          "Close the original and open the backup. Open two tables and one report to confirm the data is all there, then close it without changing anything.",
+          "Practice a restore: in the original, delete Patients_Test. Then bring it back by importing it from your backup (External Data > New Data Source > From Database > Access). Open it to confirm the records came back.",
+          "Write a one-page backup plan for a small office: how often to back up, where copies go, how many to keep, who tests them and how often, and the extra backup before any design change.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "success",
+        text: "Done when: you restored a deleted table from your own backup, and your plan answers every question in step 5. Keep your files in your practice folder. If you are working through this as part of a class, your instructor will tell you how to hand them in.",
       },
     ],
   },
@@ -317,6 +362,28 @@ export const module5Lessons: Lesson[] = [
             correctIndex: 1,
           },
         ],
+      },
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Turn the retention rules from this lesson into a schedule an office could actually use.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Create a table named RetentionSchedule with these fields: RecordType (Short Text), RetentionRule (Short Text), RetentionYears (Number), Basis (Short Text) and Notes (Long Text).",
+          "Enter at least six record types from the lesson: adult medical records, minor medical records, billing and claims records, appointment records, employee records, and vendor contracts and invoices.",
+          "In Basis, note whether each period comes from federal rules, state law or common practice, as the lesson explains. Then look up your state's rule for medical records and add it, with the source you used in Notes.",
+          "Build a query that lists record types with RetentionYears of 7 or more, sorted from longest to shortest.",
+          "Write 3 to 4 sentences explaining the difference between archiving and deleting a record, and what should happen before a record is destroyed.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "success",
+        text: "Done when: your schedule covers at least six record types with a basis for each, and your query runs. Keep your files in your practice folder. If you are working through this as part of a class, your instructor will tell you how to hand them in.",
       },
     ],
   },
@@ -441,6 +508,29 @@ export const module5Lessons: Lesson[] = [
             correctIndex: 2,
           },
         ],
+      },
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Write the data management plan for a small medical office, using the database you built in this course as the example.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Inventory: list at least eight kinds of data the office keeps, such as patient details, appointments, billing, staff schedules, supply orders, vendor contacts, policies and training records.",
+          "Tools: for each kind of data, choose where it should live (Access, Excel, a shared folder or SharePoint, or the EHR) and give one reason.",
+          "Standards: write naming rules for files and for database fields, with two examples of each.",
+          "Roles: say who enters data, who reviews it, who backs it up and who may delete it. Use job titles, not people's names.",
+          "Maintenance: set out daily, weekly, monthly and yearly tasks, including backups, backup tests and the retention review.",
+          "Your database: list the tables, relationships, queries, forms, reports, exports, validation rules and backups you built in Modules 3 to 5, and say which part of the plan each one supports.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "success",
+        text: "Done when: you have a 2 to 3 page plan in Word that someone new to the office could follow. Keep your files in your practice folder. If you are working through this as part of a class, your instructor will tell you how to hand them in.",
       },
     ],
   },

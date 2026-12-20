@@ -128,6 +128,28 @@ export const module4Lessons: Lesson[] = [
         ],
       },
     ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Build three saved queries in your LakesideMedical_Practice database.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Make sure your Appointments table has at least 8 appointments for 2 or 3 different providers, spread over the next 30 days. Your AppointmentDate validation rule only accepts today or later, so use upcoming dates.",
+          "Query 1, NextTwoWeeks: add Patients and Appointments to Query Design and show LastName, FirstName, AppointmentDate, ProviderID and VisitType. Under AppointmentDate, type the criteria Between Date() And Date()+14. Sort by AppointmentDate ascending, run it, and save it.",
+          "Query 2, TwoProviders: show the same fields for two providers only. Put the first ProviderID in the Criteria row and the second in the Or row below it. Run it and save it.",
+          "Query 3, MissingInsurance: show LastName, FirstName and Phone for patients whose InsurancePlan is blank (criteria: Is Null). If no records come back, clear one patient's InsurancePlan and run it again.",
+          "Take a screenshot of each query in Design View and of its results.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "success",
+        text: "Done when: all three queries appear under Queries in the Navigation Pane, and each one returns the records you expected. Keep your files in your practice folder. If you are working through this as part of a class, your instructor will tell you how to hand them in.",
+      },
+    ],
   },
   {
     slug: "designing-forms",
@@ -250,6 +272,29 @@ export const module4Lessons: Lesson[] = [
             correctIndex: 1,
           },
         ],
+      },
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Build a patient registration form that front-desk staff could use without training.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Use the Form Wizard on the Patients table to create a Columnar form named PatientRegistrationForm. Include every field except PatientID.",
+          "In Design View, change each label to plain words (LastName becomes Last Name, DateOfBirth becomes Date of Birth) and add an asterisk to the labels of required fields.",
+          "Set the tab order to First Name, Last Name, Date of Birth, Phone, Insurance Plan, Insurance ID, Active Patient. In Form View, press Tab from the first field to the last to test it.",
+          "Change InsurancePlan to a combo box with at least four plan names, so staff pick from a list instead of typing.",
+          "Add an Appointments subform that shows AppointmentDate, ProviderID and VisitType for the patient on screen. Move through three patients and confirm the subform changes each time.",
+          "Use the New Record button to add one new patient through the form. Take a screenshot of the finished form in Form View and of the Tab Order dialog.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "success",
+        text: "Done when: a new patient can be entered from top to bottom using only the Tab key, and the subform shows each patient's own appointments. Keep your files in your practice folder. If you are working through this as part of a class, your instructor will tell you how to hand them in.",
       },
     ],
   },
@@ -378,6 +423,28 @@ export const module4Lessons: Lesson[] = [
         ],
       },
     ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Build a printable appointment report grouped by provider.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Start the Report Wizard from your NextTwoWeeks query (or from both tables). Include ProviderID, AppointmentDate, LastName, FirstName and VisitType.",
+          "Group by ProviderID and sort by AppointmentDate, oldest first. Pick a layout and name the report AppointmentsByProvider.",
+          "In Design View, add a text box with =Count(*) to the ProviderID Group Footer so each provider shows a count of appointments. Add another =Count(*) to the Report Footer for the grand total.",
+          "Change the title to Upcoming Appointments by Provider and make sure page numbers appear in the Page Footer.",
+          "Open Print Preview. If columns are cut off, switch to landscape or narrow the columns. Then export the report as a PDF named AppointmentsByProvider_[YourName].pdf.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "success",
+        text: "Done when: the PDF shows each provider as its own group with a count, and a grand total at the end. Keep your files in your practice folder. If you are working through this as part of a class, your instructor will tell you how to hand them in.",
+      },
+    ],
   },
   {
     slug: "exporting-access-data",
@@ -504,6 +571,28 @@ export const module4Lessons: Lesson[] = [
             correctIndex: 2,
           },
         ],
+      },
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Export the same data three ways and decide which format fits each person.",
+      },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Export your NextTwoWeeks query to Excel (External Data > Excel). Check Export data with formatting and layout and Open the destination file, then confirm the columns and rows match the query.",
+          "Export the same query as a CSV file (External Data > Text File). Choose Delimited, use a comma, and include field names on the first row. Open the .csv file in Notepad and check that each record is on its own line.",
+          "Export your AppointmentsByProvider report to PDF, if you have not already.",
+          "Repeat the Excel export, and on the last step check Save export steps and name it NextTwoWeeksToExcel. Run it again from External Data > Saved Exports.",
+          "Write 3 to 4 sentences: which format would you send to a billing contractor, which to a manager who only wants to read it, and which to a coworker who wants to sort and filter it? Say why for each.",
+        ],
+      },
+      {
+        type: "callout",
+        variant: "success",
+        text: "Done when: you have an .xlsx, a .csv and a .pdf of the same appointments, a saved export that runs in one click, and your short explanation. Keep your files in your practice folder. If you are working through this as part of a class, your instructor will tell you how to hand them in.",
       },
     ],
   },
