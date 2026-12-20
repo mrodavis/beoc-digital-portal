@@ -100,6 +100,17 @@ export const module6Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Keep practicing",
+        blocks: [
+          {
+            type: "link",
+            href: "/learning-paths/programs/pharmacy-technician/module-4",
+            label: "Pharmacy Math",
+            description: "Practice the math behind dosage calculations: fractions, decimals, proportions, percent strength, conversions and weight-based doses.",
+          },
+        ],
+      },
     ],
     challenge: [
       {

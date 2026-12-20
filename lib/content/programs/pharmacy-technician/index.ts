@@ -1,3 +1,4 @@
+import { mathLessons } from "./mathLessons";
 import { Lesson } from "@/types/lesson";
 import { Program } from "@/types/program";
 
@@ -535,6 +536,7 @@ export const pharmacyTechnician: Program = {
     "Identify the required elements of a prescription and interpret sig abbreviations",
     "Recognize error-prone abbreviations and know why each is dangerous",
     "Calculate days supply for solid and liquid forms, and convert concentrations",
+    "Work fractions, decimals, proportions, percents and unit conversions accurately, including weight-based doses",
     "Check a calculated answer for plausibility before accepting it",
     "Recognize look-alike and sound-alike drug pairs and apply the checks that catch them",
     "Interpret common insurance rejections and resolve them within scope",
@@ -610,6 +612,26 @@ export const pharmacyTechnician: Program = {
       ],
       scenario:
         "A claim rejects as refill too soon with the patient standing at the counter insisting they are out. Both can be true, and what you do next depends on which — while the person behind them can hear every word.",
+    },
+    {
+      moduleNumber: 4,
+      moduleSlug: "module-4",
+      title: "Pharmacy Math",
+      emoji: "🧮",
+      description:
+        "The arithmetic behind safe dispensing: fractions, decimals and safe number writing, proportions and dosage, percent strength, conversions, labels and weight-based doses.",
+      lessons: mathLessons,
+      level: "Beginner",
+      estimatedMinutes: 132,
+      whatYoullLearn: [
+        "Fractions and decimals, and writing doses with a leading zero and no trailing zero",
+        "Setting up and solving a proportion to find tablets or mL",
+        "Reading percent strength as grams per 100 mL or 100 g",
+        "Metric and household conversions, and converting pounds to kilograms",
+        "Reading every part of a medication label and solving days-supply problems",
+      ],
+      scenario:
+        "A prescription calls for half a tablet in the morning and three quarters at night, the next is ordered in grams while the bottle is labeled in milligrams, and a parent gives a child's weight in pounds for a dose ordered per kilogram. Every one is simple arithmetic, and every one has an error that reaches the patient if the math is wrong.",
     },
   ],
 };

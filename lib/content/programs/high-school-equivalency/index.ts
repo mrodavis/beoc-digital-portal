@@ -319,6 +319,17 @@ const m2: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Keep practicing",
+        blocks: [
+          {
+            type: "link",
+            href: "/learning-paths/programs/pharmacy-technician/module-4",
+            label: "Pharmacy Math",
+            description: "Five step-by-step lessons on fractions, decimals, ratios and proportions, percents, and unit conversions, with practice after every step. The examples come from healthcare, but the math is the same math the exam tests.",
+          },
+        ],
+      },
     ],
     challenge: [
       { type: "paragraph", text: "Proportional reasoning repays practice more than any other single topic here." },
