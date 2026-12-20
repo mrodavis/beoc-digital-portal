@@ -123,6 +123,29 @@ export const powerpointModule8Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Will spell check catch it?",
+            prompt: "Sort each mistake.",
+            buckets: [
+              { id: "yes", label: "Spell check catches it" },
+              { id: "no", label: "You have to catch it" },
+            ],
+            items: [
+              { id: "a", text: "\"Recieve\" instead of \"receive\"", bucket: "yes" },
+              { id: "b", text: "\"Their\" instead of \"there\"", bucket: "no" },
+              { id: "c", text: "The wrong date for the staff meeting", bucket: "no" },
+              { id: "d", text: "\"Apointment\" with one p", bucket: "yes" },
+              { id: "e", text: "A coworker's name spelled correctly but it's the wrong person", bucket: "no" },
+            ],
+            explanation: "Spell check catches misspelled words, not wrong words or wrong facts. Read every slide out loud before you present.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -322,6 +345,25 @@ export const powerpointModule8Lessons: Lesson[] = [
             text: "Plan your last slide: a summary of the one thing to remember, or a slide for questions with your contact details. Press Esc to end the show, or advance past the last slide to the black end screen."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Get ready to present",
+            prompt: "Put the steps in order for the day of the presentation.",
+            items: [
+              { id: "a", text: "Rehearse with Rehearse Timings the day before" },
+              { id: "b", text: "Open the deck on the room's computer and test the projector" },
+              { id: "c", text: "Start Presenter View and check your notes show" },
+              { id: "d", text: "Press F5 to start from the beginning" },
+              { id: "e", text: "End with a closing slide, not the black end-of-show screen" },
+            ],
+            explanation: "Rehearsing and testing on the real equipment prevents most problems before the audience arrives.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -534,6 +576,24 @@ export const powerpointModule8Lessons: Lesson[] = [
             text: "File › Info › Protect Presentation › Mark as Final makes the deck read-only and tells readers it is finished. Anyone can click Edit Anyway, so it is a signal, not a lock. To truly stop changes, share with Can view or send a PDF."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Send what the reader needs",
+            prompt: "Match each person to what you should send.",
+            items: [
+              { id: "a", text: "A coworker who will edit the deck", match: "A OneDrive link with Can edit" },
+              { id: "b", text: "Someone who only needs to read it", match: "A PDF" },
+              { id: "c", text: "People who will watch without a presenter", match: "An MP4 video" },
+              { id: "d", text: "A presenter using another computer", match: "A packaged folder with the deck and its media" },
+            ],
+            explanation: "Decide what the recipient needs to do with the deck, then choose the format.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

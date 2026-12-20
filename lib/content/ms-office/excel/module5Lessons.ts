@@ -162,6 +162,29 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Ready for Excel's data tools?",
+            prompt: "Sort each layout choice.",
+            buckets: [
+              { id: "ok", label: "Follows the rules" },
+              { id: "bad", label: "Breaks the data tools" },
+            ],
+            items: [
+              { id: "a", text: "One header row directly above the data", bucket: "ok" },
+              { id: "b", text: "A subtotal row in the middle of the records", bucket: "bad" },
+              { id: "c", text: "Blank rows between months as separators", bucket: "bad" },
+              { id: "d", text: "One record per row", bucket: "ok" },
+              { id: "e", text: "Notes typed into a column of numbers", bucket: "bad" },
+            ],
+            explanation: "Sorting, filtering, tables and PivotTables all expect one header row, one record per row, and nothing else mixed into the data.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -364,6 +387,24 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which view tool?",
+            prompt: "Match each need to the tool that meets it.",
+            items: [
+              { id: "a", text: "Keep the headers visible while scrolling", match: "Freeze Panes" },
+              { id: "b", text: "Compare row 5 with row 400", match: "Split" },
+              { id: "c", text: "See two sheets side by side", match: "New Window, then Arrange All" },
+              { id: "d", text: "Collapse detail rows for now", match: "Group" },
+            ],
+            explanation: "Freeze Panes keeps the header rows and columns on screen. Split lets two parts of the same sheet scroll separately.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -538,6 +579,28 @@ export const excelModule5Lessons: Lesson[] = [
             text: "Press Ctrl+Z right away. If the workbook has been saved and closed since, use the row number column if you added one, or Version History if the file is in OneDrive."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Safe sort or disaster?",
+            prompt: "Sort each way of sorting data.",
+            buckets: [
+              { id: "safe", label: "Safe" },
+              { id: "danger", label: "Scrambles the data" },
+            ],
+            items: [
+              { id: "a", text: "Selecting only the Last Name column and sorting it", bucket: "danger" },
+              { id: "b", text: "Clicking one cell in the data and choosing Sort A to Z", bucket: "safe" },
+              { id: "c", text: "Using Custom Sort with Last Name, then First Name", bucket: "safe" },
+              { id: "d", text: "Sorting a range that has a blank column in the middle", bucket: "danger" },
+            ],
+            explanation: "Sorting a single selected column moves it away from the rest of each record. Click one cell inside the data and let Excel find the whole range.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -731,6 +794,24 @@ export const excelModule5Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the filter",
+            prompt: "Match each question to the filter that answers it.",
+            items: [
+              { id: "a", text: "Which vendors have names starting with M?", match: "Text Filters > Begins With" },
+              { id: "b", text: "Which orders were over $500?", match: "Number Filters > Greater Than" },
+              { id: "c", text: "What was ordered last month?", match: "Date Filters > Last Month" },
+              { id: "d", text: "What are the 10 largest expenses?", match: "Number Filters > Top 10" },
+            ],
+            explanation: "Filtered rows are hidden, not deleted. SUBTOTAL and table total rows count only the rows you can see.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -894,6 +975,25 @@ export const excelModule5Lessons: Lesson[] = [
             text: "Subtotal does not work inside an Excel table. Convert the table to a range first (Table Design › Convert to Range), or use a PivotTable to summarize it instead."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Add subtotals by department",
+            prompt: "Put the steps in order.",
+            items: [
+              { id: "a", text: "Click a cell in the data" },
+              { id: "b", text: "Sort by Department" },
+              { id: "c", text: "Data > Subtotal" },
+              { id: "d", text: "At each change in Department, use Sum, and add to the Amount column" },
+              { id: "e", text: "Click outline level 2 to see only the subtotals" },
+            ],
+            explanation: "Sort first. Subtotal adds a total every time the value changes, so an unsorted list gets a subtotal for every row.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -1135,6 +1235,25 @@ export const excelModule5Lessons: Lesson[] = [
             text: "Pair color with a word or symbol for anything important, such as a Status column that says \"Reorder.\" Color alone disappears in black-and-white printing and is hard for some readers to see."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the rule",
+            prompt: "Match each goal to the conditional formatting type.",
+            items: [
+              { id: "a", text: "Flag items below the reorder level", match: "Highlight Cells Rules" },
+              { id: "b", text: "Find the ten largest expenses", match: "Top/Bottom Rules" },
+              { id: "c", text: "Compare amounts down a column at a glance", match: "Data Bars" },
+              { id: "d", text: "Show status as traffic lights, with a legend", match: "Icon Sets" },
+              { id: "e", text: "Highlight a whole row based on one cell", match: "A formula rule" },
+            ],
+            explanation: "Conditional formatting updates itself when the data changes, so the flags are always current.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

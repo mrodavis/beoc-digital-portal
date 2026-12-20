@@ -186,6 +186,24 @@ export const wordModule5Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Move around a table",
+            prompt: "Match each key to what it does inside a table.",
+            items: [
+              { id: "a", text: "Tab", match: "Moves to the next cell, or adds a row in the last cell" },
+              { id: "b", text: "Shift+Tab", match: "Moves to the previous cell" },
+              { id: "c", text: "Ctrl+Tab", match: "Types a real tab character inside a cell" },
+              { id: "d", text: "Enter", match: "Starts a new line in the same cell" },
+            ],
+            explanation: "Tables are for data. Using the keyboard to move around one keeps you typing instead of reaching for the mouse.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -446,6 +464,29 @@ export const wordModule5Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Easier to read or not?",
+            prompt: "Sort each formatting choice for a table of figures.",
+            buckets: [
+              { id: "do", label: "Do this" },
+              { id: "dont", label: "Avoid this" },
+            ],
+            items: [
+              { id: "a", text: "A bold header row with a light fill", bucket: "do" },
+              { id: "b", text: "Heavy borders on every cell", bucket: "dont" },
+              { id: "c", text: "Numbers right-aligned", bucket: "do" },
+              { id: "d", text: "Every column the same width, whatever it holds", bucket: "dont" },
+              { id: "e", text: "Light banded rows", bucket: "do" },
+            ],
+            explanation: "Table formatting should help the data stand out, not compete with it.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -673,6 +714,24 @@ export const wordModule5Lessons: Lesson[] = [
             text: "Like any picture, a chart needs alt text. Right-click it and choose View Alt Text."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the chart that answers the question",
+            prompt: "Match each question to the best chart type.",
+            items: [
+              { id: "a", text: "How did patient visits change month by month?", match: "Line" },
+              { id: "b", text: "Which clinic had the most visits?", match: "Column or bar" },
+              { id: "c", text: "What share of visits was each insurance type?", match: "Pie" },
+              { id: "d", text: "Do longer waits go with lower satisfaction scores?", match: "Scatter" },
+            ],
+            explanation: "Choose the chart that fits the question you are answering. A pie only works for the parts of one whole, with no more than five or six slices.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -905,6 +964,25 @@ export const wordModule5Lessons: Lesson[] = [
             text: "Save the main document. Its connection to the data source is saved with it, so you can run the same merge again next time."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Run a mail merge",
+            prompt: "Put the mail merge steps in order.",
+            items: [
+              { id: "a", text: "Start the merge and choose the document type" },
+              { id: "b", text: "Choose the recipient list" },
+              { id: "c", text: "Insert merge fields into the letter" },
+              { id: "d", text: "Preview the results" },
+              { id: "e", text: "Finish the merge" },
+            ],
+            explanation: "Always preview before finishing. One wrong field shows up in every letter.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

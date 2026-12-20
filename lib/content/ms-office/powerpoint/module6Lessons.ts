@@ -125,6 +125,29 @@ export const powerpointModule6Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Restraint or distraction?",
+            prompt: "Sort each transition choice for a staff training deck.",
+            buckets: [
+              { id: "good", label: "Restrained" },
+              { id: "bad", label: "Distracting" },
+            ],
+            items: [
+              { id: "a", text: "One subtle Fade for every slide", bucket: "good" },
+              { id: "b", text: "A different transition on every slide", bucket: "bad" },
+              { id: "c", text: "Morph to zoom into one part of a diagram", bucket: "good" },
+              { id: "d", text: "A sound effect on every slide change", bucket: "bad" },
+              { id: "e", text: "A short duration, under a second", bucket: "good" },
+            ],
+            explanation: "Restraint is the whole skill. Pick one simple transition for the deck and save effects for slides where motion has a purpose.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -365,6 +388,24 @@ export const powerpointModule6Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Kinds of animation",
+            prompt: "Match each animation type to what it does.",
+            items: [
+              { id: "a", text: "Entrance (green)", match: "Brings an object onto the slide" },
+              { id: "b", text: "Emphasis (yellow)", match: "Draws attention to an object already showing" },
+              { id: "c", text: "Exit (red)", match: "Takes an object off the slide" },
+              { id: "d", text: "Motion Path", match: "Moves an object along a path" },
+            ],
+            explanation: "Animate to control attention: reveal one point at a time with On Click, so the audience stays with you.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -537,6 +578,25 @@ export const powerpointModule6Lessons: Lesson[] = [
             text: "Embedded audio makes the file larger. File › Info › Compress Media reduces the size, and also prepares the sound to play on other computers."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Set up the audio",
+            prompt: "Match each need to the Playback setting.",
+            items: [
+              { id: "a", text: "Keep music playing when the slide changes", match: "Play Across Slides" },
+              { id: "b", text: "Repeat a short clip until you move on", match: "Loop until Stopped" },
+              { id: "c", text: "Hide the speaker icon during the show", match: "Hide During Show" },
+              { id: "d", text: "Ease the sound in instead of starting loud", match: "Fade In" },
+              { id: "e", text: "Return to the beginning when finished", match: "Rewind after Playing" },
+            ],
+            explanation: "Test audio on the computer and speakers you'll present with. Volume and playback can be different on other hardware.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -737,6 +797,29 @@ export const powerpointModule6Lessons: Lesson[] = [
             ]
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Ready for another computer?",
+            prompt: "Sort each video choice for a deck you'll present on a computer you've never used.",
+            buckets: [
+              { id: "safe", label: "Safe" },
+              { id: "risky", label: "Risky" },
+            ],
+            items: [
+              { id: "a", text: "Embedding the video in the deck", bucket: "safe" },
+              { id: "b", text: "Linking to a video file on your home computer", bucket: "risky" },
+              { id: "c", text: "Adding a captions file (.vtt)", bucket: "safe" },
+              { id: "d", text: "Trimming the clip to the 30 seconds you need", bucket: "safe" },
+              { id: "e", text: "Counting on streaming a long video over the room's Wi-Fi", bucket: "risky" },
+            ],
+            explanation: "Embedded video travels with the file. A linked video breaks if the file isn't on the new computer.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

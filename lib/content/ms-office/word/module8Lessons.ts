@@ -192,6 +192,29 @@ export const wordModule8Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Browser or desktop?",
+            prompt: "Sort each task by the better version of Word for it.",
+            buckets: [
+              { id: "web", label: "Word for the web" },
+              { id: "desk", label: "Desktop app" },
+            ],
+            items: [
+              { id: "a", text: "A quick fix on a library computer without Office", bucket: "web" },
+              { id: "b", text: "Running a mail merge", bucket: "desk" },
+              { id: "c", text: "Working with no internet connection", bucket: "desk" },
+              { id: "d", text: "Using macros or add-ins", bucket: "desk" },
+              { id: "e", text: "Viewing a shared file from a phone", bucket: "web" },
+            ],
+            explanation: "Both versions handle real-time co-authoring. Use the desktop app for mail merge, macros, complex layouts and offline work.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -370,6 +393,25 @@ export const wordModule8Lessons: Lesson[] = [
             text: "Review access when a project ends or someone leaves the team."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Edit a document together",
+            prompt: "Put the steps in order to edit a document with a coworker.",
+            items: [
+              { id: "a", text: "Save the document to OneDrive or SharePoint" },
+              { id: "b", text: "Click Share and choose who can edit" },
+              { id: "c", text: "Your coworker opens the link" },
+              { id: "d", text: "You both edit and see each other's cursors" },
+              { id: "e", text: "Check version history if anything needs restoring" },
+            ],
+            explanation: "Co-authoring only works for files saved in the cloud, so save to OneDrive or SharePoint before you share.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -609,6 +651,28 @@ export const wordModule8Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Trust this source?",
+            prompt: "Sort each source using the four questions from the lesson.",
+            buckets: [
+              { id: "use", label: "Likely trustworthy" },
+              { id: "check", label: "Warning signs" },
+            ],
+            items: [
+              { id: "a", text: "A health agency page with a named author and a recent review date", bucket: "use" },
+              { id: "b", text: "A site selling a supplement that promises a cure", bucket: "check" },
+              { id: "c", text: "A page with no author and no date", bucket: "check" },
+              { id: "d", text: "A study that cites its data and methods", bucket: "use" },
+            ],
+            explanation: "Ask who published it, when, what evidence it gives, and why it exists. Anything selling something or with no author needs checking.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -821,6 +885,25 @@ export const wordModule8Lessons: Lesson[] = [
             text: "Dictation is spoken out loud. Do not dictate patients' names, health details or insurance numbers where others can hear you, such as at a front counter or in a shared office."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Speak your punctuation",
+            prompt: "Match what you say to what Dictate types.",
+            items: [
+              { id: "a", text: "\"period\"", match: "." },
+              { id: "b", text: "\"comma\"", match: "," },
+              { id: "c", text: "\"question mark\"", match: "?" },
+              { id: "d", text: "\"new line\"", match: "A new line" },
+              { id: "e", text: "\"new paragraph\"", match: "A new paragraph" },
+            ],
+            explanation: "Dictate types what it hears. Proofread every dictated draft, because words that sound alike are easy to get wrong.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -1045,6 +1128,25 @@ export const wordModule8Lessons: Lesson[] = [
             ]
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Fix it for every reader",
+            prompt: "Match each accessibility check to what to do.",
+            items: [
+              { id: "a", text: "Images", match: "Add alt text that describes the purpose of the picture" },
+              { id: "b", text: "Headings", match: "Use Heading 1-3 styles, not bold body text" },
+              { id: "c", text: "Tables", match: "Mark the header row" },
+              { id: "d", text: "Links", match: "Write text that says where the link goes" },
+              { id: "e", text: "Text color", match: "Keep contrast at 4.5:1 or higher for body text" },
+            ],
+            explanation: "Run the Accessibility Checker before you share any document, then fix what it finds.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

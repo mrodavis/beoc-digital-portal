@@ -205,6 +205,24 @@ export const excelModule4Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Write what you mean",
+            prompt: "Match each calculation to the correct formula.",
+            items: [
+              { id: "a", text: "8% tax on the item cost plus shipping", match: "=(C2+D2)*8%" },
+              { id: "b", text: "The average of two numbers", match: "=(B2+C2)/2" },
+              { id: "c", text: "A 15% discount off a total", match: "=D8*(1-15%)" },
+              { id: "d", text: "Profit as a share of sales", match: "=(Sales-Cost)/Sales" },
+            ],
+            explanation: "Excel multiplies and divides before it adds and subtracts. Parentheses make it calculate in the order you mean.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -411,6 +429,24 @@ export const excelModule4Lessons: Lesson[] = [
             text: "To use a cell from another sheet, type =, click the other sheet's tab, click the cell and press Enter. Excel writes =Rates!B2. References to other sheets follow the same relative and absolute rules, so lock them with F4 when needed."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which reference stays put?",
+            prompt: "Match each reference to what happens when you copy it.",
+            items: [
+              { id: "a", text: "F1", match: "Both the column and the row shift" },
+              { id: "b", text: "$F$1", match: "Never changes" },
+              { id: "c", text: "F$1", match: "The column shifts, the row stays at 1" },
+              { id: "d", text: "$F1", match: "The row shifts, the column stays at F" },
+            ],
+            explanation: "Press F4 while editing a reference to cycle through the four types. The dollar sign means \"don't move this part.\"",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -679,6 +715,25 @@ export const excelModule4Lessons: Lesson[] = [
             text: "Add a third argument pointing at a list of holiday dates to skip those too: =NETWORKDAYS(B2,C2,H2:H8). It answers questions such as how many working days a job or a request took."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the function",
+            prompt: "Match each question to the function that answers it.",
+            items: [
+              { id: "a", text: "What is the total of these expenses?", match: "SUM" },
+              { id: "b", text: "How many cells in this list are filled in, text included?", match: "COUNTA" },
+              { id: "c", text: "How many cells hold numbers?", match: "COUNT" },
+              { id: "d", text: "What is the middle value, ignoring a few extreme ones?", match: "MEDIAN" },
+              { id: "e", text: "Is each amount over budget or OK?", match: "IF" },
+            ],
+            explanation: "COUNT counts only numbers; COUNTA counts every cell that isn't empty. Choose the one that matches your question.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

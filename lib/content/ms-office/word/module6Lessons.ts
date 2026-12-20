@@ -186,6 +186,24 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the margins",
+            prompt: "Match each document to the margin setting it needs.",
+            items: [
+              { id: "a", text: "A standard letter or report", match: "1 inch on all sides" },
+              { id: "b", text: "A document that will be hole-punched", match: "A 0.5-inch gutter on the left" },
+              { id: "c", text: "A booklet printed on both sides and bound", match: "Mirror margins" },
+              { id: "d", text: "A flyer that stays flat and needs room", match: "0.5-inch narrow margins" },
+            ],
+            explanation: "Margins decide how much fits on the page and how easy it is to read. Wider margins usually make a page easier to read.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -477,6 +495,25 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which tab stop?",
+            prompt: "Match each tab stop type to what you would use it for.",
+            items: [
+              { id: "a", text: "Left", match: "Ordinary columns of text" },
+              { id: "b", text: "Center", match: "Column headings" },
+              { id: "c", text: "Right", match: "Page numbers in a contents list" },
+              { id: "d", text: "Decimal", match: "Columns of prices lined up on the decimal point" },
+              { id: "e", text: "Bar", match: "A vertical divider between columns" },
+            ],
+            explanation: "Use tab stops and indents to line things up, never the space bar. Spaces shift when the font changes.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -715,6 +752,24 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Space it right",
+            prompt: "Match each document to the spacing that suits it.",
+            items: [
+              { id: "a", text: "Business letter", match: "Single lines, 6-12 pt after each paragraph" },
+              { id: "b", text: "Academic paper", match: "Double lines, first-line indent instead of extra space" },
+              { id: "c", text: "Draft for review", match: "1.5 lines, room for handwritten notes" },
+              { id: "d", text: "Dense reference table", match: "Single lines, minimal paragraph spacing" },
+            ],
+            explanation: "Set paragraph spacing instead of pressing Enter twice. The extra empty paragraphs cause problems when the document changes.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -951,6 +1006,25 @@ export const wordModule6Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which break?",
+            prompt: "Match each task to the break that does it.",
+            items: [
+              { id: "a", text: "Start a new chapter on a new page", match: "Page break" },
+              { id: "b", text: "Put one landscape page in a portrait document", match: "Section break: Next Page" },
+              { id: "c", text: "Switch to two columns halfway down a page", match: "Section break: Continuous" },
+              { id: "d", text: "End a newsletter column early", match: "Column break" },
+              { id: "e", text: "Start every chapter on a right-hand page", match: "Section break: Odd Page" },
+            ],
+            explanation: "A page break only starts a new page. A section break lets that part of the document have its own layout.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -1109,6 +1183,24 @@ export const wordModule6Lessons: Lesson[] = [
             text: "Columns shorten line length, which makes text easier to read in newsletters and flyers. In an ordinary letter or report, full-width text is easier to edit and read on screen."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Lay out a newsletter in two columns",
+            prompt: "Put the steps in order to put just the body of a newsletter in two columns.",
+            items: [
+              { id: "a", text: "Select the body text below the headline" },
+              { id: "b", text: "Layout > Columns > Two" },
+              { id: "c", text: "Place the cursor where the first column should end" },
+              { id: "d", text: "Layout > Breaks > Column" },
+            ],
+            explanation: "Applying columns to selected text adds section breaks for you, so the headline stays full width.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

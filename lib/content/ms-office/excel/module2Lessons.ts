@@ -219,6 +219,24 @@ export const excelModule2Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "What does the fill handle do?",
+            prompt: "Match what you type and drag to what Excel fills in.",
+            items: [
+              { id: "a", text: "One cell containing 5", match: "5, 5, 5, 5" },
+              { id: "b", text: "Two cells containing 5 and 10", match: "15, 20, 25" },
+              { id: "c", text: "A cell containing Monday", match: "Tuesday, Wednesday, Thursday" },
+              { id: "d", text: "A cell containing =A1+B1", match: "=A2+B2, =A3+B3" },
+            ],
+            explanation: "Two cells set a pattern for Excel to continue. A formula's relative references shift by one row each time it is filled down.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -429,6 +447,29 @@ export const excelModule2Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Good habit or trouble later?",
+            prompt: "Sort each way of laying out a sheet.",
+            buckets: [
+              { id: "good", label: "Good habit" },
+              { id: "bad", label: "Causes trouble later" },
+            ],
+            items: [
+              { id: "a", text: "Using Center Across Selection for a title", bucket: "good" },
+              { id: "b", text: "Merging cells across the header row of a data table", bucket: "bad" },
+              { id: "c", text: "Hiding a column you don't need to see right now", bucket: "good" },
+              { id: "d", text: "Wrapping text in a long header so the column stays narrow", bucket: "good" },
+              { id: "e", text: "Leaving blank rows between groups of records", bucket: "bad" },
+            ],
+            explanation: "Merged cells and blank rows break sorting, filtering and selecting. Center Across Selection gives the same look without merging.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -619,6 +660,25 @@ export const excelModule2Lessons: Lesson[] = [
             text: "Never let color alone carry meaning. If red fill means over budget, also add a word such as \"Over\" or a symbol in a status column, so the message survives printing in black and white and reaches readers who cannot tell red from green."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Format for the reader",
+            prompt: "Match each formatting control to a good use for it.",
+            items: [
+              { id: "a", text: "Bold and a fill color on the header row", match: "Making the column labels stand out" },
+              { id: "b", text: "A border on the bottom of the totals row", match: "Showing where the data ends and the totals begin" },
+              { id: "c", text: "Middle Align", match: "Centering text up and down in a tall row" },
+              { id: "d", text: "Increase Indent", match: "Showing sub-items under a category" },
+              { id: "e", text: "Format Painter", match: "Copying a finished look to other cells" },
+            ],
+            explanation: "Every bit of formatting should help someone read the numbers faster.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -864,6 +924,25 @@ export const excelModule2Lessons: Lesson[] = [
             text: "Custom formats can also add words: 0 \"boxes\" shows 12 as 12 boxes while the cell still holds the number 12."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Same value, different display",
+            prompt: "Match each format to how it shows the value 1234.5.",
+            items: [
+              { id: "a", text: "General", match: "1234.5" },
+              { id: "b", text: "Number (2 decimals)", match: "1234.50" },
+              { id: "c", text: "Currency", match: "$1,234.50" },
+              { id: "d", text: "Percentage", match: "123450.00%" },
+              { id: "e", text: "Text", match: "1234.5, stored as text and no longer calculated" },
+            ],
+            explanation: "A number format changes only how the value looks. The value Excel stores and calculates with stays the same.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -1162,6 +1241,25 @@ export const excelModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Read the error",
+            prompt: "Match each error value to what usually causes it.",
+            items: [
+              { id: "a", text: "#####", match: "The column is too narrow to show the result" },
+              { id: "b", text: "#DIV/0!", match: "Dividing by zero or by an empty cell" },
+              { id: "c", text: "#VALUE!", match: "Text where a number was expected" },
+              { id: "d", text: "#REF!", match: "A cell the formula used was deleted" },
+              { id: "e", text: "#NAME?", match: "A misspelled function name" },
+            ],
+            explanation: "##### is not really an error; widen the column and the value appears. The others mean the formula itself needs fixing.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

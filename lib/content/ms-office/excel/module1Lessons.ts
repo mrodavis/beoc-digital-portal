@@ -263,6 +263,25 @@ export const excelModule1Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Move around a big sheet",
+            prompt: "Match each shortcut to where it takes you.",
+            items: [
+              { id: "a", text: "Ctrl+Home", match: "Cell A1" },
+              { id: "b", text: "Ctrl+End", match: "The last cell that has ever held data" },
+              { id: "c", text: "Ctrl+arrow key", match: "The last filled cell in that direction" },
+              { id: "d", text: "Ctrl+Page Down", match: "The next worksheet" },
+              { id: "e", text: "Ctrl+G or F5", match: "The Go To box, where you type an address" },
+            ],
+            explanation: "On a sheet with hundreds of rows, Ctrl+arrow keys get you to the edge of the data in one keystroke.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -434,6 +453,28 @@ export const excelModule1Lessons: Lesson[] = [
             text: "A personal OneDrive is for your own files. Workbooks with patient information, insurance details, employee pay rates or vendor pricing belong in the account your employer provides, where access is controlled and records are kept."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Is AutoSave available?",
+            prompt: "Sort each workbook by whether AutoSave can be turned on.",
+            buckets: [
+              { id: "on", label: "AutoSave can be on" },
+              { id: "off", label: "AutoSave stays gray" },
+            ],
+            items: [
+              { id: "a", text: "A workbook saved in your OneDrive", bucket: "on" },
+              { id: "b", text: "A workbook saved only on the C: drive", bucket: "off" },
+              { id: "c", text: "A workbook on the team's SharePoint site", bucket: "on" },
+              { id: "d", text: "A workbook opened as an email attachment without saving it", bucket: "off" },
+            ],
+            explanation: "AutoSave and version history only work for files saved in OneDrive or SharePoint while you are signed in.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -655,6 +696,25 @@ export const excelModule1Lessons: Lesson[] = [
             text: "When Excel opens a CSV, it guesses each column's type. Numbers with leading zeros, such as part numbers like 00417, lose the zeros, and long numbers may turn into scientific notation. To keep them, bring the file in with Data › From Text/CSV instead: choose Transform Data, set those columns' data type to Text (choose Replace current when Excel asks), then click Close & Load."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Know the file type",
+            prompt: "Match each file extension to what it is.",
+            items: [
+              { id: "a", text: ".xlsx", match: "The standard workbook; cannot contain macros" },
+              { id: "b", text: ".xlsm", match: "A macro-enabled workbook; enable content only from trusted sources" },
+              { id: "c", text: ".csv", match: "Plain text with one sheet of values only" },
+              { id: "d", text: ".xltx", match: "A template that opens as a new workbook" },
+              { id: "e", text: ".xls", match: "The pre-2007 format" },
+            ],
+            explanation: "Saving as .csv keeps only the values on one sheet. Formulas, formatting, other sheets and charts are lost.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -883,6 +943,25 @@ export const excelModule1Lessons: Lesson[] = [
             text: "Save the workbook to OneDrive or SharePoint, click Share at the top-right, enter names or email addresses, choose Can edit or Can view, and send. Copy link gives you a link to paste into a chat instead. People with Can edit can work in the workbook at the same time as you."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Save it the right way",
+            prompt: "Match each situation to the format you would choose.",
+            items: [
+              { id: "a", text: "Everyday work you will keep editing", match: ".xlsx" },
+              { id: "b", text: "Sending data to another system's import", match: ".csv (CSV UTF-8)" },
+              { id: "c", text: "A finished report that should look the same everywhere", match: ".pdf" },
+              { id: "d", text: "A starting point others will reuse", match: ".xltx" },
+              { id: "e", text: "A workbook that contains macros", match: ".xlsm" },
+            ],
+            explanation: "Before sharing a workbook, check it for hidden sheets, comments and personal information. A PDF shows only what you choose to print.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

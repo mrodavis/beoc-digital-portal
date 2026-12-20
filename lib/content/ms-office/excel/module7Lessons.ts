@@ -170,6 +170,24 @@ export const excelModule7Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Show values differently",
+            prompt: "Match each question to the Show Values As choice.",
+            items: [
+              { id: "a", text: "What share of all spending is each department?", match: "% of Grand Total" },
+              { id: "b", text: "What is the running total month by month?", match: "Running Total In" },
+              { id: "c", text: "How much did each month change from January?", match: "Difference From" },
+              { id: "d", text: "Which department spent the most, second most and so on?", match: "Rank Largest to Smallest" },
+            ],
+            explanation: "Show Values As changes only how the numbers are displayed. The data underneath stays the same.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -381,6 +399,23 @@ export const excelModule7Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which what-if tool?",
+            prompt: "Match each question to the tool that answers it.",
+            items: [
+              { id: "a", text: "What price gives exactly $10,000 in profit?", match: "Goal Seek" },
+              { id: "b", text: "What is the monthly payment at 5 different interest rates?", match: "Data Table" },
+              { id: "c", text: "How do the best-case, expected and worst-case plans compare?", match: "Scenario Manager" },
+            ],
+            explanation: "Goal Seek changes one input to hit a target. A data table tries many values at once, and Scenario Manager saves whole sets of inputs to compare.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -576,6 +611,24 @@ export const excelModule7Lessons: Lesson[] = [
             text: "The setting applies to Excel as a whole, not just one workbook, and Excel remembers it. If you open Excel and see numbers across the top instead of letters, this is the setting to change."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Translate R1C1",
+            prompt: "A formula sits in cell E5. Match each R1C1 reference to its A1 version.",
+            items: [
+              { id: "a", text: "R1C7", match: "$G$1" },
+              { id: "b", text: "RC[-1]", match: "D5" },
+              { id: "c", text: "R[-1]C", match: "E4" },
+              { id: "d", text: "R[2]C[-3]", match: "B7" },
+            ],
+            explanation: "Brackets mean relative to the formula's cell. No brackets means a fixed row or column.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

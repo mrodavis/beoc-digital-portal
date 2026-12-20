@@ -305,6 +305,25 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Select exactly what you mean",
+            prompt: "Match each selection to the fastest way to make it.",
+            items: [
+              { id: "a", text: "One word", match: "Double-click it" },
+              { id: "b", text: "One sentence", match: "Hold Ctrl and click anywhere in it" },
+              { id: "c", text: "One paragraph", match: "Triple-click it" },
+              { id: "d", text: "Any stretch of text", match: "Click at the start, then Shift+click at the end" },
+              { id: "e", text: "The whole document", match: "Ctrl+A" },
+            ],
+            explanation: "Selecting precisely is what makes cutting, copying and formatting quick and accurate.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -615,6 +634,25 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Shortcuts that save clicks",
+            prompt: "Match each command to its keyboard shortcut.",
+            items: [
+              { id: "a", text: "Bold", match: "Ctrl+B" },
+              { id: "b", text: "Italic", match: "Ctrl+I" },
+              { id: "c", text: "Center", match: "Ctrl+E" },
+              { id: "d", text: "Align Left", match: "Ctrl+L" },
+              { id: "e", text: "Justify", match: "Ctrl+J" },
+            ],
+            explanation: "Bold is for words a reader must not miss. Use it on only a few words per page so it keeps its effect.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -853,6 +891,24 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Narrow the search",
+            prompt: "Match each More option to what it does.",
+            items: [
+              { id: "a", text: "Match case", match: "Finds only the exact capitalization you typed" },
+              { id: "b", text: "Find whole words only", match: "Skips matches inside longer words, so art doesn't match start" },
+              { id: "c", text: "Sounds like", match: "Finds words that sound alike, such as Smith and Smyth" },
+              { id: "d", text: "Ignore white-space characters", match: "Treats extra spaces as if they were not there" },
+            ],
+            explanation: "Before you click Replace All, turn on Find whole words only and Match case so you don't change words you meant to keep.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -1064,6 +1120,30 @@ export const wordModule2Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Bullets, numbers or multilevel?",
+            prompt: "Sort each piece of content by the list type it needs.",
+            buckets: [
+              { id: "num", label: "Numbered" },
+              { id: "bul", label: "Bulleted" },
+              { id: "multi", label: "Multilevel" },
+            ],
+            items: [
+              { id: "a", text: "Check-in steps that must be done in order", bucket: "num" },
+              { id: "b", text: "Documents to bring to an appointment", bucket: "bul" },
+              { id: "c", text: "A policy manual with sections and subsections", bucket: "multi" },
+              { id: "d", text: "Priorities ranked from most to least important", bucket: "num" },
+              { id: "e", text: "Items to pack for a staff training day", bucket: "bul" },
+            ],
+            explanation: "Use numbers when order or ranking matters, bullets when it doesn't, and multilevel when the structure itself carries meaning.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -1235,6 +1315,29 @@ export const wordModule2Lessons: Lesson[] = [
             text: "Long documents are easier to use when a summary at the top links to the sections below. For the target to appear under Place in This Document, it must use a heading style such as Heading 1, or have a bookmark. To make a bookmark, select the text, go to Insert › Links › Bookmark, type a name with no spaces, and click Add."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Good link text or not?",
+            prompt: "Sort each link text. A screen reader may read links on their own, out of context.",
+            buckets: [
+              { id: "good", label: "Makes sense on its own" },
+              { id: "bad", label: "Needs rewriting" },
+            ],
+            items: [
+              { id: "a", text: "Download the patient intake form", bucket: "good" },
+              { id: "b", text: "click here", bucket: "bad" },
+              { id: "c", text: "Read the 2026 holiday schedule", bucket: "good" },
+              { id: "d", text: "https://www.example.com/forms/intake-v3.pdf", bucket: "bad" },
+              { id: "e", text: "more", bucket: "bad" },
+            ],
+            explanation: "Link text should say where the link goes. Text like \"click here\" or a long web address tells a listener nothing.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -1472,6 +1575,25 @@ export const wordModule2Lessons: Lesson[] = [
             text: "When something prints differently from the screen, the usual causes are a mismatched paper size, margins narrower than the printer can handle, or a blank page made by an extra paragraph mark at the end. Turn on Show/Hide ¶ on the Home tab to spot stray paragraph marks."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Print only what you need",
+            prompt: "Match each print setting to when you would use it.",
+            items: [
+              { id: "a", text: "Print Range (e.g. 1-3, 7)", match: "Reprinting one corrected page instead of the whole file" },
+              { id: "b", text: "Collated", match: "Handing out complete sets of a multi-page document" },
+              { id: "c", text: "Print on Both Sides", match: "Saving paper on anything over two pages" },
+              { id: "d", text: "Pages per sheet", match: "Fitting several pages onto one sheet for a quick review" },
+              { id: "e", text: "Print Selection", match: "Printing only the highlighted text" },
+            ],
+            explanation: "Check Print Preview before you print. It is the last chance to catch a stray blank page or a table that runs off the edge.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

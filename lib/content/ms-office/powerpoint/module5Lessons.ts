@@ -125,6 +125,28 @@ export const powerpointModule5Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Does the picture do a job?",
+            prompt: "Sort each picture for a slide about a new patient check-in kiosk.",
+            buckets: [
+              { id: "job", label: "Does a job" },
+              { id: "decor", label: "Decoration only" },
+            ],
+            items: [
+              { id: "a", text: "A photo of the actual kiosk in the lobby", bucket: "job" },
+              { id: "b", text: "A screenshot of the kiosk's first screen", bucket: "job" },
+              { id: "c", text: "Generic stock photo of people shaking hands", bucket: "decor" },
+              { id: "d", text: "Clip art of a smiling cartoon computer", bucket: "decor" },
+            ],
+            explanation: "Choose pictures that carry meaning. A picture that only decorates takes attention away from your point.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -331,6 +353,25 @@ export const powerpointModule5Lessons: Lesson[] = [
             text: "Compression cannot be undone once the file is saved, so keep an uncompressed copy if the deck might be printed large."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Fix the picture",
+            prompt: "Match each task to the Picture Format command.",
+            items: [
+              { id: "a", text: "Cut a person out of a plain background", match: "Remove Background" },
+              { id: "b", text: "Brighten a dark photo", match: "Corrections" },
+              { id: "c", text: "Recolor every photo to match the theme", match: "Color" },
+              { id: "d", text: "Fade a picture behind text", match: "Transparency" },
+              { id: "e", text: "Shrink a deck that's too big to email", match: "Compress Pictures" },
+            ],
+            explanation: "Resize pictures from a corner handle. Dragging a side handle stretches and distorts the image.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -560,6 +601,24 @@ export const powerpointModule5Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Know the handles",
+            prompt: "Match each handle to what it does.",
+            items: [
+              { id: "a", text: "White squares at the corners", match: "Resize; corners keep proportions" },
+              { id: "b", text: "Circular arrow above the shape", match: "Rotate; hold Shift for 15° steps" },
+              { id: "c", text: "Yellow dot", match: "Changes the shape's proportions" },
+              { id: "d", text: "Gray dots on the outline", match: "Anchor a connector so it follows the shape" },
+            ],
+            explanation: "Connect shapes with connectors attached to the gray dots, so the lines move when you move the shapes.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -729,6 +788,24 @@ export const powerpointModule5Lessons: Lesson[] = [
             text: "Arrange › Rotate turns an object 90 degrees left or right, or flips it horizontally or vertically. Flipping turns an arrow around without redrawing it."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Line up four icons",
+            prompt: "Put the steps in order to line up four icons evenly and keep them together.",
+            items: [
+              { id: "a", text: "Click the first icon, then Shift+click the other three" },
+              { id: "b", text: "Arrange > Align > Align Top" },
+              { id: "c", text: "Arrange > Align > Distribute Horizontally" },
+              { id: "d", text: "Arrange > Group" },
+            ],
+            explanation: "Select, align, space evenly, then group. The Selection Pane helps when objects are stacked on top of each other.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

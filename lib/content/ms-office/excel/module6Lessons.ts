@@ -218,6 +218,24 @@ export const excelModule6Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Read structured references",
+            prompt: "Match each table reference to what it means.",
+            items: [
+              { id: "a", text: "[@Qty]", match: "The Qty value in this row" },
+              { id: "b", text: "=[@Qty]*[@Price]", match: "Qty times Price for this row" },
+              { id: "c", text: "Orders[Cost]", match: "The whole Cost column of the Orders table" },
+              { id: "d", text: "=SUM(Orders[Cost])", match: "The total of that column, from anywhere in the workbook" },
+            ],
+            explanation: "Table references use column names, so formulas are easy to read and grow automatically when new rows are added.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -461,6 +479,25 @@ export const excelModule6Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the chart",
+            prompt: "Match each question to the best chart type.",
+            items: [
+              { id: "a", text: "How did monthly sales change over the year?", match: "Line" },
+              { id: "b", text: "Which region sold the most?", match: "Column or bar" },
+              { id: "c", text: "What share of the budget is each category?", match: "Pie" },
+              { id: "d", text: "Do ad spending and sales rise together?", match: "Scatter" },
+              { id: "e", text: "How are delivery times spread out?", match: "Histogram" },
+            ],
+            explanation: "The chart type should match the question. When exact values matter more than the pattern, use a table instead.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -686,6 +723,24 @@ export const excelModule6Lessons: Lesson[] = [
             text: "A PivotTable does not update by itself. After editing the source data, click in the PivotTable and choose PivotTable Analyze › Refresh (Alt+F5). Refresh All (Ctrl+Alt+F5) updates every PivotTable in the workbook. If the source is a plain range and you added rows below it, use Change Data Source to include them, or convert the data to a table so it happens automatically."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Build the PivotTable",
+            prompt: "Match each field to the area that gives this summary: total Amount by Department (down the side) and Month (across the top), for one Year at a time.",
+            items: [
+              { id: "a", text: "Department", match: "Rows" },
+              { id: "b", text: "Month", match: "Columns" },
+              { id: "c", text: "Amount", match: "Values" },
+              { id: "d", text: "Year", match: "Filters" },
+            ],
+            explanation: "Rows and Columns become the labels, Values gets summed or counted, and Filters narrows the whole table.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

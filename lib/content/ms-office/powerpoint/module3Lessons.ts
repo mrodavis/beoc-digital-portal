@@ -106,6 +106,29 @@ export const powerpointModule3Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Will it project well?",
+            prompt: "Sort each theme choice for a bright meeting room with an older projector.",
+            buckets: [
+              { id: "good", label: "Good choice" },
+              { id: "bad", label: "Poor choice" },
+            ],
+            items: [
+              { id: "a", text: "Dark text on a light background with strong contrast", bucket: "good" },
+              { id: "b", text: "Pale gray text on a white background", bucket: "bad" },
+              { id: "c", text: "Large, simple fonts", bucket: "good" },
+              { id: "d", text: "A busy photo behind every slide's text", bucket: "bad" },
+              { id: "e", text: "One consistent theme for the whole deck", bucket: "good" },
+            ],
+            explanation: "Choose a theme for the room, not your monitor. Projectors wash out pale colors and low contrast.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -291,6 +314,24 @@ export const powerpointModule3Lessons: Lesson[] = [
             text: "The theme appears in the Custom section of the Themes gallery and can be applied to any presentation, or shared with coworkers so everyone's decks match."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Change part of a theme",
+            prompt: "Match each Variants menu to what it changes.",
+            items: [
+              { id: "a", text: "Colors", match: "The 12 theme colors used by text, backgrounds and charts" },
+              { id: "b", text: "Fonts", match: "The heading font and the body font" },
+              { id: "c", text: "Effects", match: "Shadows and outlines on shapes and SmartArt" },
+              { id: "d", text: "Background Styles", match: "A small set of background colors and gradients" },
+            ],
+            explanation: "Build your office's theme once with custom colors and fonts, then save it so every deck can use it.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -509,6 +550,24 @@ export const powerpointModule3Lessons: Lesson[] = [
             text: "Click Close Master View on the Slide Master tab, or choose Normal on the View tab. To keep your master changes for other presentations, save the presentation as a template (.potx) or save the theme."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Edit in the right place",
+            prompt: "Match each change to where you make it.",
+            items: [
+              { id: "a", text: "A logo on every slide", match: "The Slide Master" },
+              { id: "b", text: "The title font on every slide", match: "The master's title placeholder" },
+              { id: "c", text: "The title slide only", match: "The Title Slide layout" },
+              { id: "d", text: "A new arrangement for the New Slide gallery", match: "Insert Layout" },
+            ],
+            explanation: "One change on the master replaces forty changes on individual slides.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

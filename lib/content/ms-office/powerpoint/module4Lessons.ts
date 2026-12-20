@@ -152,6 +152,24 @@ export const powerpointModule4Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "The right view for the job",
+            prompt: "Match each job to the view that suits it.",
+            items: [
+              { id: "a", text: "Writing and designing individual slides", match: "Normal" },
+              { id: "b", text: "Reordering many slides", match: "Slide Sorter" },
+              { id: "c", text: "Checking the argument from start to finish", match: "Outline View" },
+              { id: "d", text: "Writing speaker notes with room to work", match: "Notes Page" },
+            ],
+            explanation: "Structure the deck before you polish it. Outline View and Slide Sorter make the structure easy to see.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -388,6 +406,25 @@ export const powerpointModule4Lessons: Lesson[] = [
             text: "Set the number of copies and Collated, pick the printer, and click Print. To make a PDF instead of paper, choose Microsoft Print to PDF as the printer, or use File › Export."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the print layout",
+            prompt: "Match each need to the layout to print.",
+            items: [
+              { id: "a", text: "Audience handouts with lines for notes", match: "Handouts, 3 per page" },
+              { id: "b", text: "Your own copy with your speaker notes", match: "Notes Pages" },
+              { id: "c", text: "A compact reference after the session", match: "Handouts, 6 per page" },
+              { id: "d", text: "Checking the argument without the design", match: "Outline" },
+              { id: "e", text: "A detailed slide people will read closely", match: "Full Page Slides" },
+            ],
+            explanation: "A printed deck has a different job from a projected one. Choose the layout for what the reader will do with it.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -646,6 +683,25 @@ export const powerpointModule4Lessons: Lesson[] = [
             ]
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Run the show from the keyboard",
+            prompt: "Match each key to what it does during a slide show.",
+            items: [
+              { id: "a", text: "F5", match: "Starts from the first slide" },
+              { id: "b", text: "Shift+F5", match: "Starts from the current slide" },
+              { id: "c", text: "B or W", match: "Blanks the screen to black or white" },
+              { id: "d", text: "A number, then Enter", match: "Jumps to that slide" },
+              { id: "e", text: "Esc", match: "Ends the show" },
+            ],
+            explanation: "Knowing these keys lets you recover calmly if a question takes you back to an earlier slide.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

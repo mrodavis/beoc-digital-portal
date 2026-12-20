@@ -246,6 +246,25 @@ export const powerpointModule1Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the view",
+            prompt: "Match each job to the PowerPoint view for it.",
+            items: [
+              { id: "a", text: "Build and edit one slide at a time", match: "Normal" },
+              { id: "b", text: "Draft and reorder the argument as text", match: "Outline View" },
+              { id: "c", text: "Reorder many slides and check consistency", match: "Slide Sorter" },
+              { id: "d", text: "Present with your notes, a timer and the next slide", match: "Presenter View" },
+              { id: "e", text: "Watch the show in a window at your desk", match: "Reading View" },
+            ],
+            explanation: "Most work happens in Normal view. Slide Sorter is the fastest way to see the whole deck at once.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -401,6 +420,29 @@ export const powerpointModule1Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Ready to present anywhere?",
+            prompt: "Sort each habit for a presentation you'll give on another computer.",
+            buckets: [
+              { id: "good", label: "Good plan" },
+              { id: "risky", label: "Risky" },
+            ],
+            items: [
+              { id: "a", text: "Saving the deck to OneDrive before you leave", bucket: "good" },
+              { id: "b", text: "Keeping the only copy on your home computer's desktop", bucket: "risky" },
+              { id: "c", text: "Bringing a PDF or a USB copy in case the network is down", bucket: "good" },
+              { id: "d", text: "Assuming the room's computer will have internet", bucket: "risky" },
+              { id: "e", text: "Opening the deck from OneDrive on the room's computer to check it", bucket: "good" },
+            ],
+            explanation: "The file has to be there when you stand up to present. Save it to the cloud and carry a backup copy that doesn't need the network.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -538,6 +580,24 @@ export const powerpointModule1Lessons: Lesson[] = [
             text: "When your office uses the same deck structure again and again, save a finished, cleaned-up deck as a template: File › Save As, and choose PowerPoint Template (*.potx) as the type. PowerPoint saves it in your Custom Office Templates folder, and it appears under File › New › Personal. Opening it starts a new, untitled presentation based on it."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Start from the right place",
+            prompt: "Match each situation to what you should do.",
+            items: [
+              { id: "a", text: "You need a quick deck with a professional look", match: "Start from a theme or template" },
+              { id: "b", text: "You open an old .ppt file", match: "Convert it to .pptx" },
+              { id: "c", text: "Your office makes the same kind of deck every month", match: "Save your own template (.potx)" },
+              { id: "d", text: "You want full control and no set design", match: "Start a blank presentation" },
+            ],
+            explanation: "A template saves decisions about colors, fonts and layouts, so every deck starts out consistent.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -764,6 +824,25 @@ export const powerpointModule1Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Save for how it will be used",
+            prompt: "Match each situation to the format you would save as.",
+            items: [
+              { id: "a", text: "A coworker needs to edit the deck", match: ".pptx" },
+              { id: "b", text: "People need to read it, not edit it", match: "PDF" },
+              { id: "c", text: "People will watch it without you there", match: "MP4 video" },
+              { id: "d", text: "It should open straight into the slide show", match: ".ppsx (PowerPoint Show)" },
+              { id: "e", text: "You need one slide as a picture for another document", match: "PNG or JPEG" },
+            ],
+            explanation: "A PDF keeps the layout but loses animation and video. An MP4 keeps animation, timing and narration.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -988,6 +1067,25 @@ export const powerpointModule1Lessons: Lesson[] = [
             ]
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the layout",
+            prompt: "Match each slide to the layout it needs.",
+            items: [
+              { id: "a", text: "The opening slide with the deck title", match: "Title Slide" },
+              { id: "b", text: "A title and one list or picture", match: "Title and Content" },
+              { id: "c", text: "A slide that starts a new part of the talk", match: "Section Header" },
+              { id: "d", text: "Before-and-after, each with its own heading", match: "Comparison" },
+              { id: "e", text: "A title and open space for your own diagram", match: "Title Only" },
+            ],
+            explanation: "Layouts keep placeholders in the same position on every slide, so the deck stays consistent.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

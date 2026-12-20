@@ -237,6 +237,25 @@ export const wordModule3Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the wrapping",
+            prompt: "Match each wrapping mode to the job it does best.",
+            items: [
+              { id: "a", text: "In Line with Text", match: "An icon or signature that moves with the text" },
+              { id: "b", text: "Square", match: "A photo beside a paragraph" },
+              { id: "c", text: "Top and Bottom", match: "A wide chart that needs its own row" },
+              { id: "d", text: "Behind Text", match: "A watermark or background graphic" },
+              { id: "e", text: "In Front of Text", match: "An arrow placed over a screenshot" },
+            ],
+            explanation: "In Line with Text treats the picture like one big letter. All the other modes let it float, and text flows around it.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -466,6 +485,25 @@ export const wordModule3Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Fix the picture",
+            prompt: "Match each problem to the button that fixes it.",
+            items: [
+              { id: "a", text: "The photo is too dark or slightly blurry", match: "Corrections" },
+              { id: "b", text: "The colors look too cold or too strong", match: "Color" },
+              { id: "c", text: "You need a faint picture behind the text", match: "Transparency" },
+              { id: "d", text: "Part of the photo doesn't belong", match: "Crop" },
+              { id: "e", text: "The document file is too large to email", match: "Compress Pictures" },
+            ],
+            explanation: "Cropping removes what doesn't belong. Compressing makes the file smaller after you have finished cropping.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -667,6 +705,25 @@ export const wordModule3Lessons: Lesson[] = [
             text: "Lines and arrows from the Shapes gallery can snap to a shape. As you start or end a line on a shape, small gray connection points appear on its edges. Release on one of them and the line stays connected when you move the shape. Connected lines are what keep a flowchart tidy when you rearrange it."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Read a flowchart",
+            prompt: "Match each flowchart shape to what it means.",
+            items: [
+              { id: "a", text: "Rectangle", match: "A step or action" },
+              { id: "b", text: "Diamond", match: "A decision with branches" },
+              { id: "c", text: "Rounded rectangle or oval", match: "The start or end point" },
+              { id: "d", text: "Arrow", match: "The flow from one step to the next" },
+              { id: "e", text: "Parallelogram", match: "An input or output, such as a form" },
+            ],
+            explanation: "Use the same shape for the same meaning every time, so anyone reading the chart knows how to follow it.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -878,6 +935,24 @@ export const wordModule3Lessons: Lesson[] = [
             text: "Screen readers may read floating text boxes out of order, or skip them. If a text box holds something every reader needs, such as an emergency phone number, also include that information in the main text. Run Review › Check Accessibility before you share the document; it flags objects that are not in line with text."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Text box or something else?",
+            prompt: "Match what you want to the right tool.",
+            items: [
+              { id: "a", text: "A pull quote or sidebar", match: "A text box" },
+              { id: "b", text: "Rows and columns of data", match: "A table" },
+              { id: "c", text: "An indented quotation", match: "A paragraph with indents" },
+              { id: "d", text: "A label on top of a screenshot", match: "A text box set to In Front of Text" },
+            ],
+            explanation: "A text box takes text out of the normal reading order. Use one only when the text truly needs to sit apart from the rest.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -1108,6 +1183,24 @@ export const wordModule3Lessons: Lesson[] = [
             text: "The objects now move, resize and copy as one. You can still click inside the group to select and format a single member. To separate them, select the group and choose Group › Ungroup."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Line up three logos",
+            prompt: "Put the steps in order to line up three logos and keep them together.",
+            items: [
+              { id: "a", text: "Click the first logo, then Shift+click the other two" },
+              { id: "b", text: "Choose Align > Align Middle" },
+              { id: "c", text: "Choose Align > Distribute Horizontally" },
+              { id: "d", text: "Choose Group so they move as one object" },
+            ],
+            explanation: "Select everything first, align it, space it evenly, then group it so a later move can't knock it out of line.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

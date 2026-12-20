@@ -105,6 +105,28 @@ export const powerpointModule7Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Table on a slide or not?",
+            prompt: "Sort each set of figures.",
+            buckets: [
+              { id: "slide", label: "A simple table on the slide" },
+              { id: "handout", label: "A handout or a chart instead" },
+            ],
+            items: [
+              { id: "a", text: "Three clinics and their visit counts this month", bucket: "slide" },
+              { id: "b", text: "Twelve months of figures for eight departments", bucket: "handout" },
+              { id: "c", text: "A trend in visits over two years", bucket: "handout" },
+              { id: "d", text: "Two plans compared on four features", bucket: "slide" },
+            ],
+            explanation: "Most tables don't belong on a slide. Keep slide tables small, and put large data in a handout or turn it into a chart.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -314,6 +336,24 @@ export const powerpointModule7Lessons: Lesson[] = [
             text: "If the numbers change, click Edit Data and type the new values; the chart redraws. If you paste a chart from Excel and choose a linked paste option, Chart Design › Refresh Data pulls in changes from the workbook."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the chart for the room",
+            prompt: "Match each question to the best chart type.",
+            items: [
+              { id: "a", text: "Which clinic is busiest?", match: "Column or bar" },
+              { id: "b", text: "How did visits change over the year?", match: "Line" },
+              { id: "c", text: "What share of patients use each insurance type?", match: "Pie, five or fewer slices" },
+              { id: "d", text: "Do longer waits go with lower ratings?", match: "Scatter" },
+            ],
+            explanation: "A presentation chart needs to be simpler than a report chart: one message, large labels, and no clutter.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -581,6 +621,25 @@ export const powerpointModule7Lessons: Lesson[] = [
             text: "SmartArt shapes shrink their text to fit, so a diagram with long sentences in each box becomes unreadable. Keep the words in each shape short. If the items have no real relationship, a simple list is clearer. Convert › Convert to Text, on the SmartArt Design tab, turns a graphic back into a list."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the SmartArt category",
+            prompt: "Match each content type to the SmartArt category.",
+            items: [
+              { id: "a", text: "Steps in a workflow", match: "Process" },
+              { id: "b", text: "A process that returns to its start", match: "Cycle" },
+              { id: "c", text: "An org chart", match: "Hierarchy" },
+              { id: "d", text: "Items in four quadrants", match: "Matrix" },
+              { id: "e", text: "Levels that build on each other", match: "Pyramid" },
+            ],
+            explanation: "SmartArt only helps when the shape means something. If the items have no order or relationship, a plain list works better.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

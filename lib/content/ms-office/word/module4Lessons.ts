@@ -160,6 +160,30 @@ export const wordModule4Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Where does it go?",
+            prompt: "Sort each item by where it usually belongs on a multi-page report.",
+            buckets: [
+              { id: "head", label: "Header" },
+              { id: "foot", label: "Footer" },
+              { id: "body", label: "Body of the page" },
+            ],
+            items: [
+              { id: "a", text: "The practice name and report title", bucket: "head" },
+              { id: "b", text: "Page 3 of 12", bucket: "foot" },
+              { id: "c", text: "The paragraph explaining this month's results", bucket: "body" },
+              { id: "d", text: "Confidential: internal use only", bucket: "foot" },
+              { id: "e", text: "The table of appointment counts", bucket: "body" },
+            ],
+            explanation: "Headers and footers repeat on every page, so they hold the information that shows where a printed page came from.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -426,6 +450,24 @@ export const wordModule4Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "What does each markup view show?",
+            prompt: "Match each markup view to what you see on screen.",
+            items: [
+              { id: "a", text: "Simple Markup", match: "Clean text with change bars in the margin" },
+              { id: "b", text: "All Markup", match: "Every insertion, deletion and comment" },
+              { id: "c", text: "No Markup", match: "The document as if every change were accepted" },
+              { id: "d", text: "Original", match: "The document before any edits" },
+            ],
+            explanation: "Changing the view does not remove anything. Every tracked change stays in the file until someone accepts or rejects it.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -602,6 +644,29 @@ export const wordModule4Lessons: Lesson[] = [
             text: "Previous and Next in the Comments group jump from one comment to the next without scrolling. Show Comments switches between contextual view, where comment cards sit in the margin beside their text, and list view, which shows every comment in a pane."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Comment or edit?",
+            prompt: "Sort each reaction to a coworker's draft.",
+            buckets: [
+              { id: "comment", label: "Leave a comment" },
+              { id: "edit", label: "Make the edit (with Track Changes on)" },
+            ],
+            items: [
+              { id: "a", text: "A typo in the second paragraph", bucket: "edit" },
+              { id: "b", text: "You think a whole section should be cut, but it's their call", bucket: "comment" },
+              { id: "c", text: "You need the author to confirm a date you can't check", bucket: "comment" },
+              { id: "d", text: "A missing period at the end of a sentence", bucket: "edit" },
+              { id: "e", text: "You want to ask a teammate to check a figure", bucket: "comment" },
+            ],
+            explanation: "Fix small, certain errors yourself. Use a comment for questions and for anything that is the author's decision.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

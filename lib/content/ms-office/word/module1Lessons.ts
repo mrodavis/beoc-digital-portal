@@ -316,6 +316,25 @@ export const wordModule1Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Find your way around Word",
+            prompt: "Match each part of the Word window to what you use it for.",
+            items: [
+              { id: "a", text: "Ribbon", match: "Tabs of commands grouped by task" },
+              { id: "b", text: "Quick Access Toolbar", match: "A short row of commands you choose yourself" },
+              { id: "c", text: "Backstage view", match: "Saving, printing and sharing the file (behind the File tab)" },
+              { id: "d", text: "Status bar", match: "Page count, word count and view buttons" },
+              { id: "e", text: "Search box", match: "Typing what you want to do when you can't find a command" },
+            ],
+            explanation: "If you can't find a command, type it into the Search box (Alt+Q). The Ribbon is for working on the text, and Backstage view is for working on the file.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -535,6 +554,29 @@ export const wordModule1Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Where should it be saved?",
+            prompt: "Sort each file by where it belongs.",
+            buckets: [
+              { id: "cloud", label: "OneDrive or SharePoint" },
+              { id: "approved", label: "The practice's approved system only" },
+              { id: "local", label: "Your local drive" },
+            ],
+            items: [
+              { id: "a", text: "A draft you will finish on your laptop at home", bucket: "cloud" },
+              { id: "b", text: "A schedule a coworker needs to edit with you", bucket: "cloud" },
+              { id: "c", text: "A letter that includes a patient's diagnosis", bucket: "approved" },
+              { id: "d", text: "A large video file you are only testing", bucket: "local" },
+            ],
+            explanation: "OneDrive follows you to any device and makes AutoSave and co-authoring possible. Patient information belongs only in the systems the practice has approved.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -731,6 +773,24 @@ export const wordModule1Lessons: Lesson[] = [
             text: "Before converting a file other people use, ask whether anyone still relies on very old software. Nearly every current device opens .docx, but converting a shared form without warning can surprise the person who maintains it."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Start from the right place",
+            prompt: "Match each situation to what you should do.",
+            items: [
+              { id: "a", text: "You write the same kind of letter every week", match: "Start from a template (.dotx)" },
+              { id: "b", text: "You open an old .doc file and see Compatibility Mode", match: "Convert it to the current format" },
+              { id: "c", text: "You open the same file every morning", match: "Pin it to the top of the Recent list" },
+              { id: "d", text: "You need a one-time document with no set layout", match: "Start a blank document" },
+            ],
+            explanation: "A template gives you a fresh copy each time and leaves the original untouched. Pinning keeps a file at the top of Recent so you don't have to look for it.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -1039,6 +1099,25 @@ export const wordModule1Lessons: Lesson[] = [
             takeaway: "Save As before you edit, name for retrieval, and send the format that matches the purpose. The habit costs ten seconds and prevents the errors that are hardest to walk back."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the right file type",
+            prompt: "Match each situation to the file type you would save as.",
+            items: [
+              { id: "a", text: "You or others will keep editing the file", match: ".docx" },
+              { id: "b", text: "The document is final and must look the same everywhere", match: ".pdf" },
+              { id: "c", text: "You want a reusable starting point", match: ".dotx" },
+              { id: "d", text: "You need words only, with no formatting", match: ".txt" },
+              { id: "e", text: "A recipient's program cannot open .docx", match: ".rtf" },
+            ],
+            explanation: ".docx is for files still being written. Send a .pdf when it is final, so nobody can change it and it looks the same on every screen.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

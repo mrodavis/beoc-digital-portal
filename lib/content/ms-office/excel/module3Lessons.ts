@@ -135,6 +135,25 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Total three months on a summary sheet",
+            prompt: "Put the steps in order to build a quarterly total from three monthly sheets.",
+            items: [
+              { id: "a", text: "Name the sheet tabs January, February and March" },
+              { id: "b", text: "Insert a new sheet and name it Summary" },
+              { id: "c", text: "In Summary, click the cell for the total and type =SUM(" },
+              { id: "d", text: "Click the January tab, hold Shift, click the March tab, then click the cell to total" },
+              { id: "e", text: "Press Enter" },
+            ],
+            explanation: "Grouping sheets in a formula (January:March!B5) adds the same cell across every sheet in between.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -317,6 +336,24 @@ export const excelModule3Lessons: Lesson[] = [
             text: "Find and Replace fixes text that is consistently wrong. It is not good at messy data, such as names typed in five different ways or extra spaces at the end of entries. For those, the cleanup functions such as TRIM and PROPER, Flash Fill, or a drop-down list made with data validation work better, and data validation stops the mess from coming back."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Search with options",
+            prompt: "Match each Find and Replace option to what it does.",
+            items: [
+              { id: "a", text: "Within: Workbook", match: "Searches every sheet, not just this one" },
+              { id: "b", text: "Look in: Values", match: "Searches the results you see, not the formulas" },
+              { id: "c", text: "Match case", match: "Matches capital and small letters exactly" },
+              { id: "d", text: "Match entire cell contents", match: "Finds only cells that contain exactly what you typed" },
+            ],
+            explanation: "Replace All can reach formulas and other sheets. Click Find All first and check the list before replacing.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -510,6 +547,25 @@ export const excelModule3Lessons: Lesson[] = [
             text: "Validation only checks new entries. To find existing values that break the rule, go to Data › Data Validation › Circle Invalid Data. Excel draws red circles around them. Clear Validation Circles removes the circles once you have fixed the values."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Stop mistakes before they are typed",
+            prompt: "Match each data validation setting to a column it suits.",
+            items: [
+              { id: "a", text: "Whole number between 1 and 100", match: "Quantity ordered" },
+              { id: "b", text: "List", match: "Department, chosen from a drop-down" },
+              { id: "c", text: "Date within a range", match: "Appointment date in this year" },
+              { id: "d", text: "Text length of exactly 5", match: "ZIP code" },
+              { id: "e", text: "Decimal", match: "Unit price" },
+            ],
+            explanation: "Spell check can't tell whether a number is wrong. Data validation stops a bad entry before anyone types it.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -736,6 +792,24 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Make the sheet print well",
+            prompt: "Match each problem to the setting that fixes it.",
+            items: [
+              { id: "a", text: "Only part of the sheet should print", match: "Print Area > Set Print Area" },
+              { id: "b", text: "The header row disappears after page 1", match: "Print Titles > Rows to repeat at top" },
+              { id: "c", text: "One column spills onto its own page", match: "Scaling: Fit All Columns on One Page" },
+              { id: "d", text: "The sheet is wide, with many columns", match: "Landscape orientation" },
+            ],
+            explanation: "Spreadsheets print badly by default. Check Print Preview, then fix the print area, the titles and the scaling.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -933,6 +1007,29 @@ export const excelModule3Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Comment or note?",
+            prompt: "Sort each feature by which tool it belongs to.",
+            buckets: [
+              { id: "comment", label: "Comment" },
+              { id: "note", label: "Note" },
+            ],
+            items: [
+              { id: "a", text: "A threaded conversation with replies", bucket: "comment" },
+              { id: "b", text: "A sticky note that explains a cell", bucket: "note" },
+              { id: "c", text: "Can be resolved when the question is answered", bucket: "comment" },
+              { id: "d", text: "Marked by a red triangle in the corner of the cell", bucket: "note" },
+              { id: "e", text: "Use @ to mention a coworker", bucket: "comment" },
+            ],
+            explanation: "Use a comment to ask or answer a question. Use a note to leave a lasting explanation on a cell.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -1117,6 +1214,25 @@ export const excelModule3Lessons: Lesson[] = [
             text: "File › Info › Protect Workbook › Mark as Final makes the workbook read-only and shows a bar telling readers it is finished. Anyone can click Edit Anyway, so it is a signal, not a lock."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Protect a budget before sharing it",
+            prompt: "Put the steps in order to protect the formulas but leave the input cells editable.",
+            items: [
+              { id: "a", text: "Run File > Info > Check for Issues > Inspect Document" },
+              { id: "b", text: "Select the input cells and turn off Locked in Format Cells > Protection" },
+              { id: "c", text: "Review > Protect Sheet, and allow selecting unlocked cells" },
+              { id: "d", text: "Test it: try to type over a formula cell" },
+              { id: "e", text: "Save and share the workbook" },
+            ],
+            explanation: "Every cell is Locked by default, but locking only takes effect when the sheet is protected. Unlock the input cells first.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

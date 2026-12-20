@@ -191,7 +191,26 @@ export const excelModule8Lessons: Lesson[] = [
             ]
           }
         ]
-      }
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "One formula, many answers",
+            prompt: "Match each function to what it returns.",
+            items: [
+              { id: "a", text: "FILTER", match: "Only the rows that meet a condition" },
+              { id: "b", text: "SORT", match: "A range sorted by a column you choose" },
+              { id: "c", text: "UNIQUE", match: "The distinct values in a range" },
+              { id: "d", text: "SEQUENCE", match: "A list of numbers, such as 1 to 12" },
+              { id: "e", text: "XLOOKUP", match: "A matching value from another range, exact by default" },
+            ],
+            explanation: "A dynamic array spills into the cells below. If something is in the way, you'll see #SPILL!",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -329,7 +348,30 @@ export const excelModule8Lessons: Lesson[] = [
             ]
           }
         ]
-      }
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Geography or Stocks?",
+            prompt: "Sort each value by the linked data type that fits it.",
+            buckets: [
+              { id: "geo", label: "Geography" },
+              { id: "stock", label: "Stocks" },
+            ],
+            items: [
+              { id: "a", text: "Brooklyn", bucket: "geo" },
+              { id: "b", text: "A company's ticker symbol", bucket: "stock" },
+              { id: "c", text: "New York State", bucket: "geo" },
+              { id: "d", text: "An index fund", bucket: "stock" },
+              { id: "e", text: "Canada", bucket: "geo" },
+            ],
+            explanation: "Linked data types connect a cell to online data. Check that Excel matched the right place or company before you rely on it.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -488,7 +530,30 @@ export const excelModule8Lessons: Lesson[] = [
             ]
           }
         ]
-      }
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "What does it need?",
+            prompt: "Sort each feature by what it requires.",
+            buckets: [
+              { id: "cloud", label: "File in OneDrive or SharePoint" },
+              { id: "any", label: "Works in any workbook" },
+            ],
+            items: [
+              { id: "a", text: "AutoSave", bucket: "cloud" },
+              { id: "b", text: "Co-authoring", bucket: "cloud" },
+              { id: "c", text: "Version History", bucket: "cloud" },
+              { id: "d", text: "Threaded comments", bucket: "any" },
+              { id: "e", text: "Pen and highlighter", bucket: "any" },
+            ],
+            explanation: "Most collaboration features depend on the file being saved in the cloud. Save to OneDrive or SharePoint before you share.",
+          },
+        ],
+      },
     ],
     challenge: [
       {

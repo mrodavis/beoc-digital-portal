@@ -202,6 +202,24 @@ export const wordModule7Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Kinds of styles",
+            prompt: "Match each style type to what it applies to.",
+            items: [
+              { id: "a", text: "Paragraph style", match: "The whole paragraph, including spacing" },
+              { id: "b", text: "Character style", match: "Only the selected characters" },
+              { id: "c", text: "Linked style", match: "Either one, depending on what you select" },
+              { id: "d", text: "Table style", match: "A whole table's borders, shading and banding" },
+            ],
+            explanation: "Heading styles do more than change the look: they build the Navigation pane and the table of contents.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -399,6 +417,24 @@ export const wordModule7Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Read the Modify Style dialog",
+            prompt: "Match each setting to what it means.",
+            items: [
+              { id: "a", text: "Style based on", match: "The style this one starts from" },
+              { id: "b", text: "Style for following paragraph", match: "The style the next paragraph gets when you press Enter" },
+              { id: "c", text: "Automatically update", match: "Changes the style every time you format a paragraph that uses it" },
+              { id: "d", text: "Only in this document", match: "Keeps the change out of your other documents" },
+            ],
+            explanation: "Leave Automatically update off. Otherwise one quick format change can change every paragraph that uses the style.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -556,6 +592,29 @@ export const wordModule7Lessons: Lesson[] = [
             text: "Your style set appears in the Custom section at the top of the gallery, in every document. To make it the starting look for all new documents, click Set as Default in the Document Formatting group, but only on your own computer."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "What does a style set change?",
+            prompt: "Sort each item by whether a style set changes it.",
+            buckets: [
+              { id: "yes", label: "Changes with the style set" },
+              { id: "no", label: "Stays the same" },
+            ],
+            items: [
+              { id: "a", text: "The look of every Heading 1", bucket: "yes" },
+              { id: "b", text: "The spacing of body paragraphs", bucket: "yes" },
+              { id: "c", text: "The words you typed", bucket: "no" },
+              { id: "d", text: "Text you formatted by hand instead of with a style", bucket: "no" },
+              { id: "e", text: "The look of the Title style", bucket: "yes" },
+            ],
+            explanation: "A style set restyles everything that uses styles. Text you formatted by hand keeps its formatting, which is one more reason to use styles.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -735,6 +794,23 @@ export const wordModule7Lessons: Lesson[] = [
             text: "The saved theme appears in the Custom section of the Themes gallery in Word, Excel and PowerPoint. Share the .thmx file with coworkers so everyone's documents match. Themes › Reset to Theme from Template returns to the original theme."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "What does a theme control?",
+            prompt: "Match each part of a theme to what it controls.",
+            items: [
+              { id: "a", text: "Theme colors", match: "The palette used by headings, tables and charts" },
+              { id: "b", text: "Theme fonts", match: "One font for headings and one for body text" },
+              { id: "c", text: "Theme effects", match: "Shadows, outlines and other looks for shapes" },
+            ],
+            explanation: "Choose colors from the theme palette, not fixed colors, so the whole document changes together when the theme changes.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -944,6 +1020,25 @@ export const wordModule7Lessons: Lesson[] = [
             text: "Go to References › Table of Contents › Remove Table of Contents."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Build a table of contents",
+            prompt: "Put the steps in order.",
+            items: [
+              { id: "a", text: "Apply Heading 1 and Heading 2 styles to the headings" },
+              { id: "b", text: "Place the cursor where the table of contents should go" },
+              { id: "c", text: "References > Table of Contents and pick a style" },
+              { id: "d", text: "Edit the document" },
+              { id: "e", text: "Click Update Table and choose Update entire table" },
+            ],
+            explanation: "The table of contents is built from heading styles, so the styles must come first. Update it after every round of edits.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",

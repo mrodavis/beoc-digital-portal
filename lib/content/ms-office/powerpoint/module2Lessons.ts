@@ -166,6 +166,24 @@ export const powerpointModule2Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Where does it go?",
+            prompt: "Match each piece of content to where it belongs.",
+            items: [
+              { id: "a", text: "The single point of the slide", match: "On the slide, as a short phrase" },
+              { id: "b", text: "Your supporting explanation", match: "The notes pane" },
+              { id: "c", text: "Detailed figures and tables", match: "A handout" },
+              { id: "d", text: "The source of a statistic", match: "A small line on the slide" },
+            ],
+            explanation: "The slide supports what you say. The detail goes in your notes or a handout, so the audience listens instead of reading.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -318,6 +336,30 @@ export const powerpointModule2Lessons: Lesson[] = [
             text: "A list of steps, a cycle or a hierarchy often reads better as a diagram. Select the list and click Convert to SmartArt in the Paragraph group, then point at the designs to preview them. Each first-level item becomes a shape; second-level items go inside or beside it. The Using SmartArt lesson covers SmartArt in detail."
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Bullets, numbers or a diagram?",
+            prompt: "Sort each piece of content by the best way to show it.",
+            buckets: [
+              { id: "bul", label: "Bulleted list" },
+              { id: "num", label: "Numbered list" },
+              { id: "diag", label: "Diagram (SmartArt)" },
+            ],
+            items: [
+              { id: "a", text: "Three benefits of a new patient portal, in no order", bucket: "bul" },
+              { id: "b", text: "The steps to check in a patient, in order", bucket: "num" },
+              { id: "c", text: "A cycle that repeats every month", bucket: "diag" },
+              { id: "d", text: "The ranked top three priorities for the year", bucket: "num" },
+              { id: "e", text: "Who reports to whom in the office", bucket: "diag" },
+            ],
+            explanation: "Use numbers when order matters, bullets when it doesn't, and a diagram when the shape itself shows the relationship.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
@@ -479,6 +521,23 @@ export const powerpointModule2Lessons: Lesson[] = [
         ]
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Space for the back row",
+            prompt: "Match each setting to a comfortable starting point.",
+            items: [
+              { id: "a", text: "Line spacing inside a bullet", match: "1.0 to 1.2" },
+              { id: "b", text: "Space after each bullet", match: "6 to 12 points" },
+              { id: "c", text: "Number of bullet levels", match: "One or two" },
+            ],
+            explanation: "White space is what makes a slide readable from the back of the room. Add space between bullets instead of pressing Enter twice.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -619,6 +678,25 @@ export const powerpointModule2Lessons: Lesson[] = [
             ]
           }
         ]
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Rename a clinic across the whole deck",
+            prompt: "Put the steps in order to change \"Eastside Clinic\" to \"Harbor Health Center\" everywhere.",
+            items: [
+              { id: "a", text: "Home > Replace" },
+              { id: "b", text: "Type Eastside Clinic in Find what" },
+              { id: "c", text: "Type Harbor Health Center in Replace with" },
+              { id: "d", text: "Check Match case" },
+              { id: "e", text: "Click Replace All, then page through the slides to check for overflow" },
+            ],
+            explanation: "A longer name can push text out of its placeholder. Check each slide after a Replace All.",
+          },
+        ],
       },
       {
         heading: "Knowledge Check",
