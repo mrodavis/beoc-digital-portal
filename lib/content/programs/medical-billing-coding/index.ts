@@ -8,6 +8,12 @@ import { module6Lessons } from "./module6Lessons";
 import { module7Lessons } from "./module7Lessons";
 import { module8Lessons } from "./module8Lessons";
 import { module9Lessons } from "./module9Lessons";
+import { module3PracticeLessons } from "./module3PracticeLessons";
+import { module4PracticeLessons } from "./module4PracticeLessons";
+import { module5PracticeLessons } from "./module5PracticeLessons";
+import { module6PracticeLessons } from "./module6PracticeLessons";
+import { module9ExtraLessons } from "./module9ExtraLessons";
+import { module10Lessons } from "./module10Lessons";
 
 export const medicalBillingCoding: Program = {
   slug: "medical-billing-coding",
@@ -35,6 +41,8 @@ export const medicalBillingCoding: Program = {
     "Apply HIPAA's minimum necessary standard, and recognize the line between error and fraud",
     "Read a revenue cycle job posting, match your skills to it, and present them in a resume, cover letter, LinkedIn profile, and interview",
     "Work an Aged Trial Balance in Excel: sort, filter, summarize, and chart who owes what",
+    "Read an insurance card into a clean registration, and calculate what a patient owes",
+    "Work a Discharged Not Final Billed report and route each hold to the department that can clear it",
   ],
   careerRoles: [
     "Medical biller",
@@ -115,14 +123,15 @@ export const medicalBillingCoding: Program = {
       emoji: "🩺",
       description:
         "The structure of a diagnosis code, the two-step lookup the guidelines require, and the conventions that decide which codes may be reported together.",
-      lessons: module3Lessons,
+      lessons: [...module3Lessons, ...module3PracticeLessons],
       level: "Intermediate",
-      estimatedMinutes: 48,
+      estimatedMinutes: 78,
       whatYoullLearn: [
         "The character structure of an ICD-10-CM code and what each position carries",
         "The placeholder X and the 7th character extensions for injuries",
         "Why the Alphabetic Index must always be confirmed in the Tabular List",
         "Excludes1 versus Excludes2, sequencing, and the signs-and-symptoms rule",
+        "Coding real outpatient notes, including uncertain diagnoses and Z codes",
       ],
       scenario:
         "You submit S52.5 for a healing wrist fracture and the claim is rejected as an invalid code. Your reading of the chart was right; the code was a category header missing the characters that say which wrist, what kind of fracture, and which encounter this is. Learning the structure is what prevents that rejection.",
@@ -135,14 +144,15 @@ export const medicalBillingCoding: Program = {
       emoji: "🔢",
       description:
         "Code what the provider did: CPT structure and categories, office visit level selection under the current rules, and the modifiers that keep legitimate claims from being denied.",
-      lessons: module4Lessons,
+      lessons: [...module4Lessons, ...module4PracticeLessons],
       level: "Intermediate",
-      estimatedMinutes: 72,
+      estimatedMinutes: 102,
       whatYoullLearn: [
         "CPT structure, its three categories, and how it differs from HCPCS Level II",
         "Selecting an office visit level by medical decision making or by total time",
         "The new versus established patient rule and why it affects payment",
         "Modifiers 25 and 59, the two most misused codes in the field",
+        "Linking every procedure to the diagnosis that supports it",
       ],
       scenario:
         "The diagnosis code says the patient has osteoarthritis of the left knee. That explains why care was needed and says nothing about what the provider did — the examination, the injection, the X-ray. Twenty-two of the day's twenty-four encounters are office visits, and each needs a level that the documentation actually supports.",
@@ -154,14 +164,17 @@ export const medicalBillingCoding: Program = {
       emoji: "🛡️",
       description:
         "Do the front-end work that prevents most denials, and understand how payers decide what to pay.",
-      lessons: module5Lessons,
+      lessons: [...module5Lessons, ...module5PracticeLessons],
       level: "Intermediate",
-      estimatedMinutes: 46,
+      estimatedMinutes: 128,
       whatYoullLearn: [
         "What an eligibility verification confirms, and what it does not",
         "The difference between coverage, authorization, and medical necessity",
         "Using an ABN and modifier GA for Medicare services that may not be covered",
         "Fee schedules, RBRVS, and why timely filing limits are absolute",
+        "Plan types, government programs, and calculating what the patient owes",
+        "Reading an insurance card into a clean registration",
+        "Choosing between a referral and a prior authorization, and working the workflow",
       ],
       scenario:
         "In Module 1 you found that 112 of last month's 138 denials originated before the patient was ever seen. Every one was preventable in the ninety seconds before the appointment. Meanwhile the same office visit code pays $186 from one payer, $142 from another, and $109 from Medicaid.",
@@ -173,14 +186,15 @@ export const medicalBillingCoding: Program = {
       emoji: "📤",
       description:
         "Build a clean claim, understand the fields that cause rejections, and follow it through adjudication to a correctly posted payment.",
-      lessons: module6Lessons,
+      lessons: [...module6Lessons, ...module6PracticeLessons],
       level: "Intermediate",
-      estimatedMinutes: 46,
+      estimatedMinutes: 74,
       whatYoullLearn: [
         "The CMS-1500, the 837P transaction, and the fields that most often reject",
         "The difference between a rejection and a denial, and why it changes what you do",
         "What claim scrubbing catches and why it pays for itself",
         "Reading a remittance and posting payment, adjustment, and patient responsibility",
+        "Tracing one visit through every step of the revenue cycle",
       ],
       scenario:
         "Twelve claims come back the same afternoon, before any payer looked at them clinically — invalid subscriber ID, missing NPI, a diagnosis pointer referencing a diagnosis not on the claim. None are coding problems. All twelve were preventable.",
@@ -230,18 +244,37 @@ export const medicalBillingCoding: Program = {
       emoji: "🚀",
       description:
         "The Revenue Cycle Playbook for the NYC healthcare market: map the employers, decode a real job description, build your resume, cover letter, and LinkedIn profile, work an Aged Trial Balance in Excel, and run your interviews and job search like a campaign.",
-      lessons: module9Lessons,
+      lessons: [...module9Lessons, ...module9ExtraLessons],
       level: "Intermediate",
-      estimatedMinutes: 270,
+      estimatedMinutes: 305,
       whatYoullLearn: [
         "Where Medical Billing graduates get hired in NYC, and how to get a foot in the door",
         "Decoding a Revenue Cycle Specialist job description into a Candidate Alignment Scorecard",
         "A one-page resume, a tailored cover letter, and a recruiter-ready LinkedIn profile",
         "Working the A/R aging report from the EHR Simulator in Excel",
+        "Working a hospital Discharged Not Final Billed (DNFB) report in Excel",
         "The Interview Journey Map, mock interviews, and a weekly job search system",
       ],
       scenario:
         "You finished your Medical Billing training and want a revenue cycle job. Hospitals are hard to get into, every posting reads like a legal document, and you have sent applications that went nowhere. This module turns the search into a plan: map the terrain, sharpen your materials, execute the campaign, and show you already understand the work.",
+    },
+    {
+      moduleNumber: 10,
+      moduleSlug: "module-10",
+      title: "Program Review & Practice Exam",
+      emoji: "📝",
+      description:
+        "Check yourself against every module, review the terms that show up on every exam, and take a 20-question ungraded practice exam with an explanation for every answer.",
+      lessons: module10Lessons,
+      level: "Intermediate",
+      estimatedMinutes: 70,
+      whatYoullLearn: [
+        "The skills and terms from Modules 1 to 8, on two pages",
+        "Exam-style questions across the whole program",
+        "Which lesson to go back to for every question you miss",
+      ],
+      scenario:
+        "Your certification exam, or your first billing interview, is coming up. You have eight modules behind you and no time to reread them all. This module shows you exactly where your gaps are.",
     },
   ],
 };
