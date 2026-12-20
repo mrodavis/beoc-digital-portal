@@ -1,3 +1,4 @@
+import { grammarLessons } from "./grammarLessons";
 import { Lesson } from "@/types/lesson";
 import { Program } from "@/types/program";
 
@@ -485,6 +486,24 @@ export const esol: Program = {
       ],
       scenario:
         "You tell a supervisor \"I can work Saturday\" when you meant it as an offer, and find yourself on the schedule. A week later an official letter arrives that you set aside — and the deadline was in paragraph four.",
+    },
+    {
+      moduleNumber: 3,
+      moduleSlug: "module-3",
+      title: "Grammar Basics for Work",
+      emoji: "✏️",
+      description:
+        "Short lessons on parts of speech, capitalization and punctuation, with examples from offices and clinics, so your notes and emails read clearly the first time.",
+      lessons: grammarLessons,
+      level: "Beginner",
+      estimatedMinutes: 68,
+      whatYoullLearn: [
+        "The eight parts of speech, and in, on and at for time and place",
+        "When to use a capital letter for names, titles, days, places and medicines",
+        "Periods, commas, apostrophes and colons, and how to fix a run-on sentence",
+      ],
+      scenario:
+        "Your note to a supervisor says \"The patient call. She need new appointment on Monday at morning.\" Everyone understands it, but it does not look professional, and a message to a busy nurse with no punctuation has to be read twice.",
     },
   ],
 };

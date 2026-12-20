@@ -1,0 +1,347 @@
+import { Lesson } from "@/types/lesson";
+
+/**
+ * Module 3: Grammar Basics for Work.
+ *
+ * Short grammar lessons for English learners, written with workplace and
+ * healthcare examples: parts of speech, capitalization and punctuation.
+ * Every name and workplace is invented. No class dates or due dates.
+ */
+
+const SENTENCE_SKILLS = "/eng0300/writing-lab/sentence-skills";
+
+export const grammarLessons: Lesson[] = [
+  /* ------------------------------------------------------------------ 1 */
+  {
+    slug: "parts-of-speech",
+    title: "Parts of Speech",
+    description:
+      "Learn the eight kinds of words in English, find each one in a real work sentence, and use them to fix common mistakes.",
+    duration: "24 min",
+    objectives: [
+      "Name the eight parts of speech",
+      "Find the noun, verb and adjective in a sentence",
+      "Choose the right pronoun",
+      "Use prepositions of time and place: in, on, at",
+    ],
+    sections: [
+      {
+        heading: "Every word has a job",
+        blocks: [
+          {
+            type: "scenario",
+            role: "You work at the front desk of a clinic.",
+            text: "You write a note for your supervisor: \"The patient call. She need new appointment on Monday at morning.\" Your supervisor understands, but the note does not look professional.",
+            task: "Know the job of each word, so your sentences are clear and correct.",
+          },
+          {
+            type: "table",
+            caption: "The eight parts of speech",
+            columns: ["Part", "Job", "Example in a sentence"],
+            rows: [
+              ["Noun", "A person, place, thing or idea", "The patient called the clinic."],
+              ["Pronoun", "Takes the place of a noun", "She called it this morning."],
+              ["Verb", "An action or a state", "She needs a new appointment."],
+              ["Adjective", "Describes a noun", "She needs a new appointment."],
+              ["Adverb", "Describes a verb, adjective or another adverb", "She called again quickly."],
+              ["Preposition", "Shows time, place or direction", "The appointment is on Monday at 9:00."],
+              ["Conjunction", "Joins words or sentences", "She called, and I booked her."],
+              ["Interjection", "Shows feeling", "Oh, I forgot the form!"],
+            ],
+          },
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Noun, verb or adjective?",
+            prompt: "Sort each word from this sentence: \"The busy nurse checked the patient's high blood pressure.\"",
+            buckets: [
+              { id: "n", label: "Noun" },
+              { id: "v", label: "Verb" },
+              { id: "a", label: "Adjective" },
+            ],
+            items: [
+              { id: "w1", text: "nurse", bucket: "n" },
+              { id: "w2", text: "checked", bucket: "v" },
+              { id: "w3", text: "busy", bucket: "a" },
+              { id: "w4", text: "pressure", bucket: "n" },
+              { id: "w5", text: "high", bucket: "a" },
+            ],
+            explanation: "\"Busy\" describes the nurse and \"high\" describes the pressure, so they are adjectives. \"Checked\" is the action.",
+          },
+        ],
+      },
+      {
+        heading: "Fix the note",
+        blocks: [
+          {
+            type: "table",
+            caption: "Common mistakes and fixes",
+            columns: ["You wrote", "Write this", "Why"],
+            rows: [
+              ["The patient call.", "The patient called.", "Past action: add -ed"],
+              ["She need", "She needs", "He, she and it take -s in the present"],
+              ["need new appointment", "needs a new appointment", "One countable thing needs \"a\" or \"an\""],
+              ["on Monday at morning", "on Monday morning", "Use \"on\" for days; \"in the morning\" alone"],
+            ],
+          },
+          {
+            type: "table",
+            caption: "In, on, at",
+            columns: ["Word", "Time", "Place"],
+            rows: [
+              ["in", "months, years, parts of the day: in May, in 2026, in the morning", "inside a space: in the waiting room"],
+              ["on", "days and dates: on Monday, on June 3", "a surface or street: on the desk, on Main Street"],
+              ["at", "clock times: at 9:00, at noon", "a specific point: at the front desk"],
+            ],
+          },
+          {
+            type: "knowledge-check",
+            question: "Choose the correct sentence.",
+            options: [
+              "The doctor see patients in Tuesday.",
+              "The doctor sees patients on Tuesday.",
+              "The doctor seeing patients at Tuesday.",
+              "The doctor see patients on Tuesday.",
+            ],
+            correctIndex: 1,
+            explanation: "\"The doctor\" is he or she, so the verb takes -s. Days use \"on.\"",
+            optionRationales: [
+              "Two errors: \"see\" and \"in.\"",
+              "Correct.",
+              "\"Seeing\" needs \"is,\" and days use \"on.\"",
+              "\"See\" needs -s.",
+            ],
+          },
+          {
+            type: "knowledge-check",
+            question: "\"Ms. Ruiz called. ___ wants to change ___ appointment.\"",
+            options: ["Her, she", "She, her", "She, she", "Her, her"],
+            correctIndex: 1,
+            explanation: "\"She\" is the subject. \"Her\" shows the appointment belongs to her.",
+            optionRationales: ["The subject must be \"she.\"", "Correct.", "Ownership uses \"her.\"", "The subject must be \"she.\""],
+          },
+        ],
+      },
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Rewrite the note from the scenario correctly. Then write three sentences about your own work or school day: one with \"in,\" one with \"on\" and one with \"at.\" Underline the verb in each sentence.",
+      },
+      {
+        type: "link",
+        href: SENTENCE_SKILLS,
+        label: "More practice: Sentence Skills",
+        description: "Short grammar warm-ups with instant feedback.",
+      },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ 2 */
+  {
+    slug: "capitalization",
+    title: "Capitalization",
+    description:
+      "Know when a word starts with a capital letter, especially names, titles, places, days and the names of medicines and companies.",
+    duration: "20 min",
+    objectives: [
+      "Capitalize the first word of a sentence and the word \"I\"",
+      "Capitalize names of people, places, companies, days and months",
+      "Capitalize a title before a name, but not alone",
+      "Write brand-name and generic medicines correctly",
+    ],
+    sections: [
+      {
+        heading: "Capital letters carry meaning",
+        blocks: [
+          {
+            type: "scenario",
+            role: "You are writing an email to a coworker.",
+            text: "You type: \"dr. patel will see mrs. lee on friday at brooklyn community clinic.\" Every word is spelled correctly, but the email looks careless, and it is harder to read.",
+            task: "Use capital letters the way English readers expect.",
+          },
+          {
+            type: "table",
+            caption: "Capitalize these",
+            columns: ["Rule", "Example"],
+            rows: [
+              ["The first word of a sentence", "Please call the patient."],
+              ["The word \"I\"", "I booked the appointment."],
+              ["Names of people", "Maria Lopez"],
+              ["A title before a name", "Dr. Patel, Ms. Lee"],
+              ["Days, months and holidays", "Friday, March, Labor Day"],
+              ["Places, streets and buildings", "Brooklyn, Main Street, Northstar Hospital"],
+              ["Companies and organizations", "Kestrel Health Plan"],
+              ["Languages and nationalities", "Spanish, Haitian, Bengali"],
+              ["Brand-name medicines", "Tylenol (the generic name, acetaminophen, is lowercase)"],
+            ],
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Do not capitalize a title when it is used alone: \"The doctor is running late,\" but \"Dr. Patel is running late.\" Seasons are lowercase too: spring, summer, fall, winter.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Capital or lowercase?",
+            prompt: "Sort each word as it would appear in the middle of a sentence.",
+            buckets: [
+              { id: "cap", label: "Capital letter" },
+              { id: "low", label: "Lowercase" },
+            ],
+            items: [
+              { id: "c1", text: "monday", bucket: "cap" },
+              { id: "c2", text: "doctor (alone, no name)", bucket: "low" },
+              { id: "c3", text: "spanish", bucket: "cap" },
+              { id: "c4", text: "winter", bucket: "low" },
+              { id: "c5", text: "brooklyn", bucket: "cap" },
+              { id: "c6", text: "acetaminophen", bucket: "low" },
+            ],
+            explanation: "Days, languages and places are always capitalized. Seasons, a title used alone and generic medicine names are lowercase.",
+          },
+          {
+            type: "knowledge-check",
+            question: "Which sentence is correct?",
+            options: [
+              "dr. Patel will see mrs. Lee on friday.",
+              "Dr. Patel will see Mrs. Lee on Friday.",
+              "Dr. patel Will see Mrs. lee on Friday.",
+              "DR. PATEL will see MRS. LEE on Friday.",
+            ],
+            correctIndex: 1,
+            explanation: "Titles before names, names and days are capitalized. Other words are not.",
+            optionRationales: ["Titles and the day need capitals.", "Correct.", "Names need capitals; \"will\" does not.", "All capitals reads like shouting."],
+          },
+        ],
+      },
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Fix the email from the scenario. Then write a short email (3 to 4 sentences) to a coworker about a meeting. Include a person's name with a title, a day, a month and a place.",
+      },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ 3 */
+  {
+    slug: "punctuation",
+    title: "Punctuation",
+    description:
+      "Use periods, question marks, commas, apostrophes and colons so your messages are clear and professional.",
+    duration: "24 min",
+    objectives: [
+      "End sentences with a period or a question mark",
+      "Use commas in lists, dates, addresses and after an introduction",
+      "Use apostrophes for ownership and contractions",
+      "Fix run-on sentences",
+    ],
+    sections: [
+      {
+        heading: "Small marks, big difference",
+        blocks: [
+          {
+            type: "scenario",
+            role: "You are leaving a written message for a nurse.",
+            text: "You write: \"patient in room 4 says shes dizzy her pressure is low call the doctor\" The nurse has to read it twice to understand it, and she is busy.",
+            task: "Punctuate so a busy reader understands the message the first time.",
+          },
+          {
+            type: "table",
+            caption: "The marks you will use most",
+            columns: ["Mark", "Use", "Example"],
+            rows: [
+              ["Period .", "Ends a statement", "The patient is in room 4."],
+              ["Question mark ?", "Ends a question", "Is the patient in room 4?"],
+              ["Comma ,", "Separates items in a list", "Bring your card, ID and medicine list."],
+              ["Comma ,", "After an introduction", "In the morning, she felt dizzy."],
+              ["Comma ,", "In dates and addresses", "June 3, 2026; Brooklyn, NY"],
+              ["Apostrophe '", "Ownership", "the patient's chart"],
+              ["Apostrophe '", "Contraction (two words joined)", "she's = she is; don't = do not"],
+              ["Colon :", "Before a list or a time", "Bring three things: your card, ID and list. 9:30"],
+            ],
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "\"Its\" and \"it's\" are different. \"It's\" means \"it is.\" \"Its\" shows ownership: \"The clinic changed its hours.\" If you can say \"it is,\" use the apostrophe.",
+          },
+        ],
+      },
+      {
+        heading: "Fix the run-on",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A run-on sentence joins two complete sentences with no punctuation. Fix it with a period, or with a comma and a joining word such as and, but or so.",
+          },
+          {
+            type: "table",
+            caption: "Three ways to fix a run-on",
+            columns: ["Run-on", "Fixed"],
+            rows: [
+              ["She is dizzy her pressure is low", "She is dizzy. Her pressure is low."],
+              ["She is dizzy her pressure is low", "She is dizzy, and her pressure is low."],
+              ["I called the patient he did not answer", "I called the patient, but he did not answer."],
+            ],
+          },
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Correct or not?",
+            prompt: "Sort each sentence.",
+            buckets: [
+              { id: "ok", label: "Correct" },
+              { id: "no", label: "Needs a fix" },
+            ],
+            items: [
+              { id: "p1", text: "The patient's daughter is here.", bucket: "ok" },
+              { id: "p2", text: "The patients daughter is here.", bucket: "no" },
+              { id: "p3", text: "Please bring your card, ID and medicine list.", bucket: "ok" },
+              { id: "p4", text: "I called the pharmacy they said it is ready.", bucket: "no" },
+              { id: "p5", text: "The clinic changed it's hours.", bucket: "no" },
+              { id: "p6", text: "Is the doctor in today?", bucket: "ok" },
+            ],
+            explanation: "\"Patients\" needs an apostrophe for ownership. The pharmacy sentence is a run-on. \"It's\" should be \"its\" because it shows ownership.",
+          },
+          {
+            type: "knowledge-check",
+            question: "Choose the correct message.",
+            options: [
+              "patient in room 4 says shes dizzy her pressure is low",
+              "Patient in room 4 says she's dizzy. Her pressure is low. Please call the doctor.",
+              "Patient, in room 4, says, shes dizzy, her pressure is low.",
+              "Patient in room 4 says she's dizzy her pressure is low please call the doctor",
+            ],
+            correctIndex: 1,
+            explanation: "Capital letters start each sentence, \"she's\" has its apostrophe, and periods separate the three ideas.",
+            optionRationales: [
+              "No capitals, no apostrophe, no end punctuation.",
+              "Correct.",
+              "Too many commas, and \"shes\" needs an apostrophe.",
+              "A run-on with no periods.",
+            ],
+          },
+        ],
+      },
+    ],
+    challenge: [
+      {
+        type: "paragraph",
+        text: "Rewrite the message from the scenario with correct punctuation. Then write a three-sentence message to a coworker that uses a list with commas, one apostrophe for ownership, and a question.",
+      },
+      {
+        type: "link",
+        href: SENTENCE_SKILLS,
+        label: "More practice: Sentence Skills",
+        description: "Short grammar warm-ups with instant feedback.",
+      },
+    ],
+  },
+];
