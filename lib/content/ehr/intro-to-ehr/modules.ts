@@ -8,6 +8,7 @@ import { module6Lessons } from "./module6Lessons";
 import { module7Lessons } from "./module7Lessons";
 import { module8Lessons } from "./module8Lessons";
 import { module9Lessons } from "./module9Lessons";
+import { excelRegistryLab } from "./excelRegistryLab";
 
 export type IntroToEHRModule = {
   moduleNumber: number;
@@ -144,14 +145,15 @@ export const introToEHRModules: IntroToEHRModule[] = [
     emoji: "🗄️",
     description:
       "Review core workflows, then explore how EHR databases support patient tracking, clinical administration, and financial management.",
-    lessons: module7Lessons,
+    lessons: [...module7Lessons.slice(0, 2), excelRegistryLab, ...module7Lessons.slice(2)],
     level: "Intermediate",
-    estimatedMinutes: 125,
+    estimatedMinutes: 170,
     whatYoullLearn: [
       "Consolidated review of patient workflow, revenue cycle, and CPOE",
       "How EHR systems function as clinical and financial databases",
       "Key financial metrics: Days in A/R, denial rate, clean claim rate",
       "How to use the EHR Simulator's schedule, census, and revenue work queue",
+      "Working a patient registry export in Excel: filter, sort and PivotTables",
     ],
     scenario:
       "Your administrator asks why the clinic's accounts receivable has been climbing for three months. You pull a Days in A/R report and identify that a specific payer is consistently taking 45+ days to pay. This module shows you how to find and interpret that data.",

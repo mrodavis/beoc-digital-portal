@@ -1,42 +1,8 @@
 import { Lesson } from "@/types/lesson";
+import { practiceMidtermLesson } from "./practiceExams";
 
 export const module5Lessons: Lesson[] = [
-  {
-    slug: "midterm-exam",
-    title: "Midterm Exam",
-    description:
-      "Assessment covering patient workflow, revenue cycle, ICD, CPT, and HCPCS coding concepts from Modules 1–4.",
-    objectives: [
-      "Demonstrate what you have learned in the first half of the course",
-    ],
-    duration: "80 min",
-    sections: [
-      {
-        heading: "Before you start",
-        blocks: [
-          {
-            type: "callout",
-            variant: "info",
-            text: "The midterm is administered through Brightspace. Read each question fully before answering — coding questions frequently turn on a single qualifier such as 'outpatient', 'same day', or 'documented'. Where a question gives you a scenario, decide what the documentation supports before you look at the options.",
-          },
-        ],
-      },
-      {
-        heading: "Exam Information",
-        blocks: [
-          {
-            type: "callout",
-            variant: "info",
-            text: "The midterm exam is taken in class on Brightspace. It includes multiple choice, true/false, and short answer sections covering all material from Modules 1–4.",
-          },
-          {
-            type: "paragraph",
-            text: "The midterm counts for 20% of your final grade. Make sure you have reviewed the Module 4 study materials and completed the EHR Simulator midterm skills review lab.",
-          },
-        ],
-      },
-    ],
-  },
+  practiceMidtermLesson,
   {
     slug: "patient-centered-care-and-cpoe-part-1",
     title: "Patient-Centered Medical Home, FQHC & CPOE Part 1",

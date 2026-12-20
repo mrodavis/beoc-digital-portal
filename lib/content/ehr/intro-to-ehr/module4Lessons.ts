@@ -212,6 +212,76 @@ export const module4Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Retrieval drill",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Which zone owns this step?",
+            prompt: "Sort each workflow step into the zone that owns it.",
+            buckets: [
+              { id: "front", label: "Front" },
+              { id: "middle", label: "Middle" },
+              { id: "back", label: "Back" },
+            ],
+            items: [
+              { id: "z1", text: "Eligibility verification", bucket: "front" },
+              { id: "z2", text: "Prior authorization", bucket: "front" },
+              { id: "z3", text: "Check-in and copay", bucket: "front" },
+              { id: "z4", text: "Clinical encounter and documentation", bucket: "middle" },
+              { id: "z5", text: "Coding", bucket: "back" },
+              { id: "z6", text: "Charge entry and claim submission", bucket: "back" },
+            ],
+            explanation:
+              "This follows the Module 1 workflow table. If you hesitated on any step, reread that table and say the eleven steps out loud in order.",
+          },
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "HCPCS Level II letters",
+            prompt: "Drag each category to its letter.",
+            items: [
+              { id: "h1", text: "A codes", match: "Transportation and medical and surgical supplies" },
+              { id: "h2", text: "E codes", match: "Durable medical equipment such as wheelchairs and crutches" },
+              { id: "h3", text: "J codes", match: "Drugs given other than by mouth" },
+              { id: "h4", text: "L codes", match: "Orthotics and prosthetics" },
+            ],
+            explanation: "E for equipment and J for injectable drugs come up on almost every exam.",
+          },
+          {
+            type: "knowledge-check",
+            question: "Modifier 25 attaches to which code?",
+            options: ["The procedure code", "The E/M (office visit) code", "The diagnosis code", "The HCPCS supply code"],
+            correctIndex: 1,
+            explanation: "Modifier 25 goes on the E/M code to show a significant, separately identifiable visit on the same day as a procedure.",
+            optionRationales: [
+              "Modifier 59 is the one that can go on a procedure code.",
+              "Correct.",
+              "Modifiers never attach to diagnosis codes.",
+              "Supplies do not take modifier 25.",
+            ],
+          },
+          {
+            type: "knowledge-check",
+            question: "Which is the best way to study for the midterm?",
+            options: [
+              "Reread every lesson",
+              "Close your notes, try to explain each topic, and review only where you hesitate",
+              "Memorize code numbers",
+              "Watch the videos at double speed",
+            ],
+            correctIndex: 1,
+            explanation: "Retrieval practice shows you what you actually know, so your study time goes where it is needed.",
+            optionRationales: [
+              "Rereading feels productive but rarely shows you your gaps.",
+              "Correct.",
+              "The exam tests reasoning about codes more than memorized numbers.",
+              "Speed does not help you retrieve.",
+            ],
+          },
+        ],
+      },
+      {
         heading: "Topics Covered on the Midterm",
         blocks: [
           {
@@ -228,7 +298,7 @@ export const module4Lessons: Lesson[] = [
           {
             type: "callout",
             variant: "success",
-            text: "The midterm includes multiple choice, true/false, and short answer questions. Review your notes, textbook chapters, and your EHR Simulator lab work, including each debrief.",
+            text: "The midterm includes multiple choice, true/false, and short answer questions. Review your notes, your EHR Simulator lab work and each debrief, then take the practice midterm in Module 5.",
           },
         ],
       },

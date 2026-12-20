@@ -1,42 +1,8 @@
 import { Lesson } from "@/types/lesson";
+import { practiceFinalLesson } from "./practiceExams";
 
 export const module9Lessons: Lesson[] = [
-  {
-    slug: "final-exam",
-    title: "Course Final Exam",
-    description:
-      "Cumulative assessment covering all course material including patient workflow, coding, compliance, CPOE, and EHR fundamentals.",
-    objectives: [
-      "Demonstrate command of the full course",
-    ],
-    duration: "80 min",
-    sections: [
-      {
-        heading: "Before you start",
-        blocks: [
-          {
-            type: "callout",
-            variant: "info",
-            text: "The final is administered through Brightspace. Coding questions frequently turn on a single qualifier — outpatient, same day, documented, established. Read the scenario and decide what the documentation supports before looking at the options.",
-          },
-        ],
-      },
-      {
-        heading: "Exam Information",
-        blocks: [
-          {
-            type: "callout",
-            variant: "info",
-            text: "The final exam is taken in class on Brightspace. It is cumulative and covers all material from Modules 1–8. It includes multiple choice, true/false, and short answer questions.",
-          },
-          {
-            type: "paragraph",
-            text: "The final exam counts for 20% of your final grade. Review all previous modules, your EHR Simulator lab notes and debriefs, and the midterm feedback from your instructor.",
-          },
-        ],
-      },
-    ],
-  },
+  practiceFinalLesson,
   {
     slug: "nha-cehrs-exam-prep",
     title: "NHA Certified EHR Specialist (CEHRS) Exam Preparation",
@@ -250,6 +216,54 @@ export const module9Lessons: Lesson[] = [
               "Receive feedback on your simulation performance",
               "Review CEHRS exam registration steps",
               "Course wrap-up and next steps discussion",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Self-check: can you do all seven?",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "The seven moves, in order",
+            prompt: "Put the workflow you just ran in order.",
+            items: [
+              { id: "w1", text: "Register the patient and enter demographics" },
+              { id: "w2", text: "Verify insurance and eligibility" },
+              { id: "w3", text: "Document the visit" },
+              { id: "w4", text: "Place the provider's orders" },
+              { id: "w5", text: "Code the encounter" },
+              { id: "w6", text: "Submit the claim" },
+              { id: "w7", text: "Post the payment" },
+            ],
+            explanation: "Each step depends on the one before it. A mistake early in the line shows up later as a rejection or a denial.",
+          },
+          {
+            type: "table",
+            caption: "Before you leave the course, check each one",
+            columns: ["I can", "Where it was practiced"],
+            rows: [
+              ["Find any patient using two identifiers", "Module 1 lab"],
+              ["Register a patient and review insurance", "Module 2 lab"],
+              ["Code an outpatient encounter and post a payment", "Module 3 lab"],
+              ["Enter and review provider orders", "Module 5 lab"],
+              ["Spot a documentation, privacy or compliance problem", "Module 6 lab"],
+              ["Pull and read a tracking or financial report", "Module 7 lab"],
+              ["Work a full case from arrival to payment", "Module 8 lab"],
+            ],
+          },
+          {
+            type: "knowledge-check",
+            question: "During your clean run, a claim is rejected for an invalid member ID. Where do you fix it?",
+            options: ["In the claim only", "In the patient's registration, then resubmit the claim", "In the coding screen", "You cannot fix a rejection"],
+            correctIndex: 1,
+            explanation: "Fix the source, so the next claim for this patient is right too. Then correct and resubmit the rejected claim.",
+            optionRationales: [
+              "Fixing only the claim leaves the bad ID in registration for the next visit.",
+              "Correct.",
+              "The member ID is not a coding field.",
+              "Rejections are corrected and resubmitted.",
             ],
           },
         ],

@@ -11,7 +11,7 @@ export const module7Lessons: Lesson[] = [
       "Trace a denial back to the phase that caused it",
       "Connect CPOE to the documentation that supports a claim",
     ],
-    duration: "20 min",
+    duration: "30 min",
     sections: [
       {
         heading: "Three phases, one cycle",
@@ -50,6 +50,65 @@ export const module7Lessons: Lesson[] = [
             type: "callout",
             variant: "info",
             text: "Denials surface at the back end, and many start at the front. When you group a month's denials by the phase that caused them rather than by the department that received them, the picture can change, and so can what you would fix.",
+          },
+        ],
+      },
+      {
+        heading: "Practice: place it in the cycle",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Front end, middle or back end?",
+            prompt: "Sort each activity into its revenue cycle phase.",
+            buckets: [
+              { id: "fe", label: "Front end (patient access)" },
+              { id: "mid", label: "Middle (HIM and coding)" },
+              { id: "be", label: "Back end (patient financial services)" },
+            ],
+            items: [
+              { id: "a1", text: "Verify eligibility the day before the visit", bucket: "fe" },
+              { id: "a2", text: "Obtain a prior authorization for an MRI", bucket: "fe" },
+              { id: "a3", text: "Collect the copay at check-in", bucket: "fe" },
+              { id: "a4", text: "Query the provider about an unclear diagnosis", bucket: "mid" },
+              { id: "a5", text: "Enter charges for an in-office injection", bucket: "mid" },
+              { id: "a6", text: "Post a payment from an ERA", bucket: "be" },
+              { id: "a7", text: "Appeal a medical necessity denial", bucket: "be" },
+              { id: "a8", text: "Send a patient statement", bucket: "be" },
+            ],
+            explanation:
+              "Ask when the activity happens. Before the visit is the front end; turning the visit into codes and charges is the middle; everything after the claim leaves is the back end.",
+          },
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Trace the denial to its cause",
+            prompt: "Drag each cause to the denial it most likely produced.",
+            items: [
+              { id: "t1", text: "\"Coverage terminated\"", match: "Eligibility was not checked again at check-in" },
+              { id: "t2", text: "\"No authorization on file\"", match: "The MRI was scheduled before approval was recorded" },
+              { id: "t3", text: "\"Diagnosis does not support service\"", match: "The EKG was linked to an ankle sprain" },
+              { id: "t4", text: "\"Untimely filing\"", match: "A rejected claim sat uncorrected for months" },
+            ],
+            explanation: "Three of these four start outside the billing office. That is why denial reports should be grouped by the phase that caused them.",
+          },
+          {
+            type: "knowledge-check",
+            question: "How does CPOE support a clean claim?",
+            options: [
+              "It submits the claim",
+              "It records a structured, signed order that matches the service and its reason",
+              "It verifies eligibility",
+              "It posts the payment",
+            ],
+            correctIndex: 1,
+            explanation: "A complete electronic order links the service, the ordering provider and the diagnosis, which is the documentation the claim relies on.",
+            optionRationales: [
+              "Claims are submitted at the back end.",
+              "Correct.",
+              "Eligibility is a front-end check.",
+              "Posting is a back-end task.",
+            ],
           },
         ],
       },
