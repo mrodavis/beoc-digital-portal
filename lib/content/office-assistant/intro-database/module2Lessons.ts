@@ -94,6 +94,30 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Would this break the table?",
+            prompt: "Sort each habit by whether it follows or breaks the rules of a data table.",
+            buckets: [
+              { id: "ok", label: "Follows the rules" },
+              { id: "bad", label: "Breaks the table" },
+            ],
+            items: [
+              { id: "a", text: "One row for each appointment", bucket: "ok" },
+              { id: "b", text: "Headers in row 1 only", bucket: "ok" },
+              { id: "c", text: "A merged cell across three rows for the provider name", bucket: "bad" },
+              { id: "d", text: "A monthly subtotal row in the middle of the data", bucket: "bad" },
+              { id: "e", text: "Every date in the column entered as a real date", bucket: "ok" },
+              { id: "f", text: "A blank row between each week", bucket: "bad" },
+            ],
+            explanation: "Merged cells, subtotal rows and blank rows break sorting, filtering and PivotTables. Keep the raw data clean and summarize it somewhere else.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -221,6 +245,25 @@ export const module2Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Create a step-by-step guide for a medical office assistant on how to use Excel's sort and filter features to answer these specific questions from a practice manager: (1) How many new patient appointments did each provider have this month? (2) Which patients have a BlueCross insurance plan and an appointment next week? (3) What is the chronological order of all appointments on May 20? Provide exact steps for each question.' Follow each set of steps on your practice spreadsheet.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Find it fast",
+            prompt: "Match each need to the Excel tool that meets it.",
+            items: [
+              { id: "a", text: "Put the list in A to Z order by last name", match: "Sort A to Z" },
+              { id: "b", text: "Sort by provider, then by date within each provider", match: "Custom (multi-level) Sort" },
+              { id: "c", text: "Show only Amberfield patients", match: "Filter on the Payer column" },
+              { id: "d", text: "Jump to the first cell that says Gonzalez", match: "Find (Ctrl+F)" },
+              { id: "e", text: "Change every BlueCross to Blue Cross", match: "Find & Replace (Ctrl+H), after Find All" },
+            ],
+            explanation: "Sorting and filtering never change the data itself. Replace All does, so always look at Find All first.",
           },
         ],
       },
@@ -371,6 +414,25 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which function answers it?",
+            prompt: "Match each question to the function that answers it.",
+            items: [
+              { id: "a", text: "How many appointments did Dr. Yuen have?", match: "COUNTIF" },
+              { id: "b", text: "How much did we bill Amberfield in total?", match: "SUMIF" },
+              { id: "c", text: "What is the last name for patient ID 1047?", match: "VLOOKUP" },
+              { id: "d", text: "Show a blank instead of #N/A", match: "IFERROR" },
+              { id: "e", text: "How many no-shows did Dr. Yuen have in April?", match: "COUNTIFS" },
+            ],
+            explanation: "COUNTIF counts, SUMIF adds, VLOOKUP finds a matching row, and IFERROR catches the error a lookup throws when there is no match.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -498,6 +560,25 @@ export const module2Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'I need to build a monthly appointment summary report for a medical practice manager using Excel PivotTables. The report should show: (1) Total appointments by provider, (2) Total appointments by visit type, (3) Total billed amount by insurance plan, and (4) A column chart of appointments by provider. Walk me through the exact steps to build each component starting from a raw appointment Table.' Follow the steps on your practice spreadsheet.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Report building blocks",
+            prompt: "Match each task to the Excel feature that does it.",
+            items: [
+              { id: "a", text: "Count appointments per provider in seconds", match: "PivotTable" },
+              { id: "b", text: "Show the new rows added since yesterday", match: "Refresh the PivotTable" },
+              { id: "c", text: "Let the manager click to filter by month", match: "Slicer" },
+              { id: "d", text: "Compare visit counts across providers", match: "Column chart" },
+              { id: "e", text: "Print the whole report on one page", match: "Scale to Fit: 1 page wide by 1 tall" },
+            ],
+            explanation: "PivotTables do not update on their own: refresh them after the data changes, then check Print Preview before you print.",
           },
         ],
       },

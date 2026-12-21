@@ -113,6 +113,25 @@ export const cloudModule5Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "What happens when you click a link",
+            prompt: "Put the steps of a page request in order.",
+            items: [
+              { id: "a", text: "DNS turns the name into an IP address" },
+              { id: "b", text: "Your device connects to that address" },
+              { id: "c", text: "Your browser requests the page over HTTPS" },
+              { id: "d", text: "The server assembles the response" },
+              { id: "e", text: "The page comes back and your browser draws it" },
+            ],
+            explanation: "All of this happens in a fraction of a second. HTTPS means the request and response are encrypted on the way.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -210,6 +229,30 @@ export const cloudModule5Lessons: Lesson[] = [
               "No new cabling is involved — that is precisely the cost advantage over a dedicated line.",
               "Each office still pays for its own internet service.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "LAN or WAN?",
+            prompt: "Sort each description into the kind of network it fits.",
+            buckets: [
+              { id: "lan", label: "LAN" },
+              { id: "wan", label: "WAN" },
+            ],
+            items: [
+              { id: "a", text: "The computers and printers in one office", bucket: "lan" },
+              { id: "b", text: "Connecting three clinic locations across the city", bucket: "wan" },
+              { id: "c", text: "Owned and run by the organization itself", bucket: "lan" },
+              { id: "d", text: "Usually leased from a telecom provider", bucket: "wan" },
+              { id: "e", text: "Latency under a millisecond", bucket: "lan" },
+              { id: "f", text: "The internet is the largest example", bucket: "wan" },
+            ],
+            explanation: "A LAN covers one site; a WAN links sites over long distances. Wired connections are still best for workstations, printers and servers.",
           },
         ],
       },

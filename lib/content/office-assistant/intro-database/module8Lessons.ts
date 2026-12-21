@@ -92,6 +92,25 @@ export const module8Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the macro action",
+            prompt: "Match each task to the macro action that does it.",
+            items: [
+              { id: "a", text: "Open the registration form from a button", match: "OpenForm" },
+              { id: "b", text: "Print the daily schedule report", match: "OpenReport" },
+              { id: "c", text: "Show only today's appointments", match: "ApplyFilter" },
+              { id: "d", text: "Move to a blank record for a new patient", match: "GoToRecord (New)" },
+              { id: "e", text: "Warn the user before a step that cannot be undone", match: "MessageBox" },
+            ],
+            explanation: "Macros are best for navigation and simple automation. Looping through records and real error handling call for VBA.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -253,6 +272,26 @@ End Sub`,
               "The MessageBox action does this, attached to the form's On Open event.",
               "The OpenQuery action does this directly.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "VBA vocabulary",
+            prompt: "Match each VBA term to its meaning.",
+            items: [
+              { id: "a", text: "Sub", match: "A procedure that performs actions and returns nothing" },
+              { id: "b", text: "Function", match: "A procedure that returns a value" },
+              { id: "c", text: "Dim", match: "Declares a variable and its type" },
+              { id: "d", text: "Recordset", match: "A set of records the code moves through one at a time" },
+              { id: "e", text: "EOF", match: "True when the recordset has passed its last record" },
+              { id: "f", text: "Event procedure", match: "Code that runs when something happens, such as a button click" },
+            ],
+            explanation: "If a macro can do it, use the macro. Reach for VBA when you need loops, decisions or error handling.",
           },
         ],
       },

@@ -101,6 +101,32 @@ export const cloudModule1Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Input, processing, output or storage?",
+            prompt: "Sort each part of a computer into the stage it serves.",
+            buckets: [
+              { id: "in", label: "Input" },
+              { id: "proc", label: "Processing" },
+              { id: "out", label: "Output" },
+              { id: "store", label: "Storage" },
+            ],
+            items: [
+              { id: "a", text: "Keyboard", bucket: "in" },
+              { id: "b", text: "Barcode scanner", bucket: "in" },
+              { id: "c", text: "CPU", bucket: "proc" },
+              { id: "d", text: "Monitor", bucket: "out" },
+              { id: "e", text: "Printer", bucket: "out" },
+              { id: "f", text: "Solid-state drive", bucket: "store" },
+            ],
+            explanation: "Every computer follows the same model: data comes in, is processed, comes out and is kept. RAM holds what is in use now; storage keeps it when the power is off.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -208,6 +234,25 @@ export const cloudModule1Lessons: Lesson[] = [
               "A top-end CPU would sit idle. This workload does not stress the processor.",
               "More capacity does not make anything faster, and files here largely live on the server or in the cloud.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "What each part affects",
+            prompt: "Match each component to what it changes for the person using the computer.",
+            items: [
+              { id: "a", text: "CPU", match: "Overall speed and how much runs at once" },
+              { id: "b", text: "RAM", match: "How many programs and tabs before it slows down" },
+              { id: "c", text: "SSD instead of a hard drive", match: "How fast it starts and opens files" },
+              { id: "d", text: "Storage size", match: "How much you can keep on the computer" },
+              { id: "e", text: "Monitor", match: "Comfort and how much fits on screen" },
+            ],
+            explanation: "Specifying a computer is a set of trade-offs. For office work, enough RAM and an SSD usually matter more than the fastest CPU.",
           },
         ],
       },

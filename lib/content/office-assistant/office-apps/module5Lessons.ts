@@ -145,6 +145,25 @@ export const module5Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "PowerPoint views",
+            prompt: "Match each view or panel to when you use it.",
+            items: [
+              { id: "a", text: "Normal view", match: "Editing one slide at a time" },
+              { id: "b", text: "Slide Sorter view", match: "Reordering the whole deck" },
+              { id: "c", text: "Outline view", match: "Working on the text of every slide" },
+              { id: "d", text: "Notes pane", match: "Writing what you will say" },
+              { id: "e", text: "Slide layout", match: "Choosing how content is arranged on a slide" },
+            ],
+            explanation: "Keep the words you will say in the notes, not on the slide.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -323,6 +342,26 @@ export const module5Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Review this slide content and rewrite it following the 6×6 rule for a professional medical office presentation. Original slide: \"Patient Communication Standards — As staff members at Lakeside Medical Associates we are expected to greet every patient by name within 30 seconds of their arrival, maintain direct eye contact during conversations while demonstrating active listening skills, use plain language avoiding medical terminology when speaking with patients, and always escort patients to examination rooms rather than giving verbal directions.\" Rewrite this as a maximum 6-bullet, 6-word-per-bullet slide with the full detail moved to speaker notes.' Apply the same 6×6 revision process to 3 slides from your orientation deck.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Design tools",
+            prompt: "Match each tool to what it does.",
+            items: [
+              { id: "a", text: "Theme", match: "Sets the colors and fonts for the whole deck" },
+              { id: "b", text: "Slide Master", match: "Changes every slide's design in one place" },
+              { id: "c", text: "Placeholder", match: "A content area defined by the layout" },
+              { id: "d", text: "Text box", match: "Free-floating text you place yourself" },
+              { id: "e", text: "SmartArt", match: "Turns a list into a diagram" },
+              { id: "f", text: "6×6 rule", match: "At most six lines and six words per line" },
+            ],
+            explanation: "Use placeholders whenever you can. Text in a placeholder shows in Outline view and follows the theme.",
           },
         ],
       },
@@ -526,6 +565,30 @@ export const module5Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Professional or distracting?",
+            prompt: "Sort each choice by its effect on a business presentation.",
+            buckets: [
+              { id: "pro", label: "Professional" },
+              { id: "dist", label: "Distracting" },
+            ],
+            items: [
+              { id: "a", text: "One subtle transition used on every slide", bucket: "pro" },
+              { id: "b", text: "A different flashy transition on each slide", bucket: "dist" },
+              { id: "c", text: "Resizing a picture from a corner handle", bucket: "pro" },
+              { id: "d", text: "Stretching a picture from a side handle", bucket: "dist" },
+              { id: "e", text: "Bullets that appear one at a time as you discuss them", bucket: "pro" },
+              { id: "f", text: "Sound effects on every animation", bucket: "dist" },
+            ],
+            explanation: "Animation should control attention, not compete for it. Compress pictures so the file stays small enough to email.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -705,6 +768,26 @@ export const module5Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Write detailed speaker notes for the first 5 slides of a new staff orientation presentation at a medical office. The slide titles are: (1) Welcome to Lakeside Medical Associates, (2) Our Culture and Mission, (3) Office Layout and Access, (4) HIPAA Basics for New Staff, (5) Your First Day — What to Expect. For each slide, write 3–5 sentences of natural, conversational presenter script that I can read comfortably during the presentation.' Add the generated speaker notes to your orientation deck, then rehearse the presentation using Slide Show > Rehearse Timings and note how long it takes.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Delivery controls",
+            prompt: "Match each key or feature to what it does.",
+            items: [
+              { id: "a", text: "F5", match: "Starts the show from the first slide" },
+              { id: "b", text: "Shift+F5", match: "Starts the show from the current slide" },
+              { id: "c", text: "Presenter View", match: "Shows your notes and the next slide on your screen only" },
+              { id: "d", text: "Hide Slide", match: "Keeps a slide in the file but skips it in the show" },
+              { id: "e", text: "Rehearse Timings", match: "Records how long you spend on each slide" },
+              { id: "f", text: "B during the show", match: "Blacks out the screen" },
+            ],
+            explanation: "Rehearse in Presenter View on the actual equipment. Most delivery problems are setup problems.",
           },
         ],
       },
@@ -897,6 +980,30 @@ export const module5Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Write the complete content for a 10-slide staff orientation presentation for Lakeside Medical Associates following this structure: [paste your slide titles]. For each slide, provide: the main title, 4–6 bullet points following the 6×6 rule (maximum 6 words each), and 3–4 sentences of presenter speaker notes. Keep all content professional, warm, and appropriate for a healthcare workplace orientation.' Use the complete output to finalize all text content in your capstone presentation — then apply the design, themes, SmartArt, animations, and formatting on top of the AI-generated content structure.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Ready to present?",
+            prompt: "Sort each item by whether it meets the capstone standard.",
+            buckets: [
+              { id: "meets", label: "Meets the standard" },
+              { id: "fix", label: "Needs fixing" },
+            ],
+            items: [
+              { id: "a", text: "One theme on all ten slides", bucket: "meets" },
+              { id: "b", text: "A slide with nine lines of text", bucket: "fix" },
+              { id: "c", text: "Speaker notes on every slide", bucket: "meets" },
+              { id: "d", text: "The file saved only on your own laptop", bucket: "fix" },
+              { id: "e", text: "Tested from start to finish in Slide Show", bucket: "meets" },
+              { id: "f", text: "A slide in a different font from the rest", bucket: "fix" },
+            ],
+            explanation: "Run the whole deck once on the room's computer before the session starts.",
           },
         ],
       },

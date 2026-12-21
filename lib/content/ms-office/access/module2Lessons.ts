@@ -115,6 +115,26 @@ export const accessModule2Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the data type",
+            prompt: "Match each field to the data type it should use.",
+            items: [
+              { id: "a", text: "Copay amount", match: "Currency" },
+              { id: "b", text: "Date of birth", match: "Date/Time" },
+              { id: "c", text: "Visit notes", match: "Long Text" },
+              { id: "d", text: "Insurance member ID", match: "Short Text" },
+              { id: "e", text: "Active patient?", match: "Yes/No" },
+              { id: "f", text: "Number of refills", match: "Number" },
+            ],
+            explanation: "Member IDs are Short Text even when they look like numbers: you never do math with them, and some start with zeros or letters.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -236,6 +256,30 @@ export const accessModule2Lessons: Lesson[] = [
               "Orphaned records are precisely what referential integrity exists to prevent.",
               "Access does not offer that choice. It simply refuses the deletion.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Which relationship is it?",
+            prompt: "Sort each pair of tables by the relationship between them.",
+            buckets: [
+              { id: "one-many", label: "One-to-many" },
+              { id: "one-one", label: "One-to-one" },
+              { id: "many-many", label: "Many-to-many (needs a junction table)" },
+            ],
+            items: [
+              { id: "a", text: "One patient, many appointments", bucket: "one-many" },
+              { id: "b", text: "One supplier, many supply items", bucket: "one-many" },
+              { id: "c", text: "One employee, one locker assignment", bucket: "one-one" },
+              { id: "d", text: "Many patients see many providers", bucket: "many-many" },
+              { id: "e", text: "Many students take many courses", bucket: "many-many" },
+            ],
+            explanation: "One-to-many is the most common. A many-to-many relationship is built with a third (junction) table, such as Appointments between Patients and Providers.",
           },
         ],
       },

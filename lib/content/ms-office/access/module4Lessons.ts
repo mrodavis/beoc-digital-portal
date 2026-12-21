@@ -99,6 +99,25 @@ export const accessModule4Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the right control",
+            prompt: "Match each data entry need to the form control that fits it.",
+            items: [
+              { id: "a", text: "Pick an insurance plan from a list", match: "Combo box" },
+              { id: "b", text: "Mark a patient as a new patient", match: "Check box" },
+              { id: "c", text: "Type a patient's last name", match: "Text box" },
+              { id: "d", text: "See a patient's visits under their record", match: "Subform" },
+              { id: "e", text: "Save the record and open a blank one", match: "Command button" },
+            ],
+            explanation: "Combo boxes and check boxes protect the data: the user picks a valid value instead of typing one.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -220,6 +239,26 @@ export const accessModule4Lessons: Lesson[] = [
               "The Group Header repeats per group, so headings would appear mid-page and be missing at page breaks.",
               "The Detail section prints once per record, repeating the headings on every row.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Where each section prints",
+            prompt: "Match each report section to where it prints in a report grouped by provider.",
+            items: [
+              { id: "a", text: "Report Header", match: "Once, at the very start of the report" },
+              { id: "b", text: "Page Header", match: "At the top of every page" },
+              { id: "c", text: "Group Header", match: "Before each provider's records" },
+              { id: "d", text: "Detail", match: "Once for every record" },
+              { id: "e", text: "Group Footer", match: "After each provider, a good place for subtotals" },
+              { id: "f", text: "Report Footer", match: "Once, at the very end, for grand totals" },
+            ],
+            explanation: "Headers and footers frame each level: the whole report, each page and each group. The Detail section repeats once for every record.",
           },
         ],
       },

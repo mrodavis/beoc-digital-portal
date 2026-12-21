@@ -151,6 +151,26 @@ ORDER BY LastName ASC;`,
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Parts of a SQL statement",
+            prompt: "Match each SQL keyword to its job.",
+            items: [
+              { id: "a", text: "SELECT", match: "Names the fields to return" },
+              { id: "b", text: "FROM", match: "Names the table the data comes from" },
+              { id: "c", text: "WHERE", match: "Filters which rows come back" },
+              { id: "d", text: "ORDER BY", match: "Sorts the results" },
+              { id: "e", text: "JOIN", match: "Combines two tables on a matching key" },
+              { id: "f", text: "GROUP BY", match: "Collapses rows into groups for COUNT or SUM" },
+            ],
+            explanation: "Every query you build in Design View is saved as SQL. Reading it tells you exactly what the query does.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -249,6 +269,25 @@ ORDER BY OrderDate;`,
               "Access permits editing numeric fields freely, which is precisely why a stored total is risky.",
               "Speed is not the issue, and a query reading a table cannot be faster than the table itself.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "One query, many questions",
+            prompt: "Match each query feature to what it does.",
+            items: [
+              { id: "a", text: "[Enter provider:] in the Criteria row", match: "Asks the user for a value each time the query runs" },
+              { id: "b", text: "Total: [Copay]+[Balance]", match: "A calculated field computed on the fly" },
+              { id: "c", text: "Count in the Total row", match: "How many records are in each group" },
+              { id: "d", text: "Group By in the Total row", match: "The field the results are grouped by" },
+              { id: "e", text: "Where in the Total row", match: "A filter applied before grouping" },
+            ],
+            explanation: "A parameter query replaces twelve nearly identical queries with one that asks which month, provider or payer you want.",
           },
         ],
       },

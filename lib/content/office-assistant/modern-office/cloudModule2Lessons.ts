@@ -90,6 +90,30 @@ export const cloudModule2Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Owning or renting?",
+            prompt: "Sort each statement by whether it describes owning your servers or using the cloud.",
+            buckets: [
+              { id: "own", label: "Owning servers on site" },
+              { id: "cloud", label: "Cloud computing" },
+            ],
+            items: [
+              { id: "a", text: "High cost up front to buy the hardware", bucket: "own" },
+              { id: "b", text: "Capacity scales up and down as needed", bucket: "cloud" },
+              { id: "c", text: "You patch, back up and replace the equipment", bucket: "own" },
+              { id: "d", text: "Reachable from any device with a connection", bucket: "cloud" },
+              { id: "e", text: "Keeps working when the internet is down", bucket: "own" },
+              { id: "f", text: "You pay as you go for what you use", bucket: "cloud" },
+            ],
+            explanation: "The cloud is somebody else's computers, rented. You trade physical control for flexibility and less maintenance.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -196,6 +220,30 @@ export const cloudModule2Lessons: Lesson[] = [
               "In SaaS, the operating system is entirely the provider's responsibility.",
               "Physical infrastructure is the provider's in every cloud model.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Which service model?",
+            prompt: "Sort each example into the cloud service model it describes.",
+            buckets: [
+              { id: "iaas", label: "IaaS" },
+              { id: "paas", label: "PaaS" },
+              { id: "saas", label: "SaaS" },
+            ],
+            items: [
+              { id: "a", text: "Renting a virtual server and installing your own software", bucket: "iaas" },
+              { id: "b", text: "Choosing the operating system for a rented machine", bucket: "iaas" },
+              { id: "c", text: "A platform that runs the code your developers write", bucket: "paas" },
+              { id: "d", text: "Using Microsoft 365 or Google Workspace in a browser", bucket: "saas" },
+              { id: "e", text: "Managing only your own data and settings in a finished app", bucket: "saas" },
+            ],
+            explanation: "The question is how much you manage. With IaaS you manage almost everything above the hardware; with SaaS you only use the app.",
           },
         ],
       },

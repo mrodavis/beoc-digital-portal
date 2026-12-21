@@ -241,6 +241,25 @@ export const module3Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Browser tools for the job",
+            prompt: "Match each task to the browser feature that does it.",
+            items: [
+              { id: "a", text: "Go straight to a site you know", match: "Type the address in the address bar" },
+              { id: "b", text: "Keep three insurance portals open at once", match: "Open each in its own tab" },
+              { id: "c", text: "Return to the payer portal every day", match: "Save it as a favorite (bookmark)" },
+              { id: "d", text: "Find a page you visited yesterday", match: "Open History (Ctrl+H)" },
+              { id: "e", text: "Search for an exact phrase", match: "Put the phrase in quotation marks" },
+            ],
+            explanation: "For medical and regulatory information, prefer official sources: sites ending in .gov, professional associations and the payer's own portal.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {

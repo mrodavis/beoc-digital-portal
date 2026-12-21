@@ -174,6 +174,25 @@ export const module6Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "What a CRM tracks",
+            prompt: "Match each CRM record type to what it holds.",
+            items: [
+              { id: "a", text: "Contact record", match: "One person: name, title, email and phone" },
+              { id: "b", text: "Account record", match: "The company the contact belongs to" },
+              { id: "c", text: "Activity log", match: "Every call, email and meeting with the client" },
+              { id: "d", text: "Task or reminder", match: "A follow-up due on a specific date" },
+              { id: "e", text: "Deal or opportunity", match: "A potential sale and its stage" },
+            ],
+            explanation: "Open the client's record before every interaction and log it right after. Then anyone can pick up where you left off.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -421,6 +440,25 @@ export const module6Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Create a new client record",
+            prompt: "Put the steps in order.",
+            items: [
+              { id: "a", text: "Search the CRM for an existing record" },
+              { id: "b", text: "Gather all the information before opening the form" },
+              { id: "c", text: "Fill in every required field" },
+              { id: "d", text: "Link the contact to their company" },
+              { id: "e", text: "Save, then log the first interaction" },
+            ],
+            explanation: "Checking for duplicates first is the step most people skip, and duplicates are the hardest mess to clean up later.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -662,6 +700,25 @@ export const module6Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "After the client call",
+            prompt: "Put the follow-up steps in order.",
+            items: [
+              { id: "a", text: "Log the interaction in the CRM" },
+              { id: "b", text: "Draft the follow-up email from the log" },
+              { id: "c", text: "Recap the key points and list next steps with owners" },
+              { id: "d", text: "Send it the same day" },
+              { id: "e", text: "Set a reminder before the next deadline" },
+            ],
+            explanation: "Log first, then write. The log is your source, and it protects the organization if anyone remembers the call differently.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -883,6 +940,24 @@ export const module6Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Create a client interaction log template with columns for date, contact name, interaction type, summary, next action, and due date. Format it as a table suitable for a Google Sheet.\" Use the template it generates as your starting structure for this challenge, then customize the columns and formatting to match what you have learned in this module.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "What to capture for each interaction",
+            prompt: "Match each kind of interaction to what its log must capture.",
+            items: [
+              { id: "a", text: "Phone call", match: "Date, length, who spoke and any verbal commitment" },
+              { id: "b", text: "Email thread", match: "The subject line and what was decided" },
+              { id: "c", text: "In-person meeting", match: "Everyone present and each agenda item's outcome" },
+              { id: "d", text: "Signed agreement", match: "Document name, version and where it is stored" },
+            ],
+            explanation: "Summarize outcomes, not conversations. The next person needs to know what was agreed, not every word that was said.",
           },
         ],
       },

@@ -72,6 +72,30 @@ export const cloudModule4Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Desktop app or browser app?",
+            prompt: "Sort each statement by the kind of application it describes.",
+            buckets: [
+              { id: "desk", label: "Installed desktop app" },
+              { id: "web", label: "Browser-based (SaaS) app" },
+            ],
+            items: [
+              { id: "a", text: "You press Ctrl+S to save", bucket: "desk" },
+              { id: "b", text: "Changes save automatically as you type", bucket: "web" },
+              { id: "c", text: "Several people edit the same file at once", bucket: "web" },
+              { id: "d", text: "You install updates yourself", bucket: "desk" },
+              { id: "e", text: "Version history is kept for you", bucket: "web" },
+              { id: "f", text: "Files live on your own drive", bucket: "desk" },
+            ],
+            explanation: "Google Docs, Sheets and Slides are SaaS: the app and the files live with the provider, and you reach them through a browser.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -177,6 +201,24 @@ export const cloudModule4Lessons: Lesson[] = [
               "Folder permissions can be revoked. The problem is that people rarely do.",
               "Folder sharing supports every permission level, the same as file sharing.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the permission",
+            prompt: "Match each person to the sharing permission they should get.",
+            items: [
+              { id: "a", text: "A manager who only needs to read the final schedule", match: "Viewer" },
+              { id: "b", text: "A reviewer who should suggest changes without editing", match: "Commenter" },
+              { id: "c", text: "A coworker writing half the report with you", match: "Editor" },
+              { id: "d", text: "The person responsible for the file long term", match: "Owner" },
+            ],
+            explanation: "Sharing is an access decision. Give the lowest level that lets each person do their job.",
           },
         ],
       },

@@ -267,6 +267,25 @@ export const module7Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Revenue cycle numbers",
+            prompt: "Match each metric to what it measures.",
+            items: [
+              { id: "a", text: "Days in A/R", match: "About how many days it takes to get paid" },
+              { id: "b", text: "A/R over 90 days", match: "The share of money owed that is older than 90 days" },
+              { id: "c", text: "Clean claim rate", match: "The share of claims accepted the first time" },
+              { id: "d", text: "Denial rate", match: "The share of claims the payer denies" },
+              { id: "e", text: "Net collection rate", match: "The share of collectible money actually collected" },
+            ],
+            explanation: "One number rarely tells the story. A rising denial rate usually shows up next as rising days in A/R.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -367,6 +386,24 @@ export const module7Lessons: Lesson[] = [
               "Apply the worked example above to what you see: deadline first, then value, then pattern.",
             ],
             done: "You have a short written note to a manager: what to work first, and the one process change that would prevent the denial.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which report finds it?",
+            prompt: "Match each problem to the report that would show it.",
+            items: [
+              { id: "a", text: "Claims unpaid for more than 90 days", match: "A/R aging report" },
+              { id: "b", text: "Which payer denies us most, and why", match: "Denial report" },
+              { id: "c", text: "Patients who missed today's appointments", match: "Appointment status (no-show) report" },
+              { id: "d", text: "How much each provider billed this month", match: "Charges by provider report" },
+            ],
+            explanation: "Run the report, find the pattern, then fix the cause. Reworking claims one at a time never fixes the pattern.",
           },
         ],
       },

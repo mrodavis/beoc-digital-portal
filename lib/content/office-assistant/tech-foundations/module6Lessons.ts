@@ -544,6 +544,30 @@ export const module6Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Ready for the video call?",
+            prompt: "Sort each habit by whether it helps or hurts a professional video call.",
+            buckets: [
+              { id: "help", label: "Helps" },
+              { id: "hurt", label: "Hurts" },
+            ],
+            items: [
+              { id: "a", text: "Facing a window or lamp so your face is lit", bucket: "help" },
+              { id: "b", text: "Sitting with a bright window behind you", bucket: "hurt" },
+              { id: "c", text: "Muting when you are not speaking", bucket: "help" },
+              { id: "d", text: "Testing your camera and microphone before the meeting", bucket: "help" },
+              { id: "e", text: "Looking at your own video instead of the camera", bucket: "hurt" },
+              { id: "f", text: "Wearing a headset to stop echo", bucket: "help" },
+            ],
+            explanation: "Test your hardware before every meeting, and check what is behind you: patient information on a whiteboard or screen is visible to everyone on the call.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {

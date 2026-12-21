@@ -128,6 +128,25 @@ export const module3Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "CPT sections by code range",
+            prompt: "Match each CPT code to the section its number falls in.",
+            items: [
+              { id: "a", text: "99213", match: "Evaluation and Management (99202–99215)" },
+              { id: "b", text: "12001", match: "Surgery (10004–69990)" },
+              { id: "c", text: "71046", match: "Radiology (70010–79999)" },
+              { id: "d", text: "80053", match: "Pathology and Laboratory (80047–89398)" },
+              { id: "e", text: "90471", match: "Medicine (90281–99199)" },
+            ],
+            explanation: "The range tells you the section before you even read the description. E/M office visit codes are the ones you will see most.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -254,6 +273,25 @@ export const module3Lessons: Lesson[] = [
             type: "callout",
             variant: "warning",
             text: "Medical necessity is the cornerstone of claims approval. The diagnosis must clearly explain why the procedure was performed.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which modifier?",
+            prompt: "Match each situation to the modifier that explains it.",
+            items: [
+              { id: "a", text: "A separate problem was evaluated on the same day as a minor procedure", match: "25" },
+              { id: "b", text: "A procedure was done at a separate site from another one that day", match: "59" },
+              { id: "c", text: "The procedure was on the right knee", match: "RT" },
+              { id: "d", text: "The same procedure was done on both sides", match: "50" },
+              { id: "e", text: "The same provider repeated the procedure the same day", match: "76" },
+            ],
+            explanation: "A modifier answers the payer's objection before it is raised. Use one only when the documentation supports it.",
           },
         ],
       },
@@ -400,6 +438,25 @@ export const module3Lessons: Lesson[] = [
                 "Not billing a service that is bundled into another one (a duplicate of the same service is CARC 18)",
               ],
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Read the denial",
+            prompt: "Match each denial code to what it means.",
+            items: [
+              { id: "a", text: "CO-16", match: "Information needed to process the claim is missing" },
+              { id: "b", text: "CO-26", match: "Coverage had not started on the date of service" },
+              { id: "c", text: "CO-27", match: "Coverage had ended before the date of service" },
+              { id: "d", text: "CO-29", match: "The claim was filed after the time limit" },
+              { id: "e", text: "CO-97", match: "The service is included in another service billed" },
+            ],
+            explanation: "CO means contractual obligation: the practice, not the patient, is responsible unless the claim is fixed and resubmitted.",
           },
         ],
       },

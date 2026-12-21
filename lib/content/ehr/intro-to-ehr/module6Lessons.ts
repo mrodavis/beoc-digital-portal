@@ -96,6 +96,25 @@ export const module6Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Taking a verbal order",
+            prompt: "Put the steps for a verbal or telephone order in order.",
+            items: [
+              { id: "a", text: "Write it down or enter it as you hear it" },
+              { id: "b", text: "Read it back to the provider" },
+              { id: "c", text: "Wait for the provider to confirm" },
+              { id: "d", text: "Note who gave the order and when" },
+              { id: "e", text: "Get the provider's countersignature within the policy window" },
+            ],
+            explanation: "Only staff your policy and state law allow may take a verbal order. Read-back catches the errors that memory does not.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -243,6 +262,25 @@ export const module6Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "The HIPAA rules",
+            prompt: "Match each HIPAA rule or term to what it covers.",
+            items: [
+              { id: "a", text: "Privacy Rule", match: "Who may use and disclose PHI, and patients' rights" },
+              { id: "b", text: "Security Rule", match: "Safeguards that protect electronic PHI" },
+              { id: "c", text: "Breach Notification Rule", match: "Who must be told after a breach, and how fast" },
+              { id: "d", text: "Business associate agreement", match: "The contract required before a vendor handles PHI" },
+              { id: "e", text: "Minimum necessary", match: "Use or share only what the task requires" },
+            ],
+            explanation: "Most violations in a practice are not hacks. They are people opening, sharing or leaving visible more than the job requires.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -359,6 +397,24 @@ export const module6Lessons: Lesson[] = [
               "Optional: with a partner, take each row of the minimum-necessary table above and say whether the simulator's audit log would catch it, or only a person would. There is nothing to hand in for this.",
             ],
             done: "You have one sentence explaining why you opened only one chart. Hand it in with your Part 1 screenshot.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "How much is the minimum necessary?",
+            prompt: "Match each request to what may be shared.",
+            items: [
+              { id: "a", text: "A payer asks for records for one date of service", match: "Records for that date and those services" },
+              { id: "b", text: "A colleague on the care team is preparing for the visit", match: "What they need to do their part" },
+              { id: "c", text: "A family member calls about an adult patient", match: "Nothing, unless the patient has agreed" },
+              { id: "d", text: "You are submitting a claim", match: "The codes and identifiers the claim requires" },
+            ],
+            explanation: "When you are not sure who is asking or whether the patient agreed, share nothing and check with your supervisor.",
           },
         ],
       },

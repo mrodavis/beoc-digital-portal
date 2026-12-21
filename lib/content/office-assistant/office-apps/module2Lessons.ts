@@ -145,6 +145,26 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "The six steps of mail merge",
+            prompt: "Put the mail merge steps in order.",
+            items: [
+              { id: "a", text: "Choose the document type" },
+              { id: "b", text: "Select the recipient list" },
+              { id: "c", text: "Write the letter" },
+              { id: "d", text: "Insert the merge fields" },
+              { id: "e", text: "Preview the results" },
+              { id: "f", text: "Finish and merge" },
+            ],
+            explanation: "Preview several records before you finish. A blank field or a misspelled name is copied into every letter.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -345,6 +365,26 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Document references",
+            prompt: "Match each feature to what it does.",
+            items: [
+              { id: "a", text: "Different First Page", match: "Leaves the header off the title page" },
+              { id: "b", text: "Page X of Y", match: "Shows the page number and the total" },
+              { id: "c", text: "Table of contents", match: "Built automatically from heading styles" },
+              { id: "d", text: "Footnote", match: "A note at the bottom of the same page" },
+              { id: "e", text: "Endnote", match: "A note at the end of the document" },
+              { id: "f", text: "Cross-reference", match: "A link that updates when its target moves" },
+            ],
+            explanation: "Update the table of contents (right-click, Update Field) as the last step before you share the document.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -528,6 +568,25 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Reviewing a document",
+            prompt: "Match each review task to the tool that does it.",
+            items: [
+              { id: "a", text: "Record every edit a reviewer makes", match: "Track Changes (Ctrl+Shift+E)" },
+              { id: "b", text: "Keep one edit and drop another", match: "Accept or Reject each change" },
+              { id: "c", text: "Ask a question without changing the text", match: "Insert a comment" },
+              { id: "d", text: "See the differences between two versions", match: "Compare documents" },
+              { id: "e", text: "Read it as if all changes were accepted", match: "Simple Markup or No Markup view" },
+            ],
+            explanation: "Accept or reject every change and resolve every comment before a document leaves the office.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -703,6 +762,25 @@ export const module2Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'I work as an office assistant at a medical clinic. Give me 10 specific AutoCorrect shortcut codes and their full expansions that would save me the most time in my daily Word document work. Include shortcuts for common medical office phrases, the types of form labels I would type repeatedly, and professional closing paragraphs for patient letters.' Use the response to set up all 10 AutoCorrect entries in your Word application and test each one by typing the shortcut code followed by Space.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Automation in Word",
+            prompt: "Match each tool to what it is for.",
+            items: [
+              { id: "a", text: "Template (.dotx)", match: "Starts every new document from the same master layout" },
+              { id: "b", text: "Quick Parts", match: "Inserts reusable content blocks such as a letterhead" },
+              { id: "c", text: "AutoCorrect", match: "Expands a short code into a long phrase as you type" },
+              { id: "d", text: "Content control", match: "A fillable field in a form" },
+              { id: "e", text: "Restrict Editing", match: "Lets people fill the form but not change its layout" },
+            ],
+            explanation: "Content controls live on the Developer tab, which you turn on in File > Options > Customize Ribbon.",
           },
         ],
       },
@@ -884,6 +962,26 @@ export const module2Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Write three 150-word patient newsletter articles for a small family medical practice's fall newsletter. The topics are: (1) flu vaccination reminders, (2) a brief introduction to a new provider Dr. Sarah Chen who is joining the practice in November, and (3) updated office hours for the holiday season. Write in a warm, professional tone appropriate for patients of all ages.' Use the generated articles as the body content for your newsletter template — review and lightly edit each article for accuracy and practice voice before inserting them into your Word newsletter layout.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "The newsletter workflow",
+            prompt: "Put the steps of the newsletter mail merge in order.",
+            items: [
+              { id: "a", text: "Build the Excel data source with one row per patient" },
+              { id: "b", text: "Lay out the two-column newsletter" },
+              { id: "c", text: "Insert the merge fields for the greeting" },
+              { id: "d", text: "Preview several records" },
+              { id: "e", text: "Check every name and the medical content" },
+              { id: "f", text: "Finish and merge" },
+            ],
+            explanation: "Medical content in a patient newsletter must be approved before it goes out, and every name must be checked in the preview.",
           },
         ],
       },

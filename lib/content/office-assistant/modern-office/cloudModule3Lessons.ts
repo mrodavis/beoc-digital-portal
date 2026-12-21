@@ -75,6 +75,26 @@ export const cloudModule3Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Windows shortcuts",
+            prompt: "Match each shortcut to what it does.",
+            items: [
+              { id: "a", text: "Windows key", match: "Opens Start; then type to search" },
+              { id: "b", text: "Windows + E", match: "Opens File Explorer" },
+              { id: "c", text: "Windows + D", match: "Shows the desktop" },
+              { id: "d", text: "Windows + L", match: "Locks the computer" },
+              { id: "e", text: "Alt + Tab", match: "Switches between open windows" },
+              { id: "f", text: "Windows + Arrow", match: "Snaps the window to a side" },
+            ],
+            explanation: "Windows + L is the one to make a habit: lock the screen every time you step away from your desk.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -192,6 +212,24 @@ export const cloudModule3Lessons: Lesson[] = [
               "Both formats use the same number of characters.",
               "Search indexes both. Sorting is the difference.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Fix the file name",
+            prompt: "Match each weak file name to a better one.",
+            items: [
+              { id: "a", text: "letter final v2.docx", match: "2026-09-01_Insurance-Appeal_Ramirez_v2.docx" },
+              { id: "b", text: "Copy of intake form.docx", match: "Intake-Form_Template_v3.docx" },
+              { id: "c", text: "notes 9-1-26.docx", match: "2026-09-01_Staff-Meeting-Notes.docx" },
+              { id: "d", text: "FINAL FINAL.pdf", match: "2026-08-15_Policy-Manual_v4-approved.pdf" },
+            ],
+            explanation: "A good name says the date (year first, so files sort in order), what the file is, and which version.",
           },
         ],
       },

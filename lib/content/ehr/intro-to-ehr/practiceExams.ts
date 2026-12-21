@@ -36,6 +36,31 @@ export const practiceMidtermLesson: Lesson = {
       ],
     },
     {
+      heading: "Practice",
+      blocks: [
+        {
+          type: "drag-drop",
+          mode: "sort",
+          title: "Sort the codes by code set",
+          prompt: "Sort each code into the code set it comes from.",
+          buckets: [
+            { id: "icd", label: "ICD-10-CM" },
+            { id: "cpt", label: "CPT" },
+            { id: "hcpcs", label: "HCPCS Level II" },
+          ],
+          items: [
+            { id: "a", text: "J18.9", bucket: "icd" },
+            { id: "b", text: "E11.9", bucket: "icd" },
+            { id: "c", text: "99213", bucket: "cpt" },
+            { id: "d", text: "99204", bucket: "cpt" },
+            { id: "e", text: "A4253", bucket: "hcpcs" },
+            { id: "f", text: "J1100", bucket: "hcpcs" },
+          ],
+          explanation: "ICD-10-CM codes start with a letter and have a decimal point. CPT Category I codes are five digits. HCPCS Level II codes are one letter followed by four digits, so J18.9 and J1100 are easy to mix up.",
+        },
+      ],
+    },
+    {
       heading: "Part 1: EHR basics, workflow and the revenue cycle",
       blocks: [
         {
@@ -212,6 +237,25 @@ export const practiceFinalLesson: Lesson = {
         {
           type: "paragraph",
           text: "Review the practice midterm questions you missed, your simulator lab debriefs, and this practice final. Read every explanation, right or wrong.",
+        },
+      ],
+    },
+    {
+      heading: "Practice",
+      blocks: [
+        {
+          type: "drag-drop",
+          mode: "match",
+          title: "Final review: who, what and which rule",
+          prompt: "Match each item to its description.",
+          items: [
+            { id: "a", text: "CPOE", match: "Providers enter orders directly in the EHR" },
+            { id: "b", text: "Business associate", match: "A vendor that handles PHI for the practice" },
+            { id: "c", text: "False Claims Act", match: "Penalizes knowingly submitting false claims to the government" },
+            { id: "d", text: "Anti-Kickback Statute", match: "Prohibits paying for referrals" },
+            { id: "e", text: "Clean claim rate", match: "The share of claims accepted the first time" },
+          ],
+          explanation: "Use this as a quick check before the practice final. Any match you missed points to the lesson to review.",
         },
       ],
     },

@@ -92,6 +92,26 @@ export const module3Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Find your way around Access",
+            prompt: "Match each part of Access to what it is.",
+            items: [
+              { id: "a", text: "Navigation Pane", match: "The list of every table, query, form and report" },
+              { id: "b", text: "Table", match: "Where every fact is stored" },
+              { id: "c", text: "Query", match: "A saved question that pulls and filters data" },
+              { id: "d", text: "Form", match: "A screen for entering one record at a time" },
+              { id: "e", text: "Report", match: "Formatted output for printing or PDF" },
+              { id: "f", text: ".accdb", match: "The single file that holds the whole database" },
+            ],
+            explanation: "Unlike Excel, Access makes you define the structure (the fields and their types) before you enter data.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -226,6 +246,25 @@ export const module3Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Set the field property",
+            prompt: "Match each goal to the field property that achieves it.",
+            items: [
+              { id: "a", text: "Never save a patient without a last name", match: "Required: Yes" },
+              { id: "b", text: "Fill in NY for State on every new record", match: "Default Value" },
+              { id: "c", text: "Refuse a copay below zero", match: "Validation Rule" },
+              { id: "d", text: "Guide entry into (999) 000-0000 format", match: "Input Mask" },
+              { id: "e", text: "Keep state codes to 2 characters", match: "Field Size" },
+            ],
+            explanation: "Field properties are rules the table enforces no matter how the data gets in: a form, a datasheet or an import.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -355,6 +394,29 @@ export const module3Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Safe or risky in the datasheet?",
+            prompt: "Sort each action by whether it is safe or needs care.",
+            buckets: [
+              { id: "safe", label: "Safe routine work" },
+              { id: "care", label: "Stop and check first" },
+            ],
+            items: [
+              { id: "a", text: "Pressing Tab to move to the next field", bucket: "safe" },
+              { id: "b", text: "Pressing Esc to undo a typing mistake before leaving the record", bucket: "safe" },
+              { id: "c", text: "Deleting a patient record", bucket: "care" },
+              { id: "d", text: "Using Find (Ctrl+F) to locate a patient", bucket: "safe" },
+              { id: "e", text: "Changing a value in a record you have not confirmed is the right patient", bucket: "care" },
+            ],
+            explanation: "Access saves a record as soon as you leave it, and a deleted record cannot be undone. Patient records are usually inactivated, not deleted.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -479,6 +541,25 @@ export const module3Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Explain Microsoft Access relationships and referential integrity to someone who has just started learning databases. Use an analogy from a physical medical records room (filing cabinet, patient folders, appointment slips) to explain tables, primary keys, foreign keys, and what happens when referential integrity is enforced. Then explain the difference between cascade delete and NOT enabling cascade delete in a medical office context.' Use this explanation to help a colleague understand the database concepts.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Relationship settings",
+            prompt: "Match each setting to what it does.",
+            items: [
+              { id: "a", text: "Enforce Referential Integrity", match: "Blocks an appointment for a PatientID that does not exist" },
+              { id: "b", text: "Cascade Update Related Fields", match: "Changes the PatientID in every related appointment when the patient's ID changes" },
+              { id: "c", text: "Cascade Delete Related Records", match: "Deletes a patient's appointments when the patient is deleted" },
+              { id: "d", text: "Inner join", match: "Returns only patients who have appointments" },
+              { id: "e", text: "Left outer join", match: "Returns every patient, with or without appointments" },
+            ],
+            explanation: "Cascade Delete is dangerous in a medical office: one deleted patient can wipe out years of appointment history.",
           },
         ],
       },

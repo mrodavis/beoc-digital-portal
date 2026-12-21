@@ -179,6 +179,24 @@ export const module4Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Calendar sharing levels",
+            prompt: "Match each sharing level to what it lets a colleague do.",
+            items: [
+              { id: "a", text: "Free/busy only", match: "See when you are busy, but not what you are doing" },
+              { id: "b", text: "View all details", match: "Read event titles, descriptions and attendees" },
+              { id: "c", text: "Edit", match: "Create, change and delete events" },
+              { id: "d", text: "Manage sharing", match: "Change events and who else has access" },
+            ],
+            explanation: "An assistant often needs edit access to a manager's calendar. Most colleagues need only free/busy.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -423,6 +441,30 @@ export const module4Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "How long should it be?",
+            prompt: "Sort each meeting by the length that fits it.",
+            buckets: [
+              { id: "15", label: "15 minutes" },
+              { id: "30", label: "30 minutes" },
+              { id: "60", label: "60 minutes" },
+            ],
+            items: [
+              { id: "a", text: "A daily standup", bucket: "15" },
+              { id: "b", text: "A quick decision on a vendor quote", bucket: "15" },
+              { id: "c", text: "A focused problem-solving session", bucket: "30" },
+              { id: "d", text: "An introductory call with a new contact", bucket: "30" },
+              { id: "e", text: "A project kickoff with a new client", bucket: "60" },
+            ],
+            explanation: "Book the shortest meeting that does the job, and put the purpose in the title, not the format: not \"Quick sync\" but what it is for.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -648,6 +690,24 @@ export const module4Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "The Eisenhower matrix for meetings",
+            prompt: "Match each conflicting commitment to how you handle it.",
+            items: [
+              { id: "a", text: "A contract signing with a major client today", match: "Urgent and important: keep it" },
+              { id: "b", text: "A quarterly planning session next month", match: "Important, not urgent: schedule it" },
+              { id: "c", text: "A standing sync booked by mistake", match: "Urgent, not important: delegate or decline" },
+              { id: "d", text: "A recurring meeting nobody needs anymore", match: "Neither: drop it" },
+            ],
+            explanation: "When two meetings collide, move the internal one and offer two or three new times, rather than asking an outside guest to move.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -859,6 +919,26 @@ export const module4Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Create a sample Monday through Friday work schedule for an office assistant managing a 5-person team calendar. Include two client meetings with agendas, one recurring standup, three project deadlines, two internal reviews, and at least one scheduling conflict with a proposed resolution.\" Use the AI output as a structural reference, then build your actual week in Google Calendar applying every Phase 1 through 4 technique from this lesson.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Build the week in order",
+            prompt: "Put the steps for scheduling a full week in order.",
+            items: [
+              { id: "a", text: "Block the manager's out-of-office time" },
+              { id: "b", text: "Place the recurring meetings" },
+              { id: "c", text: "Add buffer time between meetings" },
+              { id: "d", text: "Schedule the new meetings with links and attendees" },
+              { id: "e", text: "Scan the week for overlaps and resolve them" },
+              { id: "f", text: "Write the handoff summary" },
+            ],
+            explanation: "Fixed commitments go in first. The flexible items then fit around them, and the summary tells everyone what changed.",
           },
         ],
       },

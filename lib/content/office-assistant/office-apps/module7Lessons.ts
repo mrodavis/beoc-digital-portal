@@ -178,6 +178,29 @@ export const module7Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Google Docs or Word?",
+            prompt: "Sort each job by the tool that fits it better.",
+            buckets: [
+              { id: "docs", label: "Google Docs" },
+              { id: "word", label: "Microsoft Word" },
+            ],
+            items: [
+              { id: "a", text: "A draft three people must comment on at once", bucket: "docs" },
+              { id: "b", text: "A letter that must print exactly on letterhead", bucket: "word" },
+              { id: "c", text: "240 personalized recall letters by mail merge", bucket: "word" },
+              { id: "d", text: "Notes a remote team edits together during a call", bucket: "docs" },
+              { id: "e", text: "A form with protected content controls", bucket: "word" },
+            ],
+            explanation: "Many practices use both. Docs is built for working together in real time; Word has the deeper layout, merge and form tools.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -331,6 +354,25 @@ export const module7Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Functions Sheets adds",
+            prompt: "Match each Google Sheets feature to what it does.",
+            items: [
+              { id: "a", text: "IMPORTRANGE", match: "Pulls a range from another Google Sheet" },
+              { id: "b", text: "QUERY", match: "Runs a SQL-like question against a range" },
+              { id: "c", text: "ARRAYFORMULA", match: "Applies one formula down a whole column" },
+              { id: "d", text: "Version history", match: "Shows who changed what, and restores older versions" },
+              { id: "e", text: "Protected range", match: "Stops others from editing specific cells" },
+            ],
+            explanation: "Sheets is built for many editors at once. Very large data sets still run better in Excel.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -415,6 +457,25 @@ export const module7Lessons: Lesson[] = [
               "Print output is not a Slides strength, and it is not what this scenario needs.",
               "No tool writes speaker notes for you. Notes are yours to write, in either application.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "PowerPoint words, Slides words",
+            prompt: "Match each PowerPoint feature to its name or place in Google Slides.",
+            items: [
+              { id: "a", text: "Slide Master", match: "Theme builder (Slide > Edit theme)" },
+              { id: "b", text: "Design tab themes", match: "The Themes panel" },
+              { id: "c", text: "Presenter View", match: "Presenter view" },
+              { id: "d", text: "Save As .pptx", match: "File > Download > Microsoft PowerPoint" },
+              { id: "e", text: "Co-authoring through OneDrive", match: "Share button, built in" },
+            ],
+            explanation: "The design principles do not change: one theme, few words per slide and notes for what you will say.",
           },
         ],
       },

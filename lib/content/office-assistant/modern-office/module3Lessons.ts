@@ -144,6 +144,29 @@ export const module3Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Working file or delivery file?",
+            prompt: "Sort each situation by the file type to use.",
+            buckets: [
+              { id: "docx", label: "Editable working file (.docx or Google Doc)" },
+              { id: "pdf", label: "PDF" },
+            ],
+            items: [
+              { id: "a", text: "Still drafting and revising", bucket: "docx" },
+              { id: "b", text: "Sending the final report to a client", bucket: "pdf" },
+              { id: "c", text: "A coworker needs to add a section", bucket: "docx" },
+              { id: "d", text: "Posting a policy that should not be changed", bucket: "pdf" },
+              { id: "e", text: "The client asked for an editable copy", bucket: "docx" },
+            ],
+            explanation: "Draft in the editable format, then export to PDF to share. A PDF looks the same on every device and is harder to change by accident.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -346,6 +369,29 @@ export const module3Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Create a professional memo template for internal business communication. Include placeholders for To, From, Date, Subject, and a body section with an introduction and action items.\" Use the AI output as your raw content, then apply Title and Heading 1 styles from the Styles panel to turn it into a properly structured template document.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Styles or manual formatting?",
+            prompt: "Sort each statement by the formatting method it describes.",
+            buckets: [
+              { id: "styles", label: "Built-in styles" },
+              { id: "manual", label: "Manual formatting" },
+            ],
+            items: [
+              { id: "a", text: "Change Heading 1 once and every heading updates", bucket: "styles" },
+              { id: "b", text: "Bold and a bigger font size, applied by hand", bucket: "manual" },
+              { id: "c", text: "Builds the navigation pane and table of contents", bucket: "styles" },
+              { id: "d", text: "Headings end up slightly different sizes", bucket: "manual" },
+              { id: "e", text: "Stays consistent when several people edit", bucket: "styles" },
+            ],
+            explanation: "Templates and styles are how professionals stay consistent: the decisions are made once, and every document follows them.",
           },
         ],
       },
@@ -581,6 +627,25 @@ export const module3Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"What are the 5 most useful Excel or Google Sheets formulas for an office assistant, and how do I use each one?\" Review the response and try at least 2 of the generated formulas in a practice spreadsheet to expand your toolbelt before starting the challenge.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "The big three formulas",
+            prompt: "Match each formula to what it returns.",
+            items: [
+              { id: "a", text: "=SUM(B2:B15)", match: "The total of the values" },
+              { id: "b", text: "=COUNT(B2:B15)", match: "How many cells hold numbers" },
+              { id: "c", text: "=AVERAGE(B2:B15)", match: "The mean of the values" },
+              { id: "d", text: "B2:B15", match: "Every cell from B2 down to B15" },
+              { id: "e", text: "Freeze Panes", match: "Keeps the header row visible while you scroll" },
+            ],
+            explanation: "Always point formulas at cells, never at typed numbers. Then the result updates the moment the data changes.",
           },
         ],
       },
@@ -872,6 +937,25 @@ export const module3Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Build me a simple office supply tracking spreadsheet with columns for item, quantity, cost per unit, date ordered, and status. Include a SUM formula for total cost and a dropdown for status values.\" Use the AI-generated structure as a starting point, then apply every technique from this lesson — frozen headers, Data Validation dropdowns, conditional formatting, and a Notes tab — to turn the raw structure into a professional, team-ready tool.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Tracker tools",
+            prompt: "Match each tracker feature to what it does.",
+            items: [
+              { id: "a", text: "Data validation dropdown", match: "Limits Status to Ordered, Received or Out of Stock" },
+              { id: "b", text: "Freeze the top row", match: "Keeps the headers in view" },
+              { id: "c", text: "=SUM under the cost column", match: "Totals the cost and updates on its own" },
+              { id: "d", text: "Conditional formatting", match: "Colors Out of Stock red automatically" },
+              { id: "e", text: "A Notes tab (data dictionary)", match: "Explains what goes in each column" },
+            ],
+            explanation: "A functional tracker makes the right entry easy and the wrong entry impossible.",
           },
         ],
       },

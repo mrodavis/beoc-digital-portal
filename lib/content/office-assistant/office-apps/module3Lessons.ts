@@ -145,6 +145,25 @@ export const module3Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Find your way around Excel",
+            prompt: "Match each part or shortcut to what it does.",
+            items: [
+              { id: "a", text: "Name Box", match: "Shows the address of the selected cell" },
+              { id: "b", text: "Formula Bar", match: "Shows what is really in the cell" },
+              { id: "c", text: "Ctrl+Home", match: "Jumps to cell A1" },
+              { id: "d", text: "Ctrl+Arrow", match: "Jumps to the edge of the data" },
+              { id: "e", text: ".csv", match: "Plain text values only, no formatting or formulas" },
+            ],
+            explanation: "Work in .xlsx. Save a .csv copy only when another system needs to import the data.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -326,6 +345,26 @@ export const module3Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'I need to set up conditional formatting rules in Excel for a medical office supply tracker. The tracker has a Quantity column and a Reorder Level column. What conditional formatting rules should I create to automatically highlight: (1) items at or below the reorder level in red, (2) items between 1–5 units above the reorder level in yellow, and (3) items well-stocked (more than 5 units above reorder level) in green? Give me the exact steps for creating each rule in Excel.' Follow the steps to apply all three conditional formatting rules to your supply tracker.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Data entry tools",
+            prompt: "Match each tool to what it does.",
+            items: [
+              { id: "a", text: "Tab", match: "Moves right across the row" },
+              { id: "b", text: "Enter", match: "Moves down the column" },
+              { id: "c", text: "AutoFill", match: "Extends a pattern down a column" },
+              { id: "d", text: "Flash Fill (Ctrl+E)", match: "Fills a column by following your example" },
+              { id: "e", text: "Percentage format", match: "Shows 0.15 as 15%" },
+              { id: "f", text: "Currency format", match: "Shows a dollar sign and two decimals" },
+            ],
+            explanation: "Format changes how a number looks, not what it is. The cell still holds the same value for calculations.",
           },
         ],
       },
@@ -512,6 +551,25 @@ export const module3Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'I am building a supply tracker in Excel for a medical office. I have these columns: A=Item Name, B=Category, C=Quantity, D=Unit Cost, E=Total Cost, F=Reorder Level, G=Status. Write the exact Excel formulas for: (1) Total Cost (E column), (2) Status column showing OUT/LOW/OK based on quantity vs reorder level, (3) a grand total SUM of all Total Costs, (4) the average unit cost across all items, and (5) a count of how many items are currently LOW or OUT.' Test each formula in your supply tracker and verify the results are correct.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Read the error",
+            prompt: "Match each error to its cause.",
+            items: [
+              { id: "a", text: "#DIV/0!", match: "The formula divides by zero or an empty cell" },
+              { id: "b", text: "#VALUE!", match: "Text is in a cell the formula needs as a number" },
+              { id: "c", text: "#REF!", match: "A cell the formula used was deleted" },
+              { id: "d", text: "#NAME?", match: "A function name is misspelled" },
+              { id: "e", text: "#####", match: "The column is too narrow to show the number" },
+            ],
+            explanation: "Click the cell and read the formula bar. Most errors point straight at the cell causing them.",
           },
         ],
       },
@@ -718,6 +776,26 @@ export const module3Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Organize the data",
+            prompt: "Match each task to the Excel feature that does it.",
+            items: [
+              { id: "a", text: "Order by category, then by item within each category", match: "Multi-level sort (Data > Sort)" },
+              { id: "b", text: "Show only items under $10", match: "Number filter" },
+              { id: "c", text: "Turn the range into a table with filter buttons", match: "Ctrl+T" },
+              { id: "d", text: "Add a total at the bottom of the table", match: "Totals Row" },
+              { id: "e", text: "Remove rows entered twice", match: "Remove Duplicates" },
+              { id: "f", text: "Print only the part you need", match: "Set Print Area" },
+            ],
+            explanation: "Sorting and filtering do not change the data. Remove Duplicates does, so check what it will delete first.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -897,6 +975,26 @@ export const module3Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Generate a realistic list of 20 office supply items for a small medical practice, organized into 4 categories: Medical Supplies, Office Supplies, Cleaning Supplies, and Break Room Supplies. For each item, provide a realistic quantity on hand (some should be at zero for out of stock), a realistic unit cost in dollars, and a recommended reorder level. Format the response as a table I can copy directly into Excel.' Use the response to populate your supply tracker rather than inventing data, then make any adjustments to create the right mix of OUT, LOW, and OK items for testing your formulas.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Build the supply tracker",
+            prompt: "Put the steps for building the tracker in order.",
+            items: [
+              { id: "a", text: "Plan the columns and their data types" },
+              { id: "b", text: "Create the Supply Tracker and Summary sheets" },
+              { id: "c", text: "Enter the data rows" },
+              { id: "d", text: "Write the formulas once and fill them down" },
+              { id: "e", text: "Build the Summary sheet with cross-sheet references" },
+              { id: "f", text: "Format and check the totals" },
+            ],
+            explanation: "Design before you build. Changing a column's purpose after twenty rows of data and formulas is slow and error-prone.",
           },
         ],
       },

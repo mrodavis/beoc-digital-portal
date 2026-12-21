@@ -147,6 +147,25 @@ export const module6Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "The Outlook window",
+            prompt: "Match each part of Outlook to what it does.",
+            items: [
+              { id: "a", text: "Navigation bar", match: "Switches between Mail, Calendar, People and Tasks" },
+              { id: "b", text: "Folder pane", match: "Shows the folders in the current module" },
+              { id: "c", text: "Message list", match: "Lists the emails in the selected folder" },
+              { id: "d", text: "Reading pane", match: "Shows the selected email" },
+              { id: "e", text: "Focused Inbox", match: "Separates important mail from the rest" },
+            ],
+            explanation: "Set your signature to appear on new messages and on replies, so every email carries your name, title and the practice's contact details.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -328,6 +347,25 @@ export const module6Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'I manage the main email inbox for a small medical office (Lakeside Medical Associates) that receives 40–60 emails per day from patients, insurance companies, referring physicians, and vendors. Design a folder structure, list 5 Quick Steps I should create, and describe 4 automatic Rules I should set up to manage this inbox professionally. Also suggest how I should process the inbox at the start and end of each workday.' Use the response to set up your Outlook folder structure, Quick Steps, and Rules before your next work session.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Outlook tools",
+            prompt: "Match each tool to what it does.",
+            items: [
+              { id: "a", text: "Rule", match: "Moves or flags incoming mail automatically" },
+              { id: "b", text: "Quick Step", match: "Runs several actions with one click" },
+              { id: "c", text: "Conversation view", match: "Groups a thread into one item" },
+              { id: "d", text: "Flag", match: "Sets a follow-up reminder on an email" },
+              { id: "e", text: "Search with from:", match: "Finds every message from one sender" },
+            ],
+            explanation: "Rules handle mail as it arrives; Quick Steps handle what you do to mail after you read it.",
           },
         ],
       },
@@ -516,6 +554,29 @@ export const module6Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Appointment or meeting?",
+            prompt: "Sort each calendar entry by what it should be in Outlook.",
+            buckets: [
+              { id: "appt", label: "Appointment" },
+              { id: "meet", label: "Meeting" },
+            ],
+            items: [
+              { id: "a", text: "Time blocked to finish the monthly report", bucket: "appt" },
+              { id: "b", text: "A staff huddle with four coworkers", bucket: "meet" },
+              { id: "c", text: "Your own dentist visit", bucket: "appt" },
+              { id: "d", text: "A call with a vendor and your manager", bucket: "meet" },
+              { id: "e", text: "Thirty minutes to return patient calls", bucket: "appt" },
+            ],
+            explanation: "An appointment affects only your calendar. A meeting sends invitations, so use the Scheduling Assistant to find a time everyone is free.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -697,6 +758,29 @@ export const module6Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Attach or share a link?",
+            prompt: "Sort each situation by the better way to send the file.",
+            buckets: [
+              { id: "attach", label: "Attach a copy" },
+              { id: "link", label: "Share a OneDrive link" },
+            ],
+            items: [
+              { id: "a", text: "The final signed copy for an outside vendor's records", bucket: "attach" },
+              { id: "b", text: "A schedule three coworkers will keep updating", bucket: "link" },
+              { id: "c", text: "A very large file that is too big to attach", bucket: "link" },
+              { id: "d", text: "A snapshot of today's numbers that should not change", bucket: "attach" },
+              { id: "e", text: "A report your manager will edit with you", bucket: "link" },
+            ],
+            explanation: "An attachment is a copy frozen in time. A link points to the live file, so everyone sees the latest version.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -862,6 +946,26 @@ export const module6Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Write the complete content for a formal monthly appointment activity report for a small medical practice (Lakeside Medical Associates). The report covers May 2025 and includes: (1) a 3-sentence executive summary noting overall volume, top-performing provider, and revenue total, (2) a Provider Activity section with analysis text for 3 providers (Dr. Patel: 42 appointments, $18,500 revenue; Dr. Chen: 38 appointments, $16,200 revenue; Dr. Okafor: 29 appointments, $13,800 revenue), and (3) a Key Findings section with 3 bullet observations and 2 recommendations for June. Format appropriately for insertion into a professional Word document with Heading styles.' Use the generated content as the narrative body of your Word report for this capstone.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "The integrated workflow",
+            prompt: "Put the steps of the workflow in order.",
+            items: [
+              { id: "a", text: "Build the appointment summary in Excel" },
+              { id: "b", text: "Write the monthly report in Word with the Excel table" },
+              { id: "c", text: "Build the slides with the linked Excel chart" },
+              { id: "d", text: "Check that linked numbers match the source" },
+              { id: "e", text: "Schedule the review meeting in Outlook" },
+              { id: "f", text: "Send the files with a clear email" },
+            ],
+            explanation: "Excel comes first because everything else draws on its numbers. Check every linked figure before anything goes out.",
           },
         ],
       },

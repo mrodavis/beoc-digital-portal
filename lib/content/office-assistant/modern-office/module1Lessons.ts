@@ -139,6 +139,25 @@ export const module1Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Paper to digital",
+            prompt: "Match each paper-office habit to its digital replacement.",
+            items: [
+              { id: "a", text: "A paper memo left on a desk", match: "Email" },
+              { id: "b", text: "A locked filing cabinet", match: "Cloud storage" },
+              { id: "c", text: "A paper day planner", match: "A shared digital calendar" },
+              { id: "d", text: "A conference room meeting only", match: "A video meeting" },
+              { id: "e", text: "A sticky-note task list", match: "A task board" },
+            ],
+            explanation: "The tools change; the job does not. Communication, storage, scheduling and tracking all still need to be organized.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -322,6 +341,25 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Compare Google Workspace and Microsoft 365. Which tools in each suite are equivalent to each other, and what are the key differences between them?\" Use the response to build a side-by-side understanding of both ecosystems so you can speak confidently about both in a job interview.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "The right tool for the task",
+            prompt: "Match each task to the tool you would use.",
+            items: [
+              { id: "a", text: "Send a formal update to a client", match: "Email" },
+              { id: "b", text: "Write a two-page procedure", match: "A document (Word or Docs)" },
+              { id: "c", text: "Keep a list of supply orders and totals", match: "A spreadsheet (Excel or Sheets)" },
+              { id: "d", text: "Present quarterly results to the team", match: "A presentation (PowerPoint or Slides)" },
+              { id: "e", text: "Store files the whole team can reach", match: "Cloud storage (OneDrive or Drive)" },
+            ],
+            explanation: "Skills transfer between Google Workspace and Microsoft 365. Learn the task, and the menu names follow.",
           },
         ],
       },
@@ -513,6 +551,30 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Write a professional email confirming a meeting with a client for next Tuesday at 2pm. The meeting is at our office and will cover the Q3 project status. Keep it to two short paragraphs.\" Once you receive the response, edit it so it sounds like you — change any phrasing that feels generic, add your name in the signature, and adjust the tone to match how you would actually write to a client.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "AI's job or yours?",
+            prompt: "Sort each step in an AI-assisted task by who does it.",
+            buckets: [
+              { id: "ai", label: "The AI tool" },
+              { id: "you", label: "You" },
+            ],
+            items: [
+              { id: "a", text: "Produce a first draft from the prompt", bucket: "ai" },
+              { id: "b", text: "Supply the details of your situation", bucket: "you" },
+              { id: "c", text: "Check every fact and name for accuracy", bucket: "you" },
+              { id: "d", text: "Suggest three subject lines", bucket: "ai" },
+              { id: "e", text: "Edit for your voice and your workplace", bucket: "you" },
+              { id: "f", text: "Decide whether it is ready to send", bucket: "you" },
+            ],
+            explanation: "AI drafts; you are responsible for what goes out. Never paste confidential or patient information into a tool your employer has not approved.",
           },
         ],
       },
@@ -730,6 +792,30 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Create a professional folder structure for a small business with clients, active projects, and internal operations. Include a second level of organization within each top-level folder and a recommended file naming convention for each category.\" Review the response and compare it to the structure you are about to build. Adopt any elements that improve on your original plan.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Professional or disorganized?",
+            prompt: "Sort each habit by the kind of workspace it builds.",
+            buckets: [
+              { id: "pro", label: "Professional workspace" },
+              { id: "mess", label: "Disorganized drive" },
+            ],
+            items: [
+              { id: "a", text: "Files named document1 and final-final", bucket: "mess" },
+              { id: "b", text: "One top-level folder with consistent subfolders", bucket: "pro" },
+              { id: "c", text: "Files saved straight to the root of the drive", bucket: "mess" },
+              { id: "d", text: "Names like 2026-04_ClientNotes_Acme", bucket: "pro" },
+              { id: "e", text: "Sharing a whole folder with the right people", bucket: "pro" },
+              { id: "f", text: "Sharing each file one by one with whoever asks", bucket: "mess" },
+            ],
+            explanation: "Organization is a decision you make once. Set up the folders and naming rule before the files pile up.",
           },
         ],
       },

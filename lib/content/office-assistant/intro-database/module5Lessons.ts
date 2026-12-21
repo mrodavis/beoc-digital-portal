@@ -106,6 +106,25 @@ export const module5Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Read the validation rule",
+            prompt: "Match each validation rule to what it allows.",
+            items: [
+              { id: "a", text: ">=0", match: "Zero or any positive number" },
+              { id: "b", text: "Between 0 And 10", match: "Pain scores from 0 to 10" },
+              { id: "c", text: "<=Date()", match: "Today or any earlier date" },
+              { id: "d", text: "\"M\" Or \"F\" Or \"X\"", match: "Only those three values" },
+              { id: "e", text: "Is Not Null", match: "Anything except a blank" },
+            ],
+            explanation: "Always add Validation Text with the rule: it is the message staff see, so it should say what to enter instead.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -232,6 +251,30 @@ export const module5Lessons: Lesson[] = [
               "Access can rebuild the table from the query definitions",
             ],
             correctIndex: 1,
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Good backup practice?",
+            prompt: "Sort each habit by whether it protects the data.",
+            buckets: [
+              { id: "good", label: "Protects the data" },
+              { id: "bad", label: "Leaves it at risk" },
+            ],
+            items: [
+              { id: "a", text: "A daily backup saved to a different drive", bucket: "good" },
+              { id: "b", text: "Keeping only yesterday's backup", bucket: "bad" },
+              { id: "c", text: "A backup right before changing a table's design", bucket: "good" },
+              { id: "d", text: "Never opening a backup to test it", bucket: "bad" },
+              { id: "e", text: "Encrypting the database with a password", bucket: "good" },
+              { id: "f", text: "Saving backups on the same computer as the database", bucket: "bad" },
+            ],
+            explanation: "Keep at least two weeks of backups in another location, and test one every month. An untested backup is a hope, not a plan.",
           },
         ],
       },
@@ -363,6 +406,25 @@ export const module5Lessons: Lesson[] = [
               "Keep the records indefinitely — there is no maximum retention period",
             ],
             correctIndex: 1,
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "How long to keep it",
+            prompt: "Match each record type to a common retention period.",
+            items: [
+              { id: "a", text: "Adult patient medical records", match: "7 to 10 years after the last visit (state law decides)" },
+              { id: "b", text: "A minor's medical records", match: "Until 18, plus the adult period" },
+              { id: "c", text: "Billing and claims records", match: "7 years from the date of service" },
+              { id: "d", text: "HIPAA policies and compliance records", match: "6 years" },
+              { id: "e", text: "Vendor contracts and invoices", match: "7 years" },
+            ],
+            explanation: "Retention is set by law and policy, not by storage space. Destruction must be permanent and documented.",
           },
         ],
       },
@@ -510,6 +572,25 @@ export const module5Lessons: Lesson[] = [
               "The entire database should be rebuilt to accommodate the new plan",
             ],
             correctIndex: 2,
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "The right home for each kind of data",
+            prompt: "Match each kind of data to where it should live.",
+            items: [
+              { id: "a", text: "Patient registration and appointments shared by many staff", match: "Access (or the practice system)" },
+              { id: "b", text: "A monthly summary the manager analyzes", match: "Excel" },
+              { id: "c", text: "Signed consent forms and scanned cards", match: "SharePoint or a secured network drive" },
+              { id: "d", text: "Encounter notes and diagnoses", match: "The EHR" },
+              { id: "e", text: "Checking that the backup ran", match: "Daily maintenance task" },
+            ],
+            explanation: "A system works when every kind of data has one home, one owner and a regular maintenance schedule.",
           },
         ],
       },

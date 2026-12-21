@@ -92,6 +92,25 @@ export const module4Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Find your way around Outlook",
+            prompt: "Match each part of Outlook to what it shows.",
+            items: [
+              { id: "a", text: "Folder pane", match: "Inbox, Sent Items and your other folders" },
+              { id: "b", text: "Message list", match: "The emails in the selected folder" },
+              { id: "c", text: "Reading pane", match: "The full text of the selected email" },
+              { id: "d", text: "Navigation bar", match: "Mail, Calendar, People and Tasks" },
+              { id: "e", text: "Email signature", match: "Your name, title, practice and a confidentiality notice" },
+            ],
+            explanation: "Everything before the @ in an address names the mailbox; everything after it names the organization's mail server.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -219,6 +238,26 @@ export const module4Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT — 'Write a professional email from a medical office assistant at Lakeside Medical Associates to an insurance claims representative following up on a reimbursement claim submitted 45 days ago that has not yet been processed. The tone should be polite but firm, and the email should include a request for a response by a specific date.' Never type real patient names, claim numbers, or other patient information into an AI tool unless your practice has approved it. Review the draft, customize it as needed, and use it as a model for your own follow-up emails.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Build the email in order",
+            prompt: "Put the parts of a professional email in the order the reader meets them.",
+            items: [
+              { id: "a", text: "Subject line that says what the email is about" },
+              { id: "b", text: "Salutation (Dear Dr. Yuen,)" },
+              { id: "c", text: "Opening sentence that states your purpose" },
+              { id: "d", text: "Body with only the details the reader needs" },
+              { id: "e", text: "Closing that says what happens next" },
+              { id: "f", text: "Signature" },
+            ],
+            explanation: "Attach files before you write the body so you do not forget them, and proofread before you press Send.",
           },
         ],
       },
@@ -355,6 +394,25 @@ export const module4Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Organize the inbox",
+            prompt: "Match each Outlook tool to what it does for you.",
+            items: [
+              { id: "a", text: "Rule", match: "Moves or labels incoming mail automatically" },
+              { id: "b", text: "Flag", match: "Marks a message for follow-up" },
+              { id: "c", text: "Category", match: "Adds a color label without moving the email" },
+              { id: "d", text: "@Action folder", match: "Holds only the emails you still need to act on" },
+              { id: "e", text: "Search operator (from:)", match: "Finds every email from one sender" },
+            ],
+            explanation: "The goal is an inbox that holds only what still needs action. Everything else is filed, flagged or deleted.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -483,6 +541,25 @@ export const module4Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Give me 10 email etiquette rules for medical office professionals that I should follow every single day, with a one-sentence explanation of why each rule matters in a healthcare setting.' Review the list and identify which two rules are most important for your specific role, and write a sentence explaining why each is particularly relevant to your daily responsibilities.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "To, CC, BCC or Reply All?",
+            prompt: "Match each situation to the right address field or reply option.",
+            items: [
+              { id: "a", text: "The person who must act on your request", match: "To" },
+              { id: "b", text: "Your supervisor, who only needs to know", match: "CC" },
+              { id: "c", text: "A large group whose addresses should stay private", match: "BCC" },
+              { id: "d", text: "Everyone in the thread truly needs your answer", match: "Reply All" },
+              { id: "e", text: "Only the sender needs your answer", match: "Reply" },
+            ],
+            explanation: "Think before Reply All. Patient information should reach only the people who need it.",
           },
         ],
       },
