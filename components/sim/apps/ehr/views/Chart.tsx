@@ -7,10 +7,12 @@ import { fmtDate, fmtTime } from "../forms";
 import { ageOf, balances, coverageOf, money, patientOf, payerOf, providerOf } from "../model";
 import { Badge, Btn, EField, Empty, ESelect, Icon, Modal, Panel, Row, Table, Td, useEhr } from "../ui";
 import { OrdersTab } from "./Orders";
+import { VitalsTab } from "./Vitals";
 
 const TAB_LABEL: Record<EhrChartTab, string> = {
   facesheet: "Face Sheet",
   registration: "Registration",
+  vitals: "Vitals & I/O",
   orders: "Orders",
   documents: "Documents",
   ledger: "Account",
@@ -93,6 +95,7 @@ export function ChartView() {
       <div className="flex min-h-0 flex-1 flex-col overflow-auto">
         {tab === "facesheet" && <FaceSheet p={p} />}
         {tab === "registration" && <Registration p={p} />}
+        {tab === "vitals" && <VitalsTab p={p} />}
         {tab === "orders" && <OrdersTab p={p} />}
         {tab === "documents" && <Documents p={p} />}
         {tab === "ledger" && <Ledger p={p} />}

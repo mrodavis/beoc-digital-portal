@@ -99,6 +99,20 @@ export const QUERY_TYPES = [
   "Clarify the service performed",
 ];
 
+export const NOTIFY_TO = ["Patient's nurse (RN)", "Provider", "Rapid response team"];
+export const NOTIFY_REASONS = [
+  "New abnormal vital signs",
+  "Change in mental status or behavior",
+  "New or worsening pain",
+  "Low urine output",
+  "Patient fall",
+  "Patient refuses care",
+  "Other",
+];
+export const IO_KINDS = ["Intake", "Output"];
+export const IO_TYPES = ["Oral fluids", "IV fluids", "Tube feeding", "Urine", "Emesis", "Liquid stool", "Drain"];
+export const SEVERITIES = ["Mild", "Moderate", "Severe"];
+
 const opts = (xs: string[]): FieldOpt[] => xs.map((value) => ({ value }));
 
 export type FormCtx = { patient?: string; item?: string; appt?: string; slot?: string; line?: string; claim?: string; enc?: string };
@@ -405,6 +419,47 @@ export function buildForm(id: string, doc: EhrDoc | null, ctx: FormCtx = {}): Eh
         ],
       };
     }
+    case "ehr.notify":
+      return {
+        id,
+        title: "Notify the care team",
+        subtitle: pid ? patientName(doc, pid) : undefined,
+        okLabel: "Send now",
+        tone: "warn",
+        fields: [
+          { type: "fixed", key: "patient", label: "Patient", value: pid ?? "", display: patientName(doc, pid) },
+          { type: "note", tone: "info", text: "Report out of range or changed findings right away, in person or by phone when it is urgent. Use SBAR: Situation, Background, Assessment, Request." },
+          { type: "radio", key: "to", label: "Notify", options: opts(NOTIFY_TO), required: true },
+          { type: "select", key: "reason", label: "Reason", options: opts(NOTIFY_REASONS), required: true, wide: true },
+          { type: "text", key: "sbar", label: "What you observed (SBAR)", multiline: true },
+        ],
+      };
+    case "ehr.io.add":
+      return {
+        id,
+        title: "Record intake or output",
+        subtitle: pid ? patientName(doc, pid) : undefined,
+        okLabel: "Record",
+        fields: [
+          { type: "fixed", key: "patient", label: "Patient", value: pid ?? "", display: patientName(doc, pid) },
+          { type: "radio", key: "kind", label: "Intake or output", options: opts(IO_KINDS), required: true },
+          { type: "select", key: "type", label: "Type", options: opts(IO_TYPES), required: true },
+          { type: "text", key: "ml", label: "Amount (mL)", required: true, placeholder: "0" },
+        ],
+      };
+    case "ehr.allergy.add":
+      return {
+        id,
+        title: "Add allergy",
+        subtitle: pid ? patientName(doc, pid) : undefined,
+        okLabel: "Add allergy",
+        fields: [
+          { type: "fixed", key: "patient", label: "Patient", value: pid ?? "", display: patientName(doc, pid) },
+          { type: "text", key: "substance", label: "Allergen (drug, food or other)", required: true },
+          { type: "text", key: "reaction", label: "Reaction" },
+          { type: "select", key: "severity", label: "Severity", options: opts(SEVERITIES) },
+        ],
+      };
     case "ehr.query": {
       const e = doc?.encounters?.find((x) => x.id === (ctx.enc ?? doc?.nav.enc));
       return {
@@ -427,7 +482,7 @@ export function buildForm(id: string, doc: EhrDoc | null, ctx: FormCtx = {}): Eh
 export const FORM_IDS = [
   "ehr.signin", "ehr.btg", "ehr.incident", "ehr.roi", "ehr.checkin", "ehr.checkout", "ehr.appt.new",
   "ehr.order.med", "ehr.order.lab", "ehr.order.img", "ehr.order.ref", "ehr.alert", "ehr.post", "ehr.denial",
-  "ehr.report.run", "ehr.report.export", "ehr.stmt", "ehr.query",
+  "ehr.report.run", "ehr.report.export", "ehr.stmt", "ehr.query", "ehr.notify", "ehr.io.add", "ehr.allergy.add",
 ];
 
 function toDialogField(f: EhrField): DialogField | null {

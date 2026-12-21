@@ -29,6 +29,8 @@ import { buildForm, FORM_IDS, staticDialogs } from "./forms";
  *   ehr.claim.create "E1"        encounter → claim
  *   ehr.claim.submit "C1"
  *   ehr.orderset.add "P1:dm-fu"  ehr.orders.sign "P1"
+ *   ehr.vitals.file "P1"        file the values typed on Vitals & I/O (P1.v.bp, P1.v.pulse ...)
+ *   ehr.allergy.review "P1"     allergy list reviewed with the patient
  *   ehr.lock, ehr.signout
  *
  * Judged commands on the selection (requires.selection):
@@ -40,13 +42,13 @@ import { buildForm, FORM_IDS, staticDialogs } from "./forms";
  *   chg:E1:L1   ehr.chg.remove
  *   cl:C1:L1    ehr.claim.removeLine      cdx:C1:code  ehr.claim.removeDx
  *   claim:C1    dialog ehr.denial
- *   order:O1    ehr.order.remove | ehr.order.followUp | ehr.result.ack
+ *   order:O1    ehr.order.remove | ehr.order.followUp | ehr.result.ack | ehr.order.collect (signed lab)
  *   era:RL1     dialog ehr.post
  *   audit:L1    ehr.audit.flag
  *   row:key     ehr.report.flag
  *
  * Dialogs with the record in their values: ehr.order.med/lab/img/ref and
- * ehr.roi/ehr.stmt ({ patient }), ehr.query ({ enc }), ehr.alert,
+ * ehr.roi/ehr.stmt/ehr.notify/ehr.io.add/ehr.allergy.add ({ patient }), ehr.query ({ enc }), ehr.alert,
  * ehr.signin, ehr.incident, ehr.report.run, ehr.report.export.
  */
 
@@ -91,6 +93,9 @@ const CANVAS = [
   "ehr.result.ack",
   "ehr.audit.flag",
   "ehr.report.flag",
+  "ehr.vitals.file",
+  "ehr.allergy.review",
+  "ehr.order.collect",
 ];
 
 const MONEY_KEYS: Record<string, string[]> = {
@@ -101,6 +106,10 @@ const MONEY_KEYS: Record<string, string[]> = {
 
 function normalize(c: SimCommit): SimCommit {
   if (c.kind === "type") return { ...c, value: normalizeField(c.target, c.value) };
+  if (c.kind === "dialog" && c.id === "ehr.io.add" && typeof c.values.ml === "string") {
+    const n = /\d+(\.\d+)?/.exec(c.values.ml);
+    return { ...c, values: { ...c.values, ml: n ? String(Number(n[0])) : c.values.ml } };
+  }
   if (c.kind === "dialog" && MONEY_KEYS[c.id]) {
     const values: Record<string, SimValue> = { ...c.values };
     for (const k of MONEY_KEYS[c.id]) if (typeof values[k] === "string") values[k] = normMoney(values[k] as string);
