@@ -21,6 +21,7 @@ import { modernOfficeModules } from "@/lib/content/office-assistant/modern-offic
 import { introDatabaseModules } from "@/lib/content/office-assistant/intro-database/modules";
 import { introToEHRModules } from "@/lib/content/ehr/intro-to-ehr/modules";
 import { googleWorkspaceModules } from "@/lib/content/google-workspace";
+import { programs } from "@/lib/content/programs";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const CORES: Record<string, AppCore<any>> = { word: wordCore };
@@ -170,7 +171,11 @@ const COURSE_MODULES: Record<string, Mods> = {
 };
 
 function lessonKeys(courseId: string): Set<string> | null {
-  const mods = courseId.startsWith("ms-office/") ? (officeApps as Record<string, Mods>)[courseId.split("/")[1]] : COURSE_MODULES[courseId];
+  const mods = courseId.startsWith("ms-office/")
+    ? (officeApps as Record<string, Mods>)[courseId.split("/")[1]]
+    : courseId.startsWith("programs/")
+      ? ((programs as Record<string, { modules: unknown }>)[courseId.split("/")[1]]?.modules as Mods | undefined)
+      : COURSE_MODULES[courseId];
   if (!mods) return null;
   const s = new Set<string>();
   for (const m of mods) for (const l of m.lessons) s.add(`${m.moduleSlug}::${l.slug}`);

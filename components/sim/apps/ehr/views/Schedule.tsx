@@ -4,7 +4,7 @@ import { useState } from "react";
 import type { EhrAppt, EhrApptStatus } from "../types";
 import { fmtDate, fmtTime } from "../forms";
 import { ageOf, patientOf, providerOf } from "../model";
-import { Badge, Btn, Icon, type MenuEntry, useEhr } from "../ui";
+import { Badge, Btn, EField, Icon, type MenuEntry, useEhr } from "../ui";
 
 const START = 8 * 60;
 const END = 17 * 60;
@@ -212,7 +212,7 @@ function minutesSince(since: string | undefined, clock: string): number | null {
 }
 
 export function TrackerView() {
-  const { doc, sel, select, cmd, openForm, menu } = useEhr();
+  const { doc, sel, select, cmd, openForm, menu, openPatient } = useEhr();
   const actions = useApptActions();
   const [drag, setDrag] = useState<string | null>(null);
   const appts = (doc.appointments ?? []).filter((a) => a.date === doc.today).sort((a, b) => a.time.localeCompare(b.time));
@@ -262,6 +262,20 @@ export function TrackerView() {
           </span>
         )}
       </div>
+      {selAppt && selAppt.status !== "Departed" && selAppt.status !== "Canceled" && selAppt.status !== "No show" && (
+        <div className="flex flex-wrap items-end gap-2 border-b border-slate-300 bg-slate-50 px-2.5 py-1.5">
+          <span className="pb-1 text-[12px] font-semibold">
+            {patientOf(doc, selAppt.patient)?.last}, {patientOf(doc, selAppt.patient)?.first} · {fmtTime(selAppt.time)}
+          </span>
+          <EField target={`${selAppt.id}.reason`} value={selAppt.reason} label="Reason for visit" className="w-[320px]" />
+          <EField target={`${selAppt.id}.room`} value={selAppt.room} label="Room" className="w-[72px]" />
+          {doc.workspaces.includes("chart") && (
+            <Btn small icon="chart" onClick={() => openPatient(selAppt.patient)}>
+              Open chart
+            </Btn>
+          )}
+        </div>
+      )}
       <div className="grid min-h-0 flex-1 grid-cols-6 gap-1.5 overflow-auto bg-slate-200 p-1.5">
         {COLUMNS.map((col) => {
           const cards = appts.filter((a) => col.match.includes(a.status));

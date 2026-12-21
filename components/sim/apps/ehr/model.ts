@@ -7,22 +7,7 @@
  */
 import type { SimCommit, SimValue } from "@/types/sim";
 import type { SimUi } from "../../types";
-import type {
-  EhrAlert,
-  EhrAppt,
-  EhrAuthRequest,
-  EhrClaim,
-  EhrCoverage,
-  EhrDoc,
-  EhrEncounter,
-  EhrLedgerRow,
-  EhrLine,
-  EhrOrder,
-  EhrPatient,
-  EhrReportRun,
-  EhrWorkspace,
-  EhrChartTab,
-} from "./types";
+import type { EhrAlert, EhrAppt, EhrAuthRequest, EhrChartTab, EhrClaim, EhrCoverage, EhrDoc, EhrEncounter, EhrLedgerRow, EhrLine, EhrOrder, EhrPatient, EhrReportRun, EhrVitalKey, EhrWorkspace } from "./types";
 import { COMPONENT_PAIRS, EXCLUDES1_PAIRS, icdBillable, MODIFIERS, procCode } from "./codes";
 import { IMAGING, imgItem, INTERACTIONS, labItem, medItem, ORDER_SETS, refItem } from "./catalog";
 import { parseSlot, VISIT_TYPES } from "./forms";
@@ -109,6 +94,73 @@ function log(doc: EhrDoc, action: string, patient?: string, detail?: string) {
 export const LETTERS = "ABCDEFGHIJKL";
 
 /* ------------------------------------------------------------------ */
+/* Vital signs                                                         */
+/* ------------------------------------------------------------------ */
+
+export const VITAL_KEYS: EhrVitalKey[] = ["bp", "pulse", "resp", "temp", "spo2", "pain", "weight", "height"];
+
+/** "120 / 80 mmHg" → "120/80"; "98.6 F" → "98.6"; "7/10" → "7". */
+export function normVital(key: string, value: string): string {
+  const t = value.trim();
+  if (key === "bp") {
+    const m = /(\d{2,3})\s*\/\s*(\d{2,3})/.exec(t);
+    return m ? `${Number(m[1])}/${Number(m[2])}` : t;
+  }
+  const m = /\d+(\.\d+)?/.exec(t);
+  return m ? String(Number(m[0])) : t;
+}
+
+/**
+ * Adult flags a care team reacts to. Training ranges, not a clinical
+ * protocol: the facility's own policy always decides when to report.
+ */
+export function vitalFlags(v: Partial<Record<EhrVitalKey, string>>): string[] {
+  const out: string[] = [];
+  const n = (k: EhrVitalKey) => (v[k] !== undefined && v[k] !== "" && Number.isFinite(Number(v[k])) ? Number(v[k]) : null);
+  const bp = /^(\d+)\/(\d+)$/.exec(v.bp ?? "");
+  if (bp) {
+    const s = Number(bp[1]);
+    const d = Number(bp[2]);
+    if (s >= 180 || d >= 120) out.push("BP critically high");
+    else if (s >= 140 || d >= 90) out.push("BP high");
+    else if (s < 90) out.push("BP low");
+  }
+  const hr = n("pulse");
+  if (hr !== null) {
+    if (hr > 120) out.push("Pulse critically high");
+    else if (hr > 100) out.push("Pulse high");
+    else if (hr < 50) out.push("Pulse low");
+  }
+  const rr = n("resp");
+  if (rr !== null) {
+    if (rr > 24) out.push("Respirations critically high");
+    else if (rr > 20) out.push("Respirations high");
+    else if (rr < 12) out.push("Respirations low");
+  }
+  const tf = n("temp");
+  if (tf !== null) {
+    if (tf >= 100.4) out.push("Fever");
+    else if (tf < 96.8) out.push("Temperature low");
+  }
+  const sp = n("spo2");
+  if (sp !== null) {
+    if (sp < 90) out.push("SpO2 critically low");
+    else if (sp < 95) out.push("SpO2 low");
+  }
+  const pain = n("pain");
+  if (pain !== null && pain >= 7) out.push("Severe pain");
+  return out;
+}
+
+export function ioTotals(p: EhrPatient): { intake: number; output: number } {
+  const rows = p.io ?? [];
+  return {
+    intake: rows.filter((r) => r.kind === "Intake").reduce((s, r) => s + r.ml, 0),
+    output: rows.filter((r) => r.kind === "Output").reduce((s, r) => s + r.ml, 0),
+  };
+}
+
+/* ------------------------------------------------------------------ */
 /* Normalizers (also used by core.normalize)                           */
 /* ------------------------------------------------------------------ */
 
@@ -174,6 +226,7 @@ export function normalizeField(target: string, value: string): string {
   if (f === "mod1" || f === "mod2") return normMod(value);
   if (f === "units") return normUnits(value);
   if (f === "npi") return value.replace(/\D/g, "");
+  if (segs[segs.length - 2] === "v") return normVital(f, value);
   return value.trim();
 }
 
@@ -675,6 +728,10 @@ function applyType(d: EhrDoc, target: string, raw: string) {
       d.toast = "Registration updated.";
       return;
     }
+    if (rest[0] === "v" && VITAL_KEYS.includes(rest[1] as EhrVitalKey)) {
+      p.vitalsDraft = { ...(p.vitalsDraft ?? {}), [rest[1]]: v };
+      return;
+    }
     if (rest[0] === "guarantor" && GUAR_FIELDS.includes(rest[1])) {
       p.guarantor = { ...(p.guarantor ?? {}), [rest[1]]: v };
       d.toast = "Guarantor updated.";
@@ -737,7 +794,7 @@ function applyType(d: EhrDoc, target: string, raw: string) {
 /* ------------------------------------------------------------------ */
 
 const WORKSPACES: EhrWorkspace[] = ["search", "chart", "schedule", "tracker", "preauth", "encoder", "charges", "claims", "reports", "audit"];
-const CHART_TABS: EhrChartTab[] = ["facesheet", "registration", "orders", "documents", "ledger"];
+const CHART_TABS: EhrChartTab[] = ["facesheet", "registration", "vitals", "orders", "documents", "ledger"];
 export const TRACK_MOVES = ["Roomed", "With provider", "Checkout"];
 
 function openChart(d: EhrDoc, pid: string, judged: boolean) {
@@ -1094,6 +1151,36 @@ function applyCommand(d: EhrDoc, id: string, value: SimValue | undefined, ui: Si
       return { doc: d };
     }
 
+    /* Vitals, allergies, specimens */
+    case "ehr.vitals.file": {
+      const p = mustPatient(d, v);
+      const draft = Object.fromEntries(Object.entries(p.vitalsDraft ?? {}).filter(([, x]) => x !== "" && x !== undefined)) as Partial<Record<EhrVitalKey, string>>;
+      if (!Object.keys(draft).length) throw new Error(`No vital signs entered for ${v}`);
+      const flags = vitalFlags(draft);
+      p.vitals = [...(p.vitals ?? []), { id: nextId((p.vitals ?? []).map((r) => r.id), "VS"), at: stamp(d), by: d.session.name, ...draft, flags }];
+      p.vitalsDraft = {};
+      log(d, "Vital signs filed", p.id, flags.length ? flags.join(", ") : "Within the flag ranges");
+      d.toast = flags.length ? `Vitals filed. Flagged: ${flags.join(", ")}. Report abnormal values to the nurse or provider.` : "Vitals filed.";
+      return { doc: d };
+    }
+    case "ehr.allergy.review": {
+      const p = mustPatient(d, v);
+      p.allergiesReviewed = stamp(d);
+      log(d, "Allergies reviewed with patient", p.id, (p.allergies ?? []).length ? (p.allergies ?? []).map((a) => a.substance).join(", ") : "No known allergies");
+      d.toast = "Allergy list marked as reviewed with the patient.";
+      return { doc: d };
+    }
+    case "ehr.order.collect": {
+      const o = mustOrder(d, selId(ui, "order"));
+      if (o.kind !== "lab") throw new Error(`${o.id} is not a lab order`);
+      if (o.status !== "Signed") throw new Error(`${o.id} is not signed and ready to collect`);
+      o.status = "In progress";
+      o.details = { ...o.details, collected: `${stamp(d)} by ${d.session.name}` };
+      log(d, "Specimen collected", o.patient, o.name);
+      d.toast = `Specimen collected and labeled for ${o.name}. Label it in front of the patient with two identifiers.`;
+      return { doc: d };
+    }
+
     /* Compliance and reports */
     case "ehr.audit.flag": {
       const lid = selId(ui, "audit");
@@ -1325,6 +1412,38 @@ function applyDialog(d: EhrDoc, id: string, values: Record<string, SimValue>, ui
       d.toast = `Statement for ${money(amount)} generated and sent by ${str(values, "delivery").toLowerCase()}.`;
       return { doc: d };
     }
+    case "ehr.notify": {
+      const pid = str(values, "patient") || d.nav.chart || "";
+      mustPatient(d, pid);
+      const rec = { patient: pid, to: str(values, "to"), reason: str(values, "reason"), sbar: str(values, "sbar"), at: stamp(d) };
+      d.notifications = [...(d.notifications ?? []), rec];
+      log(d, `Notified: ${rec.to}`, pid, rec.reason);
+      d.toast = `${rec.to} notified: ${rec.reason.toLowerCase()}. Stay with the patient if you are told to, and document what you were told.`;
+      return { doc: d };
+    }
+    case "ehr.io.add": {
+      const pid = str(values, "patient") || d.nav.chart || "";
+      const p = mustPatient(d, pid);
+      const kind = str(values, "kind") === "Output" ? "Output" : "Intake";
+      const ml = Number(String(values.ml ?? "").replace(/[^\d.]/g, ""));
+      if (!(ml > 0)) throw new Error("Enter the amount in mL");
+      p.io = [...(p.io ?? []), { id: nextId((p.io ?? []).map((r) => r.id), "IO"), at: stamp(d), kind, type: str(values, "type"), ml }];
+      tick(d);
+      const t = ioTotals(p);
+      d.toast = `${kind} recorded: ${ml} mL ${str(values, "type").toLowerCase()}. Shift totals: intake ${t.intake} mL, output ${t.output} mL.`;
+      return { doc: d };
+    }
+    case "ehr.allergy.add": {
+      const pid = str(values, "patient") || d.nav.chart || "";
+      const p = mustPatient(d, pid);
+      const substance = str(values, "substance");
+      if (!substance) throw new Error("Enter the allergen");
+      const cls = /penicillin|amoxicillin|ampicillin/i.test(substance) ? "penicillins" : /sulfa/i.test(substance) ? "sulfonamides" : undefined;
+      p.allergies = [...(p.allergies ?? []), { substance, reaction: str(values, "reaction") || undefined, severity: str(values, "severity") || undefined, cls }];
+      log(d, "Allergy added", pid, substance);
+      d.toast = `Allergy added: ${substance}. It now shows in the patient header and runs in drug-allergy checks.`;
+      return { doc: d };
+    }
     case "ehr.query": {
       const e = mustEnc(d, str(values, "enc") || d.nav.enc || "");
       e.query = { question: str(values, "question"), answer: e.queryAnswer ?? "Received. I will review the note." };
@@ -1414,6 +1533,7 @@ export function ehrSelectionExists(doc: EhrDoc, sel: string): boolean {
   if (p) {
     if (rest.length === 1) return PATIENT_FIELDS.includes(rest[0]);
     if (rest[0] === "guarantor") return GUAR_FIELDS.includes(rest[1]);
+    if (rest[0] === "v") return VITAL_KEYS.includes(rest[1] as EhrVitalKey);
     const m = /^ins([12])$/.exec(rest[0] ?? "");
     return Boolean(m && coverageOf(p, Number(m[1])) && COV_FIELDS.includes(rest[1]));
   }

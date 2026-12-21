@@ -42,7 +42,12 @@
  */
 
 export type EhrWorkspace = "search" | "chart" | "schedule" | "tracker" | "preauth" | "encoder" | "charges" | "claims" | "reports" | "audit";
-export type EhrChartTab = "facesheet" | "registration" | "orders" | "documents" | "ledger";
+export type EhrChartTab = "facesheet" | "registration" | "vitals" | "orders" | "documents" | "ledger";
+
+/** Vital sign fields on the Vitals & I/O tab. Temperature is in °F, weight in lb, height in inches. */
+export type EhrVitalKey = "bp" | "pulse" | "resp" | "temp" | "spo2" | "pain" | "weight" | "height";
+export type EhrVitals = Partial<Record<EhrVitalKey, string>> & { id: string; at: string; by?: string; flags?: string[] };
+export type EhrIo = { id: string; at: string; kind: "Intake" | "Output"; type: string; ml: number };
 
 export type EhrProvider = {
   id: string;
@@ -146,6 +151,14 @@ export type EhrPatient = {
   documents?: EhrDocument[];
   ledger?: EhrLedgerRow[];
   lastVisit?: string;
+  /** Filed vital sign rows, oldest first (the flowsheet). */
+  vitals?: EhrVitals[];
+  /** Values typed on the Vitals & I/O tab and not yet filed. */
+  vitalsDraft?: Partial<Record<EhrVitalKey, string>>;
+  /** Intake and output entries this shift. */
+  io?: EhrIo[];
+  /** When the allergy list was last reviewed with the patient. */
+  allergiesReviewed?: string | null;
 };
 
 export type EhrApptStatus = "Scheduled" | "Confirmed" | "Arrived" | "Roomed" | "With provider" | "Checkout" | "Departed" | "No show" | "Canceled";
@@ -418,6 +431,8 @@ export type EhrDoc = {
   incidents?: { category: string; detail: string; at: string }[];
   roi?: { patient: string; requester: string; decision: string; docs: string; format: string; at: string }[];
   statements?: { patient: string; delivery: string; amount: number; at: string }[];
+  /** Escalations sent from the Vitals & I/O tab. */
+  notifications?: { patient: string; to: string; reason: string; sbar: string; at: string }[];
   /** Short confirmation shown after the last action. */
   toast?: string | null;
 };

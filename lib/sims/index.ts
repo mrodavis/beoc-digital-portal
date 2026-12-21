@@ -12,6 +12,7 @@ import { sims as techFoundationsSims } from "./oap/tech-foundations";
 import { sims as officeAppsSims } from "./oap/office-apps";
 import { sims as modernOfficeSims } from "./oap/modern-office";
 import { sims as introDatabaseSims } from "./oap/intro-database";
+import { programSims } from "./programs";
 
 /**
  * Practice simulations by course, keyed `${courseId}::${moduleSlug}::${lessonSlug}`
@@ -31,6 +32,7 @@ export const REGISTRY: Record<string, Record<string, SimDefinition[]>> = {
   "oap/intro-database": introDatabaseSims,
   "ehr/intro-to-ehr": ehrSims,
   "google-workspace": googleWorkspaceSims,
+  ...Object.fromEntries(Object.entries(programSims).map(([slug, sims]) => [`programs/${slug}`, sims])),
 };
 
 export function simsFor(courseId: string, lessonId: string): SimDefinition[] {

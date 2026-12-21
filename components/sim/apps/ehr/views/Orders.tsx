@@ -56,6 +56,7 @@ export function OrdersTab({ p }: { p: EhrPatient }) {
     { label: "Remove from orders to sign", onPick: () => cmd("ehr.order.remove"), disabled: o.status !== "Unsigned" },
     { label: "Send follow-up for missing result", onPick: () => cmd("ehr.order.followUp"), disabled: Boolean(o.result) || o.status === "Unsigned" || o.status === "Canceled" },
     { label: "Acknowledge result", onPick: () => cmd("ehr.result.ack"), disabled: !o.result || o.ack },
+    { label: "Collect specimen", onPick: () => cmd("ehr.order.collect"), disabled: o.kind !== "lab" || o.status !== "Signed" },
   ];
 
   const detail = (o: EhrOrder) => {
@@ -201,6 +202,9 @@ export function OrdersTab({ p }: { p: EhrPatient }) {
                   </button>
                 ))}
               </div>
+              <Btn small disabled={!picked || picked.kind !== "lab" || picked.status !== "Signed"} onClick={() => cmd("ehr.order.collect")}>
+                Collect specimen
+              </Btn>
               <Btn small disabled={!picked || Boolean(picked.result) || picked.status === "Unsigned" || picked.status === "Canceled"} onClick={() => cmd("ehr.order.followUp")}>
                 Send follow-up
               </Btn>
