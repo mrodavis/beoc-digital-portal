@@ -97,6 +97,25 @@ export const module8Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Access, sharing and data",
+            prompt: "Match each term to its meaning.",
+            items: [
+              { id: "a", text: "Right of access", match: "A patient may inspect and get a copy of their own record" },
+              { id: "b", text: "Information blocking", match: "Interfering with access to or exchange of health information" },
+              { id: "c", text: "21st Century Cures Act", match: "The 2016 law that prohibits information blocking" },
+              { id: "d", text: "De-identified data", match: "Data with identifiers removed by a HIPAA method" },
+              { id: "e", text: "Interoperability", match: "Systems exchanging information and using it" },
+            ],
+            explanation: "Patients asking for their own records are exercising a legal right. Slowing them down without a valid reason can be information blocking.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -266,6 +285,30 @@ export const module8Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Error, abuse or fraud?",
+            prompt: "Sort each situation. Intent and knowledge are what separate them.",
+            buckets: [
+              { id: "error", label: "Error" },
+              { id: "abuse", label: "Abuse" },
+              { id: "fraud", label: "Fraud" },
+            ],
+            items: [
+              { id: "a", text: "A biller transposes two digits in a code and corrects it when found", bucket: "error" },
+              { id: "b", text: "Billing for a visit that never happened", bucket: "fraud" },
+              { id: "c", text: "Routinely ordering tests the patient did not need, without intent to deceive", bucket: "abuse" },
+              { id: "d", text: "Knowingly billing a higher visit level than the note supports", bucket: "fraud" },
+              { id: "e", text: "A claim sent with last year's code by mistake", bucket: "error" },
+            ],
+            explanation: "An honest mistake becomes a problem when it is found and not fixed. Knowingly keeping an overpayment is treated as a false claim.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -349,6 +392,27 @@ export const module8Lessons: Lesson[] = [
               "At each stop, say who on the team does that work, and what would go wrong further down the line if they made an error there.",
             ],
             done: "You can trace one visit through every seat in the building.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Everything at once",
+            prompt: "Put the steps of the full case in order.",
+            items: [
+              { id: "a", text: "Verify identity and insurance at registration" },
+              { id: "b", text: "Confirm eligibility and any authorization" },
+              { id: "c", text: "Document the visit and enter orders" },
+              { id: "d", text: "Code the diagnoses and services" },
+              { id: "e", text: "Scrub and submit the claim" },
+              { id: "f", text: "Post the payment and work any denial" },
+              { id: "g", text: "Bill the patient for their share" },
+            ],
+            explanation: "The patient statement is the last step for a reason: it should show only what is left after the payer has paid.",
           },
         ],
       },

@@ -94,6 +94,30 @@ export const module1Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Data or information?",
+            prompt: "Sort each item: is it raw data, or information someone can act on?",
+            buckets: [
+              { id: "data", label: "Raw data" },
+              { id: "info", label: "Information" },
+            ],
+            items: [
+              { id: "a", text: "A single date of birth: 04/12/1988", bucket: "data" },
+              { id: "b", text: "\"Dr. Yuen has 6 open slots tomorrow afternoon\"", bucket: "info" },
+              { id: "c", text: "Member ID ENH44170382", bucket: "data" },
+              { id: "d", text: "\"Claims to Amberfield are taking 45 days to pay, up from 30\"", bucket: "info" },
+              { id: "e", text: "The code 99213", bucket: "data" },
+              { id: "f", text: "\"Twelve patients are overdue for their A1c\"", bucket: "info" },
+            ],
+            explanation: "Data is a raw fact. It becomes information when it is organized and put in context so someone can make a decision.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -218,6 +242,25 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Create a data flow diagram description for a new patient visit at a small medical office. Starting from the phone call to schedule the appointment, trace exactly what data is created at each step, what system it is entered into, and how it connects to the previous and next step. Cover scheduling, registration, insurance verification, clinical intake, clinical documentation, billing, and payment posting.' Draw a simple flowchart based on the response.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which record holds it?",
+            prompt: "Match each fact to the record it belongs in.",
+            items: [
+              { id: "a", text: "Name, address and insurance", match: "Patient master (demographic) record" },
+              { id: "b", text: "Today's diagnosis and the procedures performed", match: "Encounter record" },
+              { id: "c", text: "What the insurer paid and why", match: "Remittance advice (EOB/ERA)" },
+              { id: "d", text: "Copays collected and the balance owed", match: "Patient financial record" },
+              { id: "e", text: "When the patient was sent to a cardiologist", match: "Referral record" },
+            ],
+            explanation: "Each kind of record answers a different question. Keeping them separate, and linked, is what makes them reliable.",
           },
         ],
       },
@@ -347,6 +390,26 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Design the table structure for a simple patient management database for a small medical office. For each table, list: table name, fields, data type for each field, and the primary key. Then describe the relationships between the tables. Include at minimum: Patients, Appointments, Providers, and Insurance Plans tables.' Review the design and identify how it would prevent the data quality problems you analyzed in the first lesson.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Database words",
+            prompt: "Match each term to its meaning.",
+            items: [
+              { id: "a", text: "Table", match: "A collection of related data in rows and columns" },
+              { id: "b", text: "Record", match: "One complete row, such as one patient" },
+              { id: "c", text: "Field", match: "One column, such as LastName" },
+              { id: "d", text: "Primary key", match: "A value that is unique for every record" },
+              { id: "e", text: "Foreign key", match: "A field that points to the primary key of another table" },
+              { id: "f", text: "Referential integrity", match: "A rule that blocks links to records that do not exist" },
+            ],
+            explanation: "One-to-many is the most common relationship: one patient, many appointments, joined by PatientID.",
           },
         ],
       },
@@ -481,6 +544,30 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'For each of the following scenarios in a medical office, recommend Excel or Microsoft Access and explain why in 2–3 sentences: (1) A monthly expense report for the practice manager. (2) A database tracking 2,000 patients, their appointments, and insurance information. (3) A one-time analysis of which providers saw the most patients last quarter. (4) A system where three front desk staff simultaneously enter patient registrations. (5) A simple list of vendor phone numbers for reference.' Review the recommendations and compare them to your own intuition.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Excel or Access?",
+            prompt: "Sort each job by the tool that fits it best.",
+            buckets: [
+              { id: "excel", label: "Excel" },
+              { id: "access", label: "Access" },
+            ],
+            items: [
+              { id: "a", text: "A one-time chart of last month's no-shows", bucket: "excel" },
+              { id: "b", text: "A patient registry four front-desk staff update all day", bucket: "access" },
+              { id: "c", text: "Patients, appointments and providers that must stay linked", bucket: "access" },
+              { id: "d", text: "A quick budget for the holiday party", bucket: "excel" },
+              { id: "e", text: "Entry rules staff cannot bypass", bucket: "access" },
+              { id: "f", text: "A summary report the manager will sort and filter", bucket: "excel" },
+            ],
+            explanation: "Excel is for analysis and small, single-user data. Access is for related data that many people enter over time and that must follow rules.",
           },
         ],
       },

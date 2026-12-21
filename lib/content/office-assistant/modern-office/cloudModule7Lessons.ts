@@ -119,6 +119,25 @@ export const cloudModule7Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Parts of a strong prompt",
+            prompt: "Match each part of a prompt to an example of it.",
+            items: [
+              { id: "a", text: "Role", match: "Act as an experienced medical office manager." },
+              { id: "b", text: "Task", match: "Write a reminder email about the new parking policy." },
+              { id: "c", text: "Context", match: "Staff have complained about losing spaces to visitors." },
+              { id: "d", text: "Format", match: "Keep it under 120 words with one bulleted list." },
+              { id: "e", text: "Constraints", match: "Do not mention any staff member by name." },
+            ],
+            explanation: "A vague prompt gets a generic answer. Each part you add narrows what the tool can get wrong.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -251,6 +270,30 @@ export const cloudModule7Lessons: Lesson[] = [
               "Asking a model to assess its own certainty produces another generated answer, with no more grounding than the first.",
               "A disclaimer does not make wrong information safe. Staff would still act on an incorrect retention period.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Check it or use it?",
+            prompt: "Sort each piece of AI output by how much checking it needs.",
+            buckets: [
+              { id: "verify", label: "Verify against a real source first" },
+              { id: "review", label: "Review for tone, then use" },
+            ],
+            items: [
+              { id: "a", text: "A citation to a journal article", bucket: "verify" },
+              { id: "b", text: "A statistic about no-show rates", bucket: "verify" },
+              { id: "c", text: "A claim about what HIPAA requires", bucket: "verify" },
+              { id: "d", text: "A friendlier rewording of your own email", bucket: "review" },
+              { id: "e", text: "A total the AI added up", bucket: "verify" },
+              { id: "f", text: "A shorter version of your own paragraph", bucket: "review" },
+            ],
+            explanation: "AI fails by inventing things confidently. Facts, figures, sources, legal claims and arithmetic always get checked.",
           },
         ],
       },

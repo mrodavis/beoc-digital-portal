@@ -99,6 +99,24 @@ export const module5Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Care models and order entry",
+            prompt: "Match each term to its meaning.",
+            items: [
+              { id: "a", text: "Patient-centered medical home", match: "A primary care team that coordinates all of a patient's care" },
+              { id: "b", text: "FQHC", match: "A community health center serving an underserved area" },
+              { id: "c", text: "CPOE", match: "Providers enter orders directly in the EHR" },
+              { id: "d", text: "Clinical decision support", match: "Rules that alert the provider to a possible problem" },
+            ],
+            explanation: "CPOE removes handwriting from the order process and lets decision support check the order before it is sent.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -184,6 +202,26 @@ export const module5Lessons: Lesson[] = [
               "Find both orders under Active and Recent Orders and read their status.",
             ],
             done: "Your practice patient has two signed orders, and you checked the header before each one.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Right patient, right order",
+            prompt: "Put the order entry steps in order.",
+            items: [
+              { id: "a", text: "Confirm the patient with two identifiers" },
+              { id: "b", text: "Open the chart and review allergies" },
+              { id: "c", text: "Choose the order and its details" },
+              { id: "d", text: "Read any alert before going on" },
+              { id: "e", text: "Sign the order" },
+              { id: "f", text: "Track it until the result comes back" },
+            ],
+            explanation: "Most order errors are wrong-patient errors. Two identifiers, every time, before anything else.",
           },
         ],
       },

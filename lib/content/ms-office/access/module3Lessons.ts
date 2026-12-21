@@ -125,6 +125,26 @@ ORDER BY Category ASC;`,
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Read the criteria",
+            prompt: "Match each criteria expression to the records it returns.",
+            items: [
+              { id: "a", text: "\"Medical\"", match: "Exactly the text Medical" },
+              { id: "b", text: "<10", match: "Values below 10" },
+              { id: "c", text: "Like \"Glove*\"", match: "Text that starts with Glove" },
+              { id: "d", text: "Is Null", match: "Fields that are empty" },
+              { id: "e", text: "Not \"Inactive\"", match: "Everything except Inactive" },
+              { id: "f", text: "[Enter category:]", match: "Asks the user for a value each time it runs" },
+            ],
+            explanation: "Criteria on the same row are joined with AND; criteria on the or row are alternatives.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -245,6 +265,25 @@ ORDER BY Category ASC;`,
               "Access permits editing numeric fields freely, which is precisely why a stored total is risky.",
               "Speed is not the issue, and a query reading a table cannot outrun the table itself.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Totals query functions",
+            prompt: "Match each question to the Totals row setting that answers it.",
+            items: [
+              { id: "a", text: "How many visits did each provider have?", match: "Count" },
+              { id: "b", text: "What was the total billed per payer?", match: "Sum" },
+              { id: "c", text: "What is the average copay?", match: "Avg" },
+              { id: "d", text: "What is the earliest appointment date?", match: "Min" },
+              { id: "e", text: "Group the results by department", match: "Group By" },
+            ],
+            explanation: "Calculate totals in a query instead of storing them in a table. A stored total goes stale the moment a record changes.",
           },
         ],
       },

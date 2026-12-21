@@ -131,6 +131,25 @@ export const accessModule1Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Four objects, four jobs",
+            prompt: "Match each Access object to the job it does.",
+            items: [
+              { id: "a", text: "Table", match: "Stores the data, one record per row" },
+              { id: "b", text: "Query", match: "Asks a question of the data" },
+              { id: "c", text: "Form", match: "A screen for entering and viewing one record at a time" },
+              { id: "d", text: "Report", match: "Lays the data out for printing or sharing" },
+              { id: "e", text: "Navigation Pane", match: "Lists every object in the database" },
+            ],
+            explanation: "Data lives only in tables. Queries, forms and reports all read from the tables, so a change in a table shows up everywhere.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -237,6 +256,29 @@ export const accessModule1Lessons: Lesson[] = [
               "Access does allow text primary keys. The problem is this field's behavior, not its type.",
               "Phone numbers are sensitive, but that is not what disqualifies them as a key.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Would it make a good primary key?",
+            prompt: "Sort each candidate by whether it makes a good primary key for a Patients table.",
+            buckets: [
+              { id: "good", label: "Good primary key" },
+              { id: "bad", label: "Poor primary key" },
+            ],
+            items: [
+              { id: "a", text: "An AutoNumber PatientID", bucket: "good" },
+              { id: "b", text: "The patient's last name", bucket: "bad" },
+              { id: "c", text: "The patient's phone number", bucket: "bad" },
+              { id: "d", text: "A medical record number that never changes or repeats", bucket: "good" },
+              { id: "e", text: "The date of the first visit", bucket: "bad" },
+            ],
+            explanation: "A primary key must be unique, never empty, stable and meaningless. Names repeat, phone numbers change, and many patients share a first-visit date.",
           },
         ],
       },

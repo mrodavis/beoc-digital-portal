@@ -125,6 +125,25 @@ export const module4Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "HCPCS Level II by letter",
+            prompt: "Match each HCPCS Level II letter to the kind of item it covers.",
+            items: [
+              { id: "a", text: "A", match: "Transportation and medical or surgical supplies" },
+              { id: "b", text: "E", match: "Durable medical equipment, such as crutches or a wheelchair" },
+              { id: "c", text: "J", match: "Drugs given other than by mouth" },
+              { id: "d", text: "L", match: "Orthotics and prosthetics" },
+              { id: "e", text: "G", match: "Temporary procedures and services" },
+            ],
+            explanation: "CPT covers what the provider does; HCPCS Level II covers the things CPT does not, such as supplies, equipment and injected drugs.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -362,6 +381,27 @@ export const module4Lessons: Lesson[] = [
               "Open My Performance and compare the attempts: score, time, and critical errors.",
             ],
             done: "Your second attempt's debrief has fewer missed steps than the first.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "A full encounter, in order",
+            prompt: "Put the steps of the encounter in the order you complete them.",
+            items: [
+              { id: "a", text: "Register the patient and enter insurance from the card" },
+              { id: "b", text: "Run an eligibility check" },
+              { id: "c", text: "Schedule and check in the visit" },
+              { id: "d", text: "Enter the diagnosis and procedure codes" },
+              { id: "e", text: "Create the claim and run the scrubber" },
+              { id: "f", text: "Submit the claim" },
+              { id: "g", text: "Post the payment from the remittance" },
+            ],
+            explanation: "Each step depends on the one before it. A claim built on an unverified registration is a denial waiting to happen.",
           },
         ],
       },

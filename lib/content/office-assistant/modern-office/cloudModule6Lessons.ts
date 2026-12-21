@@ -123,6 +123,30 @@ export const cloudModule6Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "The right kind of system",
+            prompt: "Sort each job into the kind of system suited to it.",
+            buckets: [
+              { id: "rule", label: "Rule-based system" },
+              { id: "ml", label: "Machine learning classifier" },
+              { id: "llm", label: "Large language model" },
+            ],
+            items: [
+              { id: "a", text: "Approve refunds under $50 using fixed rules", bucket: "rule" },
+              { id: "b", text: "Sort incoming email into spam or not spam", bucket: "ml" },
+              { id: "c", text: "Predict which appointments are likely to be no-shows", bucket: "ml" },
+              { id: "d", text: "Draft a first version of a meeting summary", bucket: "llm" },
+              { id: "e", text: "Rephrase a policy in plain language", bucket: "llm" },
+            ],
+            explanation: "AI is the broad field. Machine learning learns from examples. A large language model is one kind of machine learning trained on text.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -257,6 +281,29 @@ export const cloudModule6Lessons: Lesson[] = [
               "Deleting a conversation does not undo the transmission, and does not guarantee deletion from the provider's systems or logs.",
               "Changing a surname leaves date of birth, dates of service, condition, and other identifiers. Partial redaction is not de-identification.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Consumer AI or enterprise AI?",
+            prompt: "Sort each statement by the kind of AI service it describes.",
+            buckets: [
+              { id: "consumer", label: "Free consumer AI tool" },
+              { id: "enterprise", label: "Enterprise AI under a company agreement" },
+            ],
+            items: [
+              { id: "a", text: "Your prompts may be used to train the model by default", bucket: "consumer" },
+              { id: "b", text: "The organization's admin controls settings and retention", bucket: "enterprise" },
+              { id: "c", text: "No business associate agreement is available", bucket: "consumer" },
+              { id: "d", text: "Covered by a contract the organization signed", bucket: "enterprise" },
+              { id: "e", text: "Never appropriate for patient information", bucket: "consumer" },
+            ],
+            explanation: "Your prompt is an upload. Before you paste anything, ask whose servers it goes to and what the terms allow them to do with it.",
           },
         ],
       },

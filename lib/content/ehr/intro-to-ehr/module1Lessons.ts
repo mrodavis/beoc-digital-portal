@@ -144,22 +144,22 @@ export const module1Lessons: Lesson[] = [
         ],
       },
       {
-        heading: "Grading Breakdown",
+        heading: "Practice",
         blocks: [
           {
-            type: "list",
+            type: "drag-drop",
+            mode: "match",
+            title: "EHR vocabulary",
+            prompt: "Match each term to its meaning.",
             items: [
-              "Professionalism (attendance and participation) — 20%",
-              "Classwork & Homework — 20%",
-              "EHR Simulator Labs — 20%",
-              "Midterm Exam — 20%",
-              "Final Exam — 20%",
+              { id: "a", text: "EHR", match: "The complete digital record that follows a patient across providers" },
+              { id: "b", text: "EMR", match: "The digital chart inside one practice" },
+              { id: "c", text: "PHI", match: "Health information that identifies a person" },
+              { id: "d", text: "ePHI", match: "PHI in electronic form" },
+              { id: "e", text: "Interoperability", match: "Systems exchanging information and using what they receive" },
+              { id: "f", text: "Audit trail", match: "The automatic log of who opened a record and what they did" },
             ],
-          },
-          {
-            type: "callout",
-            variant: "info",
-            text: "Lab sessions in the BEOC EHR Simulator, including its graded simulations, count toward your EHR Simulator Labs grade. Come prepared and sign in before class starts.",
+            explanation: "Every chart you open is logged in the audit trail, which is why you open only the records your work requires.",
           },
         ],
       },
@@ -356,6 +356,29 @@ export const module1Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "One visit, start to finish",
+            prompt: "Put the steps of a patient visit in the order they happen.",
+            items: [
+              { id: "a", text: "Scheduling" },
+              { id: "b", text: "Pre-registration and eligibility verification" },
+              { id: "c", text: "Check-in" },
+              { id: "d", text: "Clinical encounter and documentation" },
+              { id: "e", text: "Check-out and referrals" },
+              { id: "f", text: "Coding" },
+              { id: "g", text: "Claim submission" },
+              { id: "h", text: "Payer adjudication" },
+              { id: "i", text: "Payment posting and patient billing" },
+            ],
+            explanation: "An error early in the cycle, such as a wrong member ID at registration, shows up weeks later as a denied claim.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -508,6 +531,26 @@ export const module1Lessons: Lesson[] = [
               "Read the patient header before reading anything else in a chart",
               "Explain why every chart you open is logged",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Where does it live in the chart?",
+            prompt: "Match each item to the part of the EHR where you would find it.",
+            items: [
+              { id: "a", text: "Allergies and the problem list", match: "Patient chart / face sheet" },
+              { id: "b", text: "The note from last Tuesday's visit", match: "Encounters" },
+              { id: "c", text: "A lab test the provider requested", match: "Orders (CPOE)" },
+              { id: "d", text: "A potassium value flagged high", match: "Results" },
+              { id: "e", text: "A signed consent form that was scanned", match: "Documents" },
+              { id: "f", text: "Codes, claims and payments", match: "Billing" },
+            ],
+            explanation: "Read the patient header first, every time: name, date of birth and allergies confirm you are in the right chart.",
           },
         ],
       },

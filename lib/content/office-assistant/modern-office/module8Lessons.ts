@@ -116,6 +116,24 @@ export const module8Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "How the simulation is judged",
+            prompt: "Match each standard to what it checks.",
+            items: [
+              { id: "a", text: "Accuracy", match: "Dates, names and figures are correct" },
+              { id: "b", text: "Completeness", match: "Every part of every task was done" },
+              { id: "c", text: "Professional presentation", match: "It looks and reads like workplace output" },
+              { id: "d", text: "Sequencing", match: "Tasks that depend on others were done in the right order" },
+            ],
+            explanation: "Real offices hand you several tasks at once. Read every task before you start so you can plan the order.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -266,6 +284,24 @@ export const module8Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Help me prioritize and sequence this morning task list for an office assistant: schedule 2 client meetings, draft 3 professional emails, update a client tracker with 2 rows, and log a CRM entry. What order should I complete these in and why? Account for dependencies between tasks.\" Use the suggested sequence as a starting point, then adjust based on the specific scenario details in the challenge.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Match the email to the reader",
+            prompt: "Match each audience to how the email should read.",
+            items: [
+              { id: "a", text: "A client", match: "The most formal: every word considered" },
+              { id: "b", text: "Your team", match: "Professional but less formal, with clear next steps" },
+              { id: "c", text: "Your manager", match: "The most concise: the decision or update first" },
+              { id: "d", text: "A vendor", match: "Polite and specific about what you need and by when" },
+            ],
+            explanation: "The same facts go to different readers in different forms. Check that names, dates and numbers match across all of them.",
           },
         ],
       },
@@ -456,6 +492,25 @@ export const module8Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Build the portfolio",
+            prompt: "Match each work sample to the portfolio category it belongs in.",
+            items: [
+              { id: "a", text: "A client follow-up email", match: "Professional communications" },
+              { id: "b", text: "A formatted meeting summary", match: "Documents and reports" },
+              { id: "c", text: "A supply tracker with formulas and dropdowns", match: "Spreadsheets and trackers" },
+              { id: "d", text: "A fully scheduled work week", match: "Scheduling and calendar" },
+              { id: "e", text: "A documented AI prompt and your edits", match: "AI workflow" },
+            ],
+            explanation: "Remove every real name, client detail and personal information before a sample goes into your portfolio.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -611,6 +666,26 @@ export const module8Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Act as my office manager at a technology services company. Give me a realistic full-day task list for a junior office assistant on a Tuesday. Include morning priorities, afternoon tasks, and one end-of-day wrap-up action. Format it as a numbered list with time estimates.\" Use this output as a reference framework to help you plan your approach to the capstone task list — then customize your approach for the specific TOR Tech scenario your instructor provides.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Approach the capstone",
+            prompt: "Put the steps for tackling the capstone in order.",
+            items: [
+              { id: "a", text: "Read all eight task specifications first" },
+              { id: "b", text: "Note which tasks depend on others" },
+              { id: "c", text: "Estimate time for each task" },
+              { id: "d", text: "Complete the tasks in dependency order" },
+              { id: "e", text: "Check each deliverable against its standard" },
+              { id: "f", text: "Submit with your AI workflow documentation" },
+            ],
+            explanation: "Planning first saves time. A task done early with the wrong date can force you to redo three others.",
           },
         ],
       },

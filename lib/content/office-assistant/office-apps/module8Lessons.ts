@@ -159,6 +159,29 @@ export const module8Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Spreadsheet or database?",
+            prompt: "Sort each job by the tool it calls for.",
+            buckets: [
+              { id: "sheet", label: "Spreadsheet" },
+              { id: "db", label: "Database" },
+            ],
+            items: [
+              { id: "a", text: "A one-off budget", bucket: "sheet" },
+              { id: "b", text: "Patients, appointments and providers that must stay linked", bucket: "db" },
+              { id: "c", text: "Records several people update for years", bucket: "db" },
+              { id: "d", text: "A quick chart for tomorrow's meeting", bucket: "sheet" },
+              { id: "e", text: "The same insurance name typed into thousands of rows", bucket: "db" },
+            ],
+            explanation: "When the same value keeps getting retyped and several people need to update it, the data has outgrown a spreadsheet.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -282,6 +305,26 @@ export const module8Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Objects and views",
+            prompt: "Match each Access object or view to its job.",
+            items: [
+              { id: "a", text: "Table", match: "Stores the data" },
+              { id: "b", text: "Query", match: "Asks a question of the data" },
+              { id: "c", text: "Form", match: "A screen for entering and viewing records" },
+              { id: "d", text: "Report", match: "Formats data for printing" },
+              { id: "e", text: "Datasheet view", match: "Shows the data in a grid" },
+              { id: "f", text: "Design view", match: "Shows the structure: fields, types and properties" },
+            ],
+            explanation: "Data lives only in tables. Every other object reads from them.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -400,6 +443,26 @@ export const module8Lessons: Lesson[] = [
               "AutoNumber generates sequential values for keys. It cannot store a real ZIP code.",
               "Short Text handles 255 characters, which is far more than a ZIP+4 needs. Long Text is for paragraphs.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the data type",
+            prompt: "Match each field to its Access data type.",
+            items: [
+              { id: "a", text: "Patient last name", match: "Short Text" },
+              { id: "b", text: "Visit notes", match: "Long Text" },
+              { id: "c", text: "Copay", match: "Currency" },
+              { id: "d", text: "Appointment date", match: "Date/Time" },
+              { id: "e", text: "Insurance verified?", match: "Yes/No" },
+              { id: "f", text: "PatientID primary key", match: "AutoNumber" },
+            ],
+            explanation: "The data type is your first validation rule. A Date/Time field will not accept \"next Tuesday\".",
           },
         ],
       },

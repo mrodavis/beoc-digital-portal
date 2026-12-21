@@ -143,6 +143,24 @@ export const module4Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Choose the chart",
+            prompt: "Match each question to the chart that answers it best.",
+            items: [
+              { id: "a", text: "Which department spent the most?", match: "Column or bar chart" },
+              { id: "b", text: "How did monthly visits change over the year?", match: "Line chart" },
+              { id: "c", text: "What share of the budget does each category use?", match: "Pie chart (few categories)" },
+              { id: "d", text: "A tiny trend inside one cell per row", match: "Sparkline" },
+            ],
+            explanation: "Pick the chart for the question. A pie chart with more than five or six slices is hard to read; use a bar chart instead.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -323,6 +341,25 @@ export const module4Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Generate 30 rows of realistic expense data for a small medical office with the following columns: Date (between January 1 and June 30, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), and Amount (realistic dollar amounts from $25 to $2,500). Format as a table I can paste directly into Excel.' Use this data to build your Module 4 PivotTable capstone and practice all the PivotTable skills from this lesson.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "The four PivotTable areas",
+            prompt: "Match each PivotTable area to what you put there.",
+            items: [
+              { id: "a", text: "Rows", match: "The categories listed down the side, such as Department" },
+              { id: "b", text: "Columns", match: "The categories across the top, such as Month" },
+              { id: "c", text: "Values", match: "The numbers to sum or count, such as Amount" },
+              { id: "d", text: "Filters", match: "A field that limits the whole table, such as Year" },
+              { id: "e", text: "Slicer", match: "Clickable buttons that filter the PivotTable" },
+            ],
+            explanation: "A PivotTable never changes the source data. Refresh it after the data changes.",
           },
         ],
       },
@@ -516,6 +553,25 @@ export const module4Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which function?",
+            prompt: "Match each question to the function that answers it.",
+            items: [
+              { id: "a", text: "What is the provider's name for code P02?", match: "VLOOKUP with FALSE for an exact match" },
+              { id: "b", text: "Label each visit \"First Visit\" or \"Return\"", match: "IF" },
+              { id: "c", text: "Is the patient both new and over 65?", match: "AND inside IF" },
+              { id: "d", text: "How much did Cardiology spend?", match: "SUMIF" },
+              { id: "e", text: "How many no-shows did each provider have in May?", match: "COUNTIFS" },
+            ],
+            explanation: "VLOOKUP looks only to the right of the lookup column, and FALSE as the last argument means exact match.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -691,6 +747,25 @@ export const module4Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'I manage an Excel supply tracker used by 3 staff members at a medical office. The tracker has formula columns (Total Cost, Status) that should never be edited, and data entry columns (Item, Category, Quantity, Unit Cost, Reorder Level, Date) that staff must be able to update. Walk me through exactly how to: (1) unlock only the data entry columns, (2) protect the sheet so formulas are locked, (3) add a dropdown validation list for the Category column with 4 options, and (4) add a whole-number validation to the Quantity column that prevents negative values. Give me step-by-step instructions for Excel for Microsoft 365.' Follow the steps on your supply tracker.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Protect a sheet the right way",
+            prompt: "Put the steps in order.",
+            items: [
+              { id: "a", text: "Add dropdown validation to the entry columns" },
+              { id: "b", text: "Select the cells people should be able to edit" },
+              { id: "c", text: "Unlock those cells (Format Cells > Protection)" },
+              { id: "d", text: "Protect the sheet (Review > Protect Sheet)" },
+              { id: "e", text: "Test it: try to edit a formula cell" },
+            ],
+            explanation: "Every cell starts locked, but locking only takes effect after you protect the sheet. Unlock the entry cells first.",
           },
         ],
       },
@@ -873,6 +948,25 @@ export const module4Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Generate 25 realistic expense records for a small medical practice for May 2025. Use these columns: Date (within May 1–31, 2025), Department (Medical, Nursing, Administration, Facilities), Category (Supplies, Equipment, Services, Utilities, Staff Training), Vendor (use 8 realistic vendor names), Amount (between $50 and $2,500). Include a realistic mix of departments and categories, and make some departments spend significantly more than others to create an interesting analysis. Format as a table I can paste into Excel.' Use this data to populate your Expense Data sheet for the capstone project.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Three-sheet dashboard",
+            prompt: "Match each sheet to what lives on it.",
+            items: [
+              { id: "a", text: "Expense Data", match: "The raw records, one row per expense" },
+              { id: "b", text: "Analysis", match: "The PivotTables and the SUMIF summary" },
+              { id: "c", text: "Dashboard", match: "The charts and headline numbers the manager reads" },
+              { id: "d", text: "Dropdown validation", match: "Keeps Department and Category entries consistent" },
+              { id: "e", text: "Sheet protection", match: "Stops anyone from changing the formulas" },
+            ],
+            explanation: "Keep raw data, calculations and presentation on separate sheets. Then each one can change without breaking the others.",
           },
         ],
       },

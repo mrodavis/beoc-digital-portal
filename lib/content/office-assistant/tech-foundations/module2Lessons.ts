@@ -548,6 +548,30 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Keep, archive or delete?",
+            prompt: "Sort each file the way a careful office would at month-end.",
+            buckets: [
+              { id: "keep", label: "Keep in the working folder" },
+              { id: "archive", label: "Move to the Archive folder" },
+              { id: "delete", label: "Delete (after checking)" },
+            ],
+            items: [
+              { id: "a", text: "The approved staff policy that is still in use", bucket: "keep" },
+              { id: "b", text: "Last quarter's closed vendor invoices", bucket: "archive" },
+              { id: "c", text: "Three old drafts of a policy that was approved and filed", bucket: "delete" },
+              { id: "d", text: "An exact duplicate copy of this month's schedule", bucket: "delete" },
+              { id: "e", text: "Signed contracts that ended last year", bucket: "archive" },
+            ],
+            explanation: "Archive on a schedule and never archive and delete in the same step. Records the practice must retain go to the archive, not the Recycle Bin.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {

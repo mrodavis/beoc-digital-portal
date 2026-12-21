@@ -126,6 +126,25 @@ export const module7Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which AI tool fits?",
+            prompt: "Match each task to the kind of AI tool that fits it.",
+            items: [
+              { id: "a", text: "Draft a first version of a policy announcement", match: "A chat assistant such as ChatGPT" },
+              { id: "b", text: "Summarize a long Outlook thread without leaving Outlook", match: "Microsoft Copilot" },
+              { id: "c", text: "Summarize a Google Doc inside Docs", match: "Gemini in Google Workspace" },
+              { id: "d", text: "Fix grammar and tone in a draft", match: "A writing checker such as Grammarly" },
+              { id: "e", text: "Transcribe and summarize a meeting", match: "A meeting assistant" },
+            ],
+            explanation: "Use only the tools your employer has approved, and only with the information your role allows you to share.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -310,6 +329,30 @@ export const module7Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Automate it or keep it human?",
+            prompt: "Sort each task by whether it should be automated.",
+            buckets: [
+              { id: "auto", label: "Good to automate" },
+              { id: "human", label: "Keep it human" },
+            ],
+            items: [
+              { id: "a", text: "File every invoice email into the Billing folder", bucket: "auto" },
+              { id: "b", text: "Send the standard appointment confirmation", bucket: "auto" },
+              { id: "c", text: "Reply to an upset client", bucket: "human" },
+              { id: "d", text: "Create the weekly staff meeting every Monday", bucket: "auto" },
+              { id: "e", text: "Approve a change to someone's pay", bucket: "human" },
+              { id: "f", text: "Decide whether to make an exception to policy", bucket: "human" },
+            ],
+            explanation: "Automate tasks that are frequent, identical every time and rule-based. Keep judgment, sensitive messages and anything legal or financial with a person.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -475,6 +518,29 @@ export const module7Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Good use of AI research?",
+            prompt: "Sort each use by whether it is a good use of AI for research.",
+            buckets: [
+              { id: "good", label: "Good use" },
+              { id: "risky", label: "Risky without checking" },
+            ],
+            items: [
+              { id: "a", text: "Getting a broad overview of a new topic", bucket: "good" },
+              { id: "b", text: "Quoting a statistic straight into a client report", bucket: "risky" },
+              { id: "c", text: "Generating questions to ask a vendor", bucket: "good" },
+              { id: "d", text: "Citing a source the AI named without opening it", bucket: "risky" },
+              { id: "e", text: "Tightening a draft you already wrote", bucket: "good" },
+            ],
+            explanation: "Use AI for breadth, not depth. Anything you will state as fact needs a real source you opened yourself.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -627,6 +693,26 @@ export const module7Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Act as my office assistant. I need to: 1) draft a follow-up email to a client after a product demo, 2) summarize a 500-word project update in 3 bullets for a non-technical manager, 3) create a weekly task list for Monday morning. For each task, show me the prompt you would recommend I use and the output it produces.\" Use this as a starting point, then customize each output and document your editing process.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Document an AI workflow",
+            prompt: "Put the parts of a documented AI workflow in order.",
+            items: [
+              { id: "a", text: "Describe the task and why you are doing it" },
+              { id: "b", text: "Name the tool and why you chose it" },
+              { id: "c", text: "Record the exact prompt" },
+              { id: "d", text: "Paste the raw output" },
+              { id: "e", text: "Note your edits and fact-checks" },
+              { id: "f", text: "Show the final version" },
+            ],
+            explanation: "Documenting the prompt and your edits shows employers that you can direct a tool and take responsibility for the result.",
           },
         ],
       },

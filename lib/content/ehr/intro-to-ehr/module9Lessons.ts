@@ -142,6 +142,25 @@ export const module9Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "CEHRS domains",
+            prompt: "Match each CEHRS test plan domain to what it covers.",
+            items: [
+              { id: "a", text: "Non-Clinical Operations", match: "Scheduling and registration" },
+              { id: "b", text: "Clinical Operations", match: "Charting, orders and results" },
+              { id: "c", text: "Revenue Cycle/Finance", match: "Coding, claims and payment" },
+              { id: "d", text: "Regulatory Compliance", match: "HIPAA, the Cures Act and fraud" },
+              { id: "e", text: "Reporting", match: "Data extraction and quality measures" },
+            ],
+            explanation: "Study the domains where you score lowest first. Check the current test plan on the NHA site before you schedule.",
+          },
+        ],
+      },
     ],
     challenge: [
       {

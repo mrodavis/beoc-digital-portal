@@ -97,6 +97,31 @@ export const module2Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Eligibility, authorization or medical necessity?",
+            prompt: "Sort each question into the check it belongs to.",
+            buckets: [
+              { id: "elig", label: "Eligibility" },
+              { id: "auth", label: "Prior authorization" },
+              { id: "nec", label: "Medical necessity" },
+            ],
+            items: [
+              { id: "a", text: "Is the patient's coverage active on the date of service?", bucket: "elig" },
+              { id: "b", text: "Did the payer approve this MRI before it is done?", bucket: "auth" },
+              { id: "c", text: "Does the note show why this test was needed?", bucket: "nec" },
+              { id: "d", text: "Is our practice in network for this plan?", bucket: "elig" },
+              { id: "e", text: "Is there an approval number on file for the surgery?", bucket: "auth" },
+              { id: "f", text: "Does the diagnosis support the procedure billed?", bucket: "nec" },
+            ],
+            explanation: "Three different checks, often confused. Missing any one of them can turn a covered service into an unpaid claim.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -216,6 +241,24 @@ export const module2Lessons: Lesson[] = [
             type: "callout",
             variant: "info",
             text: "The rule in coding: if it isn't documented, it didn't happen. Coders cannot assign a code for a condition that the provider did not document in the patient record.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which code set?",
+            prompt: "Match each code set to what it describes.",
+            items: [
+              { id: "a", text: "ICD-10-CM", match: "Diagnoses: why care was needed" },
+              { id: "b", text: "ICD-10-PCS", match: "Procedures in an inpatient hospital stay" },
+              { id: "c", text: "CPT (HCPCS Level I)", match: "Services and procedures in the office" },
+              { id: "d", text: "HCPCS Level II", match: "Supplies, equipment, drugs and transport" },
+            ],
+            explanation: "The diagnosis code explains why; the procedure code explains what was done. A claim needs both, and they must agree.",
           },
         ],
       },
@@ -403,6 +446,25 @@ export const module2Lessons: Lesson[] = [
               "Complete the simulation and read the debrief.",
             ],
             done: "The debrief shows your score, and every missed step is listed with why it matters.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Where each registration fact comes from",
+            prompt: "Match each field to the source you take it from.",
+            items: [
+              { id: "a", text: "Legal name and date of birth", match: "The photo ID" },
+              { id: "b", text: "Member ID and group number", match: "The insurance card, both sides" },
+              { id: "c", text: "Whether coverage is active today", match: "An electronic eligibility check" },
+              { id: "d", text: "Subscriber relationship", match: "Asking the patient" },
+              { id: "e", text: "Consent and financial responsibility", match: "The patient's signature in the record" },
+            ],
+            explanation: "Read numbers from the card, not from memory or an old record. One wrong digit in a member ID denies the claim.",
           },
         ],
       },

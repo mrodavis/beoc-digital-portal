@@ -164,6 +164,25 @@ export const module1Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Find your way around Word",
+            prompt: "Match each part of Word to what it does.",
+            items: [
+              { id: "a", text: "Ribbon", match: "Tabs of commands across the top" },
+              { id: "b", text: "Quick Access Toolbar", match: "Your most-used commands, always in view" },
+              { id: "c", text: "File menu (Backstage view)", match: "Save, print, export and file information" },
+              { id: "d", text: "Print Layout view", match: "Shows the page as it will print" },
+              { id: "e", text: "Read Mode", match: "Hides the Ribbon for comfortable reading" },
+            ],
+            explanation: "Save as .docx while you work; export to PDF when the document is final and going to someone else.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -364,6 +383,26 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'What are the professional formatting standards for a business letter in a medical office? Give me specific settings for font, font size, margins, line spacing, and paragraph spacing.' Use the response to create a formatting checklist you can pin next to your workstation and refer to every time you produce a new patient letter or staff memo at Lakeside Medical Associates.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Paragraph and page tools",
+            prompt: "Match each tool to what it does.",
+            items: [
+              { id: "a", text: "Ctrl+L", match: "Aligns text left" },
+              { id: "b", text: "Ctrl+E", match: "Centers text" },
+              { id: "c", text: "Ctrl+J", match: "Justifies text to both margins" },
+              { id: "d", text: "Format Painter", match: "Copies formatting from one place to another" },
+              { id: "e", text: "Page break (Ctrl+Enter)", match: "Starts the next text on a new page" },
+              { id: "f", text: "Landscape orientation", match: "Turns the page wider than it is tall" },
+            ],
+            explanation: "Use spacing before and after paragraphs instead of pressing Enter twice. It keeps the layout clean when text moves.",
           },
         ],
       },
@@ -569,6 +608,25 @@ export const module1Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which style?",
+            prompt: "Match each part of a policy document to the style it should use.",
+            items: [
+              { id: "a", text: "The document's name on the first page", match: "Title" },
+              { id: "b", text: "A main section such as \"Patient Privacy\"", match: "Heading 1" },
+              { id: "c", text: "A subsection under it", match: "Heading 2" },
+              { id: "d", text: "Ordinary paragraphs", match: "Normal" },
+              { id: "e", text: "Jump between sections in a long file", match: "Navigation Pane (Ctrl+F)" },
+            ],
+            explanation: "Headings built with styles show up in the Navigation Pane and the table of contents. Bold text alone does not.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -749,6 +807,29 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Create a formatted supply request table for a small medical office with columns for Item Name, Category (office/medical/cleaning), Quantity Needed, Unit Cost, and Total Cost. Include 10 realistic rows of sample data.' Use the response as a starting point for building an actual supply table in Word — practice inserting the data into a properly formatted Word table with a professional table style applied.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Bullets or numbers?",
+            prompt: "Sort each list by the list type it should use.",
+            buckets: [
+              { id: "bullet", label: "Bulleted list" },
+              { id: "number", label: "Numbered list" },
+            ],
+            items: [
+              { id: "a", text: "Documents a new patient should bring", bucket: "bullet" },
+              { id: "b", text: "Steps to check in a patient", bucket: "number" },
+              { id: "c", text: "Supplies stocked in exam room 3", bucket: "bullet" },
+              { id: "d", text: "The order to close the office at night", bucket: "number" },
+              { id: "e", text: "Languages the front desk staff speak", bucket: "bullet" },
+            ],
+            explanation: "If the order matters, number it. If it does not, use bullets.",
           },
         ],
       },
@@ -940,6 +1021,27 @@ export const module1Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Write a professional block-format business letter from a medical office assistant at Lakeside Medical Associates to a referring physician at Riverside Family Practice requesting medical records for a shared patient, [Patient Name], who is scheduled for a procedure on [Procedure Date]. The letter should be polite, formal, and include a specific records request with a response deadline of [Deadline Date].' Use bracketed placeholders like these instead of real names or dates of birth: never paste real patient details into an AI tool unless your practice has approved that tool for patient information. Review the generated letter carefully, correct any content that does not match professional medical correspondence standards, and use it as the starting point for your capstone challenge below.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Block letter, top to bottom",
+            prompt: "Put the parts of a block-format business letter in order.",
+            items: [
+              { id: "a", text: "Letterhead" },
+              { id: "b", text: "Date" },
+              { id: "c", text: "Inside address" },
+              { id: "d", text: "Salutation" },
+              { id: "e", text: "Body paragraphs" },
+              { id: "f", text: "Complimentary close" },
+              { id: "g", text: "Signature block" },
+            ],
+            explanation: "In block format every line starts at the left margin. Keep 1-inch margins and one font throughout.",
           },
         ],
       },

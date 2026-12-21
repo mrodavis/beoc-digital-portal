@@ -429,6 +429,25 @@ export const module5Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Enter a new patient without errors",
+            prompt: "Put the data entry steps in order.",
+            items: [
+              { id: "a", text: "Gather every source document before you start" },
+              { id: "b", text: "Work through the form left to right, top to bottom" },
+              { id: "c", text: "Copy and paste long IDs instead of retyping them" },
+              { id: "d", text: "Read back critical fields against the source" },
+              { id: "e", text: "Save, then report any errors you found along the way" },
+            ],
+            explanation: "Numbers and names are where errors hide. Reading critical fields back against the card or form catches most of them.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -581,6 +600,24 @@ export const module5Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask an AI assistant such as Microsoft Copilot or ChatGPT: 'Generate 20 realistic but fully fictional patient registration entries for typing practice. Each entry should include a first name, last name, date of birth, street address, phone number using the 555-01XX range, a made-up insurance company name, and a member ID. Make everything clearly fictional.' Type the list into a Word table using Tab to move between cells, then read each row back.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "How typing speed is measured",
+            prompt: "Match each measure to how it is calculated.",
+            items: [
+              { id: "a", text: "Gross WPM", match: "Characters typed ÷ 5, per minute" },
+              { id: "b", text: "Net WPM", match: "Gross WPM minus uncorrected errors per minute" },
+              { id: "c", text: "Accuracy", match: "Correct characters ÷ characters typed × 100" },
+              { id: "d", text: "The number employers usually ask for", match: "Net WPM" },
+            ],
+            explanation: "Accuracy matters more than raw speed. Errors you leave in cost more in an office than the seconds you save.",
           },
         ],
       },

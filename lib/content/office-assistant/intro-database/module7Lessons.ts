@@ -130,6 +130,25 @@ export const module7Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Which query type?",
+            prompt: "Match each job to the query type that does it.",
+            items: [
+              { id: "a", text: "Visits by provider down the side and month across the top", match: "Crosstab" },
+              { id: "b", text: "Copy last year's closed records into an archive table", match: "Append" },
+              { id: "c", text: "Change every \"Blue Cross\" to \"BlueCross BlueShield\"", match: "Update" },
+              { id: "d", text: "Remove test records created during training", match: "Delete" },
+              { id: "e", text: "Save this month's results as a new table", match: "Make Table" },
+            ],
+            explanation: "Action queries change data and cannot be undone. Back up first, and run the query as a select query to preview the records it will touch.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -217,6 +236,26 @@ export const module7Lessons: Lesson[] = [
               "The Group Header repeats per group rather than per page, so headings would appear mid-page and be missing at page breaks.",
               "The Detail section prints once per record, which would repeat the headings on every single row.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Put it in the right section",
+            prompt: "Match each item to the report section it belongs in.",
+            items: [
+              { id: "a", text: "The report title", match: "Report Header" },
+              { id: "b", text: "Column headings repeated on every page", match: "Page Header" },
+              { id: "c", text: "The provider's name before their visits", match: "Group Header" },
+              { id: "d", text: "One line per appointment", match: "Detail" },
+              { id: "e", text: "The provider's visit count", match: "Group Footer" },
+              { id: "f", text: "Page 3 of 7", match: "Page Footer" },
+            ],
+            explanation: "Grouping is what turns a list into a report: each provider's records sit together, with a subtotal after them.",
           },
         ],
       },

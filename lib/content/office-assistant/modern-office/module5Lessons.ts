@@ -190,6 +190,25 @@ export const module5Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Anatomy of a task",
+            prompt: "Match each part of a task card to a good example.",
+            items: [
+              { id: "a", text: "Title", match: "Draft the Q3 vendor comparison" },
+              { id: "b", text: "Owner", match: "One named person" },
+              { id: "c", text: "Due date", match: "Friday, October 9" },
+              { id: "d", text: "Board column", match: "In Progress" },
+              { id: "e", text: "Description", match: "Compare three quotes on price, delivery and support" },
+            ],
+            explanation: "A task assigned to \"the team\" belongs to no one. Every card needs exactly one owner and a date.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -433,6 +452,24 @@ export const module5Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'I have these 8 tasks today. Help me prioritize them using the Eisenhower Matrix: [paste your list of tasks].' Use your own real or made-up task list and review where ChatGPT places each item. Note any placements you would argue with — that disagreement is worth examining.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "MoSCoW priorities",
+            prompt: "Match each item for an office move to its MoSCoW priority.",
+            items: [
+              { id: "a", text: "Phones and computers working on day one", match: "Must have" },
+              { id: "b", text: "Labels on every shared drawer", match: "Should have" },
+              { id: "c", text: "A new welcome sign in the lobby", match: "Could have" },
+              { id: "d", text: "Repainting the break room", match: "Won't have this time" },
+            ],
+            explanation: "MoSCoW forces a decision. If everything is a Must have, nothing is.",
           },
         ],
       },
@@ -681,6 +718,25 @@ export const module5Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Create a simple project deadline tracker for a 3-week project with 6 deliverables.' Use the suggested structure as your starting point for the challenge, then customize the columns, status values, and data to match the specifications below.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Status vocabulary",
+            prompt: "Match each status to when you use it.",
+            items: [
+              { id: "a", text: "Not Started", match: "Assigned, but no work has begun" },
+              { id: "b", text: "In Progress", match: "The owner is working on it now" },
+              { id: "c", text: "At Risk", match: "The deadline may be missed" },
+              { id: "d", text: "Blocked", match: "Waiting on something outside the owner's control" },
+              { id: "e", text: "Complete", match: "Done and, if needed, reviewed" },
+            ],
+            explanation: "Flag At Risk the moment you know, not on the due date. Early warning gives your manager options.",
           },
         ],
       },
@@ -942,6 +998,25 @@ export const module5Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — 'Build a project tracker template for a 5-person team managing 3 simultaneous projects. Include columns for task name, project, owner, due date, priority, and status.' Review the column structure it suggests and decide which columns to keep, modify, or add based on what you have learned in this module. The AI gives you a starting structure — your job is to add the dropdowns, formatting, and documentation that make it a professional tool.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Project tracker columns",
+            prompt: "Match each column to what belongs in it.",
+            items: [
+              { id: "a", text: "Task Name", match: "A specific, action-oriented deliverable" },
+              { id: "b", text: "Owner", match: "One person's name" },
+              { id: "c", text: "Priority", match: "High, Medium or Low from a dropdown" },
+              { id: "d", text: "Status", match: "A value from the agreed status list" },
+              { id: "e", text: "Notes", match: "The reason something is late or blocked" },
+            ],
+            explanation: "Dropdowns keep the vocabulary consistent, so filtering by status or priority actually works.",
           },
         ],
       },

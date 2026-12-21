@@ -128,6 +128,26 @@ export const module4Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Build a select query",
+            prompt: "Put the steps for building a query in Design View in order.",
+            items: [
+              { id: "a", text: "Create › Query Design" },
+              { id: "b", text: "Add the Patients and Appointments tables" },
+              { id: "c", text: "Drag the fields you need into the grid" },
+              { id: "d", text: "Type the criteria in the Criteria row" },
+              { id: "e", text: "Run the query (!) and check the results" },
+              { id: "f", text: "Save it with a name that says what it shows" },
+            ],
+            explanation: "A saved query re-runs against the current data every time you open it, so it never goes stale.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -272,6 +292,25 @@ export const module4Lessons: Lesson[] = [
               "Rename the fields so they sort alphabetically in the correct order",
             ],
             correctIndex: 1,
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Make the form error-resistant",
+            prompt: "Match each form feature to the problem it prevents.",
+            items: [
+              { id: "a", text: "Combo box for the insurance plan", match: "Misspelled plan names" },
+              { id: "b", text: "Correct tab order", match: "Staff typing into the wrong field" },
+              { id: "c", text: "Asterisk on required labels", match: "Records saved with blank required fields" },
+              { id: "d", text: "Subform of appointments", match: "Switching screens to see a patient's visits" },
+              { id: "e", text: "Clear labels instead of field names", match: "Confusion about what goes in each box" },
+            ],
+            explanation: "A form protects the table: staff see only the fields they need, in the order they need them.",
           },
         ],
       },
@@ -425,6 +464,26 @@ export const module4Lessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "order",
+            title: "Make a monthly report with the wizard",
+            prompt: "Put the Report Wizard steps in order.",
+            items: [
+              { id: "a", text: "Create › Report Wizard, and choose the query" },
+              { id: "b", text: "Pick only the fields that belong in the report" },
+              { id: "c", text: "Group by provider" },
+              { id: "d", text: "Sort by appointment date within each group" },
+              { id: "e", text: "Choose a layout and finish" },
+              { id: "f", text: "Check Print Preview, then export to PDF" },
+            ],
+            explanation: "Reports are read-only by design. They show the data; they never change it.",
+          },
+        ],
+      },
     ],
     challenge: [
       {
@@ -573,6 +632,25 @@ export const module4Lessons: Lesson[] = [
               "Access database file — share the entire .accdb file",
             ],
             correctIndex: 2,
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Pick the export format",
+            prompt: "Match each recipient's need to the format you export.",
+            items: [
+              { id: "a", text: "The manager wants to sort and filter the list", match: "Excel" },
+              { id: "b", text: "A billing platform imports plain data files", match: "CSV" },
+              { id: "c", text: "The report must look exactly the same on any computer", match: "PDF" },
+              { id: "d", text: "A signed copy is needed for the paper file", match: "Print" },
+              { id: "e", text: "You run the same export every month", match: "Saved Exports" },
+            ],
+            explanation: "Export the minimum necessary. A file that leaves Access is no longer protected by the database's permissions.",
           },
         ],
       },

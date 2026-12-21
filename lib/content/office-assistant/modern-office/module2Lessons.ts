@@ -159,6 +159,25 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "To, CC, BCC or Reply All?",
+            prompt: "Match each situation to the right choice.",
+            items: [
+              { id: "a", text: "The person who must take action", match: "To" },
+              { id: "b", text: "A manager who should stay informed", match: "CC" },
+              { id: "c", text: "A group whose addresses should stay private", match: "BCC" },
+              { id: "d", text: "Everyone on the thread needs your answer", match: "Reply All" },
+              { id: "e", text: "Only the sender needs your answer", match: "Reply" },
+            ],
+            explanation: "Reply All is the most dangerous button in the inbox. Pause and check the recipient list before you press it.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -362,6 +381,30 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Good chat habit or bad one?",
+            prompt: "Sort each habit by whether it helps or hurts in workplace chat.",
+            buckets: [
+              { id: "good", label: "Good habit" },
+              { id: "bad", label: "Bad habit" },
+            ],
+            items: [
+              { id: "a", text: "Replying in the thread under the message", bucket: "good" },
+              { id: "b", text: "Sending just \"Hey\" and waiting for a reply", bucket: "bad" },
+              { id: "c", text: "A thumbs-up reaction to acknowledge a post", bucket: "good" },
+              { id: "d", text: "Typing a whole message in ALL CAPS", bucket: "bad" },
+              { id: "e", text: "Setting your status when you step away", bucket: "good" },
+              { id: "f", text: "Sharing private information in a public channel", bucket: "bad" },
+            ],
+            explanation: "Chat is searchable and archived. Write as if your manager will read it later, because they might.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -551,6 +594,31 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "sort",
+            title: "Before, during or after the meeting?",
+            prompt: "Sort each task into the phase of the meeting it belongs to.",
+            buckets: [
+              { id: "before", label: "Before" },
+              { id: "during", label: "During" },
+              { id: "after", label: "After" },
+            ],
+            items: [
+              { id: "a", text: "Test your camera and microphone", bucket: "before" },
+              { id: "b", text: "Stay muted unless you are speaking", bucket: "during" },
+              { id: "c", text: "Send the recap within 24 hours", bucket: "after" },
+              { id: "d", text: "Close extra tabs before sharing your screen", bucket: "during" },
+              { id: "e", text: "Set the camera at eye level", bucket: "before" },
+              { id: "f", text: "Assign each action item a name and a date", bucket: "after" },
+            ],
+            explanation: "The recap is what makes the meeting count: decisions first, then each action item with an owner and a deadline.",
+          },
+        ],
+      },
+      {
         heading: "Knowledge Check",
         blocks: [
           {
@@ -726,6 +794,25 @@ export const module2Lessons: Lesson[] = [
           {
             type: "tip",
             text: "AI Task: Ask ChatGPT — \"Write a polite out-of-office auto-reply email for someone who is away from their desk for the afternoon and will return tomorrow morning. Include their name, return time, and a contact for urgent matters.\" Review the result: Does it set clear expectations? Is the tone professional? Edit it to include your own name, return time, and a real or fictional emergency contact. Then ask: \"What are the 5 best practices for managing a high-volume work inbox?\" Compare the AI's list to what you learned in this lesson.",
+          },
+        ],
+      },
+      {
+        heading: "Practice",
+        blocks: [
+          {
+            type: "drag-drop",
+            mode: "match",
+            title: "Triage the inbox",
+            prompt: "Match each email to the right triage action.",
+            items: [
+              { id: "a", text: "A client asks a question you can answer in two minutes", match: "Reply" },
+              { id: "b", text: "A billing question that belongs to a coworker", match: "Delegate (forward it)" },
+              { id: "c", text: "A signed agreement you may need later", match: "Archive" },
+              { id: "d", text: "An expired sale offer from a vendor", match: "Delete" },
+              { id: "e", text: "A request you will finish by Friday", match: "Flag for follow-up" },
+            ],
+            explanation: "Touch each email once. If it takes under two minutes, do it now; otherwise decide where it goes and move on.",
           },
         ],
       },
