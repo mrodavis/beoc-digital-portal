@@ -18,6 +18,7 @@ export const m2: Lesson[] = [
     description:
       "Recognize a patient who is not breathing well, open and keep the airway open, and understand the tools you will learn to use in your program.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/WY3HVZQ-RmA",
     objectives: [
       "Recognize adequate and inadequate breathing",
       "Choose a head-tilt, chin-lift or a jaw-thrust to open the airway",
@@ -116,6 +117,7 @@ export const m2: Lesson[] = [
     description:
       "Stop life-threatening bleeding with pressure, packing and tourniquets, and recognize shock before the blood pressure drops.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/lLeWrynX4Jk",
     objectives: [
       "Recognize life-threatening bleeding",
       "Control bleeding with direct pressure, wound packing and a tourniquet",
@@ -234,6 +236,7 @@ export const m3: Lesson[] = [
     description:
       "Start high-quality CPR and use an AED, recognize a heart attack that does not look like the movies, and tell asthma from other breathing emergencies.",
     duration: "28 min",
+    videoUrl: "https://www.youtube.com/embed/FxSnDhWw3ig",
     objectives: [
       "Recognize cardiac arrest and start CPR with an AED",
       "Describe high-quality adult compressions",
@@ -343,6 +346,7 @@ export const m3: Lesson[] = [
     description:
       "Spot a stroke with BE-FAST and find the last known well time, recognize low blood sugar, and keep a seizing patient safe.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/GXKTIX1QquY",
     objectives: [
       "Use BE-FAST to recognize a possible stroke",
       "Explain why the last known well time matters",
@@ -457,6 +461,7 @@ export const m4: Lesson[] = [
     description:
       "Use the mechanism of injury, check pulse, movement and sensation, splint the joints above and below, and estimate a burn with the rule of nines.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/ngG6UnD1nhw",
     objectives: [
       "Use the mechanism of injury to anticipate hidden injuries",
       "Check pulse, motor and sensation before and after splinting",
@@ -557,6 +562,7 @@ export const m4: Lesson[] = [
     description:
       "Protect your back with safe lifting, document a call so it holds up, and hand off a patient with a report the hospital can act on.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/rZ-NILBnRk8",
     objectives: [
       "Use a power lift and communicate during every move",
       "Write a patient care report with objective, complete information",

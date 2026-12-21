@@ -18,6 +18,7 @@ export const grammarLessons: Lesson[] = [
     description:
       "Learn the eight kinds of words in English, find each one in a real work sentence, and use them to fix common mistakes.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/BsCfHu_rth4",
     objectives: [
       "Name the eight parts of speech",
       "Find the noun, verb and adjective in a sentence",
@@ -144,6 +145,7 @@ export const grammarLessons: Lesson[] = [
     description:
       "Know when a word starts with a capital letter, especially names, titles, places, days and the names of medicines and companies.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/EZ1vSA7rlmc",
     objectives: [
       "Capitalize the first word of a sentence and the word \"I\"",
       "Capitalize names of people, places, companies, days and months",
@@ -236,6 +238,7 @@ export const grammarLessons: Lesson[] = [
     description:
       "Use periods, question marks, commas, apostrophes and colons so your messages are clear and professional.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/vW-q3y5LQ-0",
     objectives: [
       "End sentences with a period or a question mark",
       "Use commas in lists, dates, addresses and after an introduction",

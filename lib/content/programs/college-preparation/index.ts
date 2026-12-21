@@ -18,6 +18,7 @@ const m1: Lesson[] = [
     description:
       "The difference between high school and college is not difficulty — it is who is responsible for what.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/bIe1ak1ac4Y",
     objectives: [
       "Describe how responsibility shifts from the institution to the student",
       "Read a syllabus as a contract and find what it obliges you to do",
@@ -135,6 +136,7 @@ const m1: Lesson[] = [
     description:
       "Who to ask, what the offices do, and how to get a problem solved without being sent in a circle.",
     duration: "18 min",
+    videoUrl: "https://www.youtube.com/embed/OdS8_9bARD4",
     objectives: [
       "Identify which office handles which kind of problem",
       "Describe what an academic advisor does and when to see one",
@@ -220,6 +222,7 @@ const m2: Lesson[] = [
     description:
       "Planning a term when you also work, and what to do when the plan stops working.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/8WogNQ9WkoQ",
     objectives: [
       "Build a realistic weekly schedule around fixed commitments",
       "Break a large assignment into scheduled pieces",
@@ -313,6 +316,7 @@ const m2: Lesson[] = [
     description:
       "Why rereading feels productive and is not, and what to do instead.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/aJHkd97Ro-E",
     objectives: [
       "Explain why retrieval beats review",
       "Use spaced practice instead of cramming",
@@ -397,6 +401,7 @@ const m3: Lesson[] = [
     description:
       "What counts as your own work, how to cite honestly, and where AI sits in that.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/TqQbbPFDlGQ",
     objectives: [
       "Define plagiarism, including the accidental kind",
       "Cite a source correctly and know when a citation is required",
@@ -483,6 +488,7 @@ const m3: Lesson[] = [
     description:
       "Aid, loans, and the deadlines that decide whether you get either.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/OlomDc6_gbM",
     objectives: [
       "Describe the main types of financial aid",
       "Explain what the FAFSA is and why the date matters",

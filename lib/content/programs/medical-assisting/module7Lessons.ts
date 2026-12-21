@@ -7,6 +7,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Collect blood safely: site selection, the order of draw, and the errors that compromise a specimen or harm a patient.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/wTi5XdAdSmc",
     objectives: [
       "Select an appropriate venipuncture site",
       "State the order of draw and explain why it exists",
@@ -122,6 +123,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Label, store, and transport specimens correctly, and understand the regulations governing testing in the office.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/lfx8BKUzcyc",
     objectives: [
       "Label and handle specimens to preserve integrity",
       "Maintain chain of custody where required",

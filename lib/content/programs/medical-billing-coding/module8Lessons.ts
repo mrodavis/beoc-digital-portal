@@ -7,6 +7,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Understand the privacy and security obligations that govern everything a billing professional touches.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/I9uknEZradk",
     objectives: [
       "Identify what counts as protected health information",
       "Apply the minimum necessary standard",
@@ -113,6 +114,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Understand the laws governing claim submission, the difference between an error and fraud, and what to do when you are asked to code something you cannot support.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/kL8WwJ2NNZM",
     objectives: [
       "Distinguish fraud from abuse from an honest error",
       "Describe the major laws governing healthcare claims",

@@ -14,6 +14,7 @@ export const module4PracticeLessons: Lesson[] = [
     description:
       "Recognize ICD-10-CM, CPT and HCPCS Level II codes on sight, decide new or established, and link every procedure to the diagnosis that justifies it.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/V_3zeUNLTwY",
     objectives: [
       "Identify the code set of any code from its format",
       "Explain what each code set answers: why, what, and with which supplies",

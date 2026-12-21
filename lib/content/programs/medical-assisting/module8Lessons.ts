@@ -7,6 +7,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Identify a deteriorating patient, respond within your scope, and understand what the office emergency response actually requires of you.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/PklIKTcU0pY",
     objectives: [
       "Recognize signs of a medical emergency in the office",
       "Respond within your scope while help is summoned",
@@ -128,6 +129,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Communicate with patients and colleagues in ways that build trust, and handle the difficult conversations the role guarantees.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/T5HlA2ftPSI",
     objectives: [
       "Communicate clearly with patients of varying health literacy",
       "Use teach-back to confirm understanding",

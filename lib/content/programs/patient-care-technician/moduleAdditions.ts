@@ -15,6 +15,7 @@ export const module1ExtraLessons: Lesson[] = [
     description:
       "Map the system you are entering: levels of care, settings, who is on the team and what each person does, and where a PCT's scope begins and ends.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/fBMsBVGXsEc",
     objectives: [
       "Name the four players in U.S. health care: patients, providers, payers and regulators",
       "Tell primary, secondary and tertiary care apart, and inpatient from outpatient",
@@ -138,6 +139,7 @@ export const module1ExtraLessons: Lesson[] = [
     description:
       "The legal lines a PCT meets every shift: consent and refusal, restraint, negligence, HIPAA in a shared room, mandatory reports, and advance directives.",
     duration: "28 min",
+    videoUrl: "https://www.youtube.com/embed/mfJHRWgaXL8",
     objectives: [
       "Recognize assault, battery and false imprisonment at the bedside",
       "Respect a patient's right to refuse care, and report it",
@@ -288,6 +290,7 @@ export const module1ExtraLessons: Lesson[] = [
     description:
       "Listen and respond in ways that help, avoid the phrases that shut patients down, understand fear, grief and defense mechanisms, and calm an angry patient safely.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/t1C-e9J6AEE",
     objectives: [
       "Use active listening, open-ended questions, reflecting and teach-back",
       "Replace non-therapeutic responses with therapeutic ones",

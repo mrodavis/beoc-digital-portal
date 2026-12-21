@@ -17,6 +17,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Answer like a professional, screen and route every call, recognize an emergency in the first sentence, and take a message nobody has to call back about.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/1Sadc9DVXTA",
     objectives: [
       "Answer and close a call with a complete, professional greeting",
       "Route calls to the right person using a screening question",
@@ -159,6 +160,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Choose the right appointment type and length, use the scheduling method the office runs on, and keep the schedule as the legal record it is.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/ai3higXMT0k",
     objectives: [
       "Match a patient's request to the right appointment type and length",
       "Build a schedule matrix by blocking unavailable time",
@@ -285,6 +287,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Open the office safely, close it securely, and keep supplies stocked without running out or wasting money on expired items.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/PcPoO6L8LNc",
     objectives: [
       "Follow an opening checklist for the reception area, front desk and exam rooms",
       "Follow a closing checklist for records, equipment, money and security",
@@ -403,6 +406,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Format a professional letter in full block, modified block or simplified style, and handle incoming and outgoing mail the way a medical office must.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/iOC-1RtgWkc",
     objectives: [
       "Name and place the parts of a business letter",
       "Choose between full block, modified block and simplified style",
@@ -533,6 +537,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Know what belongs in the medical record, find any chart with the right identifier, and file by alphabetic, numeric and terminal-digit rules.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/LcbAegA2ESk",
     objectives: [
       "Name the main sections of a medical record",
       "Tell a medical record number (MRN) from a master patient index (MPI)",

@@ -16,6 +16,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "A module-by-module study guide: what you should be able to do, the terms to know, and a quick self-check before the practice exam.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/A3cEaCvyinQ",
     objectives: [
       "Check yourself against the skills of Modules 1 to 8",
       "Review the terms that show up on every billing and coding exam",
@@ -105,6 +106,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "Twenty ungraded questions across Modules 1 to 8, with an explanation for every answer and the module to review when you miss one.",
     duration: "40 min",
+    videoUrl: "https://www.youtube.com/embed/Q6GHqiMhXZg",
     objectives: [
       "Answer exam-style questions on the whole program",
       "Read the explanation for every answer, right or wrong",

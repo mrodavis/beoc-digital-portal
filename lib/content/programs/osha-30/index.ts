@@ -27,6 +27,7 @@ const m1: Lesson[] = [
     description:
       "The law behind workplace safety, what an employer must provide, and the rights that protect you for raising a concern.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/Xa2gtXqsf1U",
     objectives: [
       "Describe what OSHA is and what the General Duty Clause requires",
       "State the rights every worker has under the OSH Act",
@@ -219,6 +220,7 @@ const m2: Lesson[] = [
     description:
       "PPE, chemical safety, and the labeling system every site uses.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/BvSRiGY8SvU",
     objectives: [
       "Select PPE appropriate to a task",
       "Read a safety data sheet and find what you need quickly",

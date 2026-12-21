@@ -7,6 +7,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Take temperature, pulse, respirations, blood pressure, and oxygen saturation correctly, and recognize what falls outside expected ranges.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/lDkJaQI_nhM",
     objectives: [
       "Measure each vital sign using correct technique",
       "State the expected adult ranges and recognize deviations",
@@ -139,6 +140,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Gather an accurate history, use open and closed questions well, and document what the patient actually said.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/nOiFO6j5LrU",
     objectives: [
       "Conduct a structured intake interview",
       "Use open-ended and closed questions appropriately",

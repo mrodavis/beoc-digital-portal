@@ -7,6 +7,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Learn the infection control practices applied to every patient, every time, and why hand hygiene remains the single most effective one.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/N44-QLanvNg",
     objectives: [
       "Explain the principle behind Standard Precautions",
       "Describe the CDC's moments for hand hygiene",
@@ -121,6 +122,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Choose, don, and remove protective equipment correctly, and apply the additional precautions specific pathogens require.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/gkYFzftE2Sk",
     objectives: [
       "Select PPE appropriate to the task and the pathogen",
       "Describe the correct sequence for donning and doffing",

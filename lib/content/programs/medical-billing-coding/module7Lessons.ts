@@ -7,6 +7,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Read a denial, identify its real cause, and decide between correcting, appealing, and writing it off.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/s6CH2NqOGW0",
     objectives: [
       "Interpret denial reason codes",
       "Categorize denials by root cause and by whether they are preventable",
@@ -151,6 +152,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Write an appeal that succeeds, and manage accounts receivable so claims do not age into worthlessness.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/2pAtXF9qzP4",
     objectives: [
       "Write a structured appeal letter",
       "Describe the levels of appeal available",

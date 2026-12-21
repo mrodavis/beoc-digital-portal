@@ -13,6 +13,7 @@ export const module1ExtraLessons: Lesson[] = [
     description:
       "Know the settings where medical assistants work, the specialties you may support and what you would do in each, and the care models changing how practices are paid.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/qk4Gybdshbg",
     objectives: [
       "Compare private practices, clinics, urgent care, ambulatory surgery centers and telehealth",
       "Match common specialties to the body systems they treat and the MA tasks in each",
@@ -116,6 +117,7 @@ export const module8ExtraLessons: Lesson[] = [
     description:
       "Use the communication cycle on purpose, remove the barriers that block a message, read and send nonverbal signals, and adjust to what a patient is going through.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/5XJBe0bLR44",
     objectives: [
       "Name the parts of the communication cycle and use feedback to check understanding",
       "Identify physical, environmental and emotional barriers, and remove them",

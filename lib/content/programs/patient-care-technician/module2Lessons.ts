@@ -7,6 +7,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Apply Standard Precautions and PPE in a setting where you have sustained, close physical contact with patients.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/D4IfHSrS-Dw",
     objectives: [
       "Apply Standard Precautions in direct care",
       "Don and doff PPE in the correct sequence",
@@ -150,6 +151,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Move and transfer patients without injuring them or yourself, and prevent the falls that cause most inpatient harm.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/Olr7z-k54d0",
     objectives: [
       "Apply body mechanics principles when moving patients",
       "Use transfer techniques and equipment safely",

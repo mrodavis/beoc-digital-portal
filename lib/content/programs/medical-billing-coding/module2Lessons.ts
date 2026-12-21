@@ -7,6 +7,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Learn the root, prefix, and suffix system that lets you decode medical terms you have never seen before, instead of memorizing them one at a time.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/LToMgSuXcc8",
     objectives: [
       "Break a medical term into root, prefix, suffix, and combining vowel",
       "Decode an unfamiliar term from its parts",
@@ -175,6 +176,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Map the major body systems to the parts of the code books that describe them, so you know where to look before you start searching.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/DwFkBCLA2dc",
     objectives: [
       "Name the major body systems and their primary organs",
       "Connect a documented condition to the body system that governs its code range",

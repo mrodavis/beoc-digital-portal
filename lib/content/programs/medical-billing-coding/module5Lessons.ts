@@ -7,6 +7,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Do the front-end work that prevents most denials, and understand the difference between coverage, authorization, and medical necessity.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/Wp-I3kbr4Jo",
     objectives: [
       "Verify eligibility and interpret what a verification actually confirms",
       "Explain when prior authorization is required and how to obtain it",
@@ -122,6 +123,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Understand how payers decide what to pay, and why the same service produces different payments from different plans.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/3M4nuxlN72s",
     objectives: [
       "Explain what a fee schedule is and how allowed amounts are set",
       "Describe how Medicare's RBRVS system works at a practical level",
