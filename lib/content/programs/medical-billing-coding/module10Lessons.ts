@@ -72,6 +72,72 @@ export const module10Lessons: Lesson[] = [
               ["8. Compliance and Ethics", "Apply minimum necessary; tell an error from fraud; know what to do when told to bill unsupported services", "HIPAA, PHI, minimum necessary, upcoding, False Claims Act, compliance program"],
             ],
           },
+        ],
+      },
+      {
+        heading: "Numbers, formats and a one-week plan",
+        blocks: [
+          {
+            type: "table",
+            caption: "Know these cold",
+            columns: ["Item", "What to remember"],
+            rows: [
+              [
+                "ICD-10-CM code",
+                "3 to 7 characters, a letter first, a decimal point after the third character",
+              ],
+              ["CPT Category I code", "5 digits"],
+              ["HCPCS Level II code", "1 letter followed by 4 digits"],
+              ["Modifier", "2 characters, added to a procedure code"],
+              [
+                "Professional vs. institutional claim",
+                "CMS-1500 (837P) for providers; UB-04 (837I) for hospitals and facilities",
+              ],
+              ["Medicare timely filing", "12 months from the date of service"],
+              [
+                "Group code CO vs. PR",
+                "CO: the provider absorbs it under the contract. PR: the patient is responsible",
+              ],
+              [
+                "HIPAA breach notice to individuals",
+                "Without unreasonable delay, and no later than 60 days after discovery",
+              ],
+            ],
+          },
+          {
+            type: "table",
+            caption: "A one-week review plan",
+            columns: ["Day", "Focus"],
+            rows: [
+              [
+                "1",
+                "Read every \"You should be able to\" list and mark the skills you cannot explain",
+              ],
+              [
+                "2",
+                "Modules 1 and 2: the revenue cycle and terminology. Redo one worked example from each",
+              ],
+              [
+                "3",
+                "Modules 3 and 4: ICD-10-CM and CPT. Code five practice scenarios without notes",
+              ],
+              [
+                "4",
+                "Modules 5 and 6: payers and claims. Fill out one claim and post one remittance",
+              ],
+              [
+                "5",
+                "Modules 7 and 8: denials and compliance. Explain each denial code you know out loud",
+              ],
+              ["6", "Take the practice exam, untimed review afterward"],
+              ["7", "Review only the modules your wrong answers named, then rest"],
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "drag-drop",
             mode: "match",

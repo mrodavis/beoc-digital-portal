@@ -60,6 +60,54 @@ export const module5Lessons: Lesson[] = [
             variant: "warning",
             text: "Disinfectants have a required wet contact time — often several minutes — during which the surface must remain visibly wet to be effective. Wiping a surface and immediately drying it does not disinfect it; it cleans it. Read the product label, because the time varies by product and by organism.",
           },
+        ],
+      },
+      {
+        heading: "Setting up by visit type, and moving patients safely",
+        blocks: [
+          {
+            type: "table",
+            caption: "Typical setup (follow your office's lists and the provider's preferences)",
+            columns: ["Visit", "Have ready"],
+            rows: [
+              [
+                "Physical exam",
+                "Gown and drape, otoscope and ophthalmoscope, tongue depressor, reflex hammer, tape measure, gloves",
+              ],
+              [
+                "Pelvic exam with Pap test",
+                "Gown and drape, speculum of the right size, lubricant, gloves, specimen collection supplies and labels, light source, a chaperone as your policy requires",
+              ],
+              [
+                "Suture or staple removal",
+                "Removal kit, antiseptic, gauze, bandage, gloves, sharps container within reach",
+              ],
+              [
+                "ECG",
+                "Electrodes, gown, skin prep supplies, the machine checked and stocked with paper",
+              ],
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              "Lock the exam table and lower it, or use the step, before the patient gets on or off.",
+              "Stand close and offer your arm. Patients who are older, dizzy, pregnant or recently medicated are at higher risk of falling.",
+              "When a patient lies down or sits up, have them move in stages and pause, because standing or sitting up quickly can make some people lightheaded.",
+              "Tell the patient exactly what to remove and how to wear the gown, then step out and knock before coming back in.",
+              "Never leave a patient who is at risk of falling alone on the table.",
+            ],
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Many offices require a chaperone for sensitive examinations, and any patient may ask for one. Know your office's policy, and document who was present when your policy requires it.",
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "knowledge-check",
             question:

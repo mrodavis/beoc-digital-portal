@@ -259,6 +259,68 @@ export const pathLessons: Lesson[] = [
         ],
       },
       {
+        heading: "Words and offices you will need",
+        blocks: [
+          {
+            type: "key-terms",
+            terms: [
+              {
+                term: "Hold",
+                definition: "A block on your account, often for a missing document or an unpaid balance. It can stop you from registering or getting a transcript.",
+              },
+              {
+                term: "Prerequisite",
+                definition: "A course you must pass before you can take another one.",
+              },
+              {
+                term: "Add/drop period",
+                definition: "The first days of the term, when you can change classes without a grade on your record.",
+              },
+              {
+                term: "Withdrawal (W)",
+                definition: "Leaving a course after add/drop. It shows on your transcript as a W and can affect financial aid.",
+              },
+              {
+                term: "Full-time",
+                definition: "Usually 12 or more credits a term. Some aid and benefits require it.",
+              },
+              {
+                term: "GPA",
+                definition: "Grade point average, from 0.0 to 4.0 at most colleges. Aid and good standing require a minimum.",
+              },
+            ],
+          },
+          {
+            type: "table",
+            caption: "Where to go for what",
+            columns: ["Office", "Go there for"],
+            rows: [
+              ["Admissions", "Your application, transcripts and admission status"],
+              [
+                "Financial aid",
+                "FAFSA, TAP, grants, loans, work-study and missing documents",
+              ],
+              ["Bursar (student accounts)", "Your bill, payment plans and refunds"],
+              [
+                "Registrar",
+                "Registration, transcripts, grades and changing your major on record",
+              ],
+              ["Advising", "Choosing courses, degree requirements and planning your terms"],
+              [
+                "Accessibility (disability) services",
+                "Accommodations such as extra test time. Contact them before the term starts",
+              ],
+              ["Tutoring and the library", "Help with a course, writing and research"],
+            ],
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Before you withdraw from a course, talk to financial aid. Dropping below full-time or withdrawing can reduce aid you already received, and the office can tell you exactly what would change.",
+          },
+        ],
+      },
+      {
         heading: "A first semester you can finish",
         blocks: [
           {

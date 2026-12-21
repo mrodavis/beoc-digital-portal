@@ -71,6 +71,80 @@ export const grammarLessons: Lesson[] = [
         ],
       },
       {
+        heading: "Articles and word families",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Two of the most common problems in work writing are small words (a, an, the) and using the wrong form of a word, such as \"careful\" when you need \"carefully.\"",
+          },
+          {
+            type: "table",
+            caption: "A, an and the",
+            columns: ["Use", "When", "Example"],
+            rows: [
+              [
+                "a",
+                "One thing, not a specific one, before a consonant sound",
+                "She needs a new appointment. Please fill out a form.",
+              ],
+              [
+                "an",
+                "One thing, not a specific one, before a vowel sound",
+                "an X-ray, an hour, an email",
+              ],
+              [
+                "the",
+                "A specific thing the reader knows",
+                "The doctor is ready. Please sign the form I gave you.",
+              ],
+              [
+                "no article",
+                "General plurals and things you do not count",
+                "Patients must bring ID. Insurance is required.",
+              ],
+            ],
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Listen to the sound, not the letter: \"an hour\" (the h is silent), but \"a uniform\" (it starts with a \"you\" sound).",
+          },
+          {
+            type: "table",
+            caption: "Word families",
+            columns: ["Noun", "Verb", "Adjective", "Adverb"],
+            rows: [
+              ["care", "care", "careful", "carefully"],
+              ["payment", "pay", "paid", "—"],
+              ["information", "inform", "informative", "—"],
+              ["safety", "—", "safe", "safely"],
+              ["completion", "complete", "complete", "completely"],
+            ],
+          },
+          {
+            type: "worked-example",
+            title: "Choose the right form",
+            task: "\"Please read the form ___ and sign it.\" Which word: careful or carefully?",
+            steps: [
+              {
+                move: "Find what the blank describes: how you read",
+                why: "It describes the action, the verb \"read.\"",
+              },
+              {
+                move: "A word that describes a verb is an adverb",
+                why: "Adverbs often end in -ly.",
+              },
+              {
+                move: "Choose \"carefully\"",
+                why: "\"Careful\" is an adjective; it describes a noun: \"a careful worker.\"",
+              },
+            ],
+            result: "\"Please read the form carefully and sign it.\"",
+            takeaway: "Ask what the word describes. A noun needs an adjective; a verb needs an adverb.",
+          },
+        ],
+      },
+      {
         heading: "Fix the note",
         blocks: [
           {
@@ -184,6 +258,82 @@ export const grammarLessons: Lesson[] = [
         ],
       },
       {
+        heading: "Capitals in work writing",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Most capital letter mistakes at work happen in the same few places: medical words, job titles, email subject lines and abbreviations. Learn these and your notes and emails will look careful.",
+          },
+          {
+            type: "table",
+            caption: "Capital or not?",
+            columns: ["Word or phrase", "Write it", "Why"],
+            rows: [
+              [
+                "diabetes, asthma, high blood pressure",
+                "lowercase",
+                "Most illness names are ordinary nouns",
+              ],
+              [
+                "Parkinson's disease, Down syndrome",
+                "Capital on the person's name only",
+                "Named after a person; \"disease\" and \"syndrome\" stay lowercase",
+              ],
+              [
+                "the billing department / the Billing Department of Kestrel Health Plan",
+                "lowercase when general, capitals when it is the official name",
+                "Only proper names get capitals",
+              ],
+              [
+                "front desk supervisor / Supervisor Grant",
+                "lowercase alone, capital before a name",
+                "The same rule as Dr. and Ms.",
+              ],
+              [
+                "DOB, ID, NY, ER, MRN",
+                "all capitals",
+                "Abbreviations made from first letters are written in capitals",
+              ],
+              ["Apt. 4B, Suite 210", "Capital on Apt. and Suite", "Part of an address"],
+            ],
+          },
+          {
+            type: "worked-example",
+            title: "Fix the email from the scenario",
+            task: "\"dr. patel will see mrs. lee on friday at brooklyn community clinic.\"",
+            steps: [
+              {
+                move: "Capitalize the first word: \"Dr.\"",
+                why: "Every sentence starts with a capital, and Dr. is a title before a name.",
+              },
+              {
+                move: "Capitalize the names: \"Patel\", \"Lee\"",
+                why: "Names of people always take capitals.",
+              },
+              {
+                move: "Capitalize the title: \"Mrs.\"",
+                why: "A title before a name is capitalized.",
+              },
+              {
+                move: "Capitalize the day: \"Friday\"",
+                why: "Days of the week are always capitalized.",
+              },
+              {
+                move: "Capitalize every word of the clinic's name: \"Brooklyn Community Clinic\"",
+                why: "It is the official name of a place.",
+              },
+            ],
+            result: "\"Dr. Patel will see Mrs. Lee on Friday at Brooklyn Community Clinic.\"",
+            takeaway: "Ask two questions about each word: does it start the sentence, and is it the name of one specific person, place, day or organization?",
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "Do not type a whole message in capital letters. In email and chat, ALL CAPITALS reads as shouting, and it is harder to read. Do not capitalize every important word in a sentence either: \"Please Bring Your Insurance Card\" looks like a mistake.",
+          },
+        ],
+      },
+      {
         heading: "Practice",
         blocks: [
           {
@@ -291,6 +441,70 @@ export const grammarLessons: Lesson[] = [
               ["I called the patient he did not answer", "I called the patient, but he did not answer."],
             ],
           },
+        ],
+      },
+      {
+        heading: "Punctuation in messages and notes",
+        blocks: [
+          {
+            type: "table",
+            caption: "More marks you will use at work",
+            columns: ["Use", "Example"],
+            rows: [
+              [
+                "A comma after a person's name when you speak to them",
+                "Maria, please call the patient in room 4.",
+              ],
+              [
+                "A colon before a list",
+                "Bring three things: your card, your ID and your medicine list.",
+              ],
+              [
+                "Quotation marks around a person's exact words",
+                "The patient said, \"I feel dizzy when I stand up.\"",
+              ],
+              ["Times with a colon, and a.m. or p.m.", "The appointment is at 9:30 a.m."],
+              ["Hyphens in phone numbers", "Call 718-555-0142."],
+            ],
+          },
+          {
+            type: "worked-example",
+            title: "Fix the message from the scenario",
+            task: "\"patient in room 4 says shes dizzy her pressure is low call the doctor\"",
+            steps: [
+              {
+                move: "Capitalize the first word and the room: \"Patient in Room 4\"",
+                why: "Sentences start with a capital. Many offices also capitalize room names.",
+              },
+              {
+                move: "Add the apostrophe: \"she's\"",
+                why: "\"She's\" is short for \"she is.\"",
+              },
+              {
+                move: "End the first sentence after \"dizzy\" with a period",
+                why: "\"Patient in Room 4 says she's dizzy\" is a complete sentence.",
+              },
+              {
+                move: "Make \"Her pressure is low.\" its own sentence",
+                why: "It is a second complete idea.",
+              },
+              {
+                move: "Add \"Please\" and end with a period: \"Please call the doctor.\"",
+                why: "A request in a note is clearer and more polite with please.",
+              },
+            ],
+            result: "\"Patient in Room 4 says she's dizzy. Her pressure is low. Please call the doctor.\"",
+            takeaway: "Read your message once before you send it. Each complete idea gets its own sentence.",
+          },
+          {
+            type: "tip",
+            text: "Use one exclamation point at most, and only for real urgency. \"Call now!!!\" looks unprofessional; \"Urgent: please call the doctor now.\" is clear and calm.",
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "drag-drop",
             mode: "sort",

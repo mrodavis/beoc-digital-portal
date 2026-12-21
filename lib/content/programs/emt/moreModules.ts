@@ -157,6 +157,58 @@ export const m2: Lesson[] = [
             type: "paragraph",
             text: "Shock means the body's tissues are not getting enough blood and oxygen. After major bleeding the body compensates at first: the heart speeds up and blood is pulled away from the skin. Blood pressure often stays normal until late. By the time it drops, the patient is in serious danger.",
           },
+        ],
+      },
+      {
+        heading: "Early shock, late shock and internal bleeding",
+        blocks: [
+          {
+            type: "table",
+            caption: "Signs of shock",
+            columns: ["Early (compensated)", "Late (decompensated)"],
+            rows: [
+              ["Anxiety or restlessness", "Confusion, sleepiness or unresponsiveness"],
+              ["Fast pulse", "Weak or absent pulses at the wrist"],
+              ["Pale, cool, sweaty skin", "Gray or blue skin"],
+              ["Fast breathing", "Slow or irregular breathing"],
+              ["Thirst, nausea", "Falling blood pressure"],
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "Internal bleeding can cause shock with no blood in sight. Suspect it after a hard blow, a fall or a crash, or when shock signs appear with no obvious cause. Look for bruising or swelling over the abdomen or chest, a tender or rigid abdomen, vomiting blood or material that looks like coffee grounds, and black, tarry stool. EMTs cannot stop internal bleeding in the field. The care is to treat for shock and transport quickly.",
+          },
+          {
+            type: "list",
+            items: [
+              "If bleeding continues after a tourniquet is tightened, apply a second one just above the first, per protocol.",
+              "Do not loosen or remove a tourniquet once it is applied. Leave it for the hospital.",
+              "Leave the tourniquet visible. Do not cover it with a blanket or clothing.",
+              "Recheck the wound and the patient's signs often during transport. Shock can progress quickly.",
+            ],
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Reassess vital signs every 5 minutes for an unstable patient and every 15 minutes for a stable one, or as your protocol directs.",
+          },
+          {
+            type: "table",
+            caption: "EMT care for shock (follow your protocols)",
+            columns: ["Do", "Why"],
+            rows: [
+              ["Control the bleeding", "Stop the cause"],
+              ["Keep the airway open; give oxygen per protocol", "Support oxygen delivery"],
+              ["Keep the patient warm and lying flat", "Cold worsens bleeding and shock"],
+              ["Give nothing by mouth", "The patient may need surgery"],
+              ["Transport quickly, and reassess often", "Shock needs a hospital"],
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "drag-drop",
             mode: "sort",
@@ -175,18 +227,6 @@ export const m2: Lesson[] = [
               { id: "s6", text: "Confusion or unresponsiveness", bucket: "late" },
             ],
             explanation: "The worker in the scenario is pale, sweaty and thirsty: early shock, before the blood pressure falls.",
-          },
-          {
-            type: "table",
-            caption: "EMT care for shock (follow your protocols)",
-            columns: ["Do", "Why"],
-            rows: [
-              ["Control the bleeding", "Stop the cause"],
-              ["Keep the airway open; give oxygen per protocol", "Support oxygen delivery"],
-              ["Keep the patient warm and lying flat", "Cold worsens bleeding and shock"],
-              ["Give nothing by mouth", "The patient may need surgery"],
-              ["Transport quickly, and reassess often", "Shock needs a hospital"],
-            ],
           },
           {
             type: "knowledge-check",
@@ -491,6 +531,42 @@ export const m4: Lesson[] = [
         ],
       },
       {
+        heading: "Specific injuries",
+        blocks: [
+          {
+            type: "table",
+            caption: "Common injuries and EMT care (follow your protocols)",
+            columns: ["Injury", "Care"],
+            rows: [
+              [
+                "Open fracture (bone ends through the skin)",
+                "Control bleeding, cover the wound with a sterile dressing, and splint. Do not push bone ends back in.",
+              ],
+              [
+                "Dislocation",
+                "Splint the joint in the position you found it. Do not try to put it back.",
+              ],
+              [
+                "Impaled object",
+                "Stabilize it in place with bulky dressings. Remove it only if it blocks the airway or prevents CPR, as your protocol allows.",
+              ],
+              [
+                "Amputation",
+                "Control bleeding at the stump. Wrap the part in sterile gauze as your protocol directs, seal it in a plastic bag and keep it cool, never directly on ice. Transport it with the patient.",
+              ],
+              [
+                "Open chest wound",
+                "Cover with an occlusive dressing per protocol and watch closely for worsening breathing.",
+              ],
+              [
+                "Possible head injury",
+                "Watch for confusion, repeated vomiting, unequal pupils or a falling level of consciousness, and report changes immediately.",
+              ],
+            ],
+          },
+        ],
+      },
+      {
         heading: "Burns",
         blocks: [
           {
@@ -509,6 +585,28 @@ export const m4: Lesson[] = [
           {
             type: "paragraph",
             text: "Stop the burning first: remove the patient from the source, and cool a burn with clean, cool water, not ice. Remove jewelry before swelling starts. Cover the burn with a dry, clean dressing and keep the patient warm. Children use a different chart because their heads are larger in proportion.",
+          },
+          {
+            type: "table",
+            caption: "Burn depth",
+            columns: ["Depth", "What you see"],
+            rows: [
+              ["Superficial", "Red, painful, no blisters, like a sunburn"],
+              ["Partial thickness", "Red, blistered, very painful, may look wet"],
+              [
+                "Full thickness",
+                "White, brown, leathery or charred; may have little pain because nerve endings are damaged",
+              ],
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "For scattered or irregular burns, the patient's own palm, including the fingers, is about 1% of their body surface. Burns to the face, hands, feet, genitals or major joints, burns that go all the way around a limb, electrical and chemical burns, and burns with possible smoke inhalation are serious even when they are small. Your protocols say when a patient goes to a burn center.",
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "With electrical burns, make sure the power is off before you touch the patient. With chemical burns, protect yourself, brush off dry chemical first, then flush with large amounts of water.",
           },
           {
             type: "drag-drop",
@@ -602,6 +700,76 @@ export const m4: Lesson[] = [
             type: "paragraph",
             text: "The patient care report (PCR) is a medical and legal record. Write what you saw, measured and did, with times, in objective language. Use quotes for what the patient said. If it is not documented, it did not happen. The PCR is protected health information: share it only as your agency's policy allows.",
           },
+        ],
+      },
+      {
+        heading: "Moving equipment and the PCR narrative",
+        blocks: [
+          {
+            type: "table",
+            caption: "Choose the right device (follow your agency's protocols)",
+            columns: ["Device", "Used for"],
+            rows: [
+              [
+                "Wheeled stretcher",
+                "Moving the patient to and from the ambulance on level ground",
+              ],
+              [
+                "Stair chair",
+                "Carrying a seated patient down stairs or through narrow halls, when the patient can sit",
+              ],
+              [
+                "Scoop stretcher",
+                "Lifting a patient off the ground with little movement, by splitting it and sliding the halves under",
+              ],
+              [
+                "Long backboard or vacuum mattress",
+                "Moving a patient who must stay flat, per protocol",
+              ],
+              [
+                "Emergency drag (clothes, blanket or shoulder drag)",
+                "Only when the scene is immediately dangerous, such as fire, and there is no time for a device",
+              ],
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "The narrative is the part of the PCR where you tell the story of the call in order. Many agencies use a structure so nothing is left out. One common structure is CHART: Chief complaint, History, Assessment, Rx (treatment), Transport.",
+          },
+          {
+            type: "worked-example",
+            title: "A short CHART narrative",
+            task: "You transported the stroke patient from the handoff example. Write the narrative.",
+            steps: [
+              {
+                move: "C: \"58 y/o female, chief complaint right arm weakness and slurred speech.\"",
+                why: "Start with why EMS was called, in the patient's or caller's terms.",
+              },
+              {
+                move: "H: \"Per husband, last known well 11:40. Hx diabetes. Meds per list given to ED.\"",
+                why: "Say where the history came from. The source matters if it is wrong.",
+              },
+              {
+                move: "A: \"Pt alert, speech slurred. BE-FAST positive face, arm, speech. Glucose 104 mg/dL. BP 168/94, P 88, R 18.\"",
+                why: "Record what you measured and observed, with the actual numbers.",
+              },
+              {
+                move: "R: \"O2 per protocol. No change in symptoms en route.\"",
+                why: "Every treatment, with its time and the patient's response.",
+              },
+              {
+                move: "T: \"Transported to stroke center, report given to ED RN at 12:22. Pt condition unchanged.\"",
+                why: "Close with where the patient went, to whom, and when.",
+              },
+            ],
+            result: "A narrative another provider can read in a minute and know exactly what happened.",
+            takeaway: "Objective, in order, with times. If you made a mistake, follow your agency's correction process. Never erase or overwrite an entry.",
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "drag-drop",
             mode: "sort",

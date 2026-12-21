@@ -161,6 +161,69 @@ export const module4Lessons: Lesson[] = [
             variant: "warning",
             text: "Accessing a record you have no work reason to see is a violation even if you tell nobody and change nothing. Every access is logged and audits are routine. Looking up a friend, a neighbor, a coworker, or a family member out of concern is among the most common causes of termination in healthcare — and concern is not an exception in the rule.",
           },
+        ],
+      },
+      {
+        heading: "Filing, correcting and releasing records",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Most practices keep records electronically, but paper still arrives every day as faxes, outside reports and signed forms. Paper is scanned into the right chart and then filed or destroyed according to the office's policy. Records are kept for the time state law and payer rules require, and never destroyed early.",
+          },
+          {
+            type: "table",
+            caption: "Filing systems",
+            columns: ["System", "How it works"],
+            rows: [
+              [
+                "Alphabetic",
+                "By last name, then first name. Simple, but common names cluster together",
+              ],
+              [
+                "Numeric",
+                "By medical record number in order. Protects privacy because no name shows on the folder",
+              ],
+              [
+                "Terminal digit",
+                "The record number is read in pairs from the right. The last pair decides the section, the middle pair the folder group, and the first pair the order within it",
+              ],
+            ],
+          },
+          {
+            type: "worked-example",
+            title: "Terminal digit filing",
+            task: "Where does record 45-12-07 go?",
+            steps: [
+              {
+                move: "Read the last pair first: 07",
+                why: "It goes in section 07.",
+              },
+              {
+                move: "Then the middle pair: 12",
+                why: "Within section 07, it goes in group 12.",
+              },
+              {
+                move: "Then the first pair: 45",
+                why: "Within that group, it is filed in order by 45.",
+              },
+            ],
+            result: "Section 07, group 12, then in order by 45.",
+            takeaway: "New numbers are spread evenly across the sections, so no one section fills up first.",
+          },
+          {
+            type: "list",
+            items: [
+              "Correcting a paper record: draw one line through the error so it can still be read, write the correction, then date and initial it. Never use correction fluid or erase.",
+              "Correcting an electronic record: follow the EHR's amendment process. The original stays in the record's history.",
+              "Releasing records: check for a valid signed authorization when one is required, release only what it lists, and log the release.",
+              "Destroying paper: shred or use a locked shredding bin. PHI never goes in a regular trash can or recycling bin.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "knowledge-check",
             question:

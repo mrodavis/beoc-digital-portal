@@ -416,6 +416,50 @@ export const m3: Lesson[] = [
         ],
       },
       {
+        heading: "What to do with what you find",
+        blocks: [
+          {
+            type: "table",
+            caption: "Common findings on patrol (follow your post orders)",
+            columns: ["You find", "Do this"],
+            rows: [
+              [
+                "A door that should be locked is open",
+                "Look for signs of forced entry. If there are none, secure it and log it. If there are, do not go in alone: call your supervisor or 911 and watch from a safe spot.",
+              ],
+              [
+                "Smoke, fire or a burning smell",
+                "Pull the alarm or call 911 as your plan says, help people get out, and meet the fire department. Do not fight a fire unless trained and it is small.",
+              ],
+              [
+                "Water leak or flooding",
+                "Report it right away so facilities can shut off the water. Keep people away from water near electrical equipment.",
+              ],
+              [
+                "An injured or ill person",
+                "Call 911, give first aid only if trained, and send someone to meet responders.",
+              ],
+              [
+                "An unattended bag or package that seems suspicious",
+                "Do not touch or move it. Move people away, call 911 and your supervisor, and follow your site plan, which may say not to use a radio or phone close to it.",
+              ],
+              [
+                "Someone breaking in or stealing",
+                "Observe and report. Do not chase or try to stop the person unless your post orders and training allow it.",
+              ],
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "A description is only useful if it is specific. Describe people from head to toe: sex, approximate age, height and build, hair, clothing from top to bottom, and anything distinctive such as a tattoo, a limp or a bag. Describe vehicles by color, year, make, model and body style, then any damage or stickers, and the license plate and state.",
+          },
+          {
+            type: "tip",
+            text: "Write times as you go, in the 24-hour format your site uses. Reconstructing times at the end of the shift is where most report errors come from.",
+          },
+        ],
+      },
+      {
         heading: "Write it so someone can act",
         blocks: [
           {
@@ -498,6 +542,61 @@ export const m4: Lesson[] = [
               "Explain the rule and what the person can do next, instead of arguing about the rule.",
               "Know where to send people: management, customer service, lost and found.",
             ],
+          },
+        ],
+      },
+      {
+        heading: "When someone is upset",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Most of the difficult conversations a guard has are about rules: parking, bag checks, closing time, a door the person is not allowed through. The person is usually upset with the rule, not with you. Your job is to keep the conversation calm and give the person a way forward.",
+          },
+          {
+            type: "worked-example",
+            title: "The ticketed driver from the scenario",
+            task: "A driver got a ticket for parking in the fire lane. He walks up angry: \"I was gone for two minutes. This is a joke.\"",
+            steps: [
+              {
+                move: "Let him finish without interrupting",
+                why: "People calm down faster when they feel heard. Interrupting restarts the complaint.",
+              },
+              {
+                move: "Acknowledge: \"I understand. That's frustrating when you were only gone a few minutes.\"",
+                why: "Acknowledging the feeling is not agreeing that the ticket is wrong.",
+              },
+              {
+                move: "Explain the reason briefly: \"The fire lane has to stay clear so a fire truck can reach the building.\"",
+                why: "A reason makes the rule feel less personal than \"those are the rules.\"",
+              },
+              {
+                move: "Give him an option: \"Management can explain how to dispute it. The office is past the escalator on the left.\"",
+                why: "Ending with something he can do moves the conversation forward.",
+              },
+              {
+                move: "If he keeps escalating, step back and call your supervisor on the radio",
+                why: "You never have to win the argument. Getting help is part of the job.",
+              },
+            ],
+            result: "The driver leaves to talk to management instead of arguing with you.",
+            takeaway: "Listen, acknowledge, explain, give an option. Stay calm and keep your distance.",
+          },
+          {
+            type: "table",
+            caption: "Radio words worth knowing (follow your site's procedures)",
+            columns: ["Word", "Meaning"],
+            rows: [
+              ["Go ahead", "I'm ready for your message"],
+              ["Stand by", "Wait; I will get back to you"],
+              ["Say again", "Repeat your last message"],
+              ["Copy / Received", "I heard and understood"],
+              ["Emergency traffic", "Clear the channel for an urgent message"],
+            ],
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "Never give personal information about a tenant, employee or visitor over the radio or to a person who asks at the desk, such as which office someone works in or when they leave. Offer to call the person or take a message.",
           },
         ],
       },
@@ -615,6 +714,57 @@ export const m4: Lesson[] = [
             variant: "info",
             text: "This site's coursework is preparation only. It is not a DCJS-approved course and does not count toward any requirement. Take your required courses at an approved school, and keep every certificate.",
           },
+        ],
+      },
+      {
+        heading: "Keeping your registration, and moving up",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Your New York registration card is good for two years. To renew it, you must have completed two 8-hour annual in-service courses during that registration period. Once the card expires you may not work as a guard, and if it stays expired for six months or more you have to apply for a new registration instead of renewing.",
+          },
+          {
+            type: "table",
+            caption: "Keep a simple career file",
+            columns: ["What to keep", "Why"],
+            rows: [
+              [
+                "Every training certificate (8-hour, 16-hour, each annual in-service)",
+                "You need proof of the courses for renewal and for new employers",
+              ],
+              [
+                "Your registration card's expiration date, on your calendar 90 days ahead",
+                "You can renew up to 90 days before it expires",
+              ],
+              [
+                "Copies of commendations, good reviews and extra training",
+                "Evidence for a raise, a supervisor job or a better post",
+              ],
+              [
+                "A list of posts you have worked and their types (retail, hospital, residential, construction)",
+                "Employers place guards by experience",
+              ],
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              "Learn your post orders better than anyone. Guards who know the site are trusted with more.",
+              "Write clean, complete reports. Supervisors read them, and so do clients.",
+              "Ask about additional training. Fire safety, first aid and CPR, and site-specific certificates make you eligible for more posts. In New York City, many building posts also require an FDNY Certificate of Fitness, such as a fire guard certificate.",
+              "A common path is guard, then site supervisor, then account or operations manager. Each step depends on reliability first.",
+            ],
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Requirements change. Check the New York Department of State and DCJS websites for the current rules before you renew, and keep every certificate.",
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "knowledge-check",
             question: "A coworker asks you to sign the patrol log for his rounds while he takes a long break. What do you do?",
