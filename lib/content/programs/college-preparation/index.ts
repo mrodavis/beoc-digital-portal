@@ -351,6 +351,72 @@ const m2: Lesson[] = [
             variant: "info",
             text: "Prepare for the format, not just the content. A multiple-choice exam rewards recognizing correct answers among distractors. An essay exam rewards constructing an argument from memory. A problem set rewards working through procedures under time pressure. Ask what the format is — instructors will tell you — and practice that.",
           },
+        ],
+      },
+      {
+        heading: "Build a study week that works",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Knowing which methods work is the easy part. The hard part is putting them on a calendar before the exam week arrives. Plan short, spaced sessions, and start each one by recalling before you look.",
+          },
+          {
+            type: "table",
+            caption: "Retrieval techniques you can use tonight",
+            columns: ["Technique", "How to do it"],
+            rows: [
+              [
+                "Blank page",
+                "Close the book. Write everything you remember about one topic. Then open the book and mark what you missed in a different color.",
+              ],
+              [
+                "Flashcards, sorted",
+                "Say the answer before you flip the card. Cards you miss go back in the pile for tomorrow; cards you know go to a pile for three days later.",
+              ],
+              [
+                "Practice questions",
+                "Use end-of-chapter questions, old quizzes or questions you write yourself. Answer without notes first.",
+              ],
+              [
+                "Teach it",
+                "Explain the topic out loud to a friend, a family member or an empty room. Where you stop or say \"basically\" is where the gap is.",
+              ],
+            ],
+          },
+          {
+            type: "worked-example",
+            title: "Planning four days before an exam",
+            task: "Your biology exam is Friday. You work Tuesday and Thursday evenings. You have about an hour free each day.",
+            steps: [
+              {
+                move: "Monday: blank page on Chapter 1, then flashcards for its terms",
+                why: "Start with recall so you find the gaps on day one, not day four.",
+              },
+              {
+                move: "Tuesday: 20 minutes of Chapter 1 flashcards on the bus, then Chapter 2 practice questions",
+                why: "Short sessions still count. Coming back to Chapter 1 a day later is the spacing.",
+              },
+              {
+                move: "Wednesday: practice questions on both chapters, mixed together",
+                why: "Mixing topics makes you choose which idea applies, which is what the exam asks.",
+              },
+              {
+                move: "Thursday: teach the hardest topic out loud, then sleep",
+                why: "Sleep is when memory is consolidated. An all-nighter trades recall for hours.",
+              },
+            ],
+            result: "Four short sessions, each starting from memory, instead of one long reread on Thursday night.",
+            takeaway: "Put study sessions on your calendar like shifts at work. A session that is not scheduled usually does not happen.",
+          },
+          {
+            type: "tip",
+            text: "If you find out during practice that you cannot answer most of the questions, that is good news: you found out on Tuesday instead of during the exam. Bring those exact questions to tutoring or office hours.",
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "knowledge-check",
             question:
@@ -440,6 +506,53 @@ const m3: Lesson[] = [
             variant: "info",
             text: "Where AI is permitted, the useful framing is the one ENGL0150 uses: AI can suggest, you decide. Asking it to explain a concept you are stuck on, or to identify what is unclear in your draft, supports your learning. Asking it to write the paper produces work you cannot defend in a conversation with your instructor — and being unable to explain your own submission is its own problem, separate from any policy.",
           },
+        ],
+      },
+      {
+        heading: "Citing, paraphrasing and disclosing",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "Turning a source into an honest paraphrase",
+            task: "A source by Rivera (2023) says: \"Students who test themselves remember more than students who reread.\"",
+            steps: [
+              {
+                move: "Read the passage, then close it",
+                why: "Writing with the original in front of you is how sentence shapes get copied.",
+              },
+              {
+                move: "Write the idea in your own words: \"Practicing recall helps students remember material longer than reviewing it does.\"",
+                why: "Different words and a different sentence structure.",
+              },
+              {
+                move: "Add the citation: (Rivera, 2023)",
+                why: "The idea is still Rivera's, so it still needs credit.",
+              },
+              {
+                move: "Add the full source to your reference list in the style your course uses",
+                why: "APA, MLA and others differ. Your instructor or syllabus will say which.",
+              },
+            ],
+            result: "\"Practicing recall helps students remember material longer than reviewing it does (Rivera, 2023).\"",
+            takeaway: "Your words, their idea, their credit.",
+          },
+          {
+            type: "paragraph",
+            text: "When a course allows AI with disclosure, say what you used it for in plain language. For example: \"I used an AI chatbot to suggest a clearer order for my paragraphs. All of the writing and the sources are my own.\" Keep your notes and drafts, because they show how the work developed.",
+          },
+          {
+            type: "list",
+            items: [
+              "If you are accused of an integrity violation, read the policy, keep your drafts and notes, and answer honestly. Most colleges give you a meeting and a chance to respond.",
+              "Consequences range from redoing the assignment to failing the course or more, depending on the policy and whether it has happened before.",
+              "When you are not sure whether something needs a citation, cite it. Over-citing is never a violation.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "knowledge-check",
             question:
@@ -521,6 +634,54 @@ const m3: Lesson[] = [
             type: "paragraph",
             text: "Aid also has conditions after it is awarded. Satisfactory academic progress requirements mean grades and completion rate affect continued eligibility. Dropping below full-time can reduce or cancel an award. Withdrawing after aid has disbursed can create a balance you owe back. None of this is a reason to avoid withdrawing when it is right — it is a reason to ask financial aid first.",
           },
+        ],
+      },
+      {
+        heading: "Reading an aid offer",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "After you are admitted and your FAFSA is processed, the college sends a financial aid offer. Offers are written differently by every college, and some list loans in a way that makes them look like free money. Separate what you keep from what you repay.",
+          },
+          {
+            type: "worked-example",
+            title: "Comparing what you will actually pay",
+            task: "A fictional offer: cost of attendance $20,000; grant $6,000; state grant $2,500; work-study $2,000; subsidized loan $3,500; unsubsidized loan $2,000.",
+            steps: [
+              {
+                move: "Add the gift aid: $6,000 + $2,500 = $8,500",
+                why: "Grants are not repaid. Scholarships would count here too.",
+              },
+              {
+                move: "Net price: $20,000 − $8,500 = $11,500",
+                why: "This is what you would have to cover with work, savings or loans.",
+              },
+              {
+                move: "Count work-study separately: $2,000",
+                why: "You earn it by working, usually paid as a paycheck during the year, not taken off the bill up front.",
+              },
+              {
+                move: "Count loans separately: $3,500 + $2,000 = $5,500",
+                why: "This is money you owe back, with interest on the unsubsidized part from the start.",
+              },
+            ],
+            result: "Net price $11,500, of which up to $5,500 could be borrowed and $2,000 earned.",
+            takeaway: "Compare colleges by net price, not by the total \"aid\" number at the top of the letter.",
+          },
+          {
+            type: "list",
+            items: [
+              "You can accept part of a loan or none of it. Borrow only what you need.",
+              "New York residents can also apply for TAP (the Tuition Assistance Program), a state grant, after filing the FAFSA. Ask financial aid which state programs you qualify for.",
+              "If your family's income has dropped since the year the FAFSA asked about, ask the aid office about a professional judgment review.",
+              "Read every message from the aid office. A missing document can hold up your entire award.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "knowledge-check",
             question:

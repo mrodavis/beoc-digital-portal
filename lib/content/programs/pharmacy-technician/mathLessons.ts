@@ -185,6 +185,59 @@ export const mathLessons: Lesson[] = [
             variant: "warning",
             text: "Always use a leading zero before a decimal: write 0.5 mg, never .5 mg. Never use a trailing zero after a whole number: write 5 mg, never 5.0 mg. A missed decimal point turns .5 into 5, and 5.0 into 50. Both rules are on safety organizations' lists of error-prone notations.",
           },
+        ],
+      },
+      {
+        heading: "Do-not-use abbreviations",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Beyond leading and trailing zeros, some abbreviations are so often misread that The Joint Commission requires accredited organizations to ban them, and the Institute for Safe Medication Practices (ISMP) keeps a longer list. If you see one on a prescription, do not guess: ask the pharmacist.",
+          },
+          {
+            type: "table",
+            caption: "Abbreviations to avoid",
+            columns: ["Do not write", "Mistaken for", "Write instead"],
+            rows: [
+              ["U, u", "0 (zero), 4 or cc", "unit"],
+              ["IU", "IV or 10", "international unit"],
+              ["Q.D., Q.O.D.", "Each other", "daily, every other day"],
+              ["Trailing zero (5.0 mg)", "50 mg", "5 mg"],
+              ["No leading zero (.5 mg)", "5 mg", "0.5 mg"],
+              [
+                "MS, MSO4, MgSO4",
+                "Morphine and magnesium sulfate confused",
+                "morphine sulfate, magnesium sulfate",
+              ],
+              ["µg", "mg", "mcg"],
+            ],
+          },
+          {
+            type: "worked-example",
+            title: "Rounding a liquid dose",
+            task: "A calculation gives 2.347 mL. The pharmacist asks for the nearest tenth of a mL.",
+            steps: [
+              {
+                move: "Find the tenths place: 2.3",
+                why: "The first digit after the decimal point is tenths.",
+              },
+              {
+                move: "Look at the next digit: 4",
+                why: "Only the digit just to the right decides the rounding.",
+              },
+              {
+                move: "4 is less than 5, so keep 2.3",
+                why: "Do not round in steps (2.347 to 2.35 to 2.4). Round once.",
+              },
+            ],
+            result: "2.3 mL.",
+            takeaway: "Round once, from the digit just to the right of the place you need.",
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "drag-drop",
             mode: "sort",
@@ -293,6 +346,53 @@ export const mathLessons: Lesson[] = [
             type: "callout",
             variant: "warning",
             text: "Units must match before you calculate. If the order is in grams and the label is in milligrams, convert first. An order for 0.5 g with 250 mg tablets is 500 mg / 250 mg = 2 tablets, not 0.002.",
+          },
+        ],
+      },
+      {
+        heading: "Doses by body weight",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Many doses, especially for children, are ordered per kilogram of body weight, such as 10 mg/kg. Two steps come first: make sure the weight is in kilograms, and work out the total dose before you work out the volume.",
+          },
+          {
+            type: "worked-example",
+            title: "A weight-based liquid dose",
+            task: "Order: 15 mg/kg. Patient weight: 44 lb. On hand: 160 mg per 5 mL. How many mL?",
+            steps: [
+              {
+                move: "Convert pounds to kilograms: 44 ÷ 2.2 = 20 kg",
+                why: "Doses per kilogram need the weight in kilograms. 1 kg = 2.2 lb.",
+              },
+              {
+                move: "Total dose: 15 mg × 20 = 300 mg",
+                why: "Multiply the dose per kilogram by the weight.",
+              },
+              {
+                move: "Set up the proportion: 160 mg / 5 mL = 300 mg / x mL",
+                why: "Same units on top, same units on the bottom.",
+              },
+              {
+                move: "Solve: x = (300 × 5) ÷ 160 = 9.375 mL",
+                why: "Cross-multiply and divide.",
+              },
+              {
+                move: "Round as the pharmacist directs: 9.4 mL",
+                why: "Oral liquids are usually rounded to the nearest tenth.",
+              },
+              {
+                move: "Check: 300 mg is a little less than twice 160 mg, so the volume should be a little less than 10 mL",
+                why: "9.4 mL is.",
+              },
+            ],
+            result: "9.4 mL per dose.",
+            takeaway: "Weight in kilograms first, then total dose, then volume. Then check the answer against common sense.",
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "A weight entered in pounds where the system expects kilograms more than doubles the dose. When a profile shows a weight, check which unit it is in. Every calculation is checked by the pharmacist before it is dispensed.",
           },
         ],
       },
@@ -416,6 +516,68 @@ export const mathLessons: Lesson[] = [
             result: "25 g dextrose, 200 mg lidocaine, 300 mg hydrocortisone.",
             takeaway: "Percent strength is always \"per 100.\" Scale to the amount you actually have.",
           },
+        ],
+      },
+      {
+        heading: "Ratio strength and diluting a solution",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Some strengths are written as a ratio instead of a percent. 1:1,000 means 1 g of drug in 1,000 mL of solution. Ratio strengths have caused serious dosing errors, so drug labels now show the strength in mg per mL as well, but you will still see ratios on older references and in conversation.",
+          },
+          {
+            type: "table",
+            caption: "Ratio, percent and mg per mL",
+            columns: ["Ratio strength", "Percent", "mg per mL"],
+            rows: [
+              ["1:100", "1%", "10 mg/mL"],
+              ["1:1,000", "0.1%", "1 mg/mL"],
+              ["1:10,000", "0.01%", "0.1 mg/mL"],
+            ],
+          },
+          {
+            type: "paragraph",
+            text: "To make a weaker solution from a stronger one, use C1 × V1 = C2 × V2: the strength and volume you start with equal the strength and volume you end with. The amount of drug does not change; only the amount of liquid does.",
+          },
+          {
+            type: "worked-example",
+            title: "Making a 2% solution from a 10% stock",
+            task: "The pharmacist asks you to calculate how to prepare 100 mL of a 2% solution from a 10% stock solution.",
+            steps: [
+              {
+                move: "Write what you know: C1 = 10%, C2 = 2%, V2 = 100 mL",
+                why: "V1, the volume of stock, is the unknown.",
+              },
+              {
+                move: "Set up: 10 × V1 = 2 × 100",
+                why: "Both sides describe the same amount of drug.",
+              },
+              {
+                move: "Solve: V1 = 200 ÷ 10 = 20 mL",
+                why: "Divide both sides by 10.",
+              },
+              {
+                move: "Add diluent: 100 − 20 = 80 mL",
+                why: "The diluent brings the total to the final volume.",
+              },
+              {
+                move: "Check: the final strength is weaker, so the stock volume should be smaller than 100 mL",
+                why: "20 mL is.",
+              },
+            ],
+            result: "20 mL of 10% stock plus 80 mL of diluent makes 100 mL of 2%.",
+            takeaway: "In any dilution the final strength is lower than the stock. If your answer is stronger, the proportion is upside down.",
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "Calculations like these are always checked by the pharmacist before anything is prepared or dispensed. Show your work so the check is fast.",
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "drag-drop",
             mode: "match",

@@ -364,6 +364,72 @@ export const m3: Lesson[] = [
         ],
       },
       {
+        heading: "The numbers behind a room rate",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Managers judge a hotel by a few numbers, and front desk staff hear them in every shift meeting. You do not set the rates, but knowing what the numbers mean explains why rates change from night to night.",
+          },
+          {
+            type: "key-terms",
+            terms: [
+              {
+                term: "Occupancy",
+                definition: "The share of available rooms that were sold: rooms sold ÷ rooms available.",
+              },
+              {
+                term: "ADR (average daily rate)",
+                definition: "The average price paid per sold room: room revenue ÷ rooms sold.",
+              },
+              {
+                term: "RevPAR (revenue per available room)",
+                definition: "Room revenue ÷ rooms available. It combines occupancy and rate in one number.",
+              },
+              {
+                term: "BAR (best available rate)",
+                definition: "The standard public rate for a night, which changes with demand.",
+              },
+            ],
+          },
+          {
+            type: "worked-example",
+            title: "One night at the Midtown Garden Hotel",
+            task: "The hotel has 200 rooms. Last night 160 were sold, for $28,800 in room revenue.",
+            steps: [
+              {
+                move: "Occupancy: 160 ÷ 200 = 0.80 = 80%",
+                why: "Four out of five rooms were sold.",
+              },
+              {
+                move: "ADR: $28,800 ÷ 160 = $180",
+                why: "The average guest paid $180.",
+              },
+              {
+                move: "RevPAR: $28,800 ÷ 200 = $144",
+                why: "Spread across every room, sold or not. Also equal to 80% × $180.",
+              },
+            ],
+            result: "80% occupancy, $180 ADR, $144 RevPAR.",
+            takeaway: "A hotel can raise RevPAR by selling more rooms or by selling them at a higher rate. That is why rates go up on busy nights.",
+          },
+          {
+            type: "table",
+            caption: "Rates guests may ask about",
+            columns: ["Rate", "Who gets it"],
+            rows: [
+              ["Best available rate", "Anyone booking that night"],
+              ["Corporate or negotiated rate", "Employees of a company with a contract"],
+              ["Group rate", "Guests in a room block for a wedding, conference or team"],
+              ["Package rate", "A room bundled with parking, breakfast or tickets"],
+              [
+                "Discount rate (for example, government or member rates)",
+                "Guests who qualify, often with ID shown at check-in",
+              ],
+            ],
+          },
+        ],
+      },
+      {
         heading: "Direct and third-party bookings",
         blocks: [
           {
@@ -494,6 +560,61 @@ export const m4: Lesson[] = [
             variant: "warning",
             text: "If something about a guest or visitor worries you, such as signs that someone may be in danger or under someone else's control, do not confront anyone. Tell your manager or security right away, and call 911 if someone is in immediate danger. Your property will train you on what to watch for and who to tell.",
           },
+        ],
+      },
+      {
+        heading: "Callers, visitors and incident reports",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "A caller asks for a guest's room",
+            task: "The phone rings: \"Hi, my sister Ana Morales is staying there. What room is she in? I want to surprise her.\"",
+            steps: [
+              {
+                move: "Do not confirm or deny that she is a guest",
+                why: "Even saying \"she's here\" tells a stranger where someone is staying.",
+              },
+              {
+                move: "Offer to connect the call: \"I can't give out room information, but I can try to connect you.\"",
+                why: "If she is registered, the call goes to her room and she decides whether to answer.",
+              },
+              {
+                move: "If there is no answer, offer to take a message",
+                why: "The guest can call back if she chooses.",
+              },
+              {
+                move: "Never give a key or the room number to a visitor at the desk",
+                why: "Call the room and let the guest come down or invite the visitor up.",
+              },
+            ],
+            result: "The caller can reach the guest, and the guest stays in control of who knows where she is.",
+            takeaway: "Privacy protects every guest the same way, including from people who sound friendly.",
+          },
+          {
+            type: "paragraph",
+            text: "Anything unusual that happens on property gets written up the same shift: an injury, a theft report, a guest complaint about safety, a lost master key, a police visit. Your property will have its own incident report form. A good report answers who, what, where, when and what you did, in plain facts.",
+          },
+          {
+            type: "table",
+            caption: "Incident report: weak and strong",
+            columns: ["Weak", "Strong"],
+            rows: [
+              [
+                "\"Guest fell in lobby, was fine.\"",
+                "\"21:40. Guest in room 618 slipped on wet floor near the lobby entrance during rain. No wet floor sign was out. Guest said her left wrist hurt; declined ambulance. Ice provided. Manager R. Grant notified 21:45. Sign placed and floor dried 21:50.\"",
+              ],
+            ],
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Write only what you saw, heard and did. Do not guess at causes or admit fault in the report. Your manager handles anything beyond the facts.",
+          },
+        ],
+      },
+      {
+        heading: "Check yourself",
+        blocks: [
           {
             type: "drag-drop",
             mode: "sort",
@@ -554,6 +675,73 @@ export const m4: Lesson[] = [
           {
             type: "paragraph",
             text: "Hotels, restaurants and attractions run every day, so schedules include nights, weekends and holidays, especially early on. Reliability is noticed fast: people who show up on time, in uniform, and ready to work are the ones offered more hours, training and promotions. Many large hotel companies promote from within and offer tuition help or management training.",
+          },
+        ],
+      },
+      {
+        heading: "Professional standards and credentials",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Hospitality managers decide quickly who is ready for more responsibility. They watch the same handful of habits on every shift, long before anyone mentions a promotion.",
+          },
+          {
+            type: "table",
+            caption: "What managers notice",
+            columns: ["Standard", "What it looks like on the job"],
+            rows: [
+              [
+                "Appearance",
+                "Clean, complete uniform; name tag on; hair, nails and jewelry within the property's standard",
+              ],
+              [
+                "Timeliness",
+                "In uniform and at your station at the start of the shift, not walking in the door",
+              ],
+              [
+                "Phone use",
+                "Personal phone put away during the shift, used only on breaks",
+              ],
+              [
+                "Guest privacy",
+                "Room numbers, names and guest details never shared, posted or discussed off the job",
+              ],
+              [
+                "Teamwork",
+                "Covering a coworker's section in a rush, and handing off clearly at shift change",
+              ],
+              [
+                "Calling out",
+                "Calling the manager as early as possible, following the property's call-out policy, and never just not showing up",
+              ],
+            ],
+          },
+          {
+            type: "table",
+            caption: "Credentials that can help (check what your employer or city requires)",
+            columns: ["Credential", "What it covers"],
+            rows: [
+              [
+                "Food handler or food protection certificate",
+                "Safe food handling. Many cities and employers require one for kitchen staff and supervisors",
+              ],
+              [
+                "Responsible alcohol service training",
+                "Checking IDs and refusing service safely. Often required for servers and bartenders",
+              ],
+              [
+                "Guest service or front desk certifications",
+                "Industry certificates, such as those from the American Hotel & Lodging Educational Institute, that show service and front office skills",
+              ],
+              [
+                "CPR and first aid",
+                "Useful in any guest-facing role, and required for some, such as pool and recreation staff",
+              ],
+            ],
+          },
+          {
+            type: "tip",
+            text: "Ask during the interview: \"What does it take to move up from this position here?\" It shows you plan to stay, and the answer tells you what to work on first.",
           },
         ],
       },

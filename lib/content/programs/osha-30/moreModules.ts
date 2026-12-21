@@ -387,6 +387,57 @@ export const m4: Lesson[] = [
         ],
       },
       {
+        heading: "Platforms, power lines and falling objects",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Guardrails and capacity get the most attention, but scaffold injuries also come from narrow or loose platforms, power lines and tools falling on people below. These are the numbers a competent person checks on most supported scaffolds (29 CFR 1926.451).",
+          },
+          {
+            type: "table",
+            caption: "More scaffold requirements",
+            columns: ["Item", "Requirement"],
+            rows: [
+              ["Platform width", "At least 18 inches wide for most scaffolds"],
+              [
+                "Distance to the work",
+                "Front edge no more than 14 inches from the face of the work, unless guardrails or fall arrest protect that side",
+              ],
+              [
+                "Plank ends",
+                "Extend at least 6 inches past the center of the support, unless cleated or restrained, and no more than 12 inches on planks 10 feet or shorter",
+              ],
+              [
+                "Overlapping planks",
+                "Overlap at least 12 inches over a support, unless nailed or otherwise restrained",
+              ],
+              [
+                "Toeboards",
+                "At least 3½ inches high where tools or materials could fall on people below",
+              ],
+              [
+                "Power lines",
+                "Keep at least 10 feet from power lines in most cases (3 feet only for insulated lines under 300 volts), and more for lines over 50 kV",
+              ],
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              "Falling objects: wear a hard hat under and around a scaffold, keep tools and materials away from the platform edge, and barricade the area below or use debris nets or screens.",
+              "Collapse: base plates on mudsills on firm, level ground; no concrete blocks or bricks used to level the legs; ties to the building as the manufacturer requires.",
+              "Weather: do not work on a scaffold during storms or high winds unless the competent person decides it is safe and fall protection or wind screens are in place. Clear ice and snow before anyone climbs.",
+              "Training: everyone who works on a scaffold must be trained by a qualified person to recognize its hazards and use it safely.",
+            ],
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "These are general rules for supported scaffolds. Suspended scaffolds, mobile scaffolds and some special types have additional or different requirements. Your competent person and the scaffold's manufacturer instructions decide what applies on your site.",
+          },
+        ],
+      },
+      {
         heading: "Check yourself",
         blocks: [
           {
@@ -475,6 +526,49 @@ export const m4: Lesson[] = [
               ["Competent person", "Inspects daily before work starts, and after rain or anything that changes conditions"],
               ["Utilities", "Call 811 before digging so buried lines are marked"],
             ],
+          },
+        ],
+      },
+      {
+        heading: "Soil types and the daily inspection",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The competent person classifies the soil, because the soil decides how much the walls must be sloped or supported. Weaker soil needs a flatter slope. These are the maximum allowable slopes for excavations under 20 feet deep in OSHA's sloping appendix.",
+          },
+          {
+            type: "table",
+            caption: "Soil types and maximum slopes (Subpart P, Appendix B)",
+            columns: ["Soil", "Description", "Maximum slope (horizontal : vertical)"],
+            rows: [
+              ["Stable rock", "Solid rock that stays intact when exposed", "Vertical (90°)"],
+              ["Type A", "The most stable soil, such as clay", "¾ : 1 (53°)"],
+              [
+                "Type B",
+                "Medium stability, such as silt or soil that has been disturbed",
+                "1 : 1 (45°)",
+              ],
+              [
+                "Type C",
+                "The least stable, such as gravel, sand, submerged soil or soil with water seeping out",
+                "1½ : 1 (34°)",
+              ],
+            ],
+          },
+          {
+            type: "list",
+            items: [
+              "Call 811 before digging, so underground utility lines are located and marked.",
+              "The competent person inspects the excavation daily before work, as needed during the shift, and after rain or anything else that increases the hazard.",
+              "In excavations deeper than 4 feet where a hazardous atmosphere could exist, test the air before anyone enters.",
+              "Keep heavy equipment and materials back from the edge, and never work under a raised bucket or suspended load.",
+              "Do not work in a trench with water collecting in it unless the competent person has taken steps to protect against the hazards, such as removing the water.",
+            ],
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "If the competent person finds evidence of a possible cave-in or other hazard, everyone gets out until it is fixed. If you are told to enter a trench without protection, ask for the hazard to be fixed and report it. Under certain conditions, the law protects workers who refuse work that puts them in imminent danger.",
           },
         ],
       },

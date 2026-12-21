@@ -991,6 +991,49 @@ export const module9Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Write your About section and start your network",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "Drafting the About section",
+            task: "Write four or five sentences a recruiter can read in fifteen seconds. This example is for a fictional student; write yours from your real experience.",
+            steps: [
+              {
+                move: "Open with the job you want: \"I am training to work in medical billing and revenue cycle support.\"",
+                why: "Recruiters search by role. Say it first.",
+              },
+              {
+                move: "Name your training: \"I am completing the Medical Billing and Coding program at the Brooklyn Educational Opportunity Center.\"",
+                why: "Where you trained, in full, so it can be searched.",
+              },
+              {
+                move: "List your strongest skills: \"I verify insurance eligibility, code with ICD-10-CM and CPT, and post payments in an EHR.\"",
+                why: "Use the same words employers use in job postings.",
+              },
+              {
+                move: "Add something about you: \"Before this, I spent four years in retail customer service, so I am comfortable with patients and phones.\"",
+                why: "Earlier work shows reliability and people skills.",
+              },
+              {
+                move: "Close with your goal: \"I am looking for an entry-level billing or front office role in the New York area.\"",
+                why: "Tell recruiters what to contact you about.",
+              },
+            ],
+            result: "A short About section with your target role, training, skills and goal.",
+            takeaway: "Write it like a summary at the top of your resume, in the first person.",
+          },
+          {
+            type: "list",
+            items: [
+              "Customize your profile URL (for example, linkedin.com/in/firstname-lastname-billing) and add it to your resume and email signature.",
+              "Your first connections: classmates, instructors, former coworkers and supervisors, and people you meet at career events. Add a short note when you send a request.",
+              "Follow a few employers you would like to work for, and read their job posts to learn the skills they ask for.",
+              "Never post anything about patients, even without names, or screenshots of any system that holds patient information.",
+            ],
+          },
+        ],
+      },
+      {
         heading: "Practice",
         blocks: [
           {
