@@ -7,6 +7,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Understand what PCTs do, how the role relates to nursing assistants and medical assistants, and where you sit in the care team.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/XxLxUF0PyK8",
     objectives: [
       "Describe the duties of a patient care technician",
       "Distinguish the PCT role from CNA and MA roles",
@@ -156,6 +157,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Communicate with patients and the care team effectively, and understand the rights that govern how patients are treated.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/O-48yfj8WZw",
     objectives: [
       "Report observations to a nurse clearly and completely",
       "Describe fundamental patient rights",

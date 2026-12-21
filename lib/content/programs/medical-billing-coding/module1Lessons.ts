@@ -7,6 +7,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Understand the two distinct jobs behind the title, how they relate, and why a clinic cannot get paid without both being done well.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/8cUPi-AT7JU",
     objectives: [
       "Explain the difference between medical coding and medical billing",
       "Describe how a clinical encounter becomes a paid claim",
@@ -223,6 +224,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Follow the money through a medical practice, and learn where revenue actually leaks — usually far earlier in the process than people expect.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/y_2_jikMbj8",
     objectives: [
       "Define the revenue cycle and its front-end, middle, and back-end phases",
       "Explain what a clean claim is and why the first-pass rate matters",
@@ -389,6 +391,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Learn who the parties in a healthcare transaction are, what each one is trying to achieve, and why the rules differ so much between them.",
     duration: "18 min",
+    videoUrl: "https://www.youtube.com/embed/-z-_ftTEsCE",
     objectives: [
       "Describe the main payer types and how they differ",
       "Explain the difference between in-network and out-of-network status",

@@ -18,6 +18,7 @@ export const module9ExtraLessons: Lesson[] = [
     description:
       "Work a hospital DNFB report in Excel: find the accounts past the bill hold, total them by hold reason, and tell each department what it owes the billing office.",
     duration: "35 min",
+    videoUrl: "https://www.youtube.com/embed/AUu_uZRvBIQ",
     objectives: [
       "Explain what DNFB means and why it is watched every day",
       "Match each hold reason to the department that can clear it",

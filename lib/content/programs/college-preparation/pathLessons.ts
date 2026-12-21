@@ -16,6 +16,7 @@ export const pathLessons: Lesson[] = [
     description:
       "Compare certificates, associate degrees and bachelor's degrees, plan for transfer, and research a career before you commit to it.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/ZeHqEX-DCvU",
     objectives: [
       "Compare certificates, associate degrees and bachelor's degrees",
       "Tell a transfer degree from a career degree",
@@ -120,6 +121,7 @@ export const pathLessons: Lesson[] = [
     description:
       "Find sources through your college library, judge whether a source can be trusted, and keep track of what you use so you can cite it.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/vCEXOEgfplM",
     objectives: [
       "Use the library and its databases, not just a search engine",
       "Judge a source by who wrote it, when, what evidence it gives, and why",
@@ -226,6 +228,7 @@ export const pathLessons: Lesson[] = [
     description:
       "Work through the steps from application to the first day, plan a first semester you can manage, and write to an advisor.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/WIUkdGgADs8",
     objectives: [
       "List the steps from applying to attending",
       "Plan a realistic first-semester load",

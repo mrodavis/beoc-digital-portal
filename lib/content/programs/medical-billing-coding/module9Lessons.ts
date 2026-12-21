@@ -30,6 +30,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Phase 1 of the Revenue Cycle Playbook: map the NYC employer landscape, find your foot in the door, and choose the jobs to apply for first.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/YkCbDtW6BQg",
     objectives: [
       "Use the Revenue Cycle Playbook's four phases to plan your job search",
       "Compare the NYC employer landscape on competitiveness, pay, schedule, and hiring speed",
@@ -280,6 +281,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Decode a Healthcare Revenue Cycle Specialist job description into a Candidate Alignment Scorecard, and solve the dual insurance dilemma employers test for.",
     duration: "35 min",
+    videoUrl: "https://www.youtube.com/embed/HibT3L_qBWY",
     objectives: [
       "Close the competency gap between textbook theory and what employers value",
       "Decode a job description into the tactical skills it is really asking for",
@@ -614,6 +616,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Rebuild your resume for revenue cycle jobs: one page, the posting's own words, and a Certifications section ready for your Microsoft Office Specialist exams.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/CdvzrhWuUOA",
     objectives: [
       "Use the Career Growth Flywheel to keep adding to your resume",
       "Track your progress on a professional dashboard: certifications, software skills, associations, and hours",
@@ -815,6 +818,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Write a one-page cover letter that answers the posting directly: why this job, the two duties you can prove, and a clear request for an interview.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/y4aoPMgJdis",
     objectives: [
       "Put the parts of a cover letter in the right order",
       "Match two duties from the posting to proof from your experience",
@@ -932,6 +936,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Build a LinkedIn profile that recruiters can find: photo, headline, About section, education, at least ten skills, and your first five connections.",
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/1RVPUW5F_tY",
     objectives: [
       "Write a headline that names the job you want",
       "Write an About section with your training, strengths, and goals",
@@ -1100,6 +1105,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Export an A/R aging report from the BEOC EHR Simulator and work it in Excel the way a revenue cycle team does: sort, filter, summarize, and chart who owes what and for how long.",
     duration: "40 min",
+    videoUrl: "https://www.youtube.com/embed/DUsmXx4Zj-s",
     objectives: [
       "Explain what an Aged Trial Balance shows and why it guides the team's work",
       "Read an ATB row: charges, payments, allowance, balance, and account age",
@@ -1326,6 +1332,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "What happens from the first phone screen to the thank-you email: how to prepare, how to answer, what to ask, and how to follow up.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/t50NsMAgEHM",
     objectives: [
       "Walk the Interview Journey Map: pre-deployment, engagement, and post-operation",
       "Describe the usual stages of a healthcare hiring process",
@@ -1518,6 +1525,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Practice the questions revenue cycle employers ask most, choose the strongest answers, and demonstrate a real task in the EHR Simulator the way a skills check would ask you to.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/6tzsDz0-w40",
     objectives: [
       "Recognize what each common interview question is really testing",
       "Choose and build strong answers to revenue cycle questions",
@@ -1707,6 +1715,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Build a networking plan, line up references, join professional associations, and run your job search like a project with a tracker you update every week.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/KVMfStI2aRM",
     objectives: [
       "Write a networking plan that takes you outside your comfort zone",
       "Choose and prepare professional and personal references",

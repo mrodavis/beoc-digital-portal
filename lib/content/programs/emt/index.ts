@@ -18,6 +18,7 @@ const m1: Lesson[] = [
     description:
       "How emergency medical services are organized, what an EMT does, and what the certification pathway actually requires.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/ThV9chVhN2g",
     objectives: [
       "Describe the levels of EMS certification and what separates them",
       "Explain the EMT scope of practice and medical direction",
@@ -120,6 +121,7 @@ const m1: Lesson[] = [
     description:
       "The assessment sequence, why its order never changes, and what each step is looking for.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/-ISfs_KWAzY",
     objectives: [
       "Describe the scene size-up and why it comes first",
       "Perform a primary assessment in the correct order",

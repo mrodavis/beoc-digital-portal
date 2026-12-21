@@ -7,6 +7,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Set up rooms and position patients for examinations and procedures, with attention to safety, dignity, and efficiency.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/5wrrxxh--PA",
     objectives: [
       "Prepare an examination room between patients",
       "Position patients correctly for common examinations",
@@ -154,6 +155,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Support the provider during minor office procedures, maintaining sterile technique and anticipating what is needed next.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/mrZL8tJmZqU",
     objectives: [
       "Distinguish medical asepsis from surgical asepsis",
       "Set up and maintain a sterile field",

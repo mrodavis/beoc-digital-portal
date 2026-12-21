@@ -18,6 +18,7 @@ const m1: Lesson[] = [
     description:
       "The English a workplace actually requires: asking for clarification, reporting a problem, and being understood on the phone.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/FjfH6iHhbZ0",
     objectives: [
       "Ask someone to repeat or explain without apologizing for it",
       "Report a problem to a supervisor clearly",
@@ -124,6 +125,7 @@ const m1: Lesson[] = [
     description:
       "Describing symptoms, understanding instructions, and knowing your right to an interpreter.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/39GEcSX2eFo",
     objectives: [
       "Describe symptoms with the detail a clinician needs",
       "Understand and confirm medication and appointment instructions",
@@ -224,6 +226,7 @@ const m2: Lesson[] = [
     description:
       "The grammar points where a mistake is not just an error but a different message.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/uXbORDKM-LQ",
     objectives: [
       "Use past, present, and future to place events in time clearly",
       "Use articles where their absence changes meaning",
@@ -339,6 +342,7 @@ const m2: Lesson[] = [
     description:
       "Getting through the paperwork of daily life without missing what matters.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/lI_ZCqkQY0Y",
     objectives: [
       "Recognize the vocabulary that recurs on official forms",
       "Find the deadline, the requirement, and the consequence in a letter",

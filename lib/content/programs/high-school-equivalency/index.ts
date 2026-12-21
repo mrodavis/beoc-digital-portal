@@ -19,6 +19,7 @@ const m1: Lesson[] = [
     description:
       "The HSE exams differ by state. Before studying anything, find out what you are sitting.",
     duration: "18 min",
+    videoUrl: "https://www.youtube.com/embed/ecXrI6WBl_s",
     objectives: [
       "Identify which HSE exam your state administers",
       "Describe the subject areas and how each is scored",
@@ -130,6 +131,7 @@ const m1: Lesson[] = [
     description:
       "The skills that raise a score independently of how much content you know.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/qwRd9gtB5So",
     objectives: [
       "Manage time so you never leave answerable questions unattempted",
       "Use elimination effectively on multiple choice",
@@ -352,6 +354,7 @@ const m2: Lesson[] = [
     description:
       "Reading for evidence, the grammar the test checks, and writing the essay to the rubric.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/Y1kKnBosfAI",
     objectives: [
       "Answer reading questions by pointing to text evidence",
       "Correct the errors the test most often checks",
@@ -470,6 +473,7 @@ const m3: Lesson[] = [
     description:
       "Both tests are mostly reading and data interpretation. Prepare for that rather than memorizing facts.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/6hXLzCd8GnA",
     objectives: [
       "Read a scientific passage and identify the claim and the evidence",
       "Interpret graphs, tables, and charts accurately",

@@ -13,6 +13,7 @@ export const module6PracticeLessons: Lesson[] = [
     description:
       "Trace one visit through every step of the revenue cycle, tell a rejected claim from a denied one, and read a remittance down to the last dollar.",
     duration: "28 min",
+    videoUrl: "https://www.youtube.com/embed/RalOEPjkVkk",
     objectives: [
       "Put the steps of the revenue cycle in order and name who does each one",
       "Choose the CMS-1500 or the UB-04 for a claim",

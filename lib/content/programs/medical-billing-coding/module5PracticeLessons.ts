@@ -19,6 +19,7 @@ export const module5PracticeLessons: Lesson[] = [
     description:
       "Tell HMO, PPO, EPO and POS plans apart, match each patient to the right program, and calculate exactly what a patient owes before you quote a number.",
     duration: "28 min",
+    videoUrl: "https://www.youtube.com/embed/sbejbz1Zte4",
     objectives: [
       "Define premium, deductible, copay, coinsurance and out-of-pocket maximum",
       "Compare HMO, PPO, EPO and POS plans on PCPs, referrals and out-of-network care",
@@ -220,6 +221,7 @@ export const module5PracticeLessons: Lesson[] = [
     description:
       "Read both sides of an insurance card, put every number in the right place, and catch the registration errors that cause most claim rejections.",
     duration: "28 min",
+    videoUrl: "https://www.youtube.com/embed/OdJFiG0cOMc",
     objectives: [
       "Find the member ID, group number, plan type, copays and payer phone numbers on a card",
       "Sort claim information into patient, subscriber, provider and payer",
@@ -401,6 +403,7 @@ export const module5PracticeLessons: Lesson[] = [
     description:
       "Decide what a visit needs before it happens, follow the referral and authorization workflow in order, and explain network rules to a patient without overpromising.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/uqdfbk-vMQo",
     objectives: [
       "Tell a referral, a prior authorization and a predetermination apart",
       "Decide which one a service needs from the plan type and the service",

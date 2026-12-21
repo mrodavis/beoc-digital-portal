@@ -7,6 +7,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Learn the structure of a diagnosis code, what each character position carries, and why specificity determines whether a claim is paid.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/qrqacVv4qUE",
     objectives: [
       "Describe the character structure of an ICD-10-CM code",
       "Explain what the placeholder X is for and when it is required",
@@ -162,6 +163,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Learn the required two-step lookup process, and the conventions that determine which codes may be reported together and in what order.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/r_DWQOX3RH8",
     objectives: [
       "Use the Alphabetic Index and Tabular List in the correct order",
       "Apply Excludes1 and Excludes2 notes correctly",

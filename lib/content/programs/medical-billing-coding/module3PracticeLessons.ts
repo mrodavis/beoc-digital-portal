@@ -14,6 +14,7 @@ export const module3PracticeLessons: Lesson[] = [
     description:
       "Code short outpatient notes the way a coder does: follow the steps, apply the uncertain-diagnosis rule, and code to the highest level of specificity.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/YuE9tIpN9zU",
     objectives: [
       "Follow the six steps to assign an ICD-10-CM code",
       "Apply Excludes1, Excludes2, NEC, NOS and code-first notes",

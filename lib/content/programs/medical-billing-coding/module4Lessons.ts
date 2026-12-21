@@ -7,6 +7,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Learn how procedure codes are organized, what the three CPT categories are for, and how to navigate the code set to find the right one.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/O4vI6A8q444",
     objectives: [
       "Describe the structure of CPT and its three categories",
       "Navigate the CPT sections and use the index correctly",
@@ -145,6 +146,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Code office visits under the current rules, which are based on medical decision making or total time rather than the old history-and-exam bullet counts.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/oPdpTx2rdhY",
     objectives: [
       "Explain what E/M codes describe and why they are high volume",
       "Select an office visit level using medical decision making",
@@ -292,6 +294,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Use two-character modifiers to tell a payer that something about a service was different from the default assumption.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/HReiIpWd5nk",
     objectives: [
       "Explain what a modifier does and why claims are denied without one",
       "Apply the most common modifiers correctly",

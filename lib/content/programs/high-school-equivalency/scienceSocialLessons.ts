@@ -15,6 +15,7 @@ export const scienceSocialLessons: Lesson[] = [
     description:
       "Read an experiment the way the science test asks you to: find the variables and the control, read the data table, and pick the conclusion the data actually support.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/PyDpxM5cJy4",
     objectives: [
       "Identify the independent variable, dependent variable and control group",
       "Tell a hypothesis from a conclusion",
@@ -153,6 +154,7 @@ export const scienceSocialLessons: Lesson[] = [
     description:
       "Practice the topics the social studies test returns to most: how the branches check each other, what key amendments protect, reading a map, and supply and demand.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/letptU_Ty_o",
     objectives: [
       "Match each branch of government to a check it has on another",
       "Connect key amendments to the rights they protect",

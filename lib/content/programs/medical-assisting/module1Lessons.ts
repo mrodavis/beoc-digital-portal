@@ -7,6 +7,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Understand what medical assistants do on both the administrative and clinical sides, and where they sit in the care team.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/bR7csNk5Yik",
     objectives: [
       "Describe the administrative and clinical duties of a medical assistant",
       "Explain how the MA role differs from nursing and from other clinical roles",
@@ -129,6 +130,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Learn what you may and may not do, why it varies by state, and how to respond when asked to work beyond your scope.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/Zp9PqPqEcDs",
     objectives: [
       "Explain what scope of practice means for an unlicensed role",
       "Describe why MA scope varies by state",

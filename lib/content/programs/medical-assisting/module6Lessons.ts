@@ -7,6 +7,7 @@ export const module6Lessons: Lesson[] = [
     description:
       "Learn drug naming, common classifications, and routes of administration well enough to work safely with medications.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/0oQlWo2M0oM",
     objectives: [
       "Distinguish generic, brand, and chemical drug names",
       "Name the major drug classifications and what they treat",
@@ -135,6 +136,7 @@ export const module6Lessons: Lesson[] = [
     description:
       "Apply the rights of medication administration, calculate dosages correctly, and understand what to do when something goes wrong.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/GfOHQW86Hwg",
     objectives: [
       "Apply the rights of medication administration",
       "Perform basic dosage calculations",

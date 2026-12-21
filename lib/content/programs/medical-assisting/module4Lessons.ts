@@ -7,6 +7,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Write documentation that is accurate, objective, and defensible, and understand what the record is actually for.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/-hUjlBXoHEY",
     objectives: [
       "Distinguish objective from subjective documentation",
       "Document within your scope, without interpreting",
@@ -119,6 +120,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Handle records and patient information in line with HIPAA, and recognize the everyday situations where privacy is most often lost.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/VbQ3mFcKwcs",
     objectives: [
       "Apply the minimum necessary standard in clinical settings",
       "Identify the routine situations that cause privacy breaches",

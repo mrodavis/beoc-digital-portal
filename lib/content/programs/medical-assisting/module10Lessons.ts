@@ -17,6 +17,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "Tell law from ethics, criminal law from civil law, and apply the ethical principles every healthcare worker uses when the rules do not give a clear answer.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/XnbS68RqyHU",
     objectives: [
       "Explain the difference between law and ethics",
       "Name the sources of law: statutes, ordinances, regulations and court decisions",
@@ -132,6 +133,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "Understand the provider-patient relationship as a contract, know who can give consent, and tell expressed, implied and informed consent apart.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/TxwZK3_LyQA",
     objectives: [
       "Explain the provider-patient relationship as a contract",
       "Decide who has the capacity to consent",
@@ -258,6 +260,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "Know the rights every patient has, when HIPAA lets you share information without a signature, what the law requires you to report, and what advance directives say.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/Cb1XwB7bBUY",
     objectives: [
       "Name the basic rights in the Patient Care Partnership",
       "Explain treatment, payment and operations (TPO)",
@@ -375,6 +378,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "Recognize intentional torts and negligence, prove or disprove the four D's in a case, and use the habits that keep patients safe and lawsuits away.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/F2zj_M0QEI4",
     objectives: [
       "Define a tort and name the intentional torts",
       "Tell malfeasance, misfeasance and nonfeasance apart",

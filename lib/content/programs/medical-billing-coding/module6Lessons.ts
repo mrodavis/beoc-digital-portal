@@ -7,6 +7,7 @@ export const module6Lessons: Lesson[] = [
     description:
       "Understand the professional claim form, the electronic transaction behind it, and the fields that most often cause rejections.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/-cPsqzLTx-Y",
     objectives: [
       "Describe the CMS-1500 and its electronic equivalent",
       "Identify the fields that most commonly cause rejections",
@@ -127,6 +128,7 @@ export const module6Lessons: Lesson[] = [
     description:
       "Catch errors before a claim leaves the practice, and understand the path a claim takes from submission to payment.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/AkJHOXwrRyQ",
     objectives: [
       "Explain what claim scrubbing does and why it pays for itself",
       "Describe the path from submission through adjudication to remittance",
