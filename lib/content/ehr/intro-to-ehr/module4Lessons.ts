@@ -172,6 +172,7 @@ export const module4Lessons: Lesson[] = [
       "Prepare using the material's own structure rather than rereading",
     ],
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/vbe8EHUikjE",
     sections: [
       {
         heading: "What the first half covered",
@@ -333,6 +334,7 @@ export const module4Lessons: Lesson[] = [
       "Self-identify which steps you still need to look up",
     ],
     duration: "80 min",
+    videoUrl: "https://www.youtube.com/embed/Vo7O0MtH9bQ",
     sections: [
       {
         heading: "A full encounter, unassisted",

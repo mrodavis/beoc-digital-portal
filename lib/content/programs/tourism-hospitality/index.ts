@@ -11,6 +11,7 @@ const m1: Lesson[] = [
     description:
       "What guests actually judge, why the recovery matters more than the mistake, and how to handle a complaint.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/AGUoEdDGnlw",
     objectives: [
       "Describe the moments that shape a guest's overall impression",
       "Apply a service recovery sequence to a complaint",
@@ -95,6 +96,7 @@ const m1: Lesson[] = [
     description:
       "The operational core of a property: reservations, check-in, occupancy, and the money.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/LFH-yS23I04",
     objectives: [
       "Describe the guest cycle from reservation to departure",
       "Explain overbooking and how a walk is handled",

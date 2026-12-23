@@ -7,6 +7,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Assist with eating and toileting safely, record intake and output accurately, and recognize what these observations reveal.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/yGZ6l3sxSNo",
     objectives: [
       "Assist with feeding safely, including aspiration precautions",
       "Record intake and output accurately",
@@ -112,6 +113,7 @@ export const module5Lessons: Lesson[] = [
     description:
       "Collect urine, stool, and blood specimens correctly, and label and handle them so results can be trusted.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/DRXNonfCd2w",
     objectives: [
       "Collect a clean-catch midstream urine specimen",
       "Instruct patients on collection they perform themselves",

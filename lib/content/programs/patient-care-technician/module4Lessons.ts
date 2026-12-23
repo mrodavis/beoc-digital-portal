@@ -7,6 +7,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Provide personal care that preserves dignity and independence, and observe what only this closeness reveals.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/SSu-UUCzu7Q",
     objectives: [
       "Assist with bathing, dressing, grooming, and oral care",
       "Preserve patient dignity and independence during personal care",
@@ -143,6 +144,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Reposition and ambulate patients safely, and prevent the pressure injuries that develop when they are not moved.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/n7dBptE7lP8",
     objectives: [
       "Reposition patients on a schedule to prevent pressure injury",
       "Identify pressure points and stage 1 pressure injury",

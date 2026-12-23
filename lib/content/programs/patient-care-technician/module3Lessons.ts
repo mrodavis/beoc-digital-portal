@@ -7,6 +7,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Take accurate vital signs, recognize changes from a patient's baseline, and report what matters immediately.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/7rM14b17ExU",
     objectives: [
       "Measure each vital sign using correct technique",
       "State expected adult ranges and recognize deviations",
@@ -144,6 +145,7 @@ export const module3Lessons: Lesson[] = [
     description:
       "Perform a 12-lead EKG with correct lead placement, and run point-of-care tests within the rules that govern them.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/kexWAb5bI24",
     objectives: [
       "Place electrodes correctly for a 12-lead EKG",
       "Recognize and correct artifact",

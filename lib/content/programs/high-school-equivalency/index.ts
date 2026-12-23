@@ -238,6 +238,7 @@ const m2: Lesson[] = [
     description:
       "The math the exam actually asks for: proportional reasoning, basic algebra, and reading data.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/ALDabuumzXM",
     objectives: [
       "Solve problems involving ratios, rates, and percentages",
       "Set up and solve a one-variable equation from a word problem",

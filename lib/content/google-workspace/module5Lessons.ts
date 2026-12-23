@@ -242,6 +242,7 @@ export const gwModule5Lessons: Lesson[] = [
       "Duplicate, move, and delete slides in the filmstrip",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/XA5gBBOsjxI",
     slides: slides("design-with-images-and-backgrounds", [
       "Make the slides look finished",
       "Insert › Image: five places a picture can come from",
@@ -429,6 +430,7 @@ export const gwModule5Lessons: Lesson[] = [
       "Use motion so it helps the audience instead of distracting them",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/KzbpSb4JkIo",
     slides: slides("transitions-animations-and-notes", [
       "Motion: transitions between slides, animations on objects",
       "Add a transition: Slide › Transition",
@@ -594,6 +596,7 @@ export const gwModule5Lessons: Lesson[] = [
       "Share a presentation as Viewer, Commenter, or Editor, and download it as a PowerPoint or PDF file",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/0qU8YCHbYVE",
     slides: slides("present-share-and-download", [
       "From draft to presentation",
       "Skip a slide instead of deleting it",

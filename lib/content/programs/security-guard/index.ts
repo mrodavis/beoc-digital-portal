@@ -24,6 +24,7 @@ const m1: Lesson[] = [
     description:
       "What a security guard is actually authorized to do, and the difference between observing and enforcing.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/6_nFmeD0w20",
     objectives: [
       "Describe the primary function of a security guard",
       "Distinguish a guard's authority from a police officer's",
@@ -134,6 +135,7 @@ const m1: Lesson[] = [
     description:
       "Writing a report that holds up, and handling people without escalating.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/ryxVCETXkEA",
     objectives: [
       "Write an incident report that is factual and defensible",
       "Distinguish observation from conclusion",

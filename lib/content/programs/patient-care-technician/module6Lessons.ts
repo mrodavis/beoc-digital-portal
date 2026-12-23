@@ -7,6 +7,7 @@ export const module6Lessons: Lesson[] = [
     description:
       "Spot the early signs that a patient is declining, and escalate in time for it to matter.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/D_LsDQHDLXo",
     objectives: [
       "Recognize early signs of clinical deterioration",
       "Escalate concerns effectively, including when dismissed",
@@ -168,6 +169,7 @@ export const module6Lessons: Lesson[] = [
     description:
       "Provide comfort-focused care with sensitivity, and sustain yourself in work that is emotionally demanding.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/O4JwNXUUb38",
     objectives: [
       "Provide comfort care at end of life",
       "Communicate sensitively with dying patients and families",

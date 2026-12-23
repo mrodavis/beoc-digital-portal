@@ -114,6 +114,7 @@ const m1: Lesson[] = [
     description:
       "Falls, struck-by, caught-in, and electrocution account for most construction deaths. These four are where the attention goes.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/qPSJb9VWulU",
     objectives: [
       "Name the Focus Four and why they are singled out",
       "Describe fall protection requirements and when they trigger",
@@ -315,6 +316,7 @@ const m2: Lesson[] = [
     description:
       "Directing traffic safely, and why flagging needs its own training.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/4lBT5d1vEg8",
     objectives: [
       "Describe the parts of a temporary traffic control zone",
       "State the standard flagging signals and equipment",

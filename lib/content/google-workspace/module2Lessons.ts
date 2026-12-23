@@ -381,6 +381,7 @@ export const gwModule2Lessons: Lesson[] = [
       "Choose between search, Recent, Starred, and Shared with me to find a file in seconds",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/sdWhBUMTl-U",
     slides: slides("finding-files-fast", [
       "Finding files: search first, browse second",
       "Search in Drive: type a word, press Enter",
@@ -541,6 +542,7 @@ export const gwModule2Lessons: Lesson[] = [
       "Explain that sharing a folder shares every file inside it",
     ],
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/Vme_oaapbMo",
     slides: slides("sharing-files-and-folders", [
       "Sharing: the right people, the right role",
       "Viewer, Commenter, Editor: what each can do",

@@ -8,6 +8,7 @@ export const cloudModule3Lessons: Lesson[] = [
     description:
       "Work confidently with the desktop, Start menu, taskbar, and window management, and customize the environment for how you actually work.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/6WjP0urB8pA",
     objectives: [
       "Navigate the desktop, Start menu, and taskbar",
       "Manage multiple windows using snapping and virtual desktops",
@@ -119,6 +120,7 @@ export const cloudModule3Lessons: Lesson[] = [
     description:
       "Master File Explorer and design a folder structure and naming convention that stays findable as it grows.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/eUyBa2TvZpc",
     objectives: [
       "Navigate File Explorer and use its view options",
       "Create, rename, move, and share folders",

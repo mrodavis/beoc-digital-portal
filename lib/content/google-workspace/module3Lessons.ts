@@ -565,6 +565,7 @@ export const gwModule3Lessons: Lesson[] = [
       "Open version history, name the current version, and restore an earlier one",
     ],
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/91dE-G-s5rs",
     slides: slides("comments-suggestions-and-version-history", [
       "Reviewing together: comments, suggestions, and version history",
       "Comments: Ctrl+Alt+M, reply, resolve",
@@ -722,6 +723,7 @@ export const gwModule3Lessons: Lesson[] = [
       "Email a document as an attachment and make a copy for a new purpose",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/ZU02HB2_qSI",
     slides: slides("proofreading-printing-and-sending", [
       "Proofreading, printing, and sending",
       "Spelling and grammar: change, ignore, or fix it yourself",

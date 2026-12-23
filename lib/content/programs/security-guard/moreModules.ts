@@ -18,6 +18,7 @@ export const m2: Lesson[] = [
     description:
       "Know your site's emergency plan before you need it, respond to a fire alarm with RACE, choose and use the right extinguisher, and run an evacuation that accounts for everyone.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/A8HoPJjsIgY",
     objectives: [
       "Find the parts of a site emergency plan that apply to your post",
       "Respond to a fire with RACE",
@@ -138,6 +139,7 @@ export const m2: Lesson[] = [
     description:
       "Respond to a medical emergency within your training, handle a bomb threat call, recognize a suspicious item, and follow Run, Hide, Fight in an active-threat event.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/w2-9vBIuTkE",
     objectives: [
       "Call 911 with the right information and guide responders in",
       "Act within your training in a medical emergency",
@@ -255,6 +257,7 @@ export const m3: Lesson[] = [
     description:
       "Control who gets in: check credentials, sign in visitors and deliveries, stop tailgating, and handle keys and badges so the system cannot be beaten by a friendly face.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/7z07vwPGR3o",
     objectives: [
       "Check identification and credentials consistently",
       "Run a visitor sign-in, escort and badge process",
@@ -368,6 +371,7 @@ export const m3: Lesson[] = [
     description:
       "Patrol so you notice what matters: vary routes and times, use every sense, check what your post orders require, and document what you find.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/mUkz9YQ3mGc",
     objectives: [
       "Plan a patrol that is not predictable",
       "Spot safety hazards as well as security problems",
@@ -517,6 +521,7 @@ export const m4: Lesson[] = [
     description:
       "Represent the site well to everyone you meet, give clear directions and answers, and talk on the radio in short, plain messages.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/78MCzNyFB74",
     objectives: [
       "Greet, help and redirect members of the public professionally",
       "Handle complaints without arguing",
@@ -665,6 +670,7 @@ export const m4: Lesson[] = [
     description:
       "Hold the ethical line when no one is watching, follow New York's training and registration path, and build a reputation that gets you better posts.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/5qT1UK_I88E",
     objectives: [
       "Recognize the ethical pressures guards face",
       "Describe New York's training and registration requirements",

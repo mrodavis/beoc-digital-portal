@@ -14,6 +14,7 @@ export const excelRegistryLab: Lesson = {
   description:
     "Take a registry exported from the EHR and answer the questions a care team asks: who is out of control, who is overdue, and how each provider's panel is doing.",
   duration: "35 min",
+  videoUrl: "https://www.youtube.com/embed/a0lqz5eZdYA",
   objectives: [
     "Explain what a patient registry is and why practices build one",
     "Filter a registry on a lab value and on days since the last visit",

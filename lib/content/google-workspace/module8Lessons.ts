@@ -19,6 +19,7 @@ export const gwModule8Lessons: Lesson[] = [
       "Decide when a message belongs in Chat and when it belongs in email",
     ],
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/LtyXmbNK1W0",
     slides: slides("google-chat-and-spaces", [
       "Google Chat: quick conversations for your team",
       "Direct messages and group messages",
@@ -258,6 +259,7 @@ export const gwModule8Lessons: Lesson[] = [
       "Choose between a comment, a suggestion, and a direct edit",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/5sZ537MnDEU",
     slides: slides("comments-and-tasks-in-shared-files", [
       "One file, many editors",
       "Comments in Sheets and Slides",
@@ -436,6 +438,7 @@ export const gwModule8Lessons: Lesson[] = [
       "Decide whether an AI assistant such as Gemini is available and appropriate for a task",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/u2pdNNaoBcc",
     slides: slides("run-a-team-project", [
       "The right tool for each job",
       "Kick off a project in four moves",

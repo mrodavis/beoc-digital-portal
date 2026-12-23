@@ -16,6 +16,7 @@ export const m2: Lesson[] = [
     description:
       "Read room status codes, keep housekeeping and the front desk in step, and know what a room must pass before it is sold.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/TR4TwMUwKvI",
     objectives: [
       "Read common room status codes",
       "Explain why room status must match between housekeeping and the front desk",
@@ -122,6 +123,7 @@ export const m2: Lesson[] = [
     description:
       "Serve guests in the right order, handle allergies with care, upsell without pushing, and read food cost and check average.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/zW50c0kK5Rw",
     objectives: [
       "Describe the steps of table service",
       "Take an allergy seriously from order to table",
@@ -235,6 +237,7 @@ export const m3: Lesson[] = [
     description:
       "Read a room block, a cutoff date and an attrition clause, and use a banquet event order to run an event.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/f28Jwu7qcCA",
     objectives: [
       "Explain a room block, pickup and a cutoff date",
       "Calculate an attrition charge",
@@ -335,6 +338,7 @@ export const m3: Lesson[] = [
     description:
       "See how the parts of tourism connect, and how rooms reach guests through direct bookings, online travel agencies and the travel trade.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/IIAI4Rh8lvY",
     objectives: [
       "Name the main sectors of tourism",
       "Compare direct bookings with online travel agency bookings",
@@ -500,6 +504,7 @@ export const m4: Lesson[] = [
     description:
       "Protect guests' privacy and safety: key control, room numbers, identity checks, emergencies, and knowing when to call a manager.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/lLzEVFhaHbo",
     objectives: [
       "Protect guests' room numbers and personal information",
       "Verify identity before issuing a key",
@@ -651,6 +656,7 @@ export const m4: Lesson[] = [
     description:
       "Map career paths from entry-level roles, understand the schedule the industry runs on, and present your service skills to an employer.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/CKJWO9Xx-qo",
     objectives: [
       "Describe career paths from front desk, housekeeping and food service",
       "Explain how hospitality schedules work",

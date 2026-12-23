@@ -286,6 +286,7 @@ export const gwModule6Lessons: Lesson[] = [
       "Undo a message right after you send it",
     ],
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/N4JTk8K7MeE",
     slides: slides("compose-reply-forward", [
       "Compose: To, Cc, Bcc, Subject, message, Send",
       "To, Cc, or Bcc? Who acts, who needs to know, who stays private",
@@ -854,6 +855,7 @@ export const gwModule6Lessons: Lesson[] = [
       "Know what to do if you clicked a suspicious link",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/pSydqPE_Qdk",
     slides: slides("spam-phishing-safety", [
       "Phishing: messages built to steal passwords and money",
       "Five warning signs of phishing",

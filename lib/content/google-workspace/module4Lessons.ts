@@ -357,6 +357,7 @@ export const gwModule4Lessons: Lesson[] = [
       "Convert a range to a table with Format › Convert to table",
     ],
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/1pXBS-HvMiE",
     slides: slides("sort-filter-and-conditional-formatting", [
       "Sorting, filtering, and conditional formatting",
       "Sort range: include the header row, choose the column",
@@ -519,6 +520,7 @@ export const gwModule4Lessons: Lesson[] = [
       "Explain when a chart or a pivot table is the better tool",
     ],
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/eAzRr1r02uo",
     slides: slides("charts-and-pivot-tables", [
       "Charts and pivot tables",
       "Insert, then Chart: select the data first",
@@ -663,6 +665,7 @@ export const gwModule4Lessons: Lesson[] = [
       "Share a sheet and download it as Microsoft Excel or CSV",
     ],
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/-a39hJl_1bk",
     slides: slides("dropdowns-protection-and-sharing-sheets", [
       "Dropdowns, protected ranges, and sharing sheets",
       "Dropdowns keep entries consistent",

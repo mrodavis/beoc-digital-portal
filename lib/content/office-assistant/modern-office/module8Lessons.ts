@@ -7,6 +7,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Get oriented for the TOR Tech Final Simulation — understand the structure, expectations, and how you will be evaluated.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/-hq4tJzSyaY",
 
     sections: [
       {
@@ -179,6 +180,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Complete a full Monday morning task list using scheduling, email, spreadsheet, and CRM skills — all at once.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/CgMMCT2hWv4",
 
     sections: [
       {
@@ -353,6 +355,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Curate, organize, and present your best work from this course in a professional digital portfolio folder.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/AmdXFp2oLsc",
 
     sections: [
       {
@@ -558,6 +561,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Complete the comprehensive final simulation that integrates every skill from this course — this is your proof that you are job ready.",
     duration: "40 min",
+    videoUrl: "https://www.youtube.com/embed/6tJJT92c80A",
 
     sections: [
       {

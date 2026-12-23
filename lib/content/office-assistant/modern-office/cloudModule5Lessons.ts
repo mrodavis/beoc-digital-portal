@@ -8,6 +8,7 @@ export const cloudModule5Lessons: Lesson[] = [
     description:
       "Learn what actually happens between clicking a link and seeing a page, and use that model to diagnose problems accurately.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/9RXKkzk3iXI",
     objectives: [
       "Describe what happens when you request a web page",
       "Explain the roles of IP addresses, DNS, and protocols",
@@ -156,6 +157,7 @@ export const cloudModule5Lessons: Lesson[] = [
     description:
       "Distinguish local from wide area networks, understand how a LAN moves data, and see how the two connect to reach the internet.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/eINEF85Gp5s",
     objectives: [
       "Distinguish a LAN from a WAN",
       "Explain how devices on a LAN communicate",

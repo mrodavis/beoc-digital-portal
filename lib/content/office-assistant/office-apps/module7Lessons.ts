@@ -13,6 +13,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Create, format, and share documents in Google Docs, and understand how a browser-based word processor differs from Word in ways that matter at work.",
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/b1n9UpuYEPw",
     objectives: [
       "Create, name, and organize documents in Google Drive",
       "Apply text and paragraph formatting, and use styles for structure",
@@ -225,6 +226,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Build and share spreadsheets in Google Sheets, use its formulas, and understand where it differs from Excel in practice.",
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/Fu2AtGO4Kys",
     objectives: [
       "Enter and format data, and build formulas using cell references",
       "Use functions shared with Excel, and the ones unique to Sheets",
@@ -397,6 +399,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Build and deliver presentations in Google Slides, and apply the same design discipline that governs any presentation tool.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/zGrr203nK3k",
     objectives: [
       "Create a presentation using layouts and the theme system",
       "Collaborate on a deck and use speaker notes",

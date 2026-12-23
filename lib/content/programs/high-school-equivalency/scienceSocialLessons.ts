@@ -290,6 +290,7 @@ export const scienceSocialLessons: Lesson[] = [
     description:
       "Ten mixed practice questions with explanations. Every passage and table is invented for practice.",
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/lG5JbbBZbd0",
     objectives: [
       "Apply data reading and civics skills under light time pressure",
       "Find the evidence for each answer before choosing",
