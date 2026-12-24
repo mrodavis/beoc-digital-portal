@@ -178,6 +178,32 @@ export type ContentBlock =
        * "incorrect."
        */
       optionRationales?: string[];
+    }
+
+  | {
+      /**
+       * A timed, scored practice exam (components/PracticeExam.tsx). The
+       * learner picks a form; a shorter form draws questions so every domain
+       * keeps its share of the bank. Results break the score down by domain
+       * and explain every question.
+       */
+      type: "practice-exam";
+      /** Stable id; keys the in-progress attempt saved in the browser. */
+      id: string;
+      title: string;
+      intro?: string;
+      /** Shown under the score, e.g. how to read it. */
+      resultNote?: string;
+      domains: { id: string; label: string; reviewHref?: string }[];
+      forms: { id: string; label: string; questions: number; minutes: number }[];
+      questions: {
+        id: string;
+        domain: string;
+        question: string;
+        options: string[];
+        correctIndex: number;
+        explanation: string;
+      }[];
     };
 
 export interface LessonSection {

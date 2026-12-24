@@ -4,6 +4,7 @@ import KnowledgeCheck from "./KnowledgeCheck";
 import SimulatorLab from "./SimulatorLab";
 import LessonImage from "./LessonImage";
 import DragDrop from "./DragDrop";
+import PracticeExam from "./PracticeExam";
 
 /** Renders **bold** spans inside lesson text; everything else stays plain text. */
 function Inline({ text }: { text: string }) {
@@ -232,6 +233,9 @@ export function Block({ block }: { block: ContentBlock }) {
 
     case "drag-drop":
       return <DragDrop block={block} />;
+
+    case "practice-exam":
+      return <PracticeExam block={block} />;
 
     case "link": {
       const external = /^https?:\/\//i.test(block.href);

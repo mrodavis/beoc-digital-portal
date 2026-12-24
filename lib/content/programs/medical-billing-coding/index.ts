@@ -14,6 +14,7 @@ import { module5PracticeLessons } from "./module5PracticeLessons";
 import { module6PracticeLessons } from "./module6PracticeLessons";
 import { module9ExtraLessons } from "./module9ExtraLessons";
 import { module10Lessons } from "./module10Lessons";
+import { module11Lessons } from "./module11Lessons";
 
 export const medicalBillingCoding: Program = {
   slug: "medical-billing-coding",
@@ -74,7 +75,7 @@ export const medicalBillingCoding: Program = {
     {
       name: "CBCS — Certified Billing and Coding Specialist",
       body: "NHA",
-      note: "Billing-weighted entry-level credential.",
+      note: "Billing-weighted entry-level credential. Module 11 prepares you for it.",
     },
   ],
   modules: [
@@ -275,6 +276,24 @@ export const medicalBillingCoding: Program = {
       ],
       scenario:
         "Your certification exam, or your first billing interview, is coming up. You have eight modules behind you and no time to reread them all. This module shows you exactly where your gaps are.",
+    },
+    {
+      moduleNumber: 11,
+      moduleSlug: "module-11",
+      title: "CBCS Exam Prep",
+      emoji: "🎯",
+      description:
+        "Prepare for NHA's Certified Billing and Coding Specialist (CBCS) exam: how the test is built, a review of each of its four domains, and a timed practice exam weighted like the real one.",
+      lessons: module11Lessons,
+      level: "Intermediate",
+      estimatedMinutes: 300,
+      whatYoullLearn: [
+        "How the CBCS exam is built and where its points are",
+        "The rules each of the four domains tests most",
+        "How you score in each domain under time, and what to review next",
+      ],
+      scenario:
+        "Your CBCS exam is a few weeks away. You know the material, but not yet whether you can answer 125 questions in three hours, or which domain will cost you points. This module finds out while there is still time to fix it.",
     },
   ],
 };
