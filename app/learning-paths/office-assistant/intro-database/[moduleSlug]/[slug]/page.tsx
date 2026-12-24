@@ -9,29 +9,29 @@ export default async function LessonPage({
 }) {
   const { moduleSlug, slug } = await params;
 
-  const module = introDatabaseModules.find((m) => m.moduleSlug === moduleSlug);
+  const currentModule = introDatabaseModules.find((m) => m.moduleSlug === moduleSlug);
 
-  if (!module) return notFound();
+  if (!currentModule) return notFound();
 
-  const lessonIndex = module.lessons.findIndex((l) => l.slug === slug);
+  const lessonIndex = currentModule.lessons.findIndex((l) => l.slug === slug);
 
   if (lessonIndex === -1) return notFound();
 
-  const lesson = module.lessons[lessonIndex];
+  const lesson = currentModule.lessons[lessonIndex];
 
   const prevLesson =
-    lessonIndex > 0 ? module.lessons[lessonIndex - 1] : undefined;
+    lessonIndex > 0 ? currentModule.lessons[lessonIndex - 1] : undefined;
 
   const nextLesson =
-    lessonIndex < module.lessons.length - 1
-      ? module.lessons[lessonIndex + 1]
+    lessonIndex < currentModule.lessons.length - 1
+      ? currentModule.lessons[lessonIndex + 1]
       : undefined;
 
   const moduleIndex = introDatabaseModules.findIndex(
     (m) => m.moduleSlug === moduleSlug
   );
   const nextModule =
-    lessonIndex === module.lessons.length - 1 &&
+    lessonIndex === currentModule.lessons.length - 1 &&
     moduleIndex < introDatabaseModules.length - 1
       ? introDatabaseModules[moduleIndex + 1]
       : undefined;
@@ -67,7 +67,7 @@ export default async function LessonPage({
           : undefined
       }
       backHref={`/learning-paths/office-assistant/intro-database/${moduleSlug}`}
-      backLabel={`Module ${module.moduleNumber}: ${module.title}`}
+      backLabel={`Module ${currentModule.moduleNumber}: ${currentModule.title}`}
     />
   );
 }

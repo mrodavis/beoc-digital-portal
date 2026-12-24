@@ -18,16 +18,16 @@ export default async function GoogleWorkspaceLessonPage({
 
   const moduleIndex = modules.findIndex((m) => m.moduleSlug === moduleSlug);
   if (moduleIndex === -1) return notFound();
-  const module = modules[moduleIndex];
+  const currentModule = modules[moduleIndex];
 
-  const lessonIndex = module.lessons.findIndex((l) => l.slug === slug);
+  const lessonIndex = currentModule.lessons.findIndex((l) => l.slug === slug);
   if (lessonIndex === -1) return notFound();
-  const lesson = module.lessons[lessonIndex];
+  const lesson = currentModule.lessons[lessonIndex];
 
-  const prevLesson = lessonIndex > 0 ? module.lessons[lessonIndex - 1] : undefined;
-  const nextLesson = lessonIndex < module.lessons.length - 1 ? module.lessons[lessonIndex + 1] : undefined;
+  const prevLesson = lessonIndex > 0 ? currentModule.lessons[lessonIndex - 1] : undefined;
+  const nextLesson = lessonIndex < currentModule.lessons.length - 1 ? currentModule.lessons[lessonIndex + 1] : undefined;
   const nextModule =
-    lessonIndex === module.lessons.length - 1 && moduleIndex < modules.length - 1 ? modules[moduleIndex + 1] : undefined;
+    lessonIndex === currentModule.lessons.length - 1 && moduleIndex < modules.length - 1 ? modules[moduleIndex + 1] : undefined;
 
   return (
     <LessonTemplate
@@ -52,7 +52,7 @@ export default async function GoogleWorkspaceLessonPage({
       nextModuleHref={nextModule ? `${COURSE}/${nextModule.moduleSlug}` : undefined}
       nextModuleLabel={nextModule ? `Module ${nextModule.moduleNumber}: ${nextModule.title}` : undefined}
       backHref={`${COURSE}/${moduleSlug}`}
-      backLabel={`Module ${module.moduleNumber}: ${module.title}`}
+      backLabel={`Module ${currentModule.moduleNumber}: ${currentModule.title}`}
     />
   );
 }

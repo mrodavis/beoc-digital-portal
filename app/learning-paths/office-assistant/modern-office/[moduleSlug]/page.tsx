@@ -10,9 +10,9 @@ export default async function ModulePage({
   const { moduleSlug } = await params;
 
   const modules = modernOfficeModules;
-  const module = modules.find((m) => m.moduleSlug === moduleSlug);
+  const currentModule = modules.find((m) => m.moduleSlug === moduleSlug);
 
-  if (!module) return notFound();
+  if (!currentModule) return notFound();
 
   const currentIndex = modules.findIndex((m) => m.moduleSlug === moduleSlug);
   const prevModule = currentIndex > 0 ? modules[currentIndex - 1] : undefined;
@@ -27,13 +27,13 @@ export default async function ModulePage({
       basePath="office-assistant"
       breadcrumbRootLabel="Cloud Technology with AI"
       breadcrumbRootHref="/learning-paths/office-assistant"
-      moduleNumber={module.moduleNumber}
-      title={module.title}
-      emoji={module.emoji}
-      description={module.description}
-      lessons={module.lessons}
-      level={module.level}
-      estimatedMinutes={module.estimatedMinutes}
+      moduleNumber={currentModule.moduleNumber}
+      title={currentModule.title}
+      emoji={currentModule.emoji}
+      description={currentModule.description}
+      lessons={currentModule.lessons}
+      level={currentModule.level}
+      estimatedMinutes={currentModule.estimatedMinutes}
       prevModuleHref={
         prevModule
           ? `/learning-paths/office-assistant/modern-office/${prevModule.moduleSlug}`
@@ -61,7 +61,7 @@ export default async function ModulePage({
               What You&apos;ll Learn
             </h3>
             <ul className="list-disc pl-6 text-gray-700 space-y-1">
-              {module.whatYoullLearn.map((item, i) => (
+              {currentModule.whatYoullLearn.map((item, i) => (
                 <li key={i}>{item}</li>
               ))}
             </ul>
@@ -70,7 +70,7 @@ export default async function ModulePage({
             <h3 className="text-lg font-semibold text-gray-900 mb-2">
               Real-World Scenario
             </h3>
-            <p className="text-gray-700">{module.scenario}</p>
+            <p className="text-gray-700">{currentModule.scenario}</p>
           </div>
         </div>
       }

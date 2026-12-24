@@ -2,10 +2,6 @@
 const nextConfig = {
   reactStrictMode: true,
 
-  // Lint runs with `npm run lint`, not as part of the build (Next 16 drops it
-  // from the build too). The existing findings shouldn't block a deploy.
-  eslint: { ignoreDuringBuilds: true },
-
   // Dev server only: let compiled pages go after a minute idle so a long
   // `next dev` session that visits hundreds of lesson pages stays small.
   onDemandEntries: { maxInactiveAge: 60 * 1000, pagesBufferLength: 4 },

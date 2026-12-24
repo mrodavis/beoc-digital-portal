@@ -27,7 +27,7 @@ export function RenameDialog({ fileId }: { fileId: string }) {
   return (
     <Modal title="Rename" onClose={close} width={420} footer={<><Btn kind="primary" onClick={ok} disabled={!name.trim()}>Rename</Btn><Btn onClick={close}>Cancel</Btn></>}>
       <TextField ariaLabel="Enter a name" label="Enter a name" value={name} onChange={setName} autoFocus onEnter={ok} />
-      {/["*:<>?/\\|]/.test(name) && <p className="mt-2 text-[12px] text-[#c50f1f]">A name can't contain any of these characters: &quot; * : &lt; &gt; ? / \ |</p>}
+      {/["*:<>?/\\|]/.test(name) && <p className="mt-2 text-[12px] text-[#c50f1f]">A name can&apos;t contain any of these characters: &quot; * : &lt; &gt; ? / \ |</p>}
     </Modal>
   );
 }
