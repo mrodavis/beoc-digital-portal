@@ -5,3 +5,7 @@
 
 # Installed packages (no trailing slash, so a symlinked node_modules is ignored too)
 node_modules
+
+# Prices for the Paper Trading Lab are written at build time. They are licensed
+# data and this repository is public, so they must never be committed.
+public/paper-trading/real-prices.json
