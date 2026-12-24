@@ -256,7 +256,7 @@ export const module7Lessons: Lesson[] = [
       "Define the core revenue cycle metrics and say what each reveals",
       "Use a report to find a problem rather than to describe one",
     ],
-    duration: "25 min",
+    duration: "28 min",
     videoUrl: "https://www.youtube.com/embed/qEF8uh4uTSY",
     sections: [
       {
@@ -354,6 +354,71 @@ export const module7Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Working out the numbers yourself",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The metrics in the table above come from simple arithmetic on numbers the EHR already has. Working one out by hand once makes every report easier to read."
+          },
+          {
+            type: "worked-example",
+            title: "One month's revenue cycle numbers",
+            task: "The practice's reports show $180,000 in accounts receivable, $540,000 in charges over the last 90 days, and 800 claims submitted last month. Of those claims, 46 were denied and 728 were accepted the first time with no corrections.",
+            steps: [
+              {
+                move: "Average daily charges: $540,000 divided by 90 days is $6,000 a day.",
+                why: "Days in A/R needs charges per day, not per quarter."
+              },
+              {
+                move: "Days in A/R: $180,000 divided by $6,000 is 30 days.",
+                why: "On average, it takes about a month to collect what the practice bills."
+              },
+              {
+                move: "Denial rate: 46 divided by 800 is 5.75%.",
+                why: "Compare this with last month and last quarter. The trend matters more than the number."
+              },
+              {
+                move: "Clean claim rate: 728 divided by 800 is 91%.",
+                why: "Nine claims in ten go through the first time. The rest needed work before they were paid."
+              }
+            ],
+            result: "Three numbers the practice manager can compare from month to month.",
+            takeaway: "Check the trend, then find out what changed."
+          },
+          {
+            type: "table",
+            caption: "How each metric is worked out",
+            columns: [
+              "Metric",
+              "Formula",
+              "In the example"
+            ],
+            rows: [
+              [
+                "Average daily charges",
+                "Charges for a period divided by the days in it",
+                "$540,000 / 90 = $6,000"
+              ],
+              [
+                "Days in A/R",
+                "Total A/R divided by average daily charges",
+                "$180,000 / $6,000 = 30 days"
+              ],
+              [
+                "Denial rate",
+                "Claims denied divided by claims submitted",
+                "46 / 800 = 5.75%"
+              ],
+              [
+                "Clean claim rate",
+                "Claims accepted first time divided by claims submitted",
+                "728 / 800 = 91%"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",
@@ -476,6 +541,66 @@ export const module7Lessons: Lesson[] = [
             done: "You have a short written note to a manager: what to work first, and the one process change that would prevent the denial.",
           },
         ],
+      },
+      {
+        heading: "Closing out the day",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "An office manager doesn't wait for a report to find problems. At the end of each day, a few quick checks catch the things that would otherwise turn into missing charges or patients who were never seen."
+          },
+          {
+            type: "worked-example",
+            title: "An end-of-day check",
+            task: "It is 5:30 PM. The schedule had 32 patients. You want to make sure every visit is finished before you leave.",
+            steps: [
+              {
+                move: "On the schedule, look for patients still shown as checked in or roomed.",
+                why: "A patient shown as roomed at 5:30 PM either left without being checked out or is still waiting. Find out which."
+              },
+              {
+                move: "Look for no-shows that were never marked.",
+                why: "An unmarked no-show looks like an open visit and hides the real no-show rate."
+              },
+              {
+                move: "In the revenue work queue, look for visits from today with no charges.",
+                why: "A visit with no charges is care that will never be billed unless someone notices."
+              },
+              {
+                move: "Make a note of anything you couldn't finish, for the morning.",
+                why: "Tomorrow starts with a short list instead of a surprise."
+              }
+            ],
+            result: "Every visit from today is either complete or on a list to finish first thing.",
+            takeaway: "Close the day before the day closes on you."
+          },
+          {
+            type: "table",
+            caption: "Which view answers which question",
+            columns: [
+              "Question",
+              "Look at"
+            ],
+            rows: [
+              [
+                "Who is waiting, and for how long?",
+                "The schedule or patient tracking board"
+              ],
+              [
+                "Which beds are open right now?",
+                "The bed board"
+              ],
+              [
+                "How many patients are admitted today?",
+                "The census"
+              ],
+              [
+                "Which visits or claims need work?",
+                "The revenue work queue"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

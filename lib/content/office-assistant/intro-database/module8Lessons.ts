@@ -12,7 +12,7 @@ export const module8Lessons: Lesson[] = [
     title: "Automating Tasks with Macros",
     description:
       "Use Access macros to automate repetitive work without writing code, and understand where automation genuinely pays off.",
-    duration: "22 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/CfqBVu1ngDA",
     objectives: [
       "Explain what an Access macro is and how it differs from VBA",
@@ -91,6 +91,75 @@ export const module8Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Building the morning macro",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "Nine steps become one",
+            task: "Turn the front desk's morning routine into a macro: open the appointments form showing today only, sorted by time, then open the check-in form.",
+            steps: [
+              {
+                move: "Select Create > Macro to open the Macro Builder.",
+                why: "A macro is built from a list of actions, so you choose steps rather than write code."
+              },
+              {
+                move: "Add OpenForm, choose frmAppointments, and set the Where Condition to [ApptDate]=Date().",
+                why: "Date() is always today, so nobody can open yesterday's list by mistake."
+              },
+              {
+                move: "Add SetOrderBy and set it to ApptTime.",
+                why: "The list appears in time order every morning without anyone sorting it."
+              },
+              {
+                move: "Add OpenForm again and choose frmCheckIn.",
+                why: "The second form opens last, so it is in front, ready for the first patient."
+              },
+              {
+                move: "Save the macro as mcrMorningStart, and add a button that runs it to the main menu form.",
+                why: "One button that everyone uses is what makes the routine the same for all five staff."
+              }
+            ],
+            result: "One click opens today's appointments in time order and the check-in form.",
+            takeaway: "Automate the steps that should never vary, and test the macro before anyone relies on it."
+          },
+          {
+            type: "table",
+            caption: "Morning routine steps and the actions that replace them",
+            columns: [
+              "Manual step",
+              "Macro action"
+            ],
+            rows: [
+              [
+                "Open the appointments form",
+                "OpenForm"
+              ],
+              [
+                "Filter to today",
+                "The Where Condition of OpenForm, set to [ApptDate]=Date()"
+              ],
+              [
+                "Sort by time",
+                "SetOrderBy"
+              ],
+              [
+                "Open the check-in form",
+                "OpenForm"
+              ],
+              [
+                "Show a reminder about anything unusual",
+                "MessageBox"
+              ]
+            ]
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "A macro saved with the name AutoExec runs every time the database opens. That is handy for a startup routine, but test it first. Holding Shift while the database opens skips it."
+          }
+        ]
       },
       {
         heading: "Practice",

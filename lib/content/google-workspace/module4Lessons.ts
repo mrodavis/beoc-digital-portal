@@ -519,7 +519,7 @@ export const gwModule4Lessons: Lesson[] = [
       "Create a pivot table on a new sheet and add rows, columns, and values",
       "Explain when a chart or a pivot table is the better tool",
     ],
-    duration: "25 min",
+    duration: "28 min",
     videoUrl: "https://www.youtube.com/embed/eAzRr1r02uo",
     slides: slides("charts-and-pivot-tables", [
       "Charts and pivot tables",
@@ -600,6 +600,80 @@ export const gwModule4Lessons: Lesson[] = [
             text: "Sheets may show Suggested pivot tables in the editor. They can be a good start; check that they answer your question.",
           },
         ],
+      },
+      {
+        heading: "From rent roll to summary chart",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "Rent by building for the owners' meeting",
+            task: "Marcus's rent roll has 40 rows with the columns Building, Unit, Tenant, Rent, and Status (Paid or Late). He wants total rent by building, split by status, and a chart of it.",
+            steps: [
+              {
+                move: "Select the rent roll, including the header row, then Insert > Pivot table, choose New sheet, and click Create.",
+                why: "Check that the data range covers all 40 rows and the headers."
+              },
+              {
+                move: "Next to Rows, add Building. Next to Values, add Rent, summarized by SUM.",
+                why: "The pivot table now shows one row per building with its total rent."
+              },
+              {
+                move: "Next to Columns, add Status.",
+                why: "Each building's total splits into Paid and Late, which is the question the owners actually ask."
+              },
+              {
+                move: "Select the pivot table and choose Insert > Chart. Pick a stacked column chart on the Setup tab.",
+                why: "Each column is a building, split into paid and late rent, made from numbers no one retyped."
+              },
+              {
+                move: "Title the chart Rent by building, paid and late, on the Customize tab.",
+                why: "A title that says what the chart shows saves an explanation in the meeting."
+              }
+            ],
+            result: "A summary and a chart that update when the rent roll changes.",
+            takeaway: "Build the pivot table first, then chart the pivot table."
+          },
+          {
+            type: "table",
+            caption: "Pivot table settings and what they give you",
+            columns: [
+              "Rows",
+              "Values",
+              "Columns",
+              "Answers"
+            ],
+            rows: [
+              [
+                "Building",
+                "Rent (SUM)",
+                "None",
+                "Total rent for each building"
+              ],
+              [
+                "Building",
+                "Unit (COUNTA)",
+                "None",
+                "How many units each building has"
+              ],
+              [
+                "Building",
+                "Rent (SUM)",
+                "Status",
+                "Paid and late rent for each building"
+              ],
+              [
+                "Status",
+                "Rent (AVERAGE)",
+                "None",
+                "Average rent of paid and of late units"
+              ]
+            ]
+          },
+          {
+            type: "tip",
+            text: "If you add rows to the rent roll below the pivot table's data range, they won't be counted. Open the pivot table editor and check the range after adding data."
+          }
+        ]
       },
       {
         heading: "Knowledge Check",

@@ -380,7 +380,7 @@ export const gwModule2Lessons: Lesson[] = [
       "Use search words such as owner:, type:, and before: for exact searches",
       "Choose between search, Recent, Starred, and Shared with me to find a file in seconds",
     ],
-    duration: "15 min",
+    duration: "18 min",
     videoUrl: "https://www.youtube.com/embed/sdWhBUMTl-U",
     slides: slides("finding-files-fast", [
       "Finding files: search first, browse second",
@@ -470,6 +470,66 @@ export const gwModule2Lessons: Lesson[] = [
             text: "When you know where to look, the left side is faster than search: Recent for what you opened lately, Starred for what you marked, and Shared with me for what others sent you. To find what is using your storage, open Storage and sort by Storage used.",
           },
         ],
+      },
+      {
+        heading: "Working Denise's three requests",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "Lease, tracker, and notice",
+            task: "Denise needs the lease for apartment 210, Priya's October rent tracker, and the water shutoff notice she edited last week.",
+            steps: [
+              {
+                move: "Search for lease 210.",
+                why: "Drive searches inside files, so the apartment number finds the lease even if the file name doesn't include it."
+              },
+              {
+                move: "For the tracker, search for October rent and turn on the Type chip set to Spreadsheets, then the People chip set to Priya.",
+                why: "Two chips remove the documents and anything Priya didn't own, which leaves only her tracker."
+              },
+              {
+                move: "For the notice, search for shutoff and set the Modified chip to the last 7 days.",
+                why: "Denise remembers when she edited it. A date chip uses that memory directly."
+              },
+              {
+                move: "Share each file with Denise from the result, or copy its link, instead of downloading and attaching it.",
+                why: "She gets the current version, and you don't create a copy that goes out of date."
+              }
+            ],
+            result: "All three files found in under a minute, each with one search and one or two chips.",
+            takeaway: "Search for a word you remember, then add a chip for each other fact you remember."
+          },
+          {
+            type: "table",
+            caption: "When search doesn't find it",
+            columns: [
+              "What happened",
+              "Try this"
+            ],
+            rows: [
+              [
+                "Too many results",
+                "Turn on a chip: Type, People, Modified, or Location"
+              ],
+              [
+                "No results",
+                "Use fewer words, or a single distinctive word or number"
+              ],
+              [
+                "You know who shared it with you",
+                "Open Shared with me, or turn on the People chip with their name"
+              ],
+              [
+                "It was deleted",
+                "Files in Trash don't appear in search. Open Trash and look there"
+              ],
+              [
+                "A chip is still blue from last time",
+                "Click Clear filters and search again"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Knowledge Check",

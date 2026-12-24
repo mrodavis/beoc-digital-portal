@@ -12,7 +12,7 @@ export const module2Lessons: Lesson[] = [
       "Distinguish eligibility, authorization, and medical necessity",
       "Describe what happens when authorization is missed",
     ],
-    duration: "20 min",
+    duration: "23 min",
     videoUrl: "https://www.youtube.com/embed/8-BxAQap6dc",
     sections: [
       {
@@ -98,6 +98,66 @@ export const module2Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Getting an authorization from start to finish",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "An MRI that needs approval",
+            task: "The provider orders a lumbar spine MRI for your fictional patient, Grace Liu. Her plan requires prior authorization for advanced imaging.",
+            steps: [
+              {
+                move: "Check the payer's list or portal to confirm that this service needs authorization for her plan.",
+                why: "Rules differ by payer and plan, so check every time instead of relying on memory."
+              },
+              {
+                move: "Submit the request with the order, the diagnosis, and the clinical notes that support it.",
+                why: "The payer decides from the documentation. A request without it is delayed or denied."
+              },
+              {
+                move: "When it is approved, record the authorization number, the approved service, the number of units, and the dates it is valid.",
+                why: "A claim for something outside the approval can be denied even though an authorization exists."
+              },
+              {
+                move: "Schedule the MRI inside the approved dates, and put the authorization number on the claim.",
+                why: "On the CMS-1500, the authorization number goes in item 23."
+              }
+            ],
+            result: "The MRI is done inside the approved window, and the claim carries the approval with it.",
+            takeaway: "An authorization covers one service, for one patient, for a set time. Record all three."
+          },
+          {
+            type: "table",
+            caption: "What to record from an approval",
+            columns: [
+              "Detail",
+              "Why it matters"
+            ],
+            rows: [
+              [
+                "Authorization number",
+                "It goes on the claim and proves approval was obtained"
+              ],
+              [
+                "Approved service and codes",
+                "A different service needs its own approval"
+              ],
+              [
+                "Number of units or visits",
+                "Visits beyond the approved number aren't covered"
+              ],
+              [
+                "Valid dates",
+                "Services outside the window aren't covered"
+              ],
+              [
+                "Provider and location",
+                "Some approvals apply only to a named provider or facility"
+              ]
+            ]
+          }
+        ]
+      },
+      {
         heading: "Practice",
         blocks: [
           {
@@ -155,7 +215,7 @@ export const module2Lessons: Lesson[] = [
       "Describe the structure of a diagnosis code",
       "Explain why specificity affects payment",
     ],
-    duration: "25 min",
+    duration: "28 min",
     videoUrl: "https://www.youtube.com/embed/6YQ1fSRQ3xg",
     sections: [
       {
@@ -243,6 +303,67 @@ export const module2Lessons: Lesson[] = [
             text: "The rule in coding: if it isn't documented, it didn't happen. Coders cannot assign a code for a condition that the provider did not document in the patient record.",
           },
         ],
+      },
+      {
+        heading: "Reading a code character by character",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "Osteoarthritis of the left knee",
+            task: "The provider documents primary osteoarthritis of the left knee, affecting only that knee. You need the ICD-10-CM code.",
+            steps: [
+              {
+                move: "Look up Osteoarthritis, knee in the Alphabetic Index.",
+                why: "The index points you to a code or category. It is the starting point, never the final answer."
+              },
+              {
+                move: "Go to category M17 in the Tabular List and read every code under it, with its notes.",
+                why: "The Tabular List is where you confirm the code and see the choices for more detail."
+              },
+              {
+                move: "Choose M17.12, unilateral primary osteoarthritis, left knee.",
+                why: "The documentation says one knee, primary, and left, so the code can carry all three facts."
+              },
+              {
+                move: "If the note had not said which knee, ask the provider rather than choose unspecified.",
+                why: "The code can't say more than the documentation does. A query gets the detail into the record."
+              }
+            ],
+            result: "M17.12, a complete code that matches the documentation exactly.",
+            takeaway: "Start in the index, confirm in the Tabular List, and code what is documented."
+          },
+          {
+            type: "table",
+            caption: "What each part of M17.12 tells the payer",
+            columns: [
+              "Part",
+              "Means"
+            ],
+            rows: [
+              [
+                "M",
+                "Chapter 13: diseases of the musculoskeletal system and connective tissue"
+              ],
+              [
+                "M17",
+                "Category: osteoarthritis of the knee"
+              ],
+              [
+                "M17.1",
+                "Unilateral primary osteoarthritis of the knee"
+              ],
+              [
+                "M17.12",
+                "Left knee"
+              ]
+            ]
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Codes in this lesson are examples for learning. On the job, always confirm a code in the current year's code set, because codes are added, changed and deleted every year."
+          }
+        ]
       },
       {
         heading: "Practice",

@@ -331,7 +331,7 @@ export const teamsModule6Lessons: Lesson[] = [
       "Explain that Loop components are saved in the creator's OneDrive and editable by everyone in the chat",
       "Decide when a Loop component works better than a string of replies",
     ],
-    duration: "12 min",
+    duration: "15 min",
     videoUrl: "https://www.youtube.com/embed/Rm0YonVrKAs",
     slides: slides("loop-components", [
       "One list everyone edits, right in the chat",
@@ -399,6 +399,70 @@ export const teamsModule6Lessons: Lesson[] = [
             explanation: "Use a Loop component when several people will add to or update the same content. Use a regular message for a one-time update.",
           },
         ],
+      },
+      {
+        heading: "Run a shared list from start to finish",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A Loop component works best when one person sets it up and everyone else edits it instead of replying. Here is the flu clinic supply list done that way."
+          },
+          {
+            type: "worked-example",
+            title: "This year's flu clinic supply list",
+            task: "Maria asks the team chat to list what the clinic needs and who will bring it.",
+            steps: [
+              {
+                move: "Maria selects Loop components in the compose box and chooses Table, with the columns Item, Quantity and Who.",
+                why: "A table keeps each item, its amount and its owner on one row, so nothing gets ordered twice."
+              },
+              {
+                move: "She adds the first rows, gives the table a title, and sends it.",
+                why: "Starting it herself shows people the format to follow."
+              },
+              {
+                move: "You add alcohol pads, 3 boxes, and type / to @mention yourself in the Who column.",
+                why: "Editing the table instead of replying keeps the list in one place and puts your name on the row."
+              },
+              {
+                move: "When someone asks a question about a row, they type // to add a comment instead of changing it.",
+                why: "Comments keep the discussion with the item without changing the list itself."
+              },
+              {
+                move: "Before ordering, Maria reads the table once and orders from it.",
+                why: "The table is the list. There is no second version in anyone's replies."
+              }
+            ],
+            result: "One table everyone edited, with an owner on every row and no duplicate orders.",
+            takeaway: "Edit the component; don't reply about it."
+          },
+          {
+            type: "table",
+            caption: "Loop component, ordinary message, or shared file?",
+            columns: [
+              "You need",
+              "Use"
+            ],
+            rows: [
+              [
+                "Several people to add to or update one list",
+                "A Loop component (Checklist or Table)"
+              ],
+              [
+                "To tell people something they only need to read",
+                "An ordinary chat message"
+              ],
+              [
+                "A long document with formatting and pages",
+                "A shared Word file"
+              ],
+              [
+                "Anything that includes patient information",
+                "Only what Lakeside has approved, never a Loop component by default"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Knowledge check",

@@ -13,7 +13,7 @@ export const module9Lessons: Lesson[] = [
       "Map the exam's test plan to what this course covered",
       "Build a study plan based on retrieval rather than rereading",
     ],
-    duration: "25 min",
+    duration: "28 min",
     videoUrl: "https://www.youtube.com/embed/YO9M-XMf0CI",
     sections: [
       {
@@ -141,6 +141,70 @@ export const module9Lessons: Lesson[] = [
             text: "The chart, order, scheduling, and registration work you did in the EHR Simulator labs falls under the Clinical Operations and Non-Clinical Operations domains. Lay the test plan beside the domain table above and mark any task it lists that this course did not cover. That short list is where to spend extra study time.",
           },
         ],
+      },
+      {
+        heading: "Working a practice question",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Most certification questions describe a short workplace situation and ask what to do. Reading carefully and ruling out wrong answers matters as much as knowing the material."
+          },
+          {
+            type: "worked-example",
+            title: "Which comes first?",
+            task: "Practice question: A patient at the front desk says she has new insurance since her last visit. What should the EHR specialist do first? A. Submit the claim to the old plan. B. Scan the new card and verify eligibility. C. Ask the provider to see the patient. D. Bill the patient directly.",
+            steps: [
+              {
+                move: "Find what the question is asking: what to do first.",
+                why: "\"First\" questions often have several reasonable answers. Only one comes before the others."
+              },
+              {
+                move: "Rule out A: the old plan no longer covers her.",
+                why: "Sending a claim to a plan that doesn't cover her guarantees a denial."
+              },
+              {
+                move: "Rule out D: billing the patient skips her coverage.",
+                why: "She has insurance. Billing her directly isn't the next step."
+              },
+              {
+                move: "Compare B and C. The visit can go ahead, but registration must be right first.",
+                why: "Scanning the card and checking eligibility protects the claim before the visit starts."
+              }
+            ],
+            result: "The answer is B.",
+            takeaway: "Find the key word, rule out the clearly wrong answers, then compare what is left."
+          },
+          {
+            type: "table",
+            caption: "Habits that help on exam day",
+            columns: [
+              "Habit",
+              "Why"
+            ],
+            rows: [
+              [
+                "Read the last line of the question first",
+                "You know what you are looking for before reading the details"
+              ],
+              [
+                "Watch for first, best, most likely and except",
+                "These words change which answer is right"
+              ],
+              [
+                "Pace yourself",
+                "Check how many questions are left at the halfway point of your time"
+              ],
+              [
+                "Flag hard questions and come back",
+                "Later questions sometimes help with earlier ones"
+              ],
+              [
+                "Check the rules in the handbook before test day",
+                "ID, timing and what you can bring are set by NHA"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

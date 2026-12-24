@@ -10,7 +10,7 @@ export const cloudModule1Lessons: Lesson[] = [
     title: "What a Computer Is and What It Does",
     description:
       "Identify the components of a computer, distinguish hardware from software, and understand the input-process-output model everything else is built on.",
-    duration: "20 min",
+    duration: "23 min",
     videoUrl: "https://www.youtube.com/embed/rwHeXf27cW8",
     objectives: [
       "Define what a computer is and identify its main components",
@@ -101,6 +101,76 @@ export const cloudModule1Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "The model at the front desk",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The input, process, output and storage model is not just for the textbook. Every task at a workstation runs through it, and knowing which stage a problem is in tells you whom to ask for help."
+          },
+          {
+            type: "worked-example",
+            title: "Scanning an insurance card",
+            task: "A patient hands you an insurance card. You scan both sides into their record, and the image appears in the chart.",
+            steps: [
+              {
+                move: "The scanner turns the card into data.",
+                why: "That is input. If the image is blank or crooked, the problem is the scanner or how the card was placed."
+              },
+              {
+                move: "The computer's processor and memory run the EHR software, which attaches the image to the right patient.",
+                why: "That is processing. It happens in RAM while you work."
+              },
+              {
+                move: "The image appears on your monitor.",
+                why: "That is output. A dark or flickering screen is an output problem, not a lost file."
+              },
+              {
+                move: "The image is saved on the practice's server or in the cloud, so it is there tomorrow.",
+                why: "That is storage. Unlike RAM, storage keeps the file after the program closes."
+              }
+            ],
+            result: "A task you do every day, explained as four stages you can tell apart.",
+            takeaway: "Name the stage first, and the fix gets easier to find."
+          },
+          {
+            type: "table",
+            caption: "Common complaints and the part usually involved",
+            columns: [
+              "Complaint",
+              "Usually involves",
+              "Why"
+            ],
+            rows: [
+              [
+                "Slow only when many programs are open",
+                "RAM",
+                "Open programs share memory; when it fills, the computer slows down"
+              ],
+              [
+                "\"Disk full\" or \"low storage\" warnings",
+                "Storage",
+                "The drive has run out of room for files"
+              ],
+              [
+                "Slow during one heavy task, fan running loudly",
+                "CPU",
+                "The processor is working at its limit"
+              ],
+              [
+                "Keys or clicks don't register",
+                "An input device",
+                "The keyboard or mouse, its cable, or its battery"
+              ],
+              [
+                "Nothing on the screen but the computer is on",
+                "An output device",
+                "The monitor, its cable, or its power"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

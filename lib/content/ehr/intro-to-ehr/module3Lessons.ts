@@ -180,7 +180,7 @@ export const module3Lessons: Lesson[] = [
       "Describe evaluation and management coding under the current rules",
       "Recognize modifier use that crosses into abuse",
     ],
-    duration: "25 min",
+    duration: "28 min",
     videoUrl: "https://www.youtube.com/embed/1t3_wqNddAg",
     sections: [
       {
@@ -275,6 +275,71 @@ export const module3Lessons: Lesson[] = [
             text: "Medical necessity is the cornerstone of claims approval. The diagnosis must clearly explain why the procedure was performed.",
           },
         ],
+      },
+      {
+        heading: "Building the claim lines for a visit with a procedure",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "An injection and a new problem",
+            task: "Your fictional patient, Robert Kim, comes in for a scheduled corticosteroid injection in his left knee for osteoarthritis. During the visit he mentions a sore throat, and the provider examines him and documents a separate assessment and plan for it.",
+            steps: [
+              {
+                move: "Code the injection as 20610, injection of a major joint, without ultrasound guidance, with modifier LT.",
+                why: "The knee is a major joint, and LT tells the payer which side was treated."
+              },
+              {
+                move: "Add a HCPCS Level II code for the drug that was injected, such as J3301 for triamcinolone acetonide, with the number of units given.",
+                why: "The drug is billed separately from the injection procedure."
+              },
+              {
+                move: "Code the office visit for the sore throat, for example 99213, with modifier 25.",
+                why: "Modifier 25 says the visit was significant and separately identifiable from the planned injection, and the separate note proves it."
+              },
+              {
+                move: "Point the injection lines to M17.12 and the office visit line to the sore throat diagnosis.",
+                why: "Each line needs a diagnosis that explains why that service was done."
+              }
+            ],
+            result: "Three claim lines, each with the right modifier and the diagnosis that supports it.",
+            takeaway: "A modifier states a fact the documentation already proves."
+          },
+          {
+            type: "table",
+            caption: "The claim lines",
+            columns: [
+              "Line",
+              "Code",
+              "Modifier",
+              "Points to"
+            ],
+            rows: [
+              [
+                "1",
+                "99213 (office visit)",
+                "25",
+                "The sore throat diagnosis"
+              ],
+              [
+                "2",
+                "20610 (major joint injection)",
+                "LT",
+                "M17.12, osteoarthritis of the left knee"
+              ],
+              [
+                "3",
+                "J3301 (triamcinolone acetonide, per 10 mg)",
+                "None",
+                "M17.12"
+              ]
+            ]
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "These codes are examples for learning. The visit level depends on the documentation, and payers have their own rules for drug units and modifiers. Always confirm codes in the current year's code books."
+          }
+        ]
       },
       {
         heading: "Practice",
