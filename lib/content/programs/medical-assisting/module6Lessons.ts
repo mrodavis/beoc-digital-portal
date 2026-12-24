@@ -6,7 +6,7 @@ export const module6Lessons: Lesson[] = [
     title: "Pharmacology Basics for Medical Assistants",
     description:
       "Learn drug naming, common classifications, and routes of administration well enough to work safely with medications.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/0oQlWo2M0oM",
     objectives: [
       "Distinguish generic, brand, and chemical drug names",
@@ -100,6 +100,74 @@ export const module6Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "The rights of medication administration",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Where state law and your employer allow you to give medications, the rights are the checklist you run every time. They exist because most medication errors are simple: the right drug to the wrong patient, or the wrong strength of the right drug."
+          },
+          {
+            type: "table",
+            caption: "The rights",
+            columns: [
+              "Right",
+              "Check"
+            ],
+            rows: [
+              [
+                "Patient",
+                "Two identifiers, from the patient, against the order"
+              ],
+              [
+                "Medication",
+                "The label against the order, by name and strength"
+              ],
+              [
+                "Dose",
+                "The amount ordered, and the math checked if you have to calculate it"
+              ],
+              [
+                "Route",
+                "Exactly as ordered: intramuscular is not subcutaneous"
+              ],
+              [
+                "Time",
+                "When it is due, and when it was last given"
+              ],
+              [
+                "Documentation",
+                "Record it right after you give it, never before"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Three label checks for an ordered injection",
+            task: "The provider orders a vaccine for a fictional patient, Tom Baker. You will prepare and give it.",
+            steps: [
+              {
+                move: "Check the label against the order when you take it from storage.",
+                why: "The first check catches look-alike packaging on the shelf."
+              },
+              {
+                move: "Check again when you prepare the dose, including the expiration date.",
+                why: "Expired or wrong-strength product is caught before it is drawn up."
+              },
+              {
+                move: "Check a third time at the bedside, after confirming the patient's identity and allergies.",
+                why: "The last check is in front of the patient, where a wrong-patient error would happen."
+              },
+              {
+                move: "Document the drug, dose, route, site, lot number and expiration right after giving it.",
+                why: "Vaccine records need the lot number, and charting before giving is falsification."
+              }
+            ],
+            result: "The right vaccine, given to the right patient, and documented completely.",
+            takeaway: "Three checks, one patient, document after."
+          }
+        ]
       },
       {
         heading: "Keep practicing",

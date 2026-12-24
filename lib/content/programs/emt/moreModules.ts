@@ -17,7 +17,7 @@ export const m2: Lesson[] = [
     title: "Airway and Breathing",
     description:
       "Recognize a patient who is not breathing well, open and keep the airway open, and understand the tools you will learn to use in your program.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/WY3HVZQ-RmA",
     objectives: [
       "Recognize adequate and inadequate breathing",
@@ -100,6 +100,74 @@ export const m2: Lesson[] = [
             optionRationales: ["That causes snoring.", "Correct.", "That causes stridor.", "It is never normal."],
           },
         ],
+      },
+      {
+        heading: "Oxygen and suction: what the tools do",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Once the airway is open, you decide whether the patient needs oxygen, help breathing, or suction. Your protocol and medical direction set the details. These are the tools you will practice in the skills lab."
+          },
+          {
+            type: "table",
+            caption: "Oxygen and ventilation devices",
+            columns: [
+              "Device",
+              "Typical flow",
+              "Used for"
+            ],
+            rows: [
+              [
+                "Nasal cannula",
+                "1 to 6 L/min",
+                "Patients breathing adequately who need a little oxygen"
+              ],
+              [
+                "Nonrebreather mask",
+                "10 to 15 L/min, bag full before placing",
+                "Patients breathing adequately who need a lot of oxygen"
+              ],
+              [
+                "Bag-valve mask with oxygen",
+                "15 L/min",
+                "Patients who are not breathing, or not breathing adequately"
+              ]
+            ]
+          },
+          {
+            type: "list",
+            items: [
+              "Use pulse oximetry to guide oxygen, with the target your protocol sets.",
+              "Suction when you hear gurgling. For adults, many programs teach no more than 15 seconds of suction at a time.",
+              "Reassess breathing after every change: rate, chest rise, color and the sounds you hear."
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A patient struggling to breathe",
+            task: "A fictional 70-year-old woman is sitting upright, breathing fast, and can say only three words at a time. Her lips look slightly blue.",
+            steps: [
+              {
+                move: "Let her stay in the position she chose.",
+                why: "Patients in respiratory distress often sit up because it helps them breathe."
+              },
+              {
+                move: "Check her oxygen saturation and give oxygen as your protocol directs.",
+                why: "Speaking only a few words and blue lips mean inadequate breathing."
+              },
+              {
+                move: "Watch her rate and effort closely.",
+                why: "If she tires and breathing becomes inadequate, she may need ventilation with a BVM."
+              },
+              {
+                move: "Reassess and report the changes to the receiving hospital.",
+                why: "The hospital team needs to know how she responded."
+              }
+            ],
+            result: "She is positioned well, getting oxygen per protocol, and being watched for signs of tiring.",
+            takeaway: "Match the device to how well the patient is breathing, then reassess."
+          }
+        ]
       },
     ],
     challenge: [
@@ -275,7 +343,7 @@ export const m3: Lesson[] = [
     title: "Cardiac Arrest, Chest Pain and Breathing Emergencies",
     description:
       "Start high-quality CPR and use an AED, recognize a heart attack that does not look like the movies, and tell asthma from other breathing emergencies.",
-    duration: "28 min",
+    duration: "33 min",
     videoUrl: "https://www.youtube.com/embed/FxSnDhWw3ig",
     objectives: [
       "Recognize cardiac arrest and start CPR with an AED",
@@ -370,6 +438,74 @@ export const m3: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Using an AED",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Turn the AED on and follow its voice prompts.",
+              "Expose the chest. Dry it if it is wet, and remove any medication patch, wiping the skin.",
+              "Place the pads as shown on them. If the patient has an implanted device, place the pad beside it, not over it.",
+              "Make sure no one is touching the patient while it analyzes.",
+              "If a shock is advised, clear everyone and press the shock button.",
+              "Resume CPR right away, starting with compressions, for about 2 minutes until the AED analyzes again."
+            ],
+            ordered: true
+          },
+          {
+            type: "table",
+            caption: "Special situations",
+            columns: [
+              "Situation",
+              "What to do"
+            ],
+            rows: [
+              [
+                "Child under 8",
+                "Use pediatric pads or a pediatric setting if available; if not, use adult pads"
+              ],
+              [
+                "Wet chest or patient in water",
+                "Move the patient out of standing water and dry the chest"
+              ],
+              [
+                "Hairy chest",
+                "Press firmly; if the pads will not stick, remove them to pull the hair, or shave if a razor is in the kit"
+              ],
+              [
+                "Medication patch",
+                "Remove it and wipe the skin before placing a pad"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "The gym call, with the AED",
+            task: "Back at the gym: the man on the floor is unresponsive and gasping. Your partner starts compressions as you open the AED.",
+            steps: [
+              {
+                move: "Turn on the AED first and follow its prompts.",
+                why: "The prompts walk you through every step under stress."
+              },
+              {
+                move: "Place the pads while compressions continue.",
+                why: "Every pause in compressions lowers blood flow to the heart and brain."
+              },
+              {
+                move: "Call \"clear\" and check visually before analysis and before any shock.",
+                why: "Nobody touching the patient keeps the rhythm reading accurate and keeps rescuers safe."
+              },
+              {
+                move: "Restart compressions immediately after the shock.",
+                why: "The heart needs blood flow right away, even if the shock worked."
+              }
+            ],
+            result: "Compressions with very short pauses, and a shock delivered as soon as the AED advised it.",
+            takeaway: "Pads on early, pauses short, compressions right after the shock."
+          }
+        ]
+      },
     ],
     challenge: [
       {
@@ -385,7 +521,7 @@ export const m3: Lesson[] = [
     title: "Stroke, Diabetic Emergencies and Seizures",
     description:
       "Spot a stroke with BE-FAST and find the last known well time, recognize low blood sugar, and keep a seizing patient safe.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/GXKTIX1QquY",
     objectives: [
       "Use BE-FAST to recognize a possible stroke",
@@ -482,6 +618,72 @@ export const m3: Lesson[] = [
             optionRationales: ["Not for patients who cannot swallow.", "Correct.", "That is when it is most dangerous.", "It is a standard EMT treatment where protocols allow."],
           },
         ],
+      },
+      {
+        heading: "High or low sugar, and the report to the hospital",
+        blocks: [
+          {
+            type: "table",
+            caption: "Hypoglycemia and hyperglycemia",
+            columns: [
+              "",
+              "Low blood sugar (hypoglycemia)",
+              "High blood sugar, possible DKA"
+            ],
+            rows: [
+              [
+                "How fast it comes on",
+                "Minutes",
+                "Hours to days"
+              ],
+              [
+                "Skin",
+                "Pale, cool and sweaty",
+                "Warm and dry"
+              ],
+              [
+                "Breathing",
+                "Usually normal",
+                "Deep and fast, sometimes with a fruity smell"
+              ],
+              [
+                "Other signs",
+                "Shaky, confused, may act drunk",
+                "Very thirsty, urinating a lot, nausea, weakness"
+              ],
+              [
+                "EMT care per protocol",
+                "Oral glucose only if awake and able to swallow",
+                "Airway, oxygen as needed, rapid transport"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Calling in a possible stroke",
+            task: "The woman at the office has right arm weakness and slurred speech. Her blood glucose is normal, so low sugar is not the cause. Her coworker last saw her normal at 1:15 PM.",
+            steps: [
+              {
+                move: "Give her age and sex, and the chief complaint: a possible stroke.",
+                why: "The hospital decides in seconds whether to activate its stroke team."
+              },
+              {
+                move: "Give the last known well time: 1:15 PM.",
+                why: "Treatment choices depend on how long ago symptoms began."
+              },
+              {
+                move: "Report what BE-FAST found: right arm drift and slurred speech.",
+                why: "Specific findings are more useful than \"looks like a stroke.\""
+              },
+              {
+                move: "Report her blood glucose, vital signs, what you did, and your arrival time.",
+                why: "A normal glucose rules out the most common stroke mimic."
+              }
+            ],
+            result: "The hospital's stroke team is ready when you arrive, with the time and findings they need.",
+            takeaway: "Last known well, BE-FAST findings, glucose and arrival time."
+          }
+        ]
       },
     ],
     challenge: [

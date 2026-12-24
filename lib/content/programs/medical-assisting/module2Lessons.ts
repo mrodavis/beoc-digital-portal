@@ -121,7 +121,7 @@ export const module2Lessons: Lesson[] = [
     title: "PPE and Transmission-Based Precautions",
     description:
       "Choose, don, and remove protective equipment correctly, and apply the additional precautions specific pathogens require.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/gkYFzftE2Sk",
     objectives: [
       "Select PPE appropriate to the task and the pathogen",
@@ -214,6 +214,75 @@ export const module2Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Hand hygiene and exposure incidents",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Hand hygiene is the single most effective way to stop infections from spreading in a medical office. The World Health Organization describes five moments when it is needed."
+          },
+          {
+            type: "table",
+            caption: "The five moments for hand hygiene",
+            columns: [
+              "Moment",
+              "Example"
+            ],
+            rows: [
+              [
+                "Before touching a patient",
+                "Before taking vital signs"
+              ],
+              [
+                "Before a clean or aseptic procedure",
+                "Before preparing an injection"
+              ],
+              [
+                "After a risk of body fluid exposure",
+                "After collecting a urine specimen, even with gloves"
+              ],
+              [
+                "After touching a patient",
+                "After helping a patient onto the exam table"
+              ],
+              [
+                "After touching the patient's surroundings",
+                "After wiping down the exam table"
+              ]
+            ]
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Alcohol-based hand rub works for most moments. Wash with soap and water when your hands are visibly soiled, and after caring for a patient with C. difficile or norovirus, because alcohol does not reliably kill their spores and viruses."
+          },
+          {
+            type: "worked-example",
+            title: "A needlestick",
+            task: "While discarding a used needle, you stick your finger.",
+            steps: [
+              {
+                move: "Wash the area with soap and water right away.",
+                why: "Washing is the first step in every exposure plan."
+              },
+              {
+                move: "Tell your supervisor immediately.",
+                why: "Some preventive treatment works best when started within hours, so reporting cannot wait until the end of the day."
+              },
+              {
+                move: "Follow the office's exposure control plan for a medical evaluation.",
+                why: "OSHA requires employers to offer post-exposure evaluation and follow-up."
+              },
+              {
+                move: "Fill out the exposure report: the device, how it happened, and the source patient if known.",
+                why: "The report protects you and helps the office prevent the next one."
+              }
+            ],
+            result: "You are evaluated quickly, and the incident is documented.",
+            takeaway: "Wash, report, get evaluated, all right away."
+          }
+        ]
       },
     ],
     challenge: [

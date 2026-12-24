@@ -122,7 +122,7 @@ export const module5Lessons: Lesson[] = [
     title: "Payer Rules and Fee Schedules",
     description:
       "Understand how payers decide what to pay, and why the same service produces different payments from different plans.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/3M4nuxlN72s",
     objectives: [
       "Explain what a fee schedule is and how allowed amounts are set",
@@ -187,6 +187,66 @@ export const module5Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Working out what the payer should pay",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A fee schedule tells you what a payer should allow for each service. Comparing the allowed amount on each remittance with the fee schedule is how billing offices catch underpayments."
+          },
+          {
+            type: "table",
+            caption: "Medicare participation and payment",
+            columns: [
+              "Provider status",
+              "Allowed amount",
+              "What the patient can be billed"
+            ],
+            rows: [
+              [
+                "Participating (PAR)",
+                "100% of the Medicare fee schedule amount",
+                "Deductible and coinsurance only; the provider accepts assignment"
+              ],
+              [
+                "Non-participating (non-PAR), accepting assignment on the claim",
+                "95% of the PAR amount",
+                "Deductible and coinsurance only"
+              ],
+              [
+                "Non-participating, not accepting assignment",
+                "95% of the PAR amount",
+                "Up to the limiting charge: 115% of the non-PAR amount"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Checking a commercial payment",
+            task: "A fictional practice's contract with a commercial plan pays 120% of the Medicare fee schedule. The Medicare amount for an office visit is $110. The remittance shows an allowed amount of $118.",
+            steps: [
+              {
+                move: "Calculate the contracted amount: $110 × 1.20 = $132.",
+                why: "The contract, not the payer's remittance, sets the price."
+              },
+              {
+                move: "Compare with the remittance: $132 - $118 = $14 short.",
+                why: "A small gap on a common code adds up across hundreds of visits."
+              },
+              {
+                move: "Check whether the payer used last year's fee schedule or the wrong code.",
+                why: "Underpayments often come from outdated schedules or a code that was changed."
+              },
+              {
+                move: "Send an underpayment dispute or reconsideration with the contract terms.",
+                why: "Payers correct underpayments when you show the contract."
+              }
+            ],
+            result: "A $14 underpayment found and disputed, and a check set up for that code.",
+            takeaway: "Know your contracts, and check the allowed amount, not just whether a claim paid."
+          }
+        ]
       },
     ],
     challenge: [

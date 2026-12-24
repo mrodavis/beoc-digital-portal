@@ -143,7 +143,7 @@ export const module4Lessons: Lesson[] = [
     title: "Mobility, Positioning, and Skin Integrity",
     description:
       "Reposition and ambulate patients safely, and prevent the pressure injuries that develop when they are not moved.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/n7dBptE7lP8",
     objectives: [
       "Reposition patients on a schedule to prevent pressure injury",
@@ -220,6 +220,70 @@ export const module4Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Range of motion and walking with a patient",
+        blocks: [
+          {
+            type: "table",
+            caption: "Range of motion exercises",
+            columns: [
+              "Type",
+              "Who moves the joint",
+              "For"
+            ],
+            rows: [
+              [
+                "Active",
+                "The patient, on their own",
+                "Patients who can move but need encouragement"
+              ],
+              [
+                "Active-assisted",
+                "The patient, with your help",
+                "Patients who are weak"
+              ],
+              [
+                "Passive",
+                "You move the joint for the patient",
+                "Patients who cannot move the limb"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Move each joint gently through its normal range, and stop at the point of pain or resistance. Never force a joint. Follow the care plan for which joints and how often, and report any new pain, swelling or stiffness."
+          },
+          {
+            type: "worked-example",
+            title: "Walking a patient in the hallway",
+            task: "The care plan says a fictional patient, Mrs. Ahmed, should walk twice a day with assistance.",
+            steps: [
+              {
+                move: "Check her vital signs if the care plan calls for it, and make sure she has non-slip footwear.",
+                why: "A low blood pressure or socks on a smooth floor can lead to a fall."
+              },
+              {
+                move: "Have her sit on the edge of the bed for a moment before standing.",
+                why: "Sitting up first lets her body adjust and reduces dizziness."
+              },
+              {
+                move: "Use a gait belt and walk slightly behind her on her weaker side.",
+                why: "You can steady her from where she is most likely to fall."
+              },
+              {
+                move: "Stop and get her seated if she reports dizziness, pain or shortness of breath, and report it.",
+                why: "These are signs to stop, not push through."
+              },
+              {
+                move: "Document the distance, how she tolerated it, and any problems.",
+                why: "The team uses this to track her progress."
+              }
+            ],
+            result: "Mrs. Ahmed walks safely, and the team knows how far and how well.",
+            takeaway: "Stand, steady, walk, and stop at the first warning sign."
+          }
+        ]
       },
     ],
     challenge: [

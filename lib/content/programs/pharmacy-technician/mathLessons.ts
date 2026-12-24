@@ -17,7 +17,7 @@ export const mathLessons: Lesson[] = [
     title: "Fractions",
     description:
       "Simplify, convert and calculate with fractions the way a pharmacy uses them: half tablets, quarter doses and quantities to dispense.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/uFkjFKC3JYA",
     objectives: [
       "Name the parts of a fraction and tell proper, improper and mixed numbers apart",
@@ -117,6 +117,82 @@ export const mathLessons: Lesson[] = [
             optionRationales: ["That multiplies instead of dividing.", "That divides the wrong way.", "Correct.", "Check the top numbers."],
           },
         ],
+      },
+      {
+        heading: "Mixed numbers and decimals in directions",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Directions often mix fractions, whole numbers and decimals. Converting everything to one form before you multiply prevents the most common mistakes."
+          },
+          {
+            type: "table",
+            caption: "Common conversions",
+            columns: [
+              "Fraction",
+              "Decimal"
+            ],
+            rows: [
+              [
+                "1/4",
+                "0.25"
+              ],
+              [
+                "1/2",
+                "0.5"
+              ],
+              [
+                "3/4",
+                "0.75"
+              ],
+              [
+                "1/3",
+                "about 0.33"
+              ],
+              [
+                "1 1/2",
+                "1.5"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Tablets for 14 days",
+            task: "\"Take 1 1/2 tablets by mouth twice daily for 14 days.\" How many tablets are needed?",
+            steps: [
+              {
+                move: "Convert the mixed number: 1 1/2 = 1.5 tablets per dose.",
+                why: "One form of number is easier to multiply correctly."
+              },
+              {
+                move: "Tablets per day: 1.5 × 2 = 3 tablets.",
+                why: "Twice daily means two doses a day."
+              },
+              {
+                move: "Tablets for the course: 3 × 14 = 42 tablets.",
+                why: "Multiply the daily amount by the number of days."
+              },
+              {
+                move: "Check: does 42 tablets for two weeks seem reasonable?",
+                why: "A quick sense check catches a slip, such as multiplying by 4 instead of 2."
+              }
+            ],
+            result: "42 tablets.",
+            takeaway: "Convert, then multiply per dose, per day, then per course."
+          },
+          {
+            type: "knowledge-check",
+            question: "\"Take 3/4 tablet once daily.\" How many tablets are needed for 28 days?",
+            options: [
+              "21",
+              "28",
+              "7",
+              "37"
+            ],
+            correctIndex: 0,
+            explanation: "3/4 × 28 = 84/4 = 21 tablets."
+          }
+        ]
       },
     ],
     challenge: [

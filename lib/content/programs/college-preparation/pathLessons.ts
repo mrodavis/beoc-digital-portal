@@ -15,7 +15,7 @@ export const pathLessons: Lesson[] = [
     title: "Choosing a Program and a Major",
     description:
       "Compare certificates, associate degrees and bachelor's degrees, plan for transfer, and research a career before you commit to it.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/ZeHqEX-DCvU",
     objectives: [
       "Compare certificates, associate degrees and bachelor's degrees",
@@ -105,6 +105,79 @@ export const pathLessons: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Reading a program sheet",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Every program has a sheet (sometimes called a curriculum map or degree map) listing its required courses. Reading it before you enroll tells you how long the program really takes and whether it fits your plans."
+          },
+          {
+            type: "table",
+            caption: "What to look for on a program sheet",
+            columns: [
+              "Item",
+              "Why it matters"
+            ],
+            rows: [
+              [
+                "Total credits",
+                "Tells you the length; 60 credits is usually about two years full time"
+              ],
+              [
+                "Prerequisites",
+                "A course you must pass first can add a semester if you miss it"
+              ],
+              [
+                "Placement requirements",
+                "Some programs require placement tests or developmental courses before you can start"
+              ],
+              [
+                "Clinical or lab hours",
+                "These often have fixed schedules that are hard to fit around a job"
+              ],
+              [
+                "Transfer notes",
+                "Which courses count toward a bachelor's degree at partner colleges"
+              ]
+            ]
+          },
+          {
+            type: "list",
+            items: [
+              "Which courses in this program transfer, and to which four-year colleges?",
+              "Is there a waitlist or a separate application to get into the program?",
+              "What do graduates of this program usually do, and where do they work?",
+              "Can I take it part time, and how long does that take?"
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Comparing two programs",
+            task: "Jordan, from the opening scenario, is choosing between an AAS in a health field and an AS in health sciences.",
+            steps: [
+              {
+                move: "Compare the total credits and how long each takes full time and part time.",
+                why: "Length affects cost and when Jordan can start working."
+              },
+              {
+                move: "Check which courses in each one transfer to a bachelor's program.",
+                why: "If a bachelor's degree is likely later, transfer matters now."
+              },
+              {
+                move: "Look for a separate application, prerequisites or clinical hours.",
+                why: "These can delay a start date or conflict with a job."
+              },
+              {
+                move: "Ask an advisor to check the plan before registering.",
+                why: "Advisors know about changes that are not on last year's sheet."
+              }
+            ],
+            result: "A choice made with the time, transfer and schedule facts in front of Jordan.",
+            takeaway: "Read the program sheet before you choose, not after."
+          }
+        ]
+      },
     ],
     challenge: [
       {
@@ -120,7 +193,7 @@ export const pathLessons: Lesson[] = [
     title: "Finding and Judging Sources",
     description:
       "Find sources through your college library, judge whether a source can be trusted, and keep track of what you use so you can cite it.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/vCEXOEgfplM",
     objectives: [
       "Use the library and its databases, not just a search engine",
@@ -211,6 +284,75 @@ export const pathLessons: Lesson[] = [
             optionRationales: ["Specific does not mean accurate.", "Correct.", "Never use material without citing it.", "Quotes still need a credible source."],
           },
         ],
+      },
+      {
+        heading: "Giving credit: citing what you use",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Every source you quote, paraphrase or take an idea from needs a citation. Citations let your reader find the source, and they keep you clear of plagiarism, which colleges treat as a serious violation. Your instructor tells you which style to use. APA and MLA are the most common."
+          },
+          {
+            type: "table",
+            caption: "Quote, paraphrase or summarize",
+            columns: [
+              "Use",
+              "When",
+              "Citation needed?"
+            ],
+            rows: [
+              [
+                "Quote",
+                "The exact words matter",
+                "Yes, with quotation marks"
+              ],
+              [
+                "Paraphrase",
+                "You restate one idea in your own words and sentence structure",
+                "Yes"
+              ],
+              [
+                "Summarize",
+                "You give the main point of a longer source briefly",
+                "Yes"
+              ],
+              [
+                "Common knowledge",
+                "Facts most readers already know, such as the number of US states",
+                "Usually no"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "An APA reference for a web article",
+            task: "You used a web article by a fictional author, Dana Lee, titled \"Four-Day Weeks and Productivity,\" published March 3, 2025, on a site called Workplace Review.",
+            steps: [
+              {
+                move: "Start with the author, last name first and initials: Lee, D.",
+                why: "Readers and reference lists sort by last name."
+              },
+              {
+                move: "Add the date in parentheses: (2025, March 3).",
+                why: "APA puts the date right after the author."
+              },
+              {
+                move: "Add the title in italics: Four-day weeks and productivity.",
+                why: "APA uses sentence case for article titles on web pages."
+              },
+              {
+                move: "Add the site name and the URL.",
+                why: "The URL lets the reader find it."
+              },
+              {
+                move: "In your paper, cite it where you use it: (Lee, 2025).",
+                why: "The in-text citation points to the full reference at the end."
+              }
+            ],
+            result: "Lee, D. (2025, March 3). Four-day weeks and productivity. Workplace Review. followed by the URL.",
+            takeaway: "If you used it, cite it, in the style your instructor asks for."
+          }
+        ]
       },
     ],
     challenge: [

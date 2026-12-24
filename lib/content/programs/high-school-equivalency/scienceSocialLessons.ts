@@ -153,7 +153,7 @@ export const scienceSocialLessons: Lesson[] = [
     title: "Social Studies Practice: Civics, Maps and Economics",
     description:
       "Practice the topics the social studies test returns to most: how the branches check each other, what key amendments protect, reading a map, and supply and demand.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/letptU_Ty_o",
     objectives: [
       "Match each branch of government to a check it has on another",
@@ -273,6 +273,66 @@ export const scienceSocialLessons: Lesson[] = [
             optionRationales: ["That adds instead of multiplies.", "That uses 10 miles per inch.", "Correct.", "That divides."],
           },
         ],
+      },
+      {
+        heading: "Branches of government and primary sources",
+        blocks: [
+          {
+            type: "table",
+            caption: "The three branches and how they check each other",
+            columns: [
+              "Branch",
+              "Main job",
+              "One check on another branch"
+            ],
+            rows: [
+              [
+                "Legislative (Congress)",
+                "Makes laws",
+                "Can override a presidential veto with a two-thirds vote in both houses"
+              ],
+              [
+                "Executive (the President)",
+                "Carries out laws",
+                "Can veto bills passed by Congress"
+              ],
+              [
+                "Judicial (the courts)",
+                "Interprets laws",
+                "Can rule that a law is unconstitutional"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "A primary source is something created at the time, by someone who was there: a letter, a speech, a law or a photograph. Test questions often quote one and ask what the author meant or wanted."
+          },
+          {
+            type: "worked-example",
+            title: "Reading a line from the Declaration of Independence",
+            task: "\"We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness.\"",
+            steps: [
+              {
+                move: "Ask who wrote it, when, and why: the Continental Congress, in 1776, to explain why the colonies were breaking from Britain.",
+                why: "Context tells you the author's purpose."
+              },
+              {
+                move: "Find the main claim: people have rights that cannot be taken away.",
+                why: "Questions usually ask for the main idea, not a detail."
+              },
+              {
+                move: "Translate hard words: self-evident means obvious; unalienable means cannot be taken away.",
+                why: "Many wrong answers depend on misreading one word."
+              },
+              {
+                move: "Choose the answer that matches the text, not your opinion of it.",
+                why: "The test asks what the source says or means."
+              }
+            ],
+            result: "The author's main point: governments exist to protect rights that every person has.",
+            takeaway: "Who, when, why, then the main claim in your own words."
+          }
+        ]
       },
     ],
     challenge: [

@@ -26,7 +26,7 @@ const m1: Lesson[] = [
     title: "How OSHA Works and What Rights You Have",
     description:
       "The law behind workplace safety, what an employer must provide, and the rights that protect you for raising a concern.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/Xa2gtXqsf1U",
     objectives: [
       "Describe what OSHA is and what the General Duty Clause requires",
@@ -92,6 +92,101 @@ const m1: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Complaints, inspections and reporting",
+        blocks: [
+          {
+            type: "table",
+            caption: "Ways to file a safety complaint with OSHA",
+            columns: [
+              "How",
+              "Note"
+            ],
+            rows: [
+              [
+                "Online",
+                "Through OSHA's website"
+              ],
+              [
+                "By phone",
+                "1-800-321-OSHA (6742), or the local area office"
+              ],
+              [
+                "By mail, fax or in person",
+                "At the local OSHA area office"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "You can ask OSHA not to tell your employer who filed the complaint. A signed written complaint from a current worker is more likely to lead to an on-site inspection."
+          },
+          {
+            type: "table",
+            caption: "How OSHA decides what to inspect first",
+            columns: [
+              "Priority",
+              "Example"
+            ],
+            rows: [
+              [
+                "Imminent danger",
+                "A trench with no protection that workers are about to enter"
+              ],
+              [
+                "Severe injuries and illnesses",
+                "A fatality, hospitalization, amputation or loss of an eye"
+              ],
+              [
+                "Worker complaints",
+                "A report of a missing guardrail"
+              ],
+              [
+                "Referrals",
+                "A report from another agency or the media"
+              ],
+              [
+                "Targeted inspections",
+                "Industries and sites with high injury rates"
+              ],
+              [
+                "Follow-ups",
+                "Checking that cited hazards were fixed"
+              ]
+            ]
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Employers must report a work-related fatality to OSHA within 8 hours, and an inpatient hospitalization, amputation or loss of an eye within 24 hours."
+          },
+          {
+            type: "worked-example",
+            title: "The missing scaffold guardrail",
+            task: "Back to the opening scenario: the foreman says the scaffold is fine without its guardrail for one more day.",
+            steps: [
+              {
+                move: "Raise it with the foreman or the site's safety person first, if you can do so safely.",
+                why: "Many hazards are fixed fastest by the people on site."
+              },
+              {
+                move: "Do not work on the scaffold while the hazard is there.",
+                why: "No schedule is worth a fall."
+              },
+              {
+                move: "If nothing changes, file a complaint with OSHA, and ask that your name be kept confidential if you want.",
+                why: "Workers have the right to file without retaliation."
+              },
+              {
+                move: "If you face retaliation, file a retaliation complaint quickly.",
+                why: "The deadline for an OSH Act retaliation complaint is short."
+              }
+            ],
+            result: "The hazard is reported through the right channels, and you are protected while it is.",
+            takeaway: "Speak up, stay off the hazard, and know your deadlines."
+          }
+        ]
       },
     ],
     challenge: [
@@ -220,7 +315,7 @@ const m2: Lesson[] = [
     title: "Site Safety and Hazard Communication",
     description:
       "PPE, chemical safety, and the labeling system every site uses.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/BvSRiGY8SvU",
     objectives: [
       "Select PPE appropriate to a task",
@@ -294,6 +389,74 @@ const m2: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Reading a chemical label",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Under OSHA's Hazard Communication Standard, the label on a chemical container from the manufacturer follows a set format aligned with the Globally Harmonized System (GHS). Once you know the six parts, you can read any label quickly."
+          },
+          {
+            type: "table",
+            caption: "The six parts of a GHS label",
+            columns: [
+              "Part",
+              "Tells you"
+            ],
+            rows: [
+              [
+                "Product identifier",
+                "The chemical's name, matching its Safety Data Sheet"
+              ],
+              [
+                "Signal word",
+                "\"Danger\" for more severe hazards, \"Warning\" for less severe"
+              ],
+              [
+                "Pictograms",
+                "Red-bordered diamonds showing the type of hazard, such as flame or skull and crossbones"
+              ],
+              [
+                "Hazard statements",
+                "What the hazard is, such as \"Causes severe skin burns\""
+              ],
+              [
+                "Precautionary statements",
+                "How to protect yourself, store it and respond to exposure"
+              ],
+              [
+                "Supplier information",
+                "The manufacturer's name, address and phone number"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Pouring into a smaller container",
+            task: "You need to pour some solvent from a large drum into a spray bottle for use on site.",
+            steps: [
+              {
+                move: "Read the drum's label and SDS before you pour.",
+                why: "You need to know the hazards and the PPE before handling it."
+              },
+              {
+                move: "Wear the PPE the SDS calls for.",
+                why: "Splashes happen most often while pouring."
+              },
+              {
+                move: "Label the spray bottle with the product name and its hazards, following your employer's labeling system.",
+                why: "An unlabeled container is a violation, and the next person will not know what is in it."
+              },
+              {
+                move: "Put the drum back where it belongs and close it.",
+                why: "Open containers spill and release vapors."
+              }
+            ],
+            result: "A labeled spray bottle, so anyone who picks it up knows what it is and how to handle it.",
+            takeaway: "Read before you pour, and label what you pour into."
+          }
+        ]
       },
     ],
     challenge: [

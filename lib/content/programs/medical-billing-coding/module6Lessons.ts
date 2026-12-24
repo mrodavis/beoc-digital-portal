@@ -127,7 +127,7 @@ export const module6Lessons: Lesson[] = [
     title: "Claim Scrubbing and Submission",
     description:
       "Catch errors before a claim leaves the practice, and understand the path a claim takes from submission to payment.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/AkJHOXwrRyQ",
     objectives: [
       "Explain what claim scrubbing does and why it pays for itself",
@@ -216,6 +216,81 @@ export const module6Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Reading a rejection report",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Claims that fail the clearinghouse's edits come back on a rejection report. They were never sent to the payer, so the fix is fast, and the deadline is still running. Work the report every day."
+          },
+          {
+            type: "table",
+            caption: "Common rejections and fixes",
+            columns: [
+              "Rejection",
+              "Usual cause",
+              "Fix"
+            ],
+            rows: [
+              [
+                "Subscriber not found",
+                "Member ID typed wrong, or old card on file",
+                "Check the card scan and eligibility response, correct the ID"
+              ],
+              [
+                "Patient date of birth does not match",
+                "Typo at registration",
+                "Correct the date of birth to match the payer's record"
+              ],
+              [
+                "Diagnosis pointer missing or invalid",
+                "A service line not linked to a diagnosis",
+                "Link each line to the diagnosis that supports it"
+              ],
+              [
+                "Invalid code for date of service",
+                "A deleted or not-yet-valid code",
+                "Use the code valid on the date of service"
+              ],
+              [
+                "Rendering provider NPI missing",
+                "Provider not set up in the billing system",
+                "Add the NPI and taxonomy, then resubmit"
+              ],
+              [
+                "Duplicate claim",
+                "The same claim sent twice",
+                "Check claim status before resending anything"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Working the morning report",
+            task: "Today's rejection report lists 12 claims: 7 subscriber not found, 3 missing diagnosis pointers, and 2 duplicates.",
+            steps: [
+              {
+                move: "Group the rejections by reason.",
+                why: "One fix often applies to several claims."
+              },
+              {
+                move: "Correct and resubmit the 10 fixable claims today.",
+                why: "Rejected claims are not in the payer's system, so their filing clock keeps running."
+              },
+              {
+                move: "Check status on the 2 duplicates before doing anything.",
+                why: "If the first claim is processing, resending creates more duplicates."
+              },
+              {
+                move: "Tell registration about the 7 member ID errors.",
+                why: "Fixing the front end stops the same rejection tomorrow."
+              }
+            ],
+            result: "Ten claims back on their way the same day, and the main cause reported upstream.",
+            takeaway: "Fix today's rejections today, and fix the cause so they stop."
+          }
+        ]
       },
     ],
     challenge: [

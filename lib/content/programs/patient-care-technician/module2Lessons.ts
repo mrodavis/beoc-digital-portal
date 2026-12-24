@@ -150,7 +150,7 @@ export const module2Lessons: Lesson[] = [
     title: "Patient Safety and Body Mechanics",
     description:
       "Move and transfer patients without injuring them or yourself, and prevent the falls that cause most inpatient harm.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/Olr7z-k54d0",
     objectives: [
       "Apply body mechanics principles when moving patients",
@@ -230,6 +230,71 @@ export const module2Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Fire safety and a safe transfer",
+        blocks: [
+          {
+            type: "table",
+            caption: "In a fire",
+            columns: [
+              "Step",
+              "RACE",
+              "Then, with an extinguisher: PASS"
+            ],
+            rows: [
+              [
+                "1",
+                "Rescue anyone in immediate danger",
+                "Pull the pin"
+              ],
+              [
+                "2",
+                "Alarm: pull the alarm and call the facility's emergency number",
+                "Aim at the base of the fire"
+              ],
+              [
+                "3",
+                "Confine: close doors",
+                "Squeeze the handle"
+              ],
+              [
+                "4",
+                "Extinguish if it is small and safe, or evacuate",
+                "Sweep side to side"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Bed to chair with a gait belt",
+            task: "You help a fictional patient, Mr. Grant, who can bear weight but is unsteady, move from bed to a wheelchair.",
+            steps: [
+              {
+                move: "Explain the plan, lower the bed, and lock the bed and wheelchair wheels.",
+                why: "Moving equipment causes falls."
+              },
+              {
+                move: "Place the wheelchair at an angle on his stronger side.",
+                why: "He pivots toward the side that can support him."
+              },
+              {
+                move: "Help him sit on the edge of the bed with feet flat, and put on the gait belt snugly.",
+                why: "A belt gives you a secure hold without pulling on his arms."
+              },
+              {
+                move: "Bend your knees, keep your back straight, count to three, and pivot with him.",
+                why: "Your legs do the lifting, and counting lets him help."
+              },
+              {
+                move: "Lower him into the chair and check that he is comfortable and safe.",
+                why: "The transfer is done when he is settled, not when he is moved."
+              }
+            ],
+            result: "Mr. Grant is in the chair safely, and nobody's back was strained.",
+            takeaway: "Lock, angle, belt, count, pivot."
+          }
+        ]
       },
     ],
     challenge: [

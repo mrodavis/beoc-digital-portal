@@ -6,7 +6,7 @@ export const module5Lessons: Lesson[] = [
     title: "Nutrition, Hydration, and Elimination",
     description:
       "Assist with eating and toileting safely, record intake and output accurately, and recognize what these observations reveal.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/yGZ6l3sxSNo",
     objectives: [
       "Assist with feeding safely, including aspiration precautions",
@@ -88,6 +88,75 @@ export const module5Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Measuring intake and output",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Some patients need every bit of fluid taken in and passed out measured and recorded. Intake and output (I&O) helps the team spot dehydration, fluid overload and kidney problems early."
+          },
+          {
+            type: "table",
+            caption: "I&O basics",
+            columns: [
+              "Item",
+              "How it is counted"
+            ],
+            rows: [
+              [
+                "Fluids by mouth",
+                "Everything liquid at room temperature, including soup, gelatin and ice cream"
+              ],
+              [
+                "Ounces to milliliters",
+                "1 ounce = 30 mL"
+              ],
+              [
+                "Ice chips",
+                "Count as about half their volume, by many facility policies"
+              ],
+              [
+                "Urine",
+                "Measured in a graduated container, not estimated"
+              ],
+              [
+                "Other output",
+                "Vomit, drainage and liquid stool, measured or described per policy"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Totaling intake for breakfast",
+            task: "A fictional patient, Mr. Ito, drank an 8-ounce cup of coffee, half of a 4-ounce juice, and a 6-ounce cup of water.",
+            steps: [
+              {
+                move: "Coffee: 8 oz × 30 = 240 mL.",
+                why: "Convert each item to milliliters before adding."
+              },
+              {
+                move: "Juice: half of 4 oz is 2 oz, and 2 × 30 = 60 mL.",
+                why: "Record what was actually consumed, not what was served."
+              },
+              {
+                move: "Water: 6 oz × 30 = 180 mL.",
+                why: "Every fluid counts, including water."
+              },
+              {
+                move: "Total: 240 + 60 + 180 = 480 mL, recorded on the I&O sheet with the time.",
+                why: "Totals are added up at the end of the shift."
+              }
+            ],
+            result: "480 mL of intake recorded accurately for breakfast.",
+            takeaway: "Convert to milliliters, record what was consumed, and report low urine output per policy."
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "Report a low urine output right away. Many facilities ask PCTs to report less than 30 mL an hour for an adult, but follow your facility's policy and the nurse's instructions."
+          }
+        ]
       },
     ],
     challenge: [

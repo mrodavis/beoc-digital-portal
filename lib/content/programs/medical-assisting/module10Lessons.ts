@@ -16,7 +16,7 @@ export const module10Lessons: Lesson[] = [
     title: "Law, Ethics and Where the Rules Come From",
     description:
       "Tell law from ethics, criminal law from civil law, and apply the ethical principles every healthcare worker uses when the rules do not give a clear answer.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/XnbS68RqyHU",
     objectives: [
       "Explain the difference between law and ethics",
@@ -116,6 +116,51 @@ export const module10Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Working through an ethics problem",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Ethics problems rarely announce themselves. They show up as a request that feels wrong, or two good choices that pull in different directions. A short routine keeps your personal opinions out of it and gets the right people involved."
+          },
+          {
+            type: "list",
+            items: [
+              "Get the facts. What exactly happened, and what was asked?",
+              "Name the principles involved, such as autonomy against beneficence.",
+              "List the options, including doing nothing.",
+              "Decide who else needs to be involved: the provider, the office manager, or the compliance officer.",
+              "Act, and document what you did and why."
+            ],
+            ordered: true
+          },
+          {
+            type: "worked-example",
+            title: "A patient refuses a recommended vaccine",
+            task: "The provider recommends a vaccine for a fictional patient, Gloria Mendez. She says she does not want it.",
+            steps: [
+              {
+                move: "Ask what her concerns are, and listen.",
+                why: "Understanding the reason is respectful, and it may be something the provider can address."
+              },
+              {
+                move: "Name the conflict: her autonomy against the benefit the provider expects.",
+                why: "Naming it reminds you that her right to decide is a principle, not an obstacle."
+              },
+              {
+                move: "Tell the provider, who can talk with her about risks and benefits.",
+                why: "Education about a clinical decision is the provider's role."
+              },
+              {
+                move: "If she still declines, respect it and document the refusal as office policy requires.",
+                why: "A competent adult may refuse care. The record shows she was informed."
+              }
+            ],
+            result: "Ms. Mendez's decision is respected, she had the information to make it, and the chart shows both.",
+            takeaway: "Your values guide your conduct. The patient's values guide her care."
+          }
+        ]
       },
     ],
     challenge: [
@@ -377,7 +422,7 @@ export const module10Lessons: Lesson[] = [
     title: "Torts, Negligence and Risk Management",
     description:
       "Recognize intentional torts and negligence, prove or disprove the four D's in a case, and use the habits that keep patients safe and lawsuits away.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/F2zj_M0QEI4",
     objectives: [
       "Define a tort and name the intentional torts",
@@ -483,6 +528,66 @@ export const module10Lessons: Lesson[] = [
             optionRationales: ["Injuries can show up later.", "Correct.", "That is unethical and may be unlawful.", "Incident reports are kept separately from the medical record under most office policies."],
           },
         ],
+      },
+      {
+        heading: "Consent and incident reports",
+        blocks: [
+          {
+            type: "table",
+            caption: "Types of consent",
+            columns: [
+              "Type",
+              "Means",
+              "Example"
+            ],
+            rows: [
+              [
+                "Implied",
+                "Shown by the patient's actions",
+                "Rolling up a sleeve for a blood pressure check"
+              ],
+              [
+                "Express",
+                "Stated out loud or in writing",
+                "Saying yes to a flu shot"
+              ],
+              [
+                "Informed",
+                "Agreement after the provider explains the procedure, its risks, benefits and alternatives, and answers questions",
+                "A signed consent form before a biopsy"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "The provider who performs a procedure is responsible for the informed consent conversation. A medical assistant may witness the patient's signature, which means confirming who signed, not that the patient understood. If the patient has questions or seems unsure, stop and get the provider."
+          },
+          {
+            type: "worked-example",
+            title: "A fall in the waiting room",
+            task: "A fictional patient, Henry Ross, trips on a floor mat in the waiting room. He says he is fine, but his wrist hurts.",
+            steps: [
+              {
+                move: "Make sure he is safe and tell the provider right away.",
+                why: "His care comes before any paperwork."
+              },
+              {
+                move: "Write an incident report with only facts: what you saw, where, when and what he said.",
+                why: "\"Patient tripped on the mat at the entrance\" is a fact. \"The mat was a hazard someone ignored\" is an opinion."
+              },
+              {
+                move: "Keep the incident report separate from his medical record, following office policy.",
+                why: "Incident reports are for the practice's risk management, not part of his chart."
+              },
+              {
+                move: "Document his care, such as the provider's exam, in his record.",
+                why: "The medical record covers the care he received."
+              }
+            ],
+            result: "Mr. Ross is cared for, and the practice has a factual record it can use to prevent the next fall.",
+            takeaway: "Report facts, not blame."
+          }
+        ]
       },
     ],
     challenge: [

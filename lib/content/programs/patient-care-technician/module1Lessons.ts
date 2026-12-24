@@ -156,7 +156,7 @@ export const module1Lessons: Lesson[] = [
     title: "Communication, Ethics, and Patient Rights",
     description:
       "Communicate with patients and the care team effectively, and understand the rights that govern how patients are treated.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/O-48yfj8WZw",
     objectives: [
       "Report observations to a nurse clearly and completely",
@@ -241,6 +241,71 @@ export const module1Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Reporting a change with SBAR",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "When you report a change to the nurse, a clear structure gets the message across fast. SBAR stands for Situation, Background, Assessment and Recommendation. For a PCT, the A is what you observed, not a diagnosis."
+          },
+          {
+            type: "table",
+            caption: "SBAR for a PCT",
+            columns: [
+              "Part",
+              "Say",
+              "Example"
+            ],
+            rows: [
+              [
+                "Situation",
+                "Who and what, in one sentence",
+                "\"Mr. Diaz in room 12 is more confused than at the start of the shift.\""
+              ],
+              [
+                "Background",
+                "What is relevant",
+                "\"He was alert and talking about his grandson at 7 AM.\""
+              ],
+              [
+                "Assessment (what you observed)",
+                "Your measurements and observations",
+                "\"He doesn't know where he is. His temperature is 101.2 and his pulse is 112.\""
+              ],
+              [
+                "Recommendation (request)",
+                "What you need",
+                "\"Can you come look at him now?\""
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A change at 2 PM",
+            task: "A fictional patient, Alma Reyes, who walked to the bathroom this morning now says she is too dizzy to sit up.",
+            steps: [
+              {
+                move: "Make sure she is safe: bed low, call light in reach, side rails per policy.",
+                why: "Safety first, then the report."
+              },
+              {
+                move: "Take her vital signs.",
+                why: "Numbers make the report actionable."
+              },
+              {
+                move: "Find her nurse and give an SBAR report right away.",
+                why: "A change in level of function is reported now, not at handoff."
+              },
+              {
+                move: "Document what you observed, the vitals and the time you told the nurse.",
+                why: "The record shows the change and that it was reported."
+              }
+            ],
+            result: "The nurse has the facts within minutes, and the record shows when.",
+            takeaway: "Report changes right away, with numbers, and say what you need."
+          }
+        ]
       },
     ],
     challenge: [

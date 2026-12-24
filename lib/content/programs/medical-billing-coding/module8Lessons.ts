@@ -6,7 +6,7 @@ export const module8Lessons: Lesson[] = [
     title: "HIPAA for Billing and Coding",
     description:
       "Understand the privacy and security obligations that govern everything a billing professional touches.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/I9uknEZradk",
     objectives: [
       "Identify what counts as protected health information",
@@ -89,6 +89,93 @@ export const module8Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Verifying callers and the Security Rule",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Billing staff take calls from patients, family members, payers and attorneys. Before you discuss an account, confirm who you are talking to and whether they are allowed to receive the information."
+          },
+          {
+            type: "table",
+            caption: "Before you discuss an account",
+            columns: [
+              "Caller",
+              "Verify",
+              "Then share"
+            ],
+            rows: [
+              [
+                "The patient",
+                "At least two identifiers, such as name and date of birth",
+                "Their own account information"
+              ],
+              [
+                "A family member",
+                "That the patient authorized them, or that another HIPAA basis applies",
+                "Only what the authorization covers"
+              ],
+              [
+                "A payer",
+                "The payer and the representative, often with a call-back to a known number",
+                "The minimum necessary for payment"
+              ],
+              [
+                "An attorney",
+                "A valid authorization signed by the patient, or a court order",
+                "Only what it covers; route to release of information"
+              ]
+            ]
+          },
+          {
+            type: "table",
+            caption: "The Security Rule's safeguards for electronic PHI",
+            columns: [
+              "Safeguard",
+              "Examples in a billing office"
+            ],
+            rows: [
+              [
+                "Administrative",
+                "Training, access limited by job role, and sanctions for violations"
+              ],
+              [
+                "Physical",
+                "Locked doors, screens turned away from the public, and secure disposal"
+              ],
+              [
+                "Technical",
+                "Unique logins, automatic logoff, encryption and audit logs"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A caller who says she is the patient's wife",
+            task: "A caller says she is the wife of a fictional patient, Robert King, and asks why his bill is so high.",
+            steps: [
+              {
+                move: "Check the account for an authorization naming her.",
+                why: "Marriage alone does not give someone access to another adult's PHI."
+              },
+              {
+                move: "If there is none, explain politely that you can discuss the account with Mr. King or with someone he authorizes.",
+                why: "You protect his privacy without being rude to her."
+              },
+              {
+                move: "Offer to send Mr. King an authorization form.",
+                why: "That solves the problem for future calls."
+              },
+              {
+                move: "Document the call.",
+                why: "A record shows the office followed its policy."
+              }
+            ],
+            result: "Mr. King's information is protected, and his wife knows how to get access.",
+            takeaway: "Verify first. Then share only what that person is allowed to receive."
+          }
+        ]
       },
     ],
     challenge: [

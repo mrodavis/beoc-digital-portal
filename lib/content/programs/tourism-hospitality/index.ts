@@ -10,7 +10,7 @@ const m1: Lesson[] = [
     title: "Guest Service Fundamentals",
     description:
       "What guests actually judge, why the recovery matters more than the mistake, and how to handle a complaint.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/AGUoEdDGnlw",
     objectives: [
       "Describe the moments that shape a guest's overall impression",
@@ -75,6 +75,66 @@ const m1: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Answering online reviews",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Online reviews are read by future guests, not just the guest who wrote them. A good reply to a bad review can earn more trust than the review loses. Many properties have the manager or a trained staff member reply."
+          },
+          {
+            type: "table",
+            caption: "Replying to a negative review",
+            columns: [
+              "Do",
+              "Avoid"
+            ],
+            rows: [
+              [
+                "Thank the guest and use their name if the site shows it",
+                "Copy-and-paste replies that do not mention the problem"
+              ],
+              [
+                "Apologize for the specific problem",
+                "Arguing about the facts in public"
+              ],
+              [
+                "Say what you are doing about it",
+                "Promising things the property cannot deliver"
+              ],
+              [
+                "Invite them to contact a named person directly",
+                "Sharing the guest's private details, such as room number or bill"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A review about a late check-in",
+            task: "A guest writes: \"Waited 40 minutes for our room after a long flight. Nobody seemed to care.\"",
+            steps: [
+              {
+                move: "Thank them for staying and for the feedback.",
+                why: "Opening with thanks sets a calm tone."
+              },
+              {
+                move: "Apologize for the wait, specifically: \"I'm sorry your room wasn't ready when you arrived.\"",
+                why: "A specific apology shows you read the review."
+              },
+              {
+                move: "Say what changed: \"We've adjusted how we schedule housekeeping on busy afternoons.\"",
+                why: "Future guests want to know it will not happen to them."
+              },
+              {
+                move: "Invite them back with a direct contact: \"Please email me at the address below so I can make it right.\"",
+                why: "Moving the conversation private protects the guest's information."
+              }
+            ],
+            result: "A short, specific, professional reply that future guests will read.",
+            takeaway: "Thank, apologize specifically, say what changed, and take it private."
+          }
+        ]
+      },
     ],
     challenge: [
       { type: "paragraph", text: "Recovery is a script you should have before you need it." },
@@ -95,7 +155,7 @@ const m1: Lesson[] = [
     title: "Front Desk and Reservations",
     description:
       "The operational core of a property: reservations, check-in, occupancy, and the money.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/LFH-yS23I04",
     objectives: [
       "Describe the guest cycle from reservation to departure",
@@ -172,6 +232,70 @@ const m1: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "When the hotel is oversold: walking a guest",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Hotels sometimes accept more reservations than they have rooms, expecting some cancellations and no-shows. When more guests arrive than there are rooms, the front desk has to send a guest to another hotel. This is called walking a guest, and how it is done decides whether the guest ever comes back."
+          },
+          {
+            type: "table",
+            caption: "Walking a guest well",
+            columns: [
+              "Step",
+              "Why"
+            ],
+            rows: [
+              [
+                "Decide early in the evening who to walk, following property policy",
+                "Choosing at 11 PM leaves fewer good options"
+              ],
+              [
+                "Book a comparable room at a nearby hotel before you tell the guest",
+                "The guest hears a solution, not a problem"
+              ],
+              [
+                "Apologize sincerely and explain plainly",
+                "Hiding the reason makes guests angrier"
+              ],
+              [
+                "Cover the costs the policy allows, often the first night and transportation",
+                "The guest should not pay for the hotel's overbooking"
+              ],
+              [
+                "Offer to bring them back the next day, and follow up",
+                "Bringing them back turns a bad night into a recovery"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "The last arrival on a full night",
+            task: "It is 9 PM at a fictional 100-room hotel that is full. Two guests with guaranteed reservations have not yet arrived.",
+            steps: [
+              {
+                move: "Call nearby comparable hotels and hold two rooms.",
+                why: "Holding rooms early protects your options."
+              },
+              {
+                move: "When the first guest arrives, apologize and explain that a room is ready for them at the hotel down the street, at no cost tonight.",
+                why: "Leading with the solution keeps the conversation calm."
+              },
+              {
+                move: "Arrange and pay for a taxi, and offer to move them back tomorrow.",
+                why: "Following policy fully shows the hotel takes responsibility."
+              },
+              {
+                move: "Note the walk in the guest's profile and tell the manager.",
+                why: "The next shift needs to welcome them back properly."
+              }
+            ],
+            result: "The guest has a room for the night, no extra cost, and a reason to come back.",
+            takeaway: "Solve it before you explain it."
+          }
+        ]
       },
     ],
     challenge: [

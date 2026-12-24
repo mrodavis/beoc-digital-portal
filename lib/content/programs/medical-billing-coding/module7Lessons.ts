@@ -151,7 +151,7 @@ export const module7Lessons: Lesson[] = [
     title: "Appeals and Accounts Receivable Follow-Up",
     description:
       "Write an appeal that succeeds, and manage accounts receivable so claims do not age into worthlessness.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/2pAtXF9qzP4",
     objectives: [
       "Write a structured appeal letter",
@@ -227,6 +227,66 @@ export const module7Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Calling the payer, and writing the appeal",
+        blocks: [
+          {
+            type: "table",
+            caption: "What to get on every payer call",
+            columns: [
+              "Ask for",
+              "Why"
+            ],
+            rows: [
+              [
+                "Claim status and the date it was received",
+                "Proves timely filing and shows where the claim is"
+              ],
+              [
+                "The denial reason, in plain words",
+                "The remittance code may not tell the whole story"
+              ],
+              [
+                "What is needed to resolve it",
+                "Records, a corrected claim or an appeal"
+              ],
+              [
+                "The appeal deadline and address",
+                "Deadlines and addresses differ by payer"
+              ],
+              [
+                "The representative's name and a call reference number",
+                "If the payer gives wrong information, the reference number is your proof"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "An appeal for medical necessity",
+            task: "A fictional payer denied an MRI for a patient, Diane Holt, as not medically necessary. Her chart shows six weeks of physical therapy that did not help, and the provider's note explains why the MRI was needed.",
+            steps: [
+              {
+                move: "Confirm the denial is the payer's decision, not a claim error.",
+                why: "If the claim was wrong, a corrected claim is the fix, not an appeal."
+              },
+              {
+                move: "Write a short letter: patient, claim number, date of service, the service, and what you are asking for.",
+                why: "The reviewer should know what the letter is about in the first lines."
+              },
+              {
+                move: "State why it was necessary, using the record: failed conservative treatment and the provider's findings.",
+                why: "Appeals win on evidence from the chart, not on opinion."
+              },
+              {
+                move: "Attach the provider's note and therapy records, send it before the deadline, and set a follow-up date.",
+                why: "An appeal with no follow-up can sit unanswered for months."
+              }
+            ],
+            result: "A focused appeal with evidence, filed on time, with a follow-up on the calendar.",
+            takeaway: "Ask for what you want, prove it with the record, and follow up."
+          }
+        ]
       },
     ],
     challenge: [

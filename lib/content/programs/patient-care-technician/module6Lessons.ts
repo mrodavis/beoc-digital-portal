@@ -168,7 +168,7 @@ export const module6Lessons: Lesson[] = [
     title: "End-of-Life Care and Professional Resilience",
     description:
       "Provide comfort-focused care with sensitivity, and sustain yourself in work that is emotionally demanding.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/O4JwNXUUb38",
     objectives: [
       "Provide comfort care at end of life",
@@ -250,6 +250,75 @@ export const module6Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Care after death, and caring for yourself",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "After a provider or nurse pronounces death, PCTs often help with postmortem care. It is the last care you give, and it is done with the same respect as all the others. Facility policy, and the family's cultural and religious wishes, come first."
+          },
+          {
+            type: "table",
+            caption: "Postmortem care basics",
+            columns: [
+              "Step",
+              "Why"
+            ],
+            rows: [
+              [
+                "Check with the nurse before removing tubes or lines",
+                "If the death may be reviewed by a medical examiner, equipment must stay in place"
+              ],
+              [
+                "Provide privacy and handle the body gently",
+                "Dignity does not end at death"
+              ],
+              [
+                "Clean the body and position it on the back, with the head slightly raised",
+                "It prepares the body for the family and for transport"
+              ],
+              [
+                "Ask about religious or cultural practices",
+                "Some families want to wash or stay with the body themselves"
+              ],
+              [
+                "Inventory belongings and attach identification as policy requires",
+                "Families must receive everything, and the body must be correctly identified"
+              ]
+            ]
+          },
+          {
+            type: "table",
+            caption: "Protecting your own resilience",
+            columns: [
+              "Practice",
+              "Example"
+            ],
+            rows: [
+              [
+                "Pause after a death",
+                "Take a moment before your next patient"
+              ],
+              [
+                "Talk about it",
+                "With a coworker, supervisor or employee assistance program"
+              ],
+              [
+                "Keep routines outside work",
+                "Sleep, meals, exercise and time with people you care about"
+              ],
+              [
+                "Know the warning signs",
+                "Numbness, dreading shifts and irritability mean it is time to ask for support"
+              ]
+            ]
+          },
+          {
+            type: "tip",
+            text: "Grief after a patient dies is normal, even after a short time caring for them. Feeling it does not mean you are not suited for the work."
+          }
+        ]
       },
     ],
     challenge: [
