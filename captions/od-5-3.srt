@@ -1,0 +1,131 @@
+1
+00:00:00,500 --> 00:00:04,545
+In this lesson, you'll back up your
+Desktop, Documents, and Pictures
+
+2
+00:00:04,545 --> 00:00:07,817
+folders to OneDrive, so they survive a
+broken computer.
+
+3
+00:00:09,017 --> 00:00:13,263
+When the old check-in computer died,
+everything on its desktop died with it.
+
+4
+00:00:13,543 --> 00:00:18,300
+The lunch order form, the holiday signup
+sheet, and a dozen screenshots were gone.
+
+5
+00:00:18,580 --> 00:00:21,972
+Now you're setting up the replacement, so
+that never happens again.
+
+6
+00:00:23,172 --> 00:00:26,440
+Folder backup makes your PC's Desktop,
+Documents,
+
+7
+00:00:26,440 --> 00:00:28,975
+and Pictures folders part of OneDrive.
+
+8
+00:00:29,255 --> 00:00:31,836
+IT departments may call it Known Folder
+Move.
+
+9
+00:00:32,116 --> 00:00:35,590
+Files in those folders get backed up, open
+on your other
+
+10
+00:00:35,590 --> 00:00:38,879
+devices, and get version history and the
+Recycle bin.
+
+11
+00:00:39,159 --> 00:00:42,024
+You keep working exactly where you always
+did.
+
+12
+00:00:42,024 --> 00:00:44,577
+The desktop simply lives in OneDrive now.
+
+13
+00:00:45,777 --> 00:00:49,212
+Select the cloud icon, then Help and
+Settings, then Settings.
+
+14
+00:00:49,492 --> 00:00:52,500
+On the Sync and backup tab, select Manage
+backup.
+
+15
+00:00:52,780 --> 00:00:57,601
+Turn on the toggle for each folder marked
+Not backed up, then select Save changes.
+
+16
+00:00:57,881 --> 00:01:01,157
+To stop backing up a folder later, turn
+its toggle off,
+
+17
+00:01:01,157 --> 00:01:03,897
+and OneDrive asks where the files should
+stay.
+
+18
+00:01:05,097 --> 00:01:10,217
+On work computers, IT often turns folder
+backup on for everyone, or blocks it.
+
+19
+00:01:10,497 --> 00:01:13,577
+If Manage backup is grayed out, or the
+folders already
+
+20
+00:01:13,577 --> 00:01:16,428
+say Backed up, that's your organization's
+setting.
+
+21
+00:01:16,708 --> 00:01:21,654
+And backing up the desktop doesn't make it
+the right place for patient information.
+
+22
+00:01:21,654 --> 00:01:25,348
+Patient files still belong in your
+office's approved location.
+
+23
+00:01:26,548 --> 00:01:27,508
+Let's recap.
+
+24
+00:01:27,788 --> 00:01:31,905
+Files on a desktop are lost with the
+computer unless they're backed up.
+
+25
+00:01:32,185 --> 00:01:35,721
+Folder backup puts your Desktop,
+Documents, and Pictures
+
+26
+00:01:35,721 --> 00:01:38,436
+in OneDrive, and Manage backup turns it
+on.
+
+27
+00:01:38,716 --> 00:01:42,897
+Next, you'll see how OneDrive works with
+Teams, Outlook, and Office.

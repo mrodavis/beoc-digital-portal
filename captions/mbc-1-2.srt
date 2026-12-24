@@ -1,0 +1,125 @@
+1
+00:00:00,500 --> 00:00:05,199
+In this lesson, you'll follow the money
+through a medical practice and learn where
+
+2
+00:00:05,199 --> 00:00:09,268
+revenue really leaks, which is usually
+much earlier than people expect.
+
+3
+00:00:10,468 --> 00:00:13,825
+Last quarter, Lakeside billed eight
+hundred forty thousand
+
+4
+00:00:13,825 --> 00:00:16,719
+dollars and collected six hundred eleven
+thousand.
+
+5
+00:00:16,999 --> 00:00:20,519
+The gap isn't one big problem. It's
+hundreds of small ones.
+
+6
+00:00:20,799 --> 00:00:24,754
+Claims denied for eligibility, claims paid
+too little, balances
+
+7
+00:00:24,754 --> 00:00:28,521
+never collected, and claims that missed
+the filing deadline.
+
+8
+00:00:29,721 --> 00:00:31,876
+The revenue cycle has three phases.
+
+9
+00:00:32,156 --> 00:00:35,087
+The front end covers scheduling,
+registration,
+
+10
+00:00:35,087 --> 00:00:37,063
+eligibility, and authorization.
+
+11
+00:00:37,343 --> 00:00:41,652
+The middle covers documentation, coding,
+and capturing every charge.
+
+12
+00:00:41,932 --> 00:00:46,305
+And the back end covers claims, payments,
+denials, and patient collections.
+
+13
+00:00:46,585 --> 00:00:50,147
+Here's the key insight: most money is lost
+at the front end,
+
+14
+00:00:50,147 --> 00:00:53,412
+but you only see the loss weeks later, at
+the back end.
+
+15
+00:00:54,612 --> 00:00:57,449
+A practice's billing health shows up in a
+few numbers.
+
+16
+00:00:57,729 --> 00:01:01,389
+The clean claim rate, days in A/R, the
+share of A/R older than
+
+17
+00:01:01,389 --> 00:01:04,812
+ninety days, the denial rate, and the net
+collection rate.
+
+18
+00:01:05,092 --> 00:01:10,363
+Benchmarks vary by specialty and payer, so
+watch the trend. A denial rate climbing
+
+19
+00:01:10,363 --> 00:01:14,863
+quarter after quarter is worth
+investigating, whatever the average is.
+
+20
+00:01:16,063 --> 00:01:19,604
+Last month, Lakeside sent twelve hundred
+claims, and one hundred
+
+21
+00:01:19,604 --> 00:01:22,868
+thirty-eight were denied. That's eleven
+and a half percent.
+
+22
+00:01:23,148 --> 00:01:24,705
+Sort the reasons by phase.
+
+23
+00:01:24,985 --> 00:01:29,318
+Eligibility, missing authorizations, and
+missing information add up to one
+
+24
+00:01:29,318 --> 00:01:33,241
+hundred twelve. That's over eighty
+percent, all from the front end.
+
+25
+00:01:33,521 --> 00:01:36,363
+Only twelve are coding errors. So the fix
+starts
+
+26
+00:01:36,363 --> 00:01:38,791
+at the front desk, not in a coding class.

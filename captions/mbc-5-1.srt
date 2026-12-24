@@ -1,0 +1,123 @@
+1
+00:00:00,500 --> 00:00:04,899
+In this lesson, you'll learn the front-end
+checks that prevent most denials,
+
+2
+00:00:04,899 --> 00:00:09,183
+and the difference between coverage,
+authorization, and medical necessity.
+
+3
+00:00:10,383 --> 00:00:14,404
+Eligibility verification confirms the
+patient's coverage is active
+
+4
+00:00:14,404 --> 00:00:17,999
+on the date of service and that the
+practice is in network.
+
+5
+00:00:18,279 --> 00:00:21,223
+It takes seconds through a payer portal or
+clearinghouse.
+
+6
+00:00:21,503 --> 00:00:24,668
+Do it twice: when the visit is scheduled,
+and again at
+
+7
+00:00:24,668 --> 00:00:27,540
+check-in, because coverage can change in
+between.
+
+8
+00:00:28,740 --> 00:00:31,279
+Three things get confused, and they're
+different.
+
+9
+00:00:31,559 --> 00:00:35,580
+Coverage means the plan includes the
+benefit. Authorization means
+
+10
+00:00:35,580 --> 00:00:38,983
+the payer approved this specific service
+ahead of time.
+
+11
+00:00:39,263 --> 00:00:42,232
+Medical necessity means the record shows
+the service
+
+12
+00:00:42,232 --> 00:00:44,745
+was appropriate for the patient's
+condition.
+
+13
+00:00:45,025 --> 00:00:47,909
+A service can be covered and authorized,
+and still be
+
+14
+00:00:47,909 --> 00:00:50,465
+denied if the documentation doesn't
+support it.
+
+15
+00:00:51,665 --> 00:00:55,167
+If you expect Medicare won't consider a
+service reasonable
+
+16
+00:00:55,167 --> 00:00:58,428
+and necessary, find out before the
+service, not after.
+
+17
+00:00:58,708 --> 00:01:02,698
+Give the patient an Advance Beneficiary
+Notice, the ABN, which
+
+18
+00:01:02,698 --> 00:01:06,431
+explains Medicare may not pay and they may
+be responsible.
+
+19
+00:01:06,711 --> 00:01:10,110
+The patient reads it, chooses an option,
+and signs. Without
+
+20
+00:01:10,110 --> 00:01:12,876
+it, the practice usually can't bill the
+patient.
+
+21
+00:01:14,076 --> 00:01:16,871
+An eligibility check isn't a promise of
+payment.
+
+22
+00:01:17,151 --> 00:01:20,147
+A claim can still be denied for medical
+necessity, or
+
+23
+00:01:20,147 --> 00:01:22,804
+the payment can go to the patient's
+deductible.
+
+24
+00:01:23,084 --> 00:01:25,465
+So don't tell a patient their insurance
+will
+
+25
+00:01:25,465 --> 00:01:27,521
+cover it. Tell them what you verified.

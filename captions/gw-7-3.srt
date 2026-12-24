@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:03,759
+In this lesson, you'll share a calendar at
+the right permission
+
+2
+00:00:03,759 --> 00:00:06,708
+level, and set up a page where people book
+time with you.
+
+3
+00:00:07,908 --> 00:00:11,789
+Share a calendar with specific people at
+the level they need:
+
+4
+00:00:11,789 --> 00:00:15,033
+free and busy only, event details, or make
+changes.
+
+5
+00:00:15,313 --> 00:00:19,687
+Never make a calendar public if it holds
+names, addresses or phone numbers.
+
+6
+00:00:20,887 --> 00:00:24,404
+An appointment schedule lets people book
+open times on a
+
+7
+00:00:24,404 --> 00:00:27,671
+booking page, so nobody has to email back
+and forth.
+
+8
+00:00:27,951 --> 00:00:31,573
+Give it a title people understand, like
+Tenant office hours.
+
+9
+00:00:31,573 --> 00:00:34,351
+Anyone with the link can see the booking
+page.

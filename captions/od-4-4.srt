@@ -1,0 +1,179 @@
+1
+00:00:00,500 --> 00:00:04,752
+In this lesson, you'll protect your
+OneDrive account, spot fake sharing
+
+2
+00:00:04,752 --> 00:00:08,585
+emails, and use Personal Vault for your
+own sensitive documents.
+
+3
+00:00:09,785 --> 00:00:12,132
+Your account is the key to every file in
+it.
+
+4
+00:00:12,412 --> 00:00:16,084
+Turn on multifactor authentication, so a
+stolen password
+
+5
+00:00:16,084 --> 00:00:19,559
+alone isn't enough. Work accounts usually
+require it.
+
+6
+00:00:19,839 --> 00:00:22,651
+Use a strong, unique password for each
+account,
+
+7
+00:00:22,651 --> 00:00:24,745
+and never reuse your work password.
+
+8
+00:00:25,025 --> 00:00:28,362
+Sign out on shared computers, and never
+give anyone your
+
+9
+00:00:28,362 --> 00:00:31,639
+password. If a coworker needs one file,
+share the file.
+
+10
+00:00:32,839 --> 00:00:36,011
+Attackers copy the look of real sharing
+emails to trick
+
+11
+00:00:36,011 --> 00:00:39,068
+you into typing your password on a fake
+sign-in page.
+
+12
+00:00:39,348 --> 00:00:43,381
+Picture an email saying your office
+manager shared a payroll file,
+
+13
+00:00:43,381 --> 00:00:46,985
+from an address that isn't your
+organization's real domain.
+
+14
+00:00:47,265 --> 00:00:50,566
+Check the sender, ask whether you expected
+the file, and point
+
+15
+00:00:50,566 --> 00:00:53,601
+to the link without clicking to see where
+it really goes.
+
+16
+00:00:53,881 --> 00:00:58,101
+The safest check skips the email entirely:
+open OneDrive yourself
+
+17
+00:00:58,101 --> 00:01:01,476
+and look in Shared. If the file is real,
+it's there.
+
+18
+00:01:02,676 --> 00:01:05,676
+Personal Vault is a protected folder in a
+personal
+
+19
+00:01:05,676 --> 00:01:08,436
+OneDrive. It isn't available in work
+accounts.
+
+20
+00:01:08,716 --> 00:01:11,811
+To open it, you verify your identity
+again, with
+
+21
+00:01:11,811 --> 00:01:14,519
+a code or the Microsoft Authenticator app.
+
+22
+00:01:14,799 --> 00:01:17,518
+It locks itself after 20 minutes on the
+web, and
+
+23
+00:01:17,518 --> 00:01:20,068
+after 3 minutes in the mobile app by
+default.
+
+24
+00:01:20,348 --> 00:01:25,105
+Without a Microsoft 365 subscription it
+holds up to three files.
+
+25
+00:01:25,385 --> 00:01:30,413
+Use it for your own sensitive documents,
+like a copy of your ID or insurance
+
+26
+00:01:30,413 --> 00:01:34,580
+card. It's never a place for work files or
+patient information.
+
+27
+00:01:35,780 --> 00:01:38,652
+If you scan documents with your phone,
+note that
+
+28
+00:01:38,652 --> 00:01:41,284
+the old Microsoft Lens app has been
+retired.
+
+29
+00:01:41,564 --> 00:01:44,612
+Use the scanner built into the OneDrive
+app instead.
+
+30
+00:01:44,612 --> 00:01:47,367
+Tap the plus button and choose the scan
+option.
+
+31
+00:01:47,647 --> 00:01:50,987
+Save the scan to a OneDrive folder, or in
+a personal
+
+32
+00:01:50,987 --> 00:01:53,492
+OneDrive, straight into Personal Vault.
+
+33
+00:01:54,692 --> 00:01:55,652
+Let's recap.
+
+34
+00:01:55,932 --> 00:01:59,772
+Turn on multifactor authentication and
+keep your passwords unique.
+
+35
+00:02:00,052 --> 00:02:03,743
+Check a suspicious sharing email by
+opening OneDrive yourself.
+
+36
+00:02:04,023 --> 00:02:08,332
+And keep your own sensitive documents in
+Personal Vault, never work files.
+
+37
+00:02:08,612 --> 00:02:11,129
+Next, you'll sync OneDrive with your PC.

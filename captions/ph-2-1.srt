@@ -1,0 +1,86 @@
+1
+00:00:00,500 --> 00:00:04,401
+In this lesson, you'll learn the
+calculations a pharmacy uses every
+
+2
+00:00:04,401 --> 00:00:07,604
+day, starting with days supply, the one
+you'll do most.
+
+3
+00:00:08,804 --> 00:00:13,348
+Days supply is the total quantity divided
+by the amount taken per day.
+
+4
+00:00:13,628 --> 00:00:16,863
+The math is simple. The errors come from
+misreading the
+
+5
+00:00:16,863 --> 00:00:19,921
+sig. Two tablets twice a day is four a
+day, not two.
+
+6
+00:00:20,201 --> 00:00:23,279
+A wrong days supply rejects the claim, or
+worse, a
+
+7
+00:00:23,279 --> 00:00:26,111
+patient runs out early and can't get a
+refill.
+
+8
+00:00:27,311 --> 00:00:31,541
+Amoxicillin suspension is two fifty
+milligrams per five milliliters.
+
+9
+00:00:31,541 --> 00:00:35,212
+The dose is five hundred milligrams, three
+times a day, and
+
+10
+00:00:35,212 --> 00:00:37,700
+three hundred milliliters are dispensed.
+
+11
+00:00:37,980 --> 00:00:40,494
+First convert the dose to milliliters:
+five
+
+12
+00:00:40,494 --> 00:00:42,716
+hundred milligrams is ten milliliters.
+
+13
+00:00:42,996 --> 00:00:46,128
+Ten milliliters three times a day is
+thirty a day.
+
+14
+00:00:46,128 --> 00:00:48,884
+Three hundred divided by thirty is ten
+days.
+
+15
+00:00:50,084 --> 00:00:52,697
+A percent strength in weight per volume
+always
+
+16
+00:00:52,697 --> 00:00:54,969
+means grams per one hundred milliliters.
+
+17
+00:00:55,249 --> 00:00:58,704
+So to get milligrams per milliliter,
+multiply the percent
+
+18
+00:00:58,704 --> 00:01:02,097
+by ten. Two percent is twenty milligrams
+per milliliter.

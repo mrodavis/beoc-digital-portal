@@ -1,0 +1,224 @@
+1
+00:00:00,500 --> 00:00:04,834
+In this lesson, you'll sign in to OneDrive
+on the web and learn its layout,
+
+2
+00:00:04,834 --> 00:00:08,244
+so you can find any file in a few seconds,
+on any computer.
+
+3
+00:00:09,444 --> 00:00:13,199
+You're covering the check-in window at
+Lakeside Medical Associates.
+
+4
+00:00:13,479 --> 00:00:16,551
+A patient is waiting while you look for
+the Office Phone List.
+
+5
+00:00:16,831 --> 00:00:20,905
+You know it's in OneDrive somewhere, but
+you're on a computer you've never used.
+
+6
+00:00:21,185 --> 00:00:24,599
+Knowing the layout is what turns that
+search into a few seconds.
+
+7
+00:00:25,799 --> 00:00:30,236
+To sign in, go to onedrive.com and use
+your work or school account.
+
+8
+00:00:30,516 --> 00:00:34,622
+Or go to microsoft365.com, open the app
+launcher, the
+
+9
+00:00:34,622 --> 00:00:38,495
+grid of dots at the top left, and choose
+OneDrive.
+
+10
+00:00:38,775 --> 00:00:42,231
+On a shared or public computer, always
+sign out when you finish.
+
+11
+00:00:42,511 --> 00:00:45,421
+Select your picture or initials at the top
+right,
+
+12
+00:00:45,421 --> 00:00:47,737
+choose Sign out, and close the browser.
+
+13
+00:00:48,017 --> 00:00:51,687
+Closing only the tab can leave you signed
+in for the next person.
+
+14
+00:00:52,887 --> 00:00:55,923
+Across the top is the header, with the app
+launcher, the
+
+15
+00:00:55,923 --> 00:00:58,796
+search box, Settings, Help, and your
+account picture.
+
+16
+00:00:59,076 --> 00:01:02,370
+The Create or upload button makes new
+folders and Office
+
+17
+00:01:02,370 --> 00:01:04,900
+files, or uploads files from your
+computer.
+
+18
+00:01:05,180 --> 00:01:09,555
+Microsoft is moving that button to the
+right side of the page in some accounts,
+
+19
+00:01:09,555 --> 00:01:13,265
+so if it isn't on the left, look at the
+top right of the file list.
+
+20
+00:01:13,545 --> 00:01:16,807
+The command bar shows commands for
+whatever you select,
+
+21
+00:01:16,807 --> 00:01:19,476
+like Share, Copy link, Download, and Move
+to.
+
+22
+00:01:19,756 --> 00:01:23,035
+And the details pane, opened with the
+information button,
+
+23
+00:01:23,035 --> 00:01:26,199
+shows who has access to a file and who
+changed it last.
+
+24
+00:01:27,399 --> 00:01:29,297
+The left pane is how you move around.
+
+25
+00:01:29,577 --> 00:01:33,317
+Home lists files you opened or edited
+recently, with
+
+26
+00:01:33,317 --> 00:01:36,553
+filters for Word, Excel, PowerPoint, and
+PDF.
+
+27
+00:01:36,833 --> 00:01:38,775
+My files is your own OneDrive.
+
+28
+00:01:39,055 --> 00:01:42,767
+Shared shows files other people shared
+with you, and files you shared.
+
+29
+00:01:43,047 --> 00:01:46,865
+The Recycle bin holds files you deleted,
+so you can bring them back.
+
+30
+00:01:47,145 --> 00:01:50,303
+And Quick access lists the team libraries
+you use most.
+
+31
+00:01:51,503 --> 00:01:53,721
+Here's how to find the phone list in a
+hurry.
+
+32
+00:01:54,001 --> 00:01:57,031
+Type phone in the search box at the top
+and press Enter.
+
+33
+00:01:57,311 --> 00:02:00,056
+Search looks through your OneDrive and the
+files shared
+
+34
+00:02:00,056 --> 00:02:02,601
+with you, so you don't need to remember
+the folder.
+
+35
+00:02:02,881 --> 00:02:05,527
+Click the row for Office Phone List, not
+the name.
+
+36
+00:02:05,807 --> 00:02:09,101
+Selecting the row picks the file without
+opening it, so
+
+37
+00:02:09,101 --> 00:02:12,335
+the command bar and details pane show its
+information.
+
+38
+00:02:12,615 --> 00:02:15,473
+Open the details pane to check who changed
+it last.
+
+39
+00:02:15,753 --> 00:02:19,017
+Then select the name to open it, knowing
+it's the right file.
+
+40
+00:02:20,217 --> 00:02:21,177
+Let's recap.
+
+41
+00:02:21,457 --> 00:02:24,397
+Sign in at onedrive.com with your work
+account,
+
+42
+00:02:24,397 --> 00:02:26,961
+and always sign out on a shared computer.
+
+43
+00:02:27,241 --> 00:02:29,631
+Use search instead of clicking through
+folders.
+
+44
+00:02:29,911 --> 00:02:32,967
+Select a file's row before you open it,
+and check the
+
+45
+00:02:32,967 --> 00:02:35,735
+details pane to make sure it's the current
+copy.
+
+46
+00:02:36,015 --> 00:02:40,303
+Next, you'll learn the difference between
+your work OneDrive and a personal one.

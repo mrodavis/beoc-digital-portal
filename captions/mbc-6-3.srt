@@ -1,0 +1,91 @@
+1
+00:00:00,500 --> 00:00:04,716
+In this lesson, you'll trace one visit
+through the revenue cycle, tell a
+
+2
+00:00:04,716 --> 00:00:08,756
+rejected claim from a denied one, and read
+a remittance line by line.
+
+3
+00:00:09,956 --> 00:00:14,122
+A patient calls holding a paper that says,
+this is
+
+4
+00:00:14,122 --> 00:00:17,871
+not a bill. It shows $450 billed and $0
+paid.
+
+5
+00:00:18,151 --> 00:00:20,689
+It's an explanation of benefits, which
+payers
+
+6
+00:00:20,689 --> 00:00:23,057
+send to patients after processing a claim.
+
+7
+00:00:23,337 --> 00:00:28,607
+Zero paid usually means the amount went to
+her deductible, or the claim was denied.
+
+8
+00:00:28,887 --> 00:00:31,464
+Tell her to wait for the statement from
+your office,
+
+9
+00:00:31,464 --> 00:00:33,793
+and look up the claim while she's on the
+phone.
+
+10
+00:00:34,993 --> 00:00:38,748
+A clean claim is complete and correct, so
+the payer can process it.
+
+11
+00:00:39,028 --> 00:00:42,350
+A rejected claim failed edits before
+processing,
+
+12
+00:00:42,350 --> 00:00:45,257
+like a bad member ID. Fix it and resubmit.
+
+13
+00:00:45,537 --> 00:00:48,577
+A denied claim was processed, and the
+payer refused
+
+14
+00:00:48,577 --> 00:00:51,020
+to pay. Correct it if you can, or appeal.
+
+15
+00:00:52,220 --> 00:00:59,111
+Billed $320, allowed $210. The $110
+difference is written off.
+
+16
+00:00:59,391 --> 00:01:05,535
+The patient's $60 deductible comes off the
+allowed amount first, leaving $150.
+
+17
+00:01:05,815 --> 00:01:12,748
+Twenty percent coinsurance on $150 is $30,
+so the plan pays $120.
+
+18
+00:01:13,028 --> 00:01:19,007
+The patient owes $60 plus $30, which is
+$90. Check it:
+
+19
+00:01:19,007 --> 00:01:24,100
+$120 plus $90 equals $210, the allowed
+amount.

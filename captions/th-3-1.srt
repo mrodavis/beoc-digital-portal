@@ -1,0 +1,62 @@
+1
+00:00:00,500 --> 00:00:04,694
+In this lesson, you'll read a room block,
+a cutoff date and an attrition
+
+2
+00:00:04,694 --> 00:00:07,839
+clause, and use a banquet event order to
+run an event.
+
+3
+00:00:09,039 --> 00:00:12,598
+A room block is rooms held for a group.
+After the cutoff
+
+4
+00:00:12,598 --> 00:00:15,268
+date, unbooked rooms go back to the hotel.
+
+5
+00:00:15,548 --> 00:00:17,847
+The attrition clause says how far below
+the
+
+6
+00:00:17,847 --> 00:00:19,985
+block the group can fall before it pays.
+
+7
+00:00:21,185 --> 00:00:24,661
+The group may fall sixteen room nights
+short, so it must use
+
+8
+00:00:24,661 --> 00:00:27,905
+sixty-four. It used fifty-six, eight short
+of the floor.
+
+9
+00:00:28,185 --> 00:00:32,077
+Eight times one forty-nine is one thousand
+one hundred ninety-two
+
+10
+00:00:32,077 --> 00:00:35,908
+dollars, under this example contract. Show
+the planner the math.
+
+11
+00:00:37,108 --> 00:00:40,865
+A banquet event order is the instruction
+sheet for one event.
+
+12
+00:00:40,865 --> 00:00:44,191
+The client signs it, and every department
+gets a copy.
+
+13
+00:00:44,471 --> 00:00:48,716
+If it isn't on the BEO, the kitchen and
+setup crew won't know about it.

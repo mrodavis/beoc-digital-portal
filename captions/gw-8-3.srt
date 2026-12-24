@@ -1,0 +1,43 @@
+1
+00:00:00,500 --> 00:00:03,656
+In this lesson, you'll combine Gmail,
+Chat, Drive,
+
+2
+00:00:03,656 --> 00:00:06,559
+Calendar and Meet to run a small team
+project.
+
+3
+00:00:07,759 --> 00:00:10,742
+Use email for formal messages and
+outsiders, Chat
+
+4
+00:00:10,742 --> 00:00:13,969
+for quick team talk, comments for feedback
+on a file,
+
+5
+00:00:13,969 --> 00:00:16,527
+and Meet when you need to decide together.
+
+6
+00:00:17,727 --> 00:00:21,112
+Reply so the person knows you're on it.
+Create a space, share
+
+7
+00:00:21,112 --> 00:00:23,999
+the plan, and schedule the kickoff with a
+Meet link.
+
+8
+00:00:24,279 --> 00:00:27,614
+If your account includes Gemini, check
+everything it writes.
+
+9
+00:00:27,614 --> 00:00:30,337
+You're responsible for the message, not
+the tool.

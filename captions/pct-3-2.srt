@@ -1,0 +1,72 @@
+1
+00:00:00,500 --> 00:00:05,110
+In this lesson, you'll place the leads for
+a twelve-lead EKG correctly,
+
+2
+00:00:05,110 --> 00:00:09,396
+fix common artifact, and run point-of-care
+tests within the rules.
+
+3
+00:00:10,596 --> 00:00:14,968
+Placing V1 and V2 one space too high is a
+common error, and it can
+
+4
+00:00:14,968 --> 00:00:18,809
+make a tracing suggest a problem the
+patient doesn't have.
+
+5
+00:00:19,089 --> 00:00:22,154
+Find the sternal angle and count down to
+the
+
+6
+00:00:22,154 --> 00:00:24,871
+fourth intercostal space for V1 and V2.
+
+7
+00:00:25,151 --> 00:00:30,847
+Then place V4, then V3 between them, then
+V5 and V6 level with V4.
+
+8
+00:00:32,047 --> 00:00:36,079
+A wandering baseline usually means
+movement or a loose electrode.
+
+9
+00:00:36,359 --> 00:00:39,910
+Fine fuzz comes from muscle tremor or a
+cold patient, and
+
+10
+00:00:39,910 --> 00:00:43,399
+a thick regular line comes from electrical
+interference.
+
+11
+00:00:44,599 --> 00:00:47,980
+Never describe or interpret a tracing to
+the patient. If
+
+12
+00:00:47,980 --> 00:00:50,999
+it looks alarming, get it to the nurse
+right away.
+
+13
+00:00:51,279 --> 00:00:54,774
+Point-of-care tests like glucose meters
+follow CLIA
+
+14
+00:00:54,774 --> 00:00:58,475
+rules. Follow the manufacturer's
+instructions exactly,
+
+15
+00:00:58,475 --> 00:01:00,943
+and run and record quality controls.

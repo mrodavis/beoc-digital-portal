@@ -1,0 +1,117 @@
+1
+00:00:00,500 --> 00:00:05,171
+In this lesson, you'll learn how payers
+decide what to pay, why one service pays
+
+2
+00:00:05,171 --> 00:00:09,609
+differently from plan to plan, and the
+contract terms that matter every day.
+
+3
+00:00:10,809 --> 00:00:16,014
+The same office visit code pays $186 from
+one payer,
+
+4
+00:00:16,014 --> 00:00:20,217
+$142 from another, and $109 from Medicaid.
+
+5
+00:00:20,497 --> 00:00:23,942
+Nothing about the visits was different.
+Three contracts set
+
+6
+00:00:23,942 --> 00:00:26,919
+three prices, and the practice agreed to
+all three.
+
+7
+00:00:27,199 --> 00:00:29,766
+Knowing where those prices come from lets
+you
+
+8
+00:00:29,766 --> 00:00:32,276
+tell a contracted rate from an
+underpayment.
+
+9
+00:00:33,476 --> 00:00:37,079
+A fee schedule lists what the payer allows
+for each code.
+
+10
+00:00:37,079 --> 00:00:40,239
+In-network providers accept it as payment
+in full.
+
+11
+00:00:40,519 --> 00:00:44,337
+Medicare builds its prices from relative
+value units for the
+
+12
+00:00:44,337 --> 00:00:48,473
+provider's work, practice expense, and
+malpractice risk, adjusted
+
+13
+00:00:48,473 --> 00:00:51,719
+for location and multiplied by a
+conversion factor.
+
+14
+00:00:51,999 --> 00:00:55,993
+Many commercial plans pay a percentage of
+Medicare, so Medicare's
+
+15
+00:00:55,993 --> 00:00:59,188
+yearly changes ripple through everyone
+else's rates.
+
+16
+00:01:00,388 --> 00:01:02,969
+A few contract terms affect billing every
+day.
+
+17
+00:01:03,249 --> 00:01:07,028
+The timely filing limit is the deadline
+for sending the claim.
+
+18
+00:01:07,028 --> 00:01:10,076
+The appeal window is how long you have to
+dispute.
+
+19
+00:01:10,356 --> 00:01:13,775
+Authorization rules say what needs
+approval first, and the
+
+20
+00:01:13,775 --> 00:01:17,076
+payment turnaround tells you when to start
+following up.
+
+21
+00:01:18,276 --> 00:01:20,345
+Timely filing limits are absolute.
+
+22
+00:01:20,625 --> 00:01:25,298
+Whether it's ninety days or a year, a
+claim sent after the deadline is denied,
+
+23
+00:01:25,298 --> 00:01:29,372
+and usually can't be appealed, because the
+delay was the practice's.
+
+24
+00:01:29,652 --> 00:01:32,681
+That's why old, unworked claims are so
+dangerous.

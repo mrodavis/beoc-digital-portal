@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:05,350
+In this lesson, you'll compose clear
+messages, choose To, Cc or Bcc,
+
+2
+00:00:05,350 --> 00:00:10,057
+reply the right way, and send files as
+attachments or Drive links.
+
+3
+00:00:11,257 --> 00:00:15,119
+Put people who need to act in To, and
+people who should know in Cc.
+
+4
+00:00:15,399 --> 00:00:19,645
+Tenant and client addresses are private.
+When you send one message
+
+5
+00:00:19,645 --> 00:00:23,441
+to many people, put them in Bcc and your
+own address in To.
+
+6
+00:00:24,641 --> 00:00:27,457
+Check who's on a message before you choose
+Reply all.
+
+7
+00:00:27,737 --> 00:00:31,087
+And right after you send, Undo appears for
+a few seconds.
+
+8
+00:00:31,087 --> 00:00:33,967
+Once it's gone, the message can't be
+pulled back.

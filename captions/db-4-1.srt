@@ -1,0 +1,188 @@
+1
+00:00:00,500 --> 00:00:04,365
+In this lesson, you'll build Access
+queries that find, filter,
+
+2
+00:00:04,365 --> 00:00:07,732
+and combine data, and save them to run
+again any time.
+
+3
+00:00:08,932 --> 00:00:13,519
+The billing manager needs a list of April
+appointments that haven't been billed yet.
+
+4
+00:00:13,799 --> 00:00:16,663
+Every month, she compares the Appointments
+table and
+
+5
+00:00:16,663 --> 00:00:19,196
+the Billing table by hand, and it takes
+hours.
+
+6
+00:00:19,476 --> 00:00:22,569
+That's a query problem, and a query solves
+it in minutes.
+
+7
+00:00:23,769 --> 00:00:27,759
+A query is a saved question that Access
+answers from your tables.
+
+8
+00:00:28,039 --> 00:00:30,834
+A select query returns the records that
+match,
+
+9
+00:00:30,834 --> 00:00:33,265
+like one provider's appointments in May.
+
+10
+00:00:33,545 --> 00:00:37,431
+A query can calculate values that aren't
+stored, like a balance
+
+11
+00:00:37,431 --> 00:00:40,329
+owed, and combine related tables in one
+result.
+
+12
+00:00:40,609 --> 00:00:43,781
+And a saved query always runs against the
+current data,
+
+13
+00:00:43,781 --> 00:00:46,433
+so this morning's new appointment is
+included.
+
+14
+00:00:47,633 --> 00:00:51,516
+On the Create tab, choose Query Design and
+add the tables you need.
+
+15
+00:00:51,796 --> 00:00:54,783
+Double-click fields to add them to the
+grid at the bottom.
+
+16
+00:00:55,063 --> 00:00:58,348
+Type your conditions in the Criteria row
+under a field.
+
+17
+00:00:58,628 --> 00:01:02,151
+Then select Run, the red exclamation mark.
+If the results
+
+18
+00:01:02,151 --> 00:01:05,241
+look wrong, switch back to Design View and
+adjust.
+
+19
+00:01:05,521 --> 00:01:09,553
+Building a little, checking, and adjusting
+is how experienced users work.
+
+20
+00:01:10,753 --> 00:01:12,780
+Criteria follow a few patterns.
+
+21
+00:01:13,060 --> 00:01:16,644
+Text goes in double quotes, and dates go
+between pound signs.
+
+22
+00:01:16,924 --> 00:01:19,944
+Between, followed by two dates, returns
+everything
+
+23
+00:01:19,944 --> 00:01:21,937
+in that range, like all of April.
+
+24
+00:01:22,217 --> 00:01:25,303
+Is Null finds blank fields, like
+appointments with
+
+25
+00:01:25,303 --> 00:01:27,956
+no bill, and Is Not Null finds filled
+ones.
+
+26
+00:01:28,236 --> 00:01:31,074
+Conditions on the same row must all be
+true.
+
+27
+00:01:31,074 --> 00:01:33,783
+Conditions in the Or row are alternatives.
+
+28
+00:01:34,983 --> 00:01:36,817
+Here's the billing manager's query.
+
+29
+00:01:37,097 --> 00:01:41,620
+Add the Appointments and Billing tables.
+Access joins them on their shared key.
+
+30
+00:01:41,900 --> 00:01:44,756
+Add the patient, the appointment date, and
+the billing
+
+31
+00:01:44,756 --> 00:01:46,977
+date, and limit the appointments to April.
+
+32
+00:01:47,257 --> 00:01:51,929
+Under the billing date, type Is Null, so
+only appointments with no bill come back.
+
+33
+00:01:52,209 --> 00:01:55,108
+Save it with a name that says what it
+does, so anyone
+
+34
+00:01:55,108 --> 00:01:57,351
+can double-click it to run it next month.
+
+35
+00:01:58,551 --> 00:01:59,511
+Let's recap.
+
+36
+00:01:59,791 --> 00:02:03,460
+A query is a saved question that always
+uses current data.
+
+37
+00:02:03,740 --> 00:02:06,979
+Use quotes for text, pound signs for
+dates, Between
+
+38
+00:02:06,979 --> 00:02:09,201
+for ranges, and Is Null for blanks.
+
+39
+00:02:09,481 --> 00:02:11,551
+And name every query for what it does.
+
+40
+00:02:11,831 --> 00:02:14,028
+Next, you'll build a data entry form.

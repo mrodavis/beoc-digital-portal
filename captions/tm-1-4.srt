@@ -1,0 +1,54 @@
+1
+00:00:00,500 --> 00:00:04,328
+In this lesson, you'll choose which Teams
+notifications reach you,
+
+2
+00:00:04,328 --> 00:00:07,924
+mute busy chats, and test your headset
+before your first call.
+
+3
+00:00:09,124 --> 00:00:12,132
+Banners interrupt you. The Activity feed
+waits for you.
+
+4
+00:00:12,412 --> 00:00:16,717
+Send the important things to both, like
+@mentions and chat messages, and
+
+5
+00:00:16,717 --> 00:00:20,903
+the nice-to-know things, like reactions,
+to the feed only, or nowhere.
+
+6
+00:00:22,103 --> 00:00:26,859
+Set these in Settings, Notifications and
+activity. To quiet one noisy chat,
+
+7
+00:00:26,859 --> 00:00:31,297
+like lunch orders, point to it and choose
+Mute. You can still read it.
+
+8
+00:00:32,497 --> 00:00:36,901
+Before your first call, open Settings,
+then Devices. Choose your headset
+
+9
+00:00:36,901 --> 00:00:40,753
+as the speaker and the microphone, and
+select Make a test call.
+
+10
+00:00:41,033 --> 00:00:43,873
+Fixing the wrong microphone takes ten
+seconds here,
+
+11
+00:00:43,873 --> 00:00:46,601
+and much longer in front of six people on
+a call.

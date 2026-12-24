@@ -1,0 +1,145 @@
+1
+00:00:00,500 --> 00:00:04,699
+In this lesson, you'll open OneDrive files
+in the Office desktop
+
+2
+00:00:04,699 --> 00:00:08,308
+apps, keep AutoSave on, and save new files
+to OneDrive.
+
+3
+00:00:09,508 --> 00:00:12,329
+You're finishing the check-in procedures,
+and you need
+
+4
+00:00:12,329 --> 00:00:15,097
+a feature that's only in the desktop
+version of Word.
+
+5
+00:00:15,377 --> 00:00:18,535
+Halfway through, you notice AutoSave in
+the corner is off.
+
+6
+00:00:18,815 --> 00:00:22,804
+If the computer restarts for an update,
+your last hour of work could be gone.
+
+7
+00:00:24,004 --> 00:00:26,841
+Selecting a file's name in OneDrive opens
+it in
+
+8
+00:00:26,841 --> 00:00:29,316
+the browser, which works on any computer.
+
+9
+00:00:29,596 --> 00:00:32,807
+For features only the desktop apps have,
+right-click
+
+10
+00:00:32,807 --> 00:00:35,463
+the file and choose Open, then Open in
+app.
+
+11
+00:00:35,743 --> 00:00:39,331
+Either way, it's the same file in
+OneDrive, so co-authors,
+
+12
+00:00:39,331 --> 00:00:41,929
+comments, and version history still apply.
+
+13
+00:00:43,129 --> 00:00:46,532
+AutoSave, in the top left corner of the
+desktop apps,
+
+14
+00:00:46,532 --> 00:00:49,679
+saves your changes to OneDrive every few
+seconds.
+
+15
+00:00:49,959 --> 00:00:53,611
+It's on by default for files stored in
+OneDrive or SharePoint,
+
+16
+00:00:53,611 --> 00:00:56,380
+and it's what lets co-authors see your
+changes.
+
+17
+00:00:56,660 --> 00:01:00,073
+Files saved only on your computer can't
+use AutoSave.
+
+18
+00:01:00,353 --> 00:01:04,320
+When it's on, Save As becomes Save a Copy,
+because the original is
+
+19
+00:01:04,320 --> 00:01:07,927
+already saving itself. Use it when you
+want a separate file.
+
+20
+00:01:09,127 --> 00:01:12,476
+For a new file, choose File, Save As, or
+press Control S.
+
+21
+00:01:12,756 --> 00:01:17,535
+Pick your organization's OneDrive, choose
+the folder, type a clear name, and save.
+
+22
+00:01:17,815 --> 00:01:22,572
+AutoSave turns on, and the title bar shows
+the file is saved to OneDrive.
+
+23
+00:01:22,852 --> 00:01:26,486
+Select the file name in the title bar any
+time to see where
+
+24
+00:01:26,486 --> 00:01:29,380
+it's saved, rename it, or open version
+history.
+
+25
+00:01:30,580 --> 00:01:31,540
+Let's recap.
+
+26
+00:01:31,820 --> 00:01:36,108
+Open files in the browser, or in the
+desktop app when you need its features.
+
+27
+00:01:36,388 --> 00:01:39,803
+Keep AutoSave on, save new files to
+OneDrive from the
+
+28
+00:01:39,803 --> 00:01:42,831
+start, and use Save a Copy for a separate
+file.
+
+29
+00:01:43,111 --> 00:01:46,057
+That's the end of the OneDrive course.
+Your files
+
+30
+00:01:46,057 --> 00:01:48,401
+are now safe, shared, and easy to find.

@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:04,681
+In this lesson, you'll separate artificial
+intelligence, machine learning
+
+2
+00:00:04,681 --> 00:00:07,945
+and large language models, and learn what
+they really do.
+
+3
+00:00:09,145 --> 00:00:13,616
+AI is the broad field. Machine learning
+learns patterns from data. A
+
+4
+00:00:13,616 --> 00:00:18,020
+large language model predicts likely next
+words, one after another.
+
+5
+00:00:18,300 --> 00:00:20,962
+A product marketed as AI powered could be
+any
+
+6
+00:00:20,962 --> 00:00:23,505
+of these, or rules someone wrote years
+ago.
+
+7
+00:00:24,705 --> 00:00:27,666
+A language model sounds fluent because the
+patterns it
+
+8
+00:00:27,666 --> 00:00:30,572
+learned are fluent, not because it checked
+the facts.
+
+9
+00:00:30,852 --> 00:00:34,254
+When it states a date or a policy with
+total confidence, that
+
+10
+00:00:34,254 --> 00:00:37,209
+confidence tells you nothing about whether
+it's true.

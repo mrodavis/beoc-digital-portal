@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:05,001
+In this lesson, you'll follow computing
+from room-sized machines to devices
+
+2
+00:00:05,001 --> 00:00:08,543
+on your wrist, and the trend that explains
+what comes next.
+
+3
+00:00:09,743 --> 00:00:13,045
+Computing keeps getting smaller, cheaper
+and more connected,
+
+4
+00:00:13,045 --> 00:00:16,292
+and each time it reaches people who
+couldn't use it before.
+
+5
+00:00:16,572 --> 00:00:20,219
+Today a workstation is largely a window
+onto services running
+
+6
+00:00:20,219 --> 00:00:23,806
+elsewhere. That's why you can lose a
+computer without losing
+
+7
+00:00:23,806 --> 00:00:26,556
+work, but losing the network stops
+everything.
+
+8
+00:00:27,756 --> 00:00:31,374
+Before adopting a new device, ask what
+specific problem
+
+9
+00:00:31,374 --> 00:00:34,860
+it solves. Staff miss alerts away from
+their desks is
+
+10
+00:00:34,860 --> 00:00:38,017
+a problem. Everyone has smartwatches now
+is not.

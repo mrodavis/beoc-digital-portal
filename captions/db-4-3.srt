@@ -1,0 +1,156 @@
+1
+00:00:00,500 --> 00:00:04,088
+In this lesson, you'll build an Access
+report that groups
+
+2
+00:00:04,088 --> 00:00:06,921
+and totals your data, and export it as a
+PDF.
+
+3
+00:00:08,121 --> 00:00:11,117
+Every month, the practice manager reviews
+appointments
+
+4
+00:00:11,117 --> 00:00:13,391
+grouped by provider at the staff meeting.
+
+5
+00:00:13,671 --> 00:00:17,831
+Right now, someone exports the data to
+Excel and formats it by hand.
+
+6
+00:00:18,111 --> 00:00:20,991
+An Access report does it once, and runs
+any time.
+
+7
+00:00:22,191 --> 00:00:24,281
+Reports are the output side of Access.
+
+8
+00:00:24,561 --> 00:00:28,401
+They're formatted for printing, with
+headers, footers, and page numbers.
+
+9
+00:00:28,681 --> 00:00:32,671
+They group and summarize, like each
+provider's appointments with a count.
+
+10
+00:00:32,951 --> 00:00:36,422
+They export to PDF in one click, and
+they're read-only,
+
+11
+00:00:36,422 --> 00:00:39,009
+so nobody can change data by viewing one.
+
+12
+00:00:40,209 --> 00:00:43,198
+On the Create tab, choose Report Wizard
+and pick
+
+13
+00:00:43,198 --> 00:00:45,564
+your source, a table or a saved query.
+
+14
+00:00:45,844 --> 00:00:50,047
+Choose only the fields readers need, and
+leave out internal ID fields.
+
+15
+00:00:50,327 --> 00:00:52,813
+Group by provider, so each provider
+becomes
+
+16
+00:00:52,813 --> 00:00:55,127
+a section with their appointments below.
+
+17
+00:00:55,407 --> 00:00:57,649
+Sort by appointment date within each
+group,
+
+18
+00:00:57,649 --> 00:00:59,631
+choose the Stepped layout, and finish.
+
+19
+00:01:00,831 --> 00:01:03,817
+In Design View, add a clear title and
+today's date.
+
+20
+00:01:04,097 --> 00:01:06,867
+Add a count to each provider's group
+footer, so the
+
+21
+00:01:06,867 --> 00:01:09,473
+report shows how many appointments each
+one had.
+
+22
+00:01:09,753 --> 00:01:13,099
+Then open Print Preview. Switch to
+landscape if columns
+
+23
+00:01:13,099 --> 00:01:15,897
+don't fit, and widen any field that's cut
+off.
+
+24
+00:01:16,177 --> 00:01:19,228
+Check the first page, the last page, and
+one in the middle.
+
+25
+00:01:20,428 --> 00:01:25,207
+To send it, open the External Data tab and
+choose PDF or XPS.
+
+26
+00:01:25,487 --> 00:01:29,455
+Save it in the shared folder with a
+descriptive name, and select Publish.
+
+27
+00:01:29,735 --> 00:01:32,676
+The PDF keeps the grouping, headers, and
+totals,
+
+28
+00:01:32,676 --> 00:01:35,004
+and anyone can open it without Access.
+
+29
+00:01:36,204 --> 00:01:37,164
+Let's recap.
+
+30
+00:01:37,444 --> 00:01:40,004
+Reports are read-only, print-ready
+summaries.
+
+31
+00:01:40,284 --> 00:01:43,876
+Group and sort with the wizard, add titles
+and counts
+
+32
+00:01:43,876 --> 00:01:46,791
+in Design View, preview, and export to
+PDF.
+
+33
+00:01:47,071 --> 00:01:50,313
+Next, you'll export data for people who
+don't use Access.

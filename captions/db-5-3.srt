@@ -1,0 +1,168 @@
+1
+00:00:00,500 --> 00:00:04,467
+In this lesson, you'll learn how long
+different medical office records
+
+2
+00:00:04,467 --> 00:00:07,753
+must be kept, and how to archive or
+destroy them properly.
+
+3
+00:00:08,953 --> 00:00:12,900
+The practice manager hands you a question
+from a compliance checklist.
+
+4
+00:00:13,180 --> 00:00:17,212
+How long must patient records be kept, and
+what happens to them afterward?
+
+5
+00:00:18,412 --> 00:00:23,447
+Records retention is the set of rules for
+how long each kind of record must be kept.
+
+6
+00:00:23,727 --> 00:00:28,441
+A medical chart, a billing record, and a
+vendor invoice each have their own period.
+
+7
+00:00:28,721 --> 00:00:31,601
+Destroying records too early creates legal
+risk.
+
+8
+00:00:31,881 --> 00:00:35,132
+But keeping everything forever creates
+risk too, because
+
+9
+00:00:35,132 --> 00:00:37,919
+more stored data means more exposed in a
+breach.
+
+10
+00:00:39,119 --> 00:00:41,969
+Here's a common misunderstanding: HIPAA
+doesn't
+
+11
+00:00:41,969 --> 00:00:44,516
+set how long medical records must be kept.
+
+12
+00:00:44,796 --> 00:00:47,921
+HIPAA requires keeping privacy policies,
+training
+
+13
+00:00:47,921 --> 00:00:50,727
+records, and other compliance
+documentation.
+
+14
+00:00:51,007 --> 00:00:54,633
+How long to keep medical records comes
+mainly from state law.
+
+15
+00:00:54,913 --> 00:00:57,407
+Medicare claims support must be kept at
+least
+
+16
+00:00:57,407 --> 00:00:59,457
+seven years from the date of service.
+
+17
+00:00:59,737 --> 00:01:02,894
+And records for minors are often kept
+until the patient
+
+18
+00:01:02,894 --> 00:01:05,305
+becomes an adult, plus several more years.
+
+19
+00:01:05,585 --> 00:01:07,505
+Always confirm your state's rules.
+
+20
+00:01:08,705 --> 00:01:12,375
+A common framework looks like this, though
+periods vary by state.
+
+21
+00:01:12,655 --> 00:01:16,452
+Adult medical records, seven to ten years
+after the last visit.
+
+22
+00:01:16,732 --> 00:01:20,401
+Billing and claims records, seven years
+from the date of service.
+
+23
+00:01:20,681 --> 00:01:24,372
+Employee records, often seven years after
+the person leaves.
+
+24
+00:01:24,652 --> 00:01:28,001
+And vendor contracts and invoices, seven
+years is common.
+
+25
+00:01:29,201 --> 00:01:31,786
+When a record reaches the end of its
+retention
+
+26
+00:01:31,786 --> 00:01:34,257
+period, you either archive it or destroy
+it.
+
+27
+00:01:34,537 --> 00:01:38,569
+Archiving keeps it, in secure storage that
+isn't used every day.
+
+28
+00:01:38,849 --> 00:01:42,787
+Destruction removes it permanently:
+cross-cut shredding for paper,
+
+29
+00:01:42,787 --> 00:01:46,487
+and permanent deletion for digital
+records, including backups.
+
+30
+00:01:46,767 --> 00:01:50,841
+Document every destruction: what, when,
+how, and who authorized it.
+
+31
+00:01:52,041 --> 00:01:53,001
+Let's recap.
+
+32
+00:01:53,281 --> 00:01:57,889
+Each kind of record has its own retention
+period, mostly set by state law.
+
+33
+00:01:58,169 --> 00:02:00,388
+Medicare claims need at least seven years.
+
+34
+00:02:00,668 --> 00:02:04,401
+And at the end, archive or destroy, and
+log every destruction.
+
+35
+00:02:04,681 --> 00:02:08,287
+Next, you'll put everything together into
+a data management plan.

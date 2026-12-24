@@ -1,0 +1,47 @@
+1
+00:00:00,500 --> 00:00:04,246
+In this lesson, you'll use Google Chat for
+direct messages
+
+2
+00:00:04,246 --> 00:00:07,604
+and team spaces, @mentions, and sharing
+Drive files.
+
+3
+00:00:08,804 --> 00:00:12,016
+A direct message is a private
+conversation. A space
+
+4
+00:00:12,016 --> 00:00:15,732
+keeps a project's conversation, files and
+members together,
+
+5
+00:00:15,732 --> 00:00:18,063
+and new members can read the history.
+
+6
+00:00:18,343 --> 00:00:21,180
+Type at and a name to get one person's
+attention.
+
+7
+00:00:22,380 --> 00:00:26,160
+Use Chat for quick, informal talk inside a
+team, and email
+
+8
+00:00:26,160 --> 00:00:29,484
+for formal messages and anyone outside the
+company.
+
+9
+00:00:29,764 --> 00:00:32,586
+Chat is still work communication. Keep
+tenants'
+
+10
+00:00:32,586 --> 00:00:34,628
+private information out of spaces.

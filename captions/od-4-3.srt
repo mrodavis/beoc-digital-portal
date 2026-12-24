@@ -1,0 +1,177 @@
+1
+00:00:00,500 --> 00:00:04,491
+In this lesson, you'll recognize a
+ransomware attack on your files,
+
+2
+00:00:04,491 --> 00:00:07,945
+report it the right way, and roll back
+many files at once.
+
+3
+00:00:09,145 --> 00:00:11,343
+You open OneDrive first thing in the
+morning.
+
+4
+00:00:11,623 --> 00:00:15,794
+Overnight, five front desk files were
+renamed to end in dot locked,
+
+5
+00:00:15,794 --> 00:00:19,217
+none of them open, and a new file is
+demanding payment.
+
+6
+00:00:19,497 --> 00:00:22,452
+IT confirms it: an infected home laptop
+synced
+
+7
+00:00:22,452 --> 00:00:25,343
+to a coworker's account reached shared
+files.
+
+8
+00:00:25,623 --> 00:00:29,655
+The laptop has been cleaned, and IT asks
+you to roll the files back.
+
+9
+00:00:30,855 --> 00:00:34,666
+Ransomware is malicious software that
+scrambles files so they
+
+10
+00:00:34,666 --> 00:00:37,852
+can't be opened, then demands money to
+unlock them.
+
+11
+00:00:38,132 --> 00:00:42,117
+The signs are files renamed with an
+unfamiliar extension, files
+
+12
+00:00:42,117 --> 00:00:45,343
+that won't open, and a new note asking for
+payment.
+
+13
+00:00:45,623 --> 00:00:49,591
+At work, report it first. Tell your
+supervisor and IT right away.
+
+14
+00:00:49,871 --> 00:00:52,452
+Don't pay anything, and don't try to fix
+it alone.
+
+15
+00:00:52,732 --> 00:00:55,972
+Infected devices must be cleaned before
+you restore,
+
+16
+00:00:55,972 --> 00:00:58,215
+or the files can be encrypted again.
+
+17
+00:00:59,415 --> 00:01:02,728
+Restore your OneDrive rolls back
+everything that changed
+
+18
+00:01:02,728 --> 00:01:05,687
+after a point you choose, within the last
+30 days.
+
+19
+00:01:05,967 --> 00:01:10,589
+In a work account, open Settings and
+choose Restore OneDrive. In
+
+20
+00:01:10,589 --> 00:01:14,777
+a personal account, it needs a Microsoft
+365 subscription.
+
+21
+00:01:15,057 --> 00:01:18,321
+Choose a preset like Yesterday, or a
+custom date and time.
+
+22
+00:01:18,601 --> 00:01:23,039
+Use the activity chart and feed to find
+the earliest bad change, and select it.
+
+23
+00:01:23,319 --> 00:01:25,239
+Then select Restore and confirm.
+
+24
+00:01:26,439 --> 00:01:27,612
+Here's what happens.
+
+25
+00:01:27,892 --> 00:01:30,705
+Files changed after the restore point go
+back to
+
+26
+00:01:30,705 --> 00:01:33,225
+how they were, and deleted files come
+back.
+
+27
+00:01:33,505 --> 00:01:36,342
+Files created after that point move to the
+Recycle
+
+28
+00:01:36,342 --> 00:01:38,497
+bin, where you can still restore them.
+
+29
+00:01:38,777 --> 00:01:42,638
+Every change after the restore point is
+undone, including good
+
+30
+00:01:42,638 --> 00:01:46,436
+work, so pick the earliest bad activity,
+not an earlier date.
+
+31
+00:01:46,716 --> 00:01:50,065
+And if you picked the wrong point, run
+Restore again to undo it.
+
+32
+00:01:51,265 --> 00:01:52,225
+Let's recap.
+
+33
+00:01:52,505 --> 00:01:56,153
+Strange file extensions and a ransom note
+mean ransomware.
+
+34
+00:01:56,433 --> 00:01:59,226
+Report it first, never pay, and make sure
+every
+
+35
+00:01:59,226 --> 00:02:01,425
+device is cleaned before you restore.
+
+36
+00:02:01,705 --> 00:02:04,756
+Then restore to the earliest bad change,
+not earlier.
+
+37
+00:02:05,036 --> 00:02:07,233
+Next, you'll protect your account itself.

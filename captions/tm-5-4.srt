@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,634
+In this lesson, you'll use live captions,
+tell captions from transcripts
+
+2
+00:00:04,634 --> 00:00:08,308
+and recordings, and send a follow-up that
+records the decisions.
+
+3
+00:00:09,508 --> 00:00:13,346
+Live captions show what people say as
+text, on your screen only.
+
+4
+00:00:13,346 --> 00:00:17,124
+Turn them on from More, then Captions.
+Teams doesn't save them.
+
+5
+00:00:17,404 --> 00:00:21,905
+Transcripts and recordings are saved, and
+everyone is notified when they start.
+
+6
+00:00:23,105 --> 00:00:27,343
+Capture decisions in Notes as they happen.
+Afterward, post the action
+
+7
+00:00:27,343 --> 00:00:31,212
+items in the meeting chat, where everyone
+invited can see them.
+
+8
+00:00:31,492 --> 00:00:34,994
+AI recaps need extra licenses, so you may
+not have them.
+
+9
+00:00:34,994 --> 00:00:37,871
+Notes and a written follow-up work
+everywhere.

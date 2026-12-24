@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:03,886
+In this lesson, you'll complete the final
+simulation, eight
+
+2
+00:00:03,886 --> 00:00:06,985
+tasks that bring together every skill from
+the course.
+
+3
+00:00:08,185 --> 00:00:11,554
+Don't rush. Read all eight tasks before
+you open a single
+
+4
+00:00:11,554 --> 00:00:14,095
+tool, and note which ones depend on
+others.
+
+5
+00:00:14,375 --> 00:00:17,503
+Then work in that order, and check each
+deliverable against
+
+6
+00:00:17,503 --> 00:00:19,836
+the standard from the module that taught
+it.
+
+7
+00:00:21,036 --> 00:00:25,631
+The capstone requires documented AI use
+for at least two tasks: the tool,
+
+8
+00:00:25,631 --> 00:00:29,911
+the exact prompt, and the edits you made
+before it became your work.

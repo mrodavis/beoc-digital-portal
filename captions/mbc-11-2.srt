@@ -1,0 +1,108 @@
+1
+00:00:00,500 --> 00:00:04,837
+In this lesson, you'll review when PHI can
+be released, what to do after
+
+2
+00:00:04,837 --> 00:00:08,692
+a breach, and which federal law covers
+which kind of misconduct.
+
+3
+00:00:09,892 --> 00:00:12,742
+Treatment, payment and health care
+operations don't
+
+4
+00:00:12,742 --> 00:00:15,033
+need the patient's written authorization.
+
+5
+00:00:15,313 --> 00:00:18,608
+Almost anything else does: an employer, a
+life insurance
+
+6
+00:00:18,608 --> 00:00:21,137
+company, or a lawyer without a court
+order.
+
+7
+00:00:21,417 --> 00:00:24,884
+And the minimum necessary rule limits what
+you share, except
+
+8
+00:00:24,884 --> 00:00:27,945
+for treatment and disclosures to the
+patient herself.
+
+9
+00:00:29,145 --> 00:00:32,957
+Every breach of unsecured PHI means
+notifying the people
+
+10
+00:00:32,957 --> 00:00:36,633
+affected, no later than 60 days after it's
+discovered.
+
+11
+00:00:36,913 --> 00:00:40,538
+When more than 500 residents of a state
+are affected,
+
+12
+00:00:40,538 --> 00:00:43,889
+HHS and the media in that state are
+notified too.
+
+13
+00:00:45,089 --> 00:00:48,127
+The False Claims Act covers knowingly
+false claims, and
+
+14
+00:00:48,127 --> 00:00:50,999
+lets a whistleblower sue on the
+government's behalf.
+
+15
+00:00:51,279 --> 00:00:55,055
+The Anti-Kickback Statute covers paying or
+accepting anything
+
+16
+00:00:55,055 --> 00:00:58,212
+of value for referrals of federal program
+business.
+
+17
+00:00:58,492 --> 00:01:03,013
+The Stark Law covers physicians referring
+Medicare patients to businesses
+
+18
+00:01:03,013 --> 00:01:06,791
+they have a financial relationship with,
+even without intent.
+
+19
+00:01:07,991 --> 00:01:11,679
+An Advance Beneficiary Notice goes to an
+Original Medicare
+
+20
+00:01:11,679 --> 00:01:14,732
+patient before a service Medicare may not
+cover.
+
+21
+00:01:15,012 --> 00:01:18,459
+If she signs it and Medicare denies the
+service, the patient
+
+22
+00:01:18,459 --> 00:01:21,561
+may be billed. Without it, the practice
+usually can't.

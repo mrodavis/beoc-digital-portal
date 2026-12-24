@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:03,495
+In this lesson, you'll proofread a
+document, make it
+
+2
+00:00:03,495 --> 00:00:06,260
+consistent, and then print, download or
+send it.
+
+3
+00:00:07,460 --> 00:00:10,656
+Run the spelling and grammar check, then
+use Find and
+
+4
+00:00:10,656 --> 00:00:13,732
+replace so Elm St. and Elm Street match
+everywhere.
+
+5
+00:00:14,012 --> 00:00:18,791
+Read it yourself as the reader will, then
+print, download a PDF, or email it.
+
+6
+00:00:19,991 --> 00:00:22,846
+Before you email a document outside the
+office, make
+
+7
+00:00:22,846 --> 00:00:25,537
+sure it contains only what the reader
+should see.
+
+8
+00:00:25,817 --> 00:00:29,508
+Delete comments and suggestions, or send a
+PDF instead.

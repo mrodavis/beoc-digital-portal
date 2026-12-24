@@ -1,0 +1,161 @@
+1
+00:00:00,500 --> 00:00:03,803
+In this lesson, you'll learn when to use
+Excel and when to
+
+2
+00:00:03,803 --> 00:00:06,879
+use Access, so you pick the right tool
+from the start.
+
+3
+00:00:08,079 --> 00:00:10,830
+The front desk tracked appointments in
+Excel,
+
+4
+00:00:10,830 --> 00:00:13,092
+and it worked fine with 200 patients.
+
+5
+00:00:13,372 --> 00:00:17,511
+At 800 patients and more than 60
+appointments a day, it crashes,
+
+6
+00:00:17,511 --> 00:00:21,521
+can't enforce rules, and several people
+can't edit it at once.
+
+7
+00:00:21,801 --> 00:00:26,089
+Your supervisor asks: keep improving the
+spreadsheet, or move to Access?
+
+8
+00:00:27,289 --> 00:00:31,257
+Excel is the right tool for analysis,
+calculation, and charts.
+
+9
+00:00:31,537 --> 00:00:35,058
+It works well for small lists that one
+person maintains,
+
+10
+00:00:35,058 --> 00:00:37,447
+like vendor contacts or a mileage log.
+
+11
+00:00:37,727 --> 00:00:39,753
+It's quicker for a one-time question.
+
+12
+00:00:40,033 --> 00:00:42,858
+And even when data lives in a database,
+Excel
+
+13
+00:00:42,858 --> 00:00:45,431
+is often the format for the final report.
+
+14
+00:00:46,631 --> 00:00:49,852
+Access is built for data that keeps
+growing and connects.
+
+15
+00:00:50,132 --> 00:00:54,399
+It relates patients, appointments,
+providers, and insurance plans properly.
+
+16
+00:00:54,679 --> 00:00:58,540
+Several people can enter data at the same
+time without conflicts.
+
+17
+00:00:58,820 --> 00:01:03,236
+It enforces rules that can't be bypassed,
+and handles millions of records.
+
+18
+00:01:03,516 --> 00:01:07,761
+And it has form and report designers built
+in, with no programming needed.
+
+19
+00:01:08,961 --> 00:01:10,796
+Use a few questions to decide.
+
+20
+00:01:11,076 --> 00:01:15,154
+Will it grow past 5,000 records? Will
+several people enter data
+
+21
+00:01:15,154 --> 00:01:18,713
+at once? Does it involve several related
+kinds of data?
+
+22
+00:01:18,993 --> 00:01:21,767
+If the answer to any of those is yes,
+choose Access.
+
+23
+00:01:22,047 --> 00:01:24,909
+If you're analyzing data that already
+exists, or
+
+24
+00:01:24,909 --> 00:01:27,593
+keeping a small list, Excel is usually
+right.
+
+25
+00:01:28,793 --> 00:01:32,504
+Whichever tool you choose, never store
+patient information in
+
+26
+00:01:32,504 --> 00:01:36,153
+a personal file on your own drive or
+personal cloud storage.
+
+27
+00:01:36,433 --> 00:01:41,276
+It belongs only on the practice's secure,
+backed-up, access-controlled systems.
+
+28
+00:01:41,556 --> 00:01:45,588
+Excel or Access is a separate question
+from where the file is stored.
+
+29
+00:01:46,788 --> 00:01:47,748
+Let's recap.
+
+30
+00:01:48,028 --> 00:01:51,191
+Use Excel for analysis and small lists,
+and Access
+
+31
+00:01:51,191 --> 00:01:53,468
+for growing, shared, connected data.
+
+32
+00:01:53,748 --> 00:01:56,273
+Ask the questions before you build, and
+keep
+
+33
+00:01:56,273 --> 00:01:58,569
+patient information on approved systems.
+
+34
+00:01:58,849 --> 00:02:01,516
+Next, you'll structure a data table in
+Excel.

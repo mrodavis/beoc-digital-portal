@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,809
+In this lesson, you'll build the checking
+habit that makes AI safe to use at work.
+
+2
+00:00:06,009 --> 00:00:10,701
+A hallucination is output that's fluent,
+confident, and false. A made-up
+
+3
+00:00:10,701 --> 00:00:14,415
+regulation section looks just as plausible
+as a real one.
+
+4
+00:00:14,695 --> 00:00:18,753
+Find every citation, and trace every
+statistic to its source.
+
+5
+00:00:18,753 --> 00:00:22,545
+A rewording of your own email only needs a
+read for tone.
+
+6
+00:00:23,745 --> 00:00:27,543
+You're responsible for anything you send,
+whatever produced the draft.
+
+7
+00:00:27,823 --> 00:00:31,471
+Treat AI output as a draft from a fast,
+confident assistant that
+
+8
+00:00:31,471 --> 00:00:34,607
+is sometimes wrong, and check it like you
+would theirs.

@@ -1,0 +1,84 @@
+1
+00:00:00,500 --> 00:00:04,485
+In this lesson, you'll learn to label and
+handle specimens correctly,
+
+2
+00:00:04,485 --> 00:00:07,604
+and the rules that govern testing in a
+medical office.
+
+3
+00:00:08,804 --> 00:00:12,570
+Two specimens collected fifteen minutes
+apart are labeled later
+
+4
+00:00:12,570 --> 00:00:15,737
+at the desk, and one patient gets the
+other's result.
+
+5
+00:00:16,017 --> 00:00:20,628
+Label every specimen in front of the
+patient, right after collecting it, with
+
+6
+00:00:20,628 --> 00:00:24,700
+the name, a second identifier, the date
+and time, and your initials.
+
+7
+00:00:24,980 --> 00:00:29,780
+Never pre-label containers, and never
+carry unlabeled specimens to label later.
+
+8
+00:00:30,980 --> 00:00:34,719
+The Clinical Laboratory Improvement
+Amendments, or CLIA,
+
+9
+00:00:34,719 --> 00:00:37,657
+regulate all lab testing on human
+specimens.
+
+10
+00:00:37,937 --> 00:00:42,331
+Waived tests, like urine dipsticks, rapid
+strep, and glucose meters, can
+
+11
+00:00:42,331 --> 00:00:46,663
+be done by trained medical assistants
+under the practice's certificate.
+
+12
+00:00:46,943 --> 00:00:50,700
+But waived doesn't mean casual. Follow the
+manufacturer's
+
+13
+00:00:50,700 --> 00:00:54,260
+instructions exactly, or the test is no
+longer waived.
+
+14
+00:00:55,460 --> 00:00:58,531
+Run quality controls as often as the
+manufacturer
+
+15
+00:00:58,531 --> 00:01:01,540
+and your policy require, and record the
+results.
+
+16
+00:01:01,820 --> 00:01:05,988
+If a control fails, stop testing patients
+on that system until the
+
+17
+00:01:05,988 --> 00:01:09,713
+problem is fixed. Repeating it until it
+passes isn't a fix.

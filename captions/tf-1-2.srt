@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:03,722
+In this lesson, you'll get confident with
+the Windows
+
+2
+00:00:03,722 --> 00:00:06,580
+desktop, Start menu, taskbar and File
+Explorer.
+
+3
+00:00:07,780 --> 00:00:11,828
+Every open program has a button on the
+taskbar. Click it to bring the
+
+4
+00:00:11,828 --> 00:00:15,759
+window forward. Alt tab switches between
+windows without the mouse.
+
+5
+00:00:16,039 --> 00:00:21,031
+Windows key plus E opens File Explorer,
+and Windows key plus I opens Settings.
+
+6
+00:00:22,231 --> 00:00:25,918
+In File Explorer, the left panel shows
+Home, OneDrive, This
+
+7
+00:00:25,918 --> 00:00:29,356
+PC, and any network drives, which appear
+with a letter.
+
+8
+00:00:29,636 --> 00:00:34,299
+Open only the folders your role requires.
+Browsing patient folders out
+
+9
+00:00:34,299 --> 00:00:38,895
+of curiosity can be a HIPAA violation,
+even if you don't open a file.

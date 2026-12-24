@@ -1,0 +1,73 @@
+1
+00:00:00,500 --> 00:00:03,823
+In this lesson, you'll learn to choose the
+right appointment
+
+2
+00:00:03,823 --> 00:00:06,980
+type and length, build the schedule around
+the provider's
+
+3
+00:00:06,980 --> 00:00:09,417
+availability, and keep it as a legal
+record.
+
+4
+00:00:10,617 --> 00:00:15,887
+A new patient with several problems is
+booked into a fifteen-minute slot at 9:00.
+
+5
+00:00:16,167 --> 00:00:20,775
+By 9:40, the provider is half an hour
+behind and the waiting room is full.
+
+6
+00:00:21,055 --> 00:00:24,553
+Nothing went wrong clinically. The
+appointment was the wrong type.
+
+7
+00:00:25,753 --> 00:00:29,199
+Before offering a time, find out whether
+the patient is new or
+
+8
+00:00:29,199 --> 00:00:32,367
+established, why they're coming, and
+whether it's urgent.
+
+9
+00:00:32,647 --> 00:00:35,306
+New patients need longer visits.
+Follow-ups
+
+10
+00:00:35,306 --> 00:00:37,532
+and sick visits are usually shorter.
+
+11
+00:00:37,812 --> 00:00:42,463
+Then verify insurance and remind the
+patient of the copay and what to bring.
+
+12
+00:00:43,663 --> 00:00:47,206
+First, block every time the provider isn't
+available. That's
+
+13
+00:00:47,206 --> 00:00:50,041
+the matrix. Then book patients into what's
+left.
+
+14
+00:00:50,321 --> 00:00:54,470
+The schedule is a legal record. Never
+delete a missed appointment.
+
+15
+00:00:54,470 --> 00:00:58,556
+Mark no-shows and cancellations, with the
+date and your initials.

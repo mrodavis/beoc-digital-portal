@@ -1,0 +1,42 @@
+1
+00:00:00,500 --> 00:00:03,360
+In this lesson, you'll create, rename,
+copy,
+
+2
+00:00:03,360 --> 00:00:06,025
+move and safely delete files and folders.
+
+3
+00:00:07,225 --> 00:00:10,843
+Copy when a file should exist in two
+places, like a template
+
+4
+00:00:10,843 --> 00:00:14,159
+for each department. Cut and paste when it
+should move.
+
+5
+00:00:14,439 --> 00:00:17,615
+Delete sends a file to the Recycle Bin,
+your safety
+
+6
+00:00:17,615 --> 00:00:20,604
+net. Shift delete skips it, so use it
+carefully.
+
+7
+00:00:21,804 --> 00:00:26,369
+Moving or deleting files on a shared drive
+affects everyone who uses it.
+
+8
+00:00:26,649 --> 00:00:29,859
+Confirm the plan with your supervisor, and
+give colleagues
+
+9
+00:00:29,859 --> 00:00:31,961
+notice before you move a lot of files.

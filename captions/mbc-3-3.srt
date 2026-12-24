@@ -1,0 +1,114 @@
+1
+00:00:00,500 --> 00:00:03,707
+In this lesson, you'll code short
+outpatient notes the
+
+2
+00:00:03,707 --> 00:00:07,091
+way a working coder does, using the same
+steps every time
+
+3
+00:00:07,091 --> 00:00:09,823
+and applying the rules that change the
+answer.
+
+4
+00:00:11,023 --> 00:00:12,281
+Eight notes are waiting.
+
+5
+00:00:12,561 --> 00:00:17,942
+One says probable UTI, culture pending.
+One says torus fracture, right distal
+
+6
+00:00:17,942 --> 00:00:22,695
+radius, initial visit. One is a routine
+physical with nothing wrong.
+
+7
+00:00:22,975 --> 00:00:26,838
+Each needs a different kind of code.
+Coding the probable diagnosis
+
+8
+00:00:26,838 --> 00:00:30,292
+would put an unconfirmed condition on the
+patient's record.
+
+9
+00:00:31,492 --> 00:00:33,455
+Use the same steps for every note.
+
+10
+00:00:33,735 --> 00:00:36,883
+Find the reason for the visit, and decide
+whether it's
+
+11
+00:00:36,883 --> 00:00:39,623
+confirmed, uncertain, or not an illness at
+all.
+
+12
+00:00:39,903 --> 00:00:44,383
+Look it up in the Index, then verify it in
+the Tabular List and read its notes.
+
+13
+00:00:44,663 --> 00:00:49,548
+Code as specifically as the documentation
+allows, and list the main reason first.
+
+14
+00:00:50,748 --> 00:00:52,796
+A few conventions change the answer.
+
+15
+00:00:53,076 --> 00:00:57,480
+NEC means the provider was specific, but
+no more specific
+
+16
+00:00:57,480 --> 00:01:01,652
+code exists. NOS means the documentation
+lacks detail.
+
+17
+00:01:01,932 --> 00:01:05,087
+Code first and use additional code tell
+you another
+
+18
+00:01:05,087 --> 00:01:07,500
+code is required, and which goes first.
+
+19
+00:01:07,780 --> 00:01:11,709
+Z codes report visits that aren't
+illnesses, like Z23
+
+20
+00:01:11,709 --> 00:01:15,268
+for an immunization or a routine adult
+physical.
+
+21
+00:01:16,468 --> 00:01:19,590
+So for the probable UTI, code the symptoms
+the
+
+22
+00:01:19,590 --> 00:01:22,441
+note documents, such as painful urination.
+
+23
+00:01:22,721 --> 00:01:26,108
+When the culture comes back and the
+provider confirms the
+
+24
+00:01:26,108 --> 00:01:29,079
+infection, the next visit can carry the
+diagnosis.

@@ -1,0 +1,62 @@
+1
+00:00:00,500 --> 00:00:03,652
+In this lesson, you'll learn the drug name
+pairs that cause
+
+2
+00:00:03,652 --> 00:00:06,324
+dispensing errors, and the checks that
+catch them.
+
+3
+00:00:07,524 --> 00:00:11,521
+Hydralazine and hydroxyzine sit side by
+side on the shelf.
+
+4
+00:00:11,521 --> 00:00:15,311
+One lowers blood pressure, and one is an
+antihistamine.
+
+5
+00:00:15,591 --> 00:00:19,762
+The capital letters in names like these
+are called tall man lettering. They
+
+6
+00:00:19,762 --> 00:00:23,655
+highlight the part that's different, and
+they reduce selection errors.
+
+7
+00:00:24,855 --> 00:00:29,655
+Read the label at the shelf, again as you
+count, and again before the label goes on.
+
+8
+00:00:29,935 --> 00:00:32,652
+And match the NDC number, not just the
+name.
+
+9
+00:00:32,652 --> 00:00:35,247
+Numbers don't look alike the way names do.
+
+10
+00:00:36,447 --> 00:00:39,542
+If you find a dispensing error after the
+medication has
+
+11
+00:00:39,542 --> 00:00:42,356
+left the pharmacy, tell the pharmacist
+right away.
+
+12
+00:00:42,636 --> 00:00:45,174
+Don't try to fix it yourself. The patient
+may
+
+13
+00:00:45,174 --> 00:00:47,543
+need to be contacted before the next dose.

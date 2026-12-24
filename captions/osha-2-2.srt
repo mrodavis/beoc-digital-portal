@@ -1,0 +1,62 @@
+1
+00:00:00,500 --> 00:00:03,927
+In this lesson, you'll learn how a work
+zone is laid out, how
+
+2
+00:00:03,927 --> 00:00:07,241
+a flagger signals, and why flagging needs
+its own training.
+
+3
+00:00:08,441 --> 00:00:12,377
+A work zone has an advance warning area, a
+transition, a buffer
+
+4
+00:00:12,377 --> 00:00:15,439
+space, the activity area, and a
+termination area.
+
+5
+00:00:15,719 --> 00:00:19,744
+The buffer space stays empty. Parking or
+stacking materials there
+
+6
+00:00:19,744 --> 00:00:23,399
+removes the margin for a driver who isn't
+paying attention.
+
+7
+00:00:24,599 --> 00:00:28,504
+Use the stop slow paddle and
+high-visibility apparel. Stand where
+
+8
+00:00:28,504 --> 00:00:32,108
+drivers can see you with room to stop,
+never in a live lane.
+
+9
+00:00:32,388 --> 00:00:34,415
+Plan your escape route before you need it.
+
+10
+00:00:35,615 --> 00:00:40,415
+Flagger training is separate from osha
+training. In New York, the State DOT
+
+11
+00:00:40,415 --> 00:00:45,023
+requires flaggers on its projects to be
+trained by a recognized program.
+
+12
+00:00:45,303 --> 00:00:47,862
+Completing osha thirty, or this
+coursework,
+
+13
+00:00:47,862 --> 00:00:49,825
+doesn't certify you as a flagger.

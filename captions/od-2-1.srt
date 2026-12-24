@@ -1,0 +1,168 @@
+1
+00:00:00,500 --> 00:00:04,861
+In this lesson, you'll build a folder your
+team will understand, upload
+
+2
+00:00:04,861 --> 00:00:09,161
+files and whole folders, and start new
+Office files right in OneDrive.
+
+3
+00:00:10,361 --> 00:00:15,225
+At Lakeside, referral paperwork lives in
+three places: an email folder,
+
+4
+00:00:15,225 --> 00:00:19,129
+a USB drive, and a printout on the office
+manager's desk.
+
+5
+00:00:19,409 --> 00:00:22,503
+You're asked to set up one Referrals
+folder in OneDrive.
+
+6
+00:00:22,783 --> 00:00:26,772
+It needs the tracking log, the fax cover
+sheet, a new phone log, and
+
+7
+00:00:26,772 --> 00:00:30,527
+the Health Fair materials a volunteer gave
+you on a flash drive.
+
+8
+00:00:31,727 --> 00:00:36,095
+In OneDrive on the web, everything new
+starts from one button: Create
+
+9
+00:00:36,095 --> 00:00:39,577
+or upload. In a personal OneDrive, it's
+called Add new.
+
+10
+00:00:39,857 --> 00:00:43,676
+It creates a folder, or a new Word, Excel,
+or PowerPoint file.
+
+11
+00:00:43,956 --> 00:00:47,519
+It also uploads files, or a whole folder,
+from your computer.
+
+12
+00:00:47,799 --> 00:00:50,222
+Whatever you create goes into the folder
+you
+
+13
+00:00:50,222 --> 00:00:52,535
+have open, so open the right folder first.
+
+14
+00:00:52,815 --> 00:00:57,401
+And a new file starts with a name like
+Document or Book, so rename it right away.
+
+15
+00:00:58,601 --> 00:01:01,055
+Organize by the work, not by the person.
+
+16
+00:01:01,335 --> 00:01:04,788
+A folder called Referrals tells everyone
+what's inside.
+
+17
+00:01:04,788 --> 00:01:07,991
+A folder called Alex's Stuff tells no one
+anything.
+
+18
+00:01:08,271 --> 00:01:12,580
+Keep the structure shallow. Two or three
+levels is easier to use than seven.
+
+19
+00:01:12,860 --> 00:01:16,906
+Put each file in one folder only. Two
+copies in two folders means
+
+20
+00:01:16,906 --> 00:01:20,455
+two versions, and soon nobody knows which
+one is current.
+
+21
+00:01:20,735 --> 00:01:25,116
+And leave special characters like the
+asterisk, colon, question mark,
+
+22
+00:01:25,116 --> 00:01:28,799
+and slashes out of your names. OneDrive
+won't accept them.
+
+23
+00:01:29,999 --> 00:01:31,833
+Here's the upload, step by step.
+
+24
+00:01:32,113 --> 00:01:36,828
+Open the Referrals folder first, because
+uploads land in the folder you have open.
+
+25
+00:01:37,108 --> 00:01:39,802
+Select Create or upload, then Files
+upload,
+
+26
+00:01:39,802 --> 00:01:42,057
+to open your computer's file picker.
+
+27
+00:01:42,337 --> 00:01:45,573
+Click the first file, hold Ctrl, click the
+second,
+
+28
+00:01:45,573 --> 00:01:48,161
+and select Open, so both upload at once.
+
+29
+00:01:48,441 --> 00:01:51,335
+Then check that both files are in the
+list. It takes
+
+30
+00:01:51,335 --> 00:01:53,839
+a second and catches a file that was
+skipped.
+
+31
+00:01:55,039 --> 00:01:55,999
+Let's recap.
+
+32
+00:01:56,279 --> 00:01:59,479
+Open the right folder first, then use
+Create or upload.
+
+33
+00:01:59,759 --> 00:02:03,769
+Name folders for the work, keep them
+shallow, and give each file one home.
+
+34
+00:02:04,049 --> 00:02:07,207
+Rename new files right away, so anyone can
+find them.
+
+35
+00:02:07,487 --> 00:02:11,988
+Next, you'll move, copy, rename, and
+delete files without losing anything.

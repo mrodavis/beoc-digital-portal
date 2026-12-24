@@ -1,0 +1,53 @@
+1
+00:00:00,500 --> 00:00:05,032
+In this lesson, you'll convert metric and
+household units, read every part
+
+2
+00:00:05,032 --> 00:00:09,012
+of a medication label, and solve dosage
+problems start to finish.
+
+3
+00:00:10,212 --> 00:00:13,855
+Moving between metric units is moving the
+decimal three
+
+4
+00:00:13,855 --> 00:00:17,167
+places. Milligrams to grams, divide by a
+thousand.
+
+5
+00:00:17,447 --> 00:00:20,572
+A kilogram is two point two pounds. A
+teaspoon is
+
+6
+00:00:20,572 --> 00:00:23,505
+five milliliters, and a tablespoon is
+fifteen.
+
+7
+00:00:23,785 --> 00:00:27,828
+Labels use milliliters because kitchen
+spoons vary. Recommend
+
+8
+00:00:27,828 --> 00:00:31,273
+an oral syringe or dosing cup marked in
+milliliters.
+
+9
+00:00:32,473 --> 00:00:35,315
+Every label shows the generic name, the
+strength
+
+10
+00:00:35,315 --> 00:00:37,743
+or concentration, and the total quantity.
+
+11
+00:00:38,023 --> 00:00:41,991
+Check the expiration date and lot number
+before anything is dispensed.

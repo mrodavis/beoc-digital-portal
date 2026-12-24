@@ -1,0 +1,232 @@
+1
+00:00:00,500 --> 00:00:04,689
+In this lesson, you'll learn to tell your
+work OneDrive from a personal
+
+2
+00:00:04,689 --> 00:00:08,052
+one, and why work files never belong in
+personal storage.
+
+3
+00:00:09,252 --> 00:00:11,300
+You use OneDrive at work and at home.
+
+4
+00:00:11,580 --> 00:00:14,763
+At home, you open your personal OneDrive
+to print a school
+
+5
+00:00:14,763 --> 00:00:17,233
+form, and you notice a file you forgot
+about.
+
+6
+00:00:17,513 --> 00:00:20,240
+It's a copy of the Lakeside staff
+schedule, saved
+
+7
+00:00:20,240 --> 00:00:22,633
+there months ago to look at on the
+weekend.
+
+8
+00:00:22,913 --> 00:00:25,776
+It lists every staff member's phone number
+and shifts,
+
+9
+00:00:25,776 --> 00:00:28,268
+and it doesn't belong in your personal
+account.
+
+10
+00:00:29,468 --> 00:00:33,927
+A work or school account is created and
+managed by your organization.
+
+11
+00:00:34,207 --> 00:00:37,973
+Its OneDrive follows the organization's
+security and sharing
+
+12
+00:00:37,973 --> 00:00:40,735
+rules, and your IT team can help recover
+it.
+
+13
+00:00:41,015 --> 00:00:44,111
+A personal Microsoft account is one you
+created
+
+14
+00:00:44,111 --> 00:00:47,009
+yourself, often with an Outlook.com
+address.
+
+15
+00:00:47,289 --> 00:00:50,376
+That OneDrive is yours, with your own
+storage plan,
+
+16
+00:00:50,376 --> 00:00:52,857
+and your employer has no control over it.
+
+17
+00:00:54,057 --> 00:00:56,425
+There are four quick ways to tell which
+one you're in.
+
+18
+00:00:56,705 --> 00:00:58,433
+Check the account you signed in with.
+
+19
+00:00:58,713 --> 00:01:04,402
+Look at the web address: a work OneDrive
+usually ends in -my.sharepoint.com,
+
+20
+00:01:04,402 --> 00:01:07,396
+and a personal one is onedrive.live.com.
+
+21
+00:01:07,676 --> 00:01:10,662
+The button at the top of the left pane
+says Create or
+
+22
+00:01:10,662 --> 00:01:13,479
+upload at work, and Add new in a personal
+account.
+
+23
+00:01:13,759 --> 00:01:16,882
+And in File Explorer, the folder name
+includes your
+
+24
+00:01:16,882 --> 00:01:19,455
+organization's name, or the word Personal.
+
+25
+00:01:20,655 --> 00:01:21,956
+Some features differ.
+
+26
+00:01:22,236 --> 00:01:25,946
+A work Recycle bin usually keeps deleted
+items for
+
+27
+00:01:25,946 --> 00:01:29,063
+93 days. A personal one keeps them for 30.
+
+28
+00:01:29,343 --> 00:01:32,882
+Personal Vault, a protected folder that
+needs identity
+
+29
+00:01:32,882 --> 00:01:35,700
+verification, is only in personal
+accounts.
+
+30
+00:01:35,980 --> 00:01:40,268
+At work, your organization decides which
+kinds of sharing links you can use.
+
+31
+00:01:40,548 --> 00:01:44,847
+And remember: when people leave an
+organization, their work account
+
+32
+00:01:44,847 --> 00:01:49,081
+is usually closed. That's why team files
+belong in a team library.
+
+33
+00:01:50,281 --> 00:01:53,739
+Copying work files into a personal account
+moves them
+
+34
+00:01:53,739 --> 00:01:57,001
+outside every protection your organization
+set up.
+
+35
+00:01:57,281 --> 00:02:00,524
+For a medical office, it can also be a
+privacy problem.
+
+36
+00:02:00,804 --> 00:02:03,790
+To clean it up, first make sure the
+original is safe
+
+37
+00:02:03,790 --> 00:02:06,201
+in your work OneDrive or the team library.
+
+38
+00:02:06,481 --> 00:02:09,255
+Then delete the copy from your personal
+OneDrive.
+
+39
+00:02:09,535 --> 00:02:12,807
+Open the personal Recycle bin and delete
+it again,
+
+40
+00:02:12,807 --> 00:02:15,359
+so no copy is left in personal storage.
+
+41
+00:02:15,639 --> 00:02:18,883
+And if the file had patient information in
+it, tell your
+
+42
+00:02:18,883 --> 00:02:21,548
+supervisor. Reporting it is part of fixing
+it.
+
+43
+00:02:22,748 --> 00:02:23,708
+Let's recap.
+
+44
+00:02:23,988 --> 00:02:28,297
+Your organization manages your work
+account, and you manage your personal one.
+
+45
+00:02:28,577 --> 00:02:31,559
+You can tell them apart from the account,
+the web address,
+
+46
+00:02:31,559 --> 00:02:33,719
+the button at the top, or the folder name.
+
+47
+00:02:33,999 --> 00:02:35,812
+Work files stay in the work account.
+
+48
+00:02:36,092 --> 00:02:39,847
+If you need one at home, sign in with your
+work account, if your
+
+49
+00:02:39,847 --> 00:02:43,367
+organization allows it, and don't save a
+copy anywhere else.

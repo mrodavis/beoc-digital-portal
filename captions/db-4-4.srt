@@ -1,0 +1,151 @@
+1
+00:00:00,500 --> 00:00:04,446
+In this lesson, you'll export Access data
+to Excel, CSV,
+
+2
+00:00:04,446 --> 00:00:08,180
+and PDF, and choose the right format for
+each person.
+
+3
+00:00:09,380 --> 00:00:14,073
+The practice's billing contractor doesn't
+have Access and can't open the database.
+
+4
+00:00:14,353 --> 00:00:16,969
+She needs a monthly file of appointment
+records
+
+5
+00:00:16,969 --> 00:00:19,473
+she can import into her own billing
+software.
+
+6
+00:00:20,673 --> 00:00:23,660
+Choose the format based on what the reader
+will do with it.
+
+7
+00:00:23,940 --> 00:00:25,860
+Excel, when they'll work with the data.
+
+8
+00:00:26,140 --> 00:00:29,193
+CSV, when another program will import it.
+It's
+
+9
+00:00:29,193 --> 00:00:32,113
+plain text that almost any software
+accepts.
+
+10
+00:00:32,393 --> 00:00:35,700
+PDF, when it must look exactly right and
+not change.
+
+11
+00:00:35,980 --> 00:00:39,116
+And print, when it needs to be signed,
+filed, or posted.
+
+12
+00:00:40,316 --> 00:00:43,102
+Select the table or query in the
+Navigation
+
+13
+00:00:43,102 --> 00:00:45,564
+Pane, then open the External Data tab.
+
+14
+00:00:45,844 --> 00:00:48,486
+For Excel, choose Excel, pick the
+destination,
+
+15
+00:00:48,486 --> 00:00:51,071
+and open the file when it's done to check
+it.
+
+16
+00:00:51,351 --> 00:00:54,551
+For CSV, choose Text File, then Delimited,
+with a
+
+17
+00:00:54,551 --> 00:00:57,687
+comma, and include field names on the
+first row.
+
+18
+00:00:57,967 --> 00:01:02,553
+Open the CSV in Notepad to check that each
+record is on its own line.
+
+19
+00:01:03,753 --> 00:01:08,020
+On the last screen of any export, check
+Save export steps and give it a name.
+
+20
+00:01:08,300 --> 00:01:12,801
+Next month, open External Data, Saved
+Exports, and run it in one click.
+
+21
+00:01:13,081 --> 00:01:16,528
+Decide how files will be named before you
+automate, so each
+
+22
+00:01:16,528 --> 00:01:19,567
+month's file doesn't overwrite the last by
+surprise.
+
+23
+00:01:20,767 --> 00:01:24,105
+A CSV file is plain text. Anyone who
+intercepts
+
+24
+00:01:24,105 --> 00:01:27,231
+it can read every name and insurance
+number.
+
+25
+00:01:27,511 --> 00:01:31,052
+Never email patient data as an unencrypted
+attachment.
+
+26
+00:01:31,332 --> 00:01:34,639
+Use the secure transfer method your
+practice has approved.
+
+27
+00:01:35,839 --> 00:01:36,799
+Let's recap.
+
+28
+00:01:37,079 --> 00:01:41,921
+Send Excel to work with data, CSV to
+import it, and PDF to read it.
+
+29
+00:01:42,201 --> 00:01:45,060
+Save export steps for anything you run
+every month.
+
+30
+00:01:45,340 --> 00:01:48,839
+And send patient data only by approved,
+secure methods.
+
+31
+00:01:49,119 --> 00:01:53,343
+Next, you'll add validation rules that
+stop errors before they're saved.

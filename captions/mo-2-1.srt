@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:02,940
+In this lesson, you'll learn what the
+cloud is,
+
+2
+00:00:02,940 --> 00:00:05,172
+and what it costs as well as what it
+saves.
+
+3
+00:00:06,372 --> 00:00:10,542
+Cloud computing means using servers,
+storage and applications over
+
+4
+00:00:10,542 --> 00:00:14,586
+the internet, maintained by someone else
+and paid for as you use
+
+5
+00:00:14,586 --> 00:00:17,999
+them. It's a shift from owning capacity to
+renting it.
+
+6
+00:00:18,279 --> 00:00:21,985
+The cloud isn't automatically cheaper. It
+turns a big purchase
+
+7
+00:00:21,985 --> 00:00:25,632
+into a permanent cost. For a small office
+that can't maintain
+
+8
+00:00:25,632 --> 00:00:28,263
+a server well, that's often the right
+trade.
+
+9
+00:00:29,463 --> 00:00:33,751
+Public cloud suits most small
+organizations. Hybrid keeps sensitive
+
+10
+00:00:33,751 --> 00:00:37,271
+data in-house while using public capacity
+for the rest.

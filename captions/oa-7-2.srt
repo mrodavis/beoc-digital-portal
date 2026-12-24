@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:03,451
+In this lesson, you'll build and share
+spreadsheets in
+
+2
+00:00:03,451 --> 00:00:06,239
+Google Sheets, and see where it differs
+from Excel.
+
+3
+00:00:07,439 --> 00:00:10,758
+Formulas start with an equals sign, and
+SUM, IF and
+
+4
+00:00:10,758 --> 00:00:13,817
+the lookup functions work the same as in
+Excel.
+
+5
+00:00:14,097 --> 00:00:17,855
+Sheets was built for many people in one
+file at once. That fixes
+
+6
+00:00:17,855 --> 00:00:21,436
+the file that's locked because someone
+left it open at lunch.
+
+7
+00:00:22,636 --> 00:00:27,095
+Sheets adds functions like IMPORTRANGE,
+which pulls data from another sheet.
+
+8
+00:00:27,375 --> 00:00:30,943
+Before sharing a sheet that several people
+edit, protect the
+
+9
+00:00:30,943 --> 00:00:34,095
+formula columns with Data, Protect sheets
+and ranges.

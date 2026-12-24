@@ -1,0 +1,107 @@
+1
+00:00:00,500 --> 00:00:04,341
+In this lesson, you'll learn to read a
+denial, find its real cause,
+
+2
+00:00:04,341 --> 00:00:07,839
+and decide whether to correct it, appeal
+it, or write it off.
+
+3
+00:00:09,039 --> 00:00:14,863
+You inherit a denial queue: one hundred
+thirty-eight denials worth $47,000.
+
+4
+00:00:15,143 --> 00:00:20,458
+They're not equal. Some are worth $40 and
+some $3,000. Some are days from a
+
+5
+00:00:20,458 --> 00:00:25,703
+deadline, and about a third are
+eligibility denials that rarely come back.
+
+6
+00:00:25,983 --> 00:00:28,777
+So working them oldest first isn't the
+best plan.
+
+7
+00:00:29,977 --> 00:00:33,711
+Every denial carries reason codes, and
+they often name the fix.
+
+8
+00:00:33,991 --> 00:00:37,036
+A coverage denial means look for other
+coverage, and
+
+9
+00:00:37,036 --> 00:00:39,729
+it often becomes the patient's
+responsibility.
+
+10
+00:00:40,009 --> 00:00:44,319
+A missing authorization may allow a
+retroactive request or an appeal.
+
+11
+00:00:44,599 --> 00:00:48,178
+A medical necessity denial can be appealed
+with the records,
+
+12
+00:00:48,178 --> 00:00:51,639
+but only if the documentation really
+supports the service.
+
+13
+00:00:52,839 --> 00:00:55,798
+First, sort by days left before the appeal
+or
+
+14
+00:00:55,798 --> 00:00:58,428
+filing deadline. Deadlines are absolute.
+
+15
+00:00:58,708 --> 00:01:03,221
+Within that, sort by dollar value. Ten
+minutes recovering
+
+16
+00:01:03,221 --> 00:01:06,388
+$2,400 beats ten minutes recovering $40.
+
+17
+00:01:06,668 --> 00:01:10,038
+Then group the denials by cause. A pattern
+points to a
+
+18
+00:01:10,038 --> 00:01:13,345
+process to fix, so the same denial stops
+coming back.
+
+19
+00:01:14,545 --> 00:01:17,745
+Never resubmit an identical claim after a
+denial.
+
+20
+00:01:18,025 --> 00:01:21,274
+The payer will return the same decision,
+or reject it as
+
+21
+00:01:21,274 --> 00:01:24,233
+a duplicate, while the appeal window keeps
+running.
+
+22
+00:01:24,513 --> 00:01:29,036
+A denial needs a corrected claim, marked
+as corrected, or a formal appeal.

@@ -1,0 +1,74 @@
+1
+00:00:00,500 --> 00:00:04,059
+In this lesson, you'll set up a proportion
+and use it to find
+
+2
+00:00:04,059 --> 00:00:07,327
+how many tablets or milliliters deliver an
+ordered dose.
+
+3
+00:00:08,527 --> 00:00:11,603
+The order is four hundred milligrams, and
+the bottle has
+
+4
+00:00:11,603 --> 00:00:14,351
+two hundred fifty milligrams per five
+milliliters.
+
+5
+00:00:14,631 --> 00:00:18,459
+Set up the proportion with the same units
+on top and bottom:
+
+6
+00:00:18,459 --> 00:00:21,457
+two fifty over five equals four hundred
+over x.
+
+7
+00:00:21,737 --> 00:00:25,257
+Cross-multiply and divide. X equals eight
+milliliters.
+
+8
+00:00:25,537 --> 00:00:28,581
+Check it: four hundred is more than two
+fifty, so the
+
+9
+00:00:28,581 --> 00:00:31,511
+answer should be more than five
+milliliters. It is.
+
+10
+00:00:32,711 --> 00:00:36,149
+Many doses are ordered per kilogram.
+First, convert
+
+11
+00:00:36,149 --> 00:00:39,452
+pounds to kilograms by dividing by two
+point two.
+
+12
+00:00:39,732 --> 00:00:43,031
+Then multiply by the dose per kilogram to
+get the total
+
+13
+00:00:43,031 --> 00:00:45,791
+dose, and use a proportion to find the
+volume.
+
+14
+00:00:46,071 --> 00:00:49,717
+A weight in pounds entered where the
+system expects kilograms
+
+15
+00:00:49,717 --> 00:00:52,705
+more than doubles the dose. Always check
+the unit.

@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,007
+In this lesson, you'll add transitions and
+animations in the
+
+2
+00:00:04,007 --> 00:00:07,455
+Motion panel, and write speaker notes for
+whoever presents.
+
+3
+00:00:08,655 --> 00:00:12,964
+A transition moves the whole slide. An
+animation moves one object.
+
+4
+00:00:13,244 --> 00:00:17,042
+Set an animation to start On click when
+someone presents, or After
+
+5
+00:00:17,042 --> 00:00:20,668
+previous when slides play on their own,
+like on a lobby screen.
+
+6
+00:00:21,868 --> 00:00:25,733
+Speaker notes are for the presenter, and
+the audience doesn't see them.
+
+7
+00:00:25,733 --> 00:00:29,271
+Keep the slide to a few bullets and put
+the details in the notes.
+
+8
+00:00:29,551 --> 00:00:33,028
+Use one or two kinds of motion for the
+whole presentation.

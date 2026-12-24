@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,015
+In this lesson, you'll invite guests, find
+a time everyone
+
+2
+00:00:04,015 --> 00:00:06,985
+is free, add a Meet link, and answer
+invitations.
+
+3
+00:00:08,185 --> 00:00:12,997
+On the full event page, add guests, then
+open Find a time to see everyone's
+
+4
+00:00:12,997 --> 00:00:16,783
+calendars side by side. Click a time when
+everyone is free.
+
+5
+00:00:17,063 --> 00:00:22,268
+Answer invitations with Yes, No, or Maybe,
+and add a note if you need to explain.
+
+6
+00:00:23,468 --> 00:00:27,304
+Each guest sees the event in their own
+time zone. A call
+
+7
+00:00:27,304 --> 00:00:30,935
+set for one PM in Los Angeles is four PM
+in New York.
+
+8
+00:00:31,215 --> 00:00:33,903
+Check the time on your own calendar before
+you send.

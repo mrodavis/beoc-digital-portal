@@ -1,0 +1,47 @@
+1
+00:00:00,500 --> 00:00:03,336
+In this lesson, you'll turn numbers into a
+chart,
+
+2
+00:00:03,336 --> 00:00:05,940
+and summarize a long list with a pivot
+table.
+
+3
+00:00:07,140 --> 00:00:10,439
+Select the data with its labels and choose
+Insert, Chart.
+
+4
+00:00:10,439 --> 00:00:13,391
+Change the type in the chart editor if you
+need to.
+
+5
+00:00:13,671 --> 00:00:16,551
+Lines show change over time. Columns
+compare.
+
+6
+00:00:16,551 --> 00:00:19,111
+Pies show shares, with only a few parts.
+
+7
+00:00:20,311 --> 00:00:24,394
+A pivot table summarizes a long list.
+Choose a column to group
+
+8
+00:00:24,394 --> 00:00:27,884
+by, like building, and a column to add up,
+like rent.
+
+9
+00:00:28,164 --> 00:00:30,588
+Suggested pivot tables can be a good
+start,
+
+10
+00:00:30,588 --> 00:00:32,900
+but check that they answer your question.

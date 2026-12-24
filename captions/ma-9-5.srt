@@ -1,0 +1,69 @@
+1
+00:00:00,500 --> 00:00:04,851
+In this lesson, you'll learn what belongs
+in a medical record, how patients
+
+2
+00:00:04,851 --> 00:00:08,564
+are identified across a health system, and
+how charts are filed.
+
+3
+00:00:09,764 --> 00:00:13,235
+Two patients named Maria Gonzalez were
+born the same year,
+
+4
+00:00:13,235 --> 00:00:16,228
+and a lab result was scanned into the
+wrong chart.
+
+5
+00:00:16,508 --> 00:00:19,324
+The fix starts with identifying patients
+correctly.
+
+6
+00:00:19,604 --> 00:00:24,125
+A medical record number identifies a chart
+at one facility, and a master
+
+7
+00:00:24,125 --> 00:00:28,521
+patient index links one person's records
+across a whole health system.
+
+8
+00:00:29,721 --> 00:00:33,092
+File alphabetically by last name, then
+first, then middle.
+
+9
+00:00:33,372 --> 00:00:37,767
+Nothing comes before something, so Ruiz, A
+comes before Ruiz, Ana.
+
+10
+00:00:38,047 --> 00:00:42,505
+Hyphenated names are treated as one unit,
+and punctuation is ignored.
+
+11
+00:00:43,705 --> 00:00:48,143
+Large practices file by number, which also
+keeps names off the folders.
+
+12
+00:00:48,423 --> 00:00:52,497
+In terminal-digit filing, read the number
+in pairs from right to left.
+
+13
+00:00:52,777 --> 00:00:56,557
+For 42-17-08, go to section oh eight, then
+group
+
+14
+00:00:56,557 --> 00:01:00,180
+seventeen, then file it in order by
+forty-two.

@@ -1,0 +1,140 @@
+1
+00:00:00,500 --> 00:00:04,126
+In this lesson, you'll restore files you
+deleted by mistake, and
+
+2
+00:00:04,126 --> 00:00:07,412
+learn when, and when not, to delete
+something permanently.
+
+3
+00:00:08,612 --> 00:00:11,321
+At the end of a long day, you tidied up My
+files.
+
+4
+00:00:11,601 --> 00:00:14,716
+This morning, the flu clinic team can't
+find their flyer.
+
+5
+00:00:14,996 --> 00:00:18,611
+While tidying, you selected one file too
+many, along with the
+
+6
+00:00:18,611 --> 00:00:21,929
+vendor contacts list and a folder of
+health fair photos.
+
+7
+00:00:23,129 --> 00:00:27,225
+When you delete something in OneDrive, it
+goes to the Recycle bin first.
+
+8
+00:00:27,505 --> 00:00:30,265
+Select Recycle bin in the left pane to see
+what
+
+9
+00:00:30,265 --> 00:00:32,732
+you deleted, when, and where it came from.
+
+10
+00:00:33,012 --> 00:00:36,355
+A work account usually keeps deleted items
+for 93
+
+11
+00:00:36,355 --> 00:00:39,561
+days, and a personal account keeps them
+for 30.
+
+12
+00:00:40,761 --> 00:00:44,729
+To get files back, check the boxes next to
+them and select Restore.
+
+13
+00:00:45,009 --> 00:00:48,122
+They go back to their original location,
+and a restored
+
+14
+00:00:48,122 --> 00:00:50,385
+folder comes back with everything in it.
+
+15
+00:00:50,665 --> 00:00:53,396
+Delete and Empty recycle bin are
+permanent.
+
+16
+00:00:53,676 --> 00:00:57,944
+Files permanently deleted from the Recycle
+bin can't be brought back,
+
+17
+00:00:57,944 --> 00:01:01,655
+not with Restore your OneDrive and not
+with version history.
+
+18
+00:01:01,935 --> 00:01:05,369
+At work, never empty the Recycle bin to
+hide a mistake.
+
+19
+00:01:06,569 --> 00:01:08,084
+Two things surprise people.
+
+20
+00:01:08,364 --> 00:01:12,548
+If you use the sync app, deleting a file
+from the OneDrive folder
+
+21
+00:01:12,548 --> 00:01:15,959
+in File Explorer deletes it from OneDrive
+everywhere.
+
+22
+00:01:16,239 --> 00:01:19,564
+To make room on your PC without deleting
+anything, use
+
+23
+00:01:19,564 --> 00:01:22,767
+Free up space instead, which you'll see in
+Module 5.
+
+24
+00:01:23,047 --> 00:01:26,250
+And if a file someone shared with you
+disappears, it's
+
+25
+00:01:26,250 --> 00:01:29,276
+in the owner's Recycle bin. Ask them to
+restore it.
+
+26
+00:01:30,476 --> 00:01:31,436
+Let's recap.
+
+27
+00:01:31,716 --> 00:01:36,473
+Deleted items wait in the Recycle bin, and
+Restore puts them back where they were.
+
+28
+00:01:36,753 --> 00:01:40,657
+Permanent deletion can't be undone, so
+leave it alone unless you're sure.
+
+29
+00:01:40,937 --> 00:01:44,351
+Next, you'll learn what to do when many
+files go wrong at once.

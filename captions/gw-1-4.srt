@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:05,400
+In this lesson, you'll edit Word, Excel
+and PowerPoint files in Drive, convert
+
+2
+00:00:05,400 --> 00:00:09,609
+them when you need to, and download Google
+files in Office formats.
+
+3
+00:00:10,809 --> 00:00:14,484
+Double-click an Office file in Drive and
+it opens in Docs,
+
+4
+00:00:14,484 --> 00:00:18,032
+Sheets or Slides. A chip next to the name
+shows the file
+
+5
+00:00:18,032 --> 00:00:21,327
+type, and your edits save back in the
+Office format.
+
+6
+00:00:21,607 --> 00:00:25,493
+To use Google-only features, choose File,
+Save as Google Docs.
+
+7
+00:00:25,493 --> 00:00:28,753
+That makes a copy, so delete the one you
+don't need.
+
+8
+00:00:29,953 --> 00:00:34,870
+For someone who will print or sign,
+download a PDF. For someone who will edit
+
+9
+00:00:34,870 --> 00:00:39,596
+in Word, download a Word file. For a
+coworker, just share the Google file.

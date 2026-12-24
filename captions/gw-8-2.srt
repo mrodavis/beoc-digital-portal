@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,512
+In this lesson, you'll answer and resolve
+comments, assign action
+
+2
+00:00:04,512 --> 00:00:08,031
+items, and use version history to recover
+from a mistake.
+
+3
+00:00:09,231 --> 00:00:13,808
+Select a cell, add a comment, type at and
+pick a coworker, and check Assign
+
+4
+00:00:13,808 --> 00:00:18,020
+to. They get a notification, and the task
+stays attached to the cell.
+
+5
+00:00:19,220 --> 00:00:22,663
+If someone clears a column by mistake,
+open version history
+
+6
+00:00:22,663 --> 00:00:25,172
+and find a version from before it
+happened.
+
+7
+00:00:25,452 --> 00:00:29,465
+Restoring undoes every change since then.
+Check the newer versions
+
+8
+00:00:29,465 --> 00:00:32,748
+first, and copy anything important before
+you restore.

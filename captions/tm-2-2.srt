@@ -1,0 +1,54 @@
+1
+00:00:00,500 --> 00:00:04,685
+In this lesson, you'll write chat messages
+people can act on, reach the
+
+2
+00:00:04,685 --> 00:00:08,457
+right person, and share no more patient
+information than needed.
+
+3
+00:00:09,657 --> 00:00:13,346
+Chat feels casual, but at work it's still
+business writing. If
+
+4
+00:00:13,346 --> 00:00:16,975
+someone has to ask which room, the message
+didn't do its job.
+
+5
+00:00:17,255 --> 00:00:20,558
+Press Shift Enter for a new line without
+sending, and use
+
+6
+00:00:20,558 --> 00:00:23,804
+a bulleted list for items, or a numbered
+list for steps.
+
+7
+00:00:25,004 --> 00:00:28,396
+Type at and a name to @mention someone who
+needs to act.
+
+8
+00:00:28,676 --> 00:00:33,154
+For a message that can't be missed, like a
+fire alarm test at three, set
+
+9
+00:00:33,154 --> 00:00:37,508
+the delivery option to Important. Save it
+for messages that truly are.
+
+10
+00:00:38,708 --> 00:00:43,180
+Share only the patient information someone
+needs. Refer to patients
+
+11
+00:00:43,180 --> 00:00:47,519
+by appointment time and room. Clinical
+details belong in the EHR.

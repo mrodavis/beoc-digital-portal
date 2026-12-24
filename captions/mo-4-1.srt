@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,037
+In this lesson, you'll use Google Drive,
+Docs, Sheets and
+
+2
+00:00:04,037 --> 00:00:07,327
+Slides as a working example of software as
+a service.
+
+3
+00:00:08,527 --> 00:00:12,793
+With a browser app, nothing is installed,
+files live on the provider's
+
+4
+00:00:12,793 --> 00:00:16,207
+servers, and there's only ever one copy of
+the document.
+
+5
+00:00:16,487 --> 00:00:20,464
+Saving is continuous, so there's no close
+without saving. Before
+
+6
+00:00:20,464 --> 00:00:24,380
+experimenting on something important,
+choose File, Make a copy.
+
+7
+00:00:25,580 --> 00:00:29,711
+A work Google Workspace can be set up to
+meet healthcare requirements.
+
+8
+00:00:29,711 --> 00:00:32,897
+A personal Gmail account can't, whatever
+its settings.
+
+9
+00:00:33,177 --> 00:00:35,716
+That distinction matters more than any
+feature.

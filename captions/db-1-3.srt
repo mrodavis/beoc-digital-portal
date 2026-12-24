@@ -1,0 +1,186 @@
+1
+00:00:00,500 --> 00:00:04,654
+In this lesson, you'll learn the building
+blocks of every database:
+
+2
+00:00:04,654 --> 00:00:08,436
+tables, records, fields, data types, keys,
+and relationships.
+
+3
+00:00:09,636 --> 00:00:12,004
+Think of a filing cabinet of patient
+charts.
+
+4
+00:00:12,284 --> 00:00:16,295
+The cabinet is like a table, where
+everything is organized the same way.
+
+5
+00:00:16,575 --> 00:00:19,647
+Each folder is a record, everything about
+one patient.
+
+6
+00:00:19,927 --> 00:00:23,980
+And each form inside the folder is a
+field, one piece of information.
+
+7
+00:00:25,180 --> 00:00:28,069
+A table stores one kind of thing, like
+patients
+
+8
+00:00:28,069 --> 00:00:30,343
+or appointments, in rows and columns.
+
+9
+00:00:30,623 --> 00:00:33,119
+A record is one row, like one patient.
+
+10
+00:00:33,399 --> 00:00:36,876
+A field is one column, like last name or
+date of birth.
+
+11
+00:00:37,156 --> 00:00:42,063
+And every field has a data type: text,
+number, date, currency, or yes or no.
+
+12
+00:00:42,343 --> 00:00:45,103
+Choose data types carefully. Dates stored
+as
+
+13
+00:00:45,103 --> 00:00:47,612
+text can't be used in date calculations.
+
+14
+00:00:48,812 --> 00:00:51,762
+Every table needs a primary key, a value
+that's
+
+15
+00:00:51,762 --> 00:00:54,273
+unique for every record and never empty.
+
+16
+00:00:54,553 --> 00:00:58,671
+Two patients can share a name and a birth
+date, but never a PatientID.
+
+17
+00:00:58,951 --> 00:01:02,479
+Most medical office databases use
+AutoNumber keys,
+
+18
+00:01:02,479 --> 00:01:05,372
+which the database assigns automatically.
+
+19
+00:01:05,652 --> 00:01:09,293
+Real-world numbers like insurance IDs
+change when patients
+
+20
+00:01:09,293 --> 00:01:12,244
+switch plans, but an AutoNumber stays the
+same.
+
+21
+00:01:13,444 --> 00:01:16,537
+The real power of a database is connecting
+tables.
+
+22
+00:01:16,817 --> 00:01:20,431
+The Appointments table has a PatientID
+field that points back
+
+23
+00:01:20,431 --> 00:01:23,452
+to the Patients table. That's called a
+foreign key.
+
+24
+00:01:23,732 --> 00:01:27,366
+One patient can have many appointments,
+but each appointment
+
+25
+00:01:27,366 --> 00:01:30,879
+belongs to one patient. That's a
+one-to-many relationship.
+
+26
+00:01:31,159 --> 00:01:33,954
+Contact details are stored once, in
+Patients,
+
+27
+00:01:33,954 --> 00:01:36,065
+not repeated in every appointment.
+
+28
+00:01:36,345 --> 00:01:39,528
+And referential integrity stops anyone
+from creating
+
+29
+00:01:39,528 --> 00:01:42,404
+an appointment for a patient who doesn't
+exist.
+
+30
+00:01:43,604 --> 00:01:46,847
+Design decisions are hard to change once
+data is in.
+
+31
+00:01:47,127 --> 00:01:50,617
+A field added later can mean updating
+thousands of records,
+
+32
+00:01:50,617 --> 00:01:53,633
+and a wrong relationship spreads errors
+everywhere.
+
+33
+00:01:53,913 --> 00:01:57,610
+Think the structure through first, and
+talk to your supervisor
+
+34
+00:01:57,610 --> 00:02:00,591
+or IT before changing a database people
+are using.
+
+35
+00:02:01,791 --> 00:02:02,751
+Let's recap.
+
+36
+00:02:03,031 --> 00:02:06,236
+A table holds one kind of thing, a record
+is a row,
+
+37
+00:02:06,236 --> 00:02:08,812
+and a field is a column with a data type.
+
+38
+00:02:09,092 --> 00:02:13,871
+Primary keys keep every record unique, and
+foreign keys connect tables safely.
+
+39
+00:02:14,151 --> 00:02:17,927
+Next, you'll decide when to use Excel and
+when to use Access.

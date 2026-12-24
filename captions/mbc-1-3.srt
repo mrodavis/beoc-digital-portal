@@ -1,0 +1,163 @@
+1
+00:00:00,500 --> 00:00:03,836
+In this lesson, you'll learn who the
+parties in a healthcare
+
+2
+00:00:03,836 --> 00:00:06,950
+bill are, what each number on a statement
+means, and why
+
+3
+00:00:06,950 --> 00:00:09,396
+the rules change from one payer to the
+next.
+
+4
+00:00:10,596 --> 00:00:12,132
+A patient calls, upset.
+
+5
+00:00:12,412 --> 00:00:19,581
+The practice billed $340. Her insurer says
+the allowed amount
+
+6
+00:00:19,581 --> 00:00:25,809
+was $186, the plan paid $148.80, and she
+owes $37.20.
+
+7
+00:00:26,089 --> 00:00:28,365
+She wants to know why there are four
+numbers,
+
+8
+00:00:28,365 --> 00:00:30,185
+and whether she's being overcharged.
+
+9
+00:00:30,465 --> 00:00:33,196
+Your job is to explain it clearly and
+correctly.
+
+10
+00:00:34,396 --> 00:00:37,222
+The billed amount is the practice's
+charge. For
+
+11
+00:00:37,222 --> 00:00:39,687
+contracted payers, almost no one pays it.
+
+12
+00:00:39,967 --> 00:00:44,447
+The allowed amount is the most the payer's
+contract allows. That's the real price.
+
+13
+00:00:44,727 --> 00:00:47,155
+The difference is the contractual
+adjustment,
+
+14
+00:00:47,155 --> 00:00:49,313
+which an in-network practice writes off.
+
+15
+00:00:49,593 --> 00:00:53,312
+Then the patient's share depends on the
+deductible, a copay, or
+
+16
+00:00:53,312 --> 00:00:56,676
+coinsurance, which is a percentage of the
+allowed amount.
+
+17
+00:00:57,876 --> 00:01:01,272
+Start with the allowed amount, not the
+charge.
+
+18
+00:01:01,272 --> 00:01:04,447
+Her plan's contract sets the price at
+$186.
+
+19
+00:01:04,727 --> 00:01:13,281
+Then name the write-off. $340 minus $186
+is $154, and nobody pays it.
+
+20
+00:01:13,561 --> 00:01:19,748
+The plan paid $148.80, and she owes
+$37.20.
+
+21
+00:01:20,028 --> 00:01:23,491
+That's exactly twenty percent of $186, so
+it's
+
+22
+00:01:23,491 --> 00:01:26,577
+her coinsurance. She was not overcharged.
+
+23
+00:01:27,777 --> 00:01:29,377
+Who pays changes the rules.
+
+24
+00:01:29,657 --> 00:01:33,157
+Commercial plans vary plan by plan.
+Medicare follows
+
+25
+00:01:33,157 --> 00:01:36,185
+federal rules. Medicaid is run by each
+state.
+
+26
+00:01:36,465 --> 00:01:39,441
+Medicare Advantage plans follow the
+private plan's
+
+27
+00:01:39,441 --> 00:01:42,119
+rules, which is a common source of
+confusion.
+
+28
+00:01:42,399 --> 00:01:45,352
+And workers' compensation isn't health
+insurance
+
+29
+00:01:45,352 --> 00:01:48,244
+at all. It has its own forms and fee
+schedules.
+
+30
+00:01:49,444 --> 00:01:53,263
+In-network providers may not bill patients
+for the written-off difference.
+
+31
+00:01:53,543 --> 00:01:56,978
+The federal No Surprises Act also protects
+patients
+
+32
+00:01:56,978 --> 00:01:59,943
+in many out-of-network emergency
+situations.
+
+33
+00:02:00,223 --> 00:02:03,196
+Never tell a patient they owe a balance
+until you've
+
+34
+00:02:03,196 --> 00:02:05,940
+confirmed it's allowed. When in doubt,
+escalate.

@@ -1,0 +1,178 @@
+1
+00:00:00,500 --> 00:00:04,254
+In this lesson, you'll enter, find,
+update, and delete records
+
+2
+00:00:04,254 --> 00:00:07,220
+in Access, with the care clinical records
+demand.
+
+3
+00:00:08,420 --> 00:00:11,751
+The new database is live, and three front
+desk staff are
+
+4
+00:00:11,751 --> 00:00:14,607
+entering registrations and appointments
+all day.
+
+5
+00:00:14,887 --> 00:00:19,339
+They need to know how to move between
+fields quickly, fix a mistake,
+
+6
+00:00:19,339 --> 00:00:23,399
+find a patient among 1,500, and handle a
+canceled appointment.
+
+7
+00:00:24,599 --> 00:00:27,485
+Press Tab to move to the next field and
+Shift+Tab to
+
+8
+00:00:27,485 --> 00:00:30,039
+move back, so your hands stay on the
+keyboard.
+
+9
+00:00:30,319 --> 00:00:34,111
+The row with a star is the new, empty
+record, and a pencil
+
+10
+00:00:34,111 --> 00:00:37,380
+icon means the current record has unsaved
+changes.
+
+11
+00:00:37,660 --> 00:00:40,595
+Access saves a record as soon as you move
+to another
+
+12
+00:00:40,595 --> 00:00:43,079
+row. There's no Save button for each
+record.
+
+13
+00:00:43,359 --> 00:00:46,271
+Before you leave the row, press Escape
+once to undo
+
+14
+00:00:46,271 --> 00:00:48,841
+the field, or twice to undo the whole
+record.
+
+15
+00:00:50,041 --> 00:00:53,158
+To find a patient, press Ctrl+F, type the
+name, and
+
+16
+00:00:53,158 --> 00:00:55,908
+choose Any Part of Field for partial
+matches.
+
+17
+00:00:56,188 --> 00:00:59,152
+To see similar records, right-click a
+value, like a
+
+18
+00:00:59,152 --> 00:01:01,884
+BlueCross plan, and choose Filter By
+Selection.
+
+19
+00:01:02,164 --> 00:01:05,599
+Toggle Filter on the Home tab turns the
+filter off and on.
+
+20
+00:01:05,879 --> 00:01:09,391
+To edit, change the value and move to
+another row. If
+
+21
+00:01:09,391 --> 00:01:12,705
+a validation rule rejects it, Access
+explains why.
+
+22
+00:01:13,905 --> 00:01:17,319
+Deleting a record is permanent, and
+there's no Recycle Bin.
+
+23
+00:01:17,599 --> 00:01:21,375
+Select the row, press Delete, and confirm
+only when you're certain.
+
+24
+00:01:21,655 --> 00:01:25,186
+If a patient has appointments, Access
+refuses to delete
+
+25
+00:01:25,186 --> 00:01:28,332
+them. That's referential integrity doing
+its job.
+
+26
+00:01:28,612 --> 00:01:32,401
+Patient records have legal retention
+requirements, so don't delete
+
+27
+00:01:32,401 --> 00:01:35,673
+a patient who stopped coming. Mark them
+inactive instead.
+
+28
+00:01:36,873 --> 00:01:40,479
+Once you leave a record, your changes are
+saved and there's no undo.
+
+29
+00:01:40,759 --> 00:01:44,791
+So before you move on, re-read every field
+against the source document.
+
+30
+00:01:45,071 --> 00:01:48,963
+A wrong digit in an insurance ID, or a
+swapped date of birth,
+
+31
+00:01:48,963 --> 00:01:52,153
+can affect billing and care before anyone
+notices.
+
+32
+00:01:53,353 --> 00:01:54,313
+Let's recap.
+
+33
+00:01:54,593 --> 00:01:57,495
+Records save when you leave the row, so
+check them first.
+
+34
+00:01:57,775 --> 00:02:00,981
+Use Find and Filter by Selection instead
+of scrolling,
+
+35
+00:02:00,981 --> 00:02:04,068
+and mark patients inactive instead of
+deleting them.
+
+36
+00:02:04,348 --> 00:02:07,228
+Next, you'll connect your tables with
+relationships.

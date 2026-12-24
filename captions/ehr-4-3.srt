@@ -1,0 +1,28 @@
+1
+00:00:00,500 --> 00:00:05,223
+In this lab, you'll work a full encounter
+in the BEOC EHR Simulator
+
+2
+00:00:05,223 --> 00:00:09,311
+without the lessons open, then retake a
+graded simulation.
+
+3
+00:00:10,511 --> 00:00:14,286
+Close every lesson tab and give yourself
+twenty minutes.
+
+4
+00:00:14,286 --> 00:00:17,657
+Register, verify, document, code, submit
+and post.
+
+5
+00:00:17,937 --> 00:00:21,127
+Keep a list of every place you had to stop
+and look something
+
+6
+00:00:21,127 --> 00:00:23,271
+up. That list is worth more than a score.

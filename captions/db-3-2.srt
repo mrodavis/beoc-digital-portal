@@ -1,0 +1,181 @@
+1
+00:00:00,500 --> 00:00:04,498
+In this lesson, you'll design a table in
+Design View: choosing data
+
+2
+00:00:04,498 --> 00:00:08,137
+types, setting field properties, and
+setting the primary key.
+
+3
+00:00:09,337 --> 00:00:12,964
+You're building the patient table, and
+every field needs a decision.
+
+4
+00:00:13,244 --> 00:00:17,461
+Should date of birth be a date field or a
+text field? Should insurance IDs
+
+5
+00:00:17,461 --> 00:00:21,564
+have a length limit? What happens if
+someone leaves the last name blank?
+
+6
+00:00:21,844 --> 00:00:26,345
+Decisions made now decide which errors the
+database can prevent for years.
+
+7
+00:00:27,545 --> 00:00:31,001
+Short Text is for names, codes, and
+anything you never
+
+8
+00:00:31,001 --> 00:00:34,329
+do math with, including phone numbers and
+ZIP codes.
+
+9
+00:00:34,609 --> 00:00:37,233
+Number is for quantities used in
+calculations.
+
+10
+00:00:37,513 --> 00:00:41,075
+Date/Time is for every date. Access
+rejects dates that
+
+11
+00:00:41,075 --> 00:00:43,977
+don't exist, and you can sort them in
+order.
+
+12
+00:00:44,257 --> 00:00:47,607
+Currency is for money, because it avoids
+rounding errors.
+
+13
+00:00:47,887 --> 00:00:51,304
+AutoNumber is for primary keys, and Yes/No
+is for
+
+14
+00:00:51,304 --> 00:00:54,372
+true or false fields like Is Active
+Patient.
+
+15
+00:00:55,572 --> 00:00:58,388
+Each field has properties at the bottom of
+Design View.
+
+16
+00:00:58,668 --> 00:01:02,764
+Field Size limits text length, like 50
+characters for a last name.
+
+17
+00:01:03,044 --> 00:01:07,873
+Required stops a record saving without
+that field. Use it only for truly
+
+18
+00:01:07,873 --> 00:01:11,897
+mandatory fields, or people start typing
+placeholder values.
+
+19
+00:01:12,177 --> 00:01:15,934
+A Validation Rule blocks bad values, like
+an appointment date
+
+20
+00:01:15,934 --> 00:01:19,260
+in the past, and Validation Text explains
+the problem.
+
+21
+00:01:19,540 --> 00:01:22,471
+And an Input Mask gives a template for
+things like
+
+22
+00:01:22,471 --> 00:01:25,108
+phone numbers, so staff type only the
+digits.
+
+23
+00:01:26,308 --> 00:01:30,270
+Access adds an AutoNumber ID field to
+every new table and makes
+
+24
+00:01:30,270 --> 00:01:33,604
+it the primary key. You'll see a key icon
+next to it.
+
+25
+00:01:33,884 --> 00:01:36,935
+Rename it to something meaningful, like
+PatientID.
+
+26
+00:01:37,215 --> 00:01:41,844
+The primary key is indexed automatically,
+which makes finding records by it fast.
+
+27
+00:01:42,124 --> 00:01:45,943
+You can add indexes to other fields you
+search often, like last name.
+
+28
+00:01:47,143 --> 00:01:50,065
+Changing a table after data is in it is
+risky.
+
+29
+00:01:50,345 --> 00:01:53,928
+Deleting a field deletes that data from
+every record, and
+
+30
+00:01:53,928 --> 00:01:57,385
+changing a data type can corrupt values
+that don't fit.
+
+31
+00:01:57,665 --> 00:02:02,359
+Before any structural change, back up the
+database and test the change on the copy.
+
+32
+00:02:03,559 --> 00:02:04,519
+Let's recap.
+
+33
+00:02:04,799 --> 00:02:08,236
+Pick the right data type for every field,
+and set field
+
+34
+00:02:08,236 --> 00:02:10,985
+size, required fields, and validation
+rules.
+
+35
+00:02:11,265 --> 00:02:14,011
+Keep AutoNumber primary keys with clear
+names,
+
+36
+00:02:14,011 --> 00:02:16,279
+and back up before changing structure.
+
+37
+00:02:16,559 --> 00:02:18,692
+Next, you'll enter and edit records.

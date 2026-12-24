@@ -1,0 +1,165 @@
+1
+00:00:00,500 --> 00:00:04,048
+In this lesson, you'll connect your tables
+with relationships,
+
+2
+00:00:04,048 --> 00:00:06,623
+so every appointment links to a real
+patient.
+
+3
+00:00:07,823 --> 00:00:12,477
+Right now, nothing stops someone entering
+PatientID 9999
+
+4
+00:00:12,477 --> 00:00:16,633
+in an appointment, even if no such patient
+exists.
+
+5
+00:00:16,913 --> 00:00:19,308
+And nothing connects the tables, so you
+can't
+
+6
+00:00:19,308 --> 00:00:21,543
+ask for all of one patient's appointments.
+
+7
+00:00:21,823 --> 00:00:23,849
+Relationships fix both problems.
+
+8
+00:00:25,049 --> 00:00:27,569
+One patient can have many appointments,
+but
+
+9
+00:00:27,569 --> 00:00:29,913
+each appointment belongs to one patient.
+
+10
+00:00:30,193 --> 00:00:35,346
+Patients is the one side, with PatientID
+as its primary key. Appointments
+
+11
+00:00:35,346 --> 00:00:38,876
+is the many side, with PatientID as a
+foreign key.
+
+12
+00:00:39,156 --> 00:00:42,143
+The two fields must match: an AutoNumber
+key pairs
+
+13
+00:00:42,143 --> 00:00:44,532
+with a Number field set to Long Integer.
+
+14
+00:00:44,812 --> 00:00:49,549
+To connect them, open Database Tools,
+Relationships, add both tables,
+
+15
+00:00:49,549 --> 00:00:53,943
+and drag PatientID from Patients onto
+PatientID in Appointments.
+
+16
+00:00:55,143 --> 00:00:59,111
+When you create the relationship, check
+Enforce Referential Integrity.
+
+17
+00:00:59,391 --> 00:01:02,721
+Access then blocks appointments for
+patients who don't exist,
+
+18
+00:01:02,721 --> 00:01:05,833
+and blocks deleting a patient who still
+has appointments.
+
+19
+00:01:06,113 --> 00:01:08,759
+You'll also see Cascade Delete. Leave it
+off.
+
+20
+00:01:09,039 --> 00:01:12,379
+With it on, one accidental patient
+deletion would wipe
+
+21
+00:01:12,379 --> 00:01:15,225
+out that patient's entire appointment
+history.
+
+22
+00:01:16,425 --> 00:01:19,881
+Once tables are related, a query can use
+both at once.
+
+23
+00:01:20,161 --> 00:01:24,599
+Add Patients and Appointments to a query,
+and Access draws the join line.
+
+24
+00:01:24,879 --> 00:01:27,171
+Then choose the patient's name from one
+table
+
+25
+00:01:27,171 --> 00:01:29,209
+and the appointment date from the other.
+
+26
+00:01:29,489 --> 00:01:33,662
+The default inner join shows only patients
+who have appointments. A left
+
+27
+00:01:33,662 --> 00:01:37,660
+outer join shows every patient, which
+helps you find those with none.
+
+28
+00:01:38,860 --> 00:01:43,276
+The Relationships view shows the complete
+design of your patient database.
+
+29
+00:01:43,556 --> 00:01:46,989
+Don't share screenshots of it with
+vendors, consultants,
+
+30
+00:01:46,989 --> 00:01:48,889
+or visitors unless IT approves.
+
+31
+00:01:50,089 --> 00:01:51,049
+Let's recap.
+
+32
+00:01:51,329 --> 00:01:54,378
+Link each primary key to a matching
+foreign key,
+
+33
+00:01:54,378 --> 00:01:56,983
+and always enforce referential integrity.
+
+34
+00:01:57,263 --> 00:02:02,148
+Leave Cascade Delete off, and use related
+tables to answer questions that span them.
+
+35
+00:02:02,428 --> 00:02:03,921
+Next, you'll build queries.

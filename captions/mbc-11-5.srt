@@ -1,0 +1,90 @@
+1
+00:00:00,500 --> 00:00:04,752
+In this lesson, you'll review the claim
+fields, posting, denials,
+
+2
+00:00:04,752 --> 00:00:08,351
+appeals and aging that make up the largest
+CBCS domain.
+
+3
+00:00:09,551 --> 00:00:13,932
+Diagnoses go in Box 21, and Box 24E points
+each service
+
+4
+00:00:13,932 --> 00:00:17,039
+line to the diagnosis that supports it.
+
+5
+00:00:17,319 --> 00:00:20,835
+The rendering provider's NPI is in Box
+24J,
+
+6
+00:00:20,835 --> 00:00:24,188
+and the billing provider's is in Box 33a.
+
+7
+00:00:25,388 --> 00:00:29,085
+CO means contractual obligation: written
+off, never
+
+8
+00:00:29,085 --> 00:00:32,492
+the patient's. PR means patient
+responsibility.
+
+9
+00:00:32,772 --> 00:00:36,347
+Every remittance line should balance:
+payment plus adjustments
+
+10
+00:00:36,347 --> 00:00:38,596
+plus patient balance equals the charge.
+
+11
+00:00:39,796 --> 00:00:43,423
+A rejection was never processed, so you
+fix it and send it again.
+
+12
+00:00:43,703 --> 00:00:46,895
+If the claim was wrong, send a corrected
+claim. If the
+
+13
+00:00:46,895 --> 00:00:49,911
+claim was right and the decision was
+wrong, appeal.
+
+14
+00:00:50,191 --> 00:00:53,840
+Medicare's first appeal level is a
+redetermination,
+
+15
+00:00:53,840 --> 00:00:57,060
+and the second is a reconsideration by a
+QIC.
+
+16
+00:00:58,260 --> 00:01:01,023
+Money gets harder to collect as it ages,
+so
+
+17
+00:01:01,023 --> 00:01:03,593
+work the oldest, largest balances first.
+
+18
+00:01:03,873 --> 00:01:09,322
+Days in A/R is total receivables divided
+by average daily
+
+19
+00:01:09,322 --> 00:01:13,815
+charges: $120,000 divided by $4,000 is 30
+days.

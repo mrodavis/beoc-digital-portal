@@ -1,0 +1,104 @@
+1
+00:00:00,500 --> 00:00:05,979
+In this lesson, you'll learn how procedure
+codes are organized, what the three
+
+2
+00:00:05,979 --> 00:00:10,825
+CPT categories are for, and how CPT and
+HCPCS Level II work together.
+
+3
+00:00:12,025 --> 00:00:16,527
+The diagnosis code says the patient has
+osteoarthritis of the left knee.
+
+4
+00:00:16,807 --> 00:00:20,574
+That explains why care was needed, but not
+what the provider
+
+5
+00:00:20,574 --> 00:00:23,463
+did: the exam, the joint injection, the
+X-ray.
+
+6
+00:00:23,743 --> 00:00:28,137
+Without procedure codes, the claim asks
+for payment for nothing in particular.
+
+7
+00:00:29,337 --> 00:00:33,300
+CPT is maintained by the American Medical
+Association,
+
+8
+00:00:33,300 --> 00:00:36,015
+and it's updated every January first.
+
+9
+00:00:36,295 --> 00:00:38,925
+Category one codes are five digits and
+cover
+
+10
+00:00:38,925 --> 00:00:41,137
+most services. They're what get paid.
+
+11
+00:00:41,417 --> 00:00:45,300
+Category two codes end in F and are used
+for quality reporting.
+
+12
+00:00:45,580 --> 00:00:50,124
+Category three codes end in T and cover
+new technology and procedures.
+
+13
+00:00:51,324 --> 00:00:54,183
+Category one is divided into six sections.
+
+14
+00:00:54,463 --> 00:00:58,545
+Evaluation and management, anesthesia,
+surgery, radiology,
+
+15
+00:00:58,545 --> 00:01:01,289
+pathology and laboratory, and medicine.
+
+16
+00:01:01,569 --> 00:01:05,585
+Just like with diagnosis codes, never code
+from the index alone.
+
+17
+00:01:05,585 --> 00:01:09,036
+Read the full description and the
+section's guidelines.
+
+18
+00:01:10,236 --> 00:01:12,817
+CPT covers what the provider does.
+
+19
+00:01:13,097 --> 00:01:17,421
+HCPCS Level two, one letter plus four
+digits, covers what CPT
+
+20
+00:01:17,421 --> 00:01:21,673
+doesn't: drugs, supplies, equipment, and
+ambulance services.
+
+21
+00:01:21,953 --> 00:01:26,054
+One visit can need both: a CPT code for
+giving an injection,
+
+22
+00:01:26,054 --> 00:01:29,335
+and a HCPCS code for the drug that was
+injected.

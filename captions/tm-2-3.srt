@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,660
+In this lesson, you'll acknowledge with
+reactions, reply to a specific
+
+2
+00:00:04,660 --> 00:00:07,988
+message, fix your own mistakes, and find
+messages again.
+
+3
+00:00:09,188 --> 00:00:13,964
+A reaction says seen and understood
+without adding another message everyone
+
+4
+00:00:13,964 --> 00:00:17,849
+has to read. Reply quotes the exact
+message you're answering.
+
+5
+00:00:18,129 --> 00:00:21,865
+Edit fixes a typo. But deleting isn't a
+privacy fix. If
+
+6
+00:00:21,865 --> 00:00:25,668
+you sent patient information to the wrong
+person, delete
+
+7
+00:00:25,668 --> 00:00:28,860
+it and tell your supervisor or privacy
+officer.
+
+8
+00:00:30,060 --> 00:00:34,592
+Pin a message for everyone, like shift
+times. Save a message as your
+
+9
+00:00:34,592 --> 00:00:38,657
+own bookmark. And use Search, Ctrl+E, to
+find older messages.

@@ -1,0 +1,89 @@
+1
+00:00:00,500 --> 00:00:05,285
+In this lesson, you'll learn why billing
+data is protected health information, what
+
+2
+00:00:05,285 --> 00:00:09,609
+the payment permission allows, and how to
+apply the minimum necessary rule.
+
+3
+00:00:10,809 --> 00:00:14,853
+In one morning, a biller handles names,
+birth dates, diagnosis
+
+4
+00:00:14,853 --> 00:00:18,831
+codes, dates of service, insurance I Ds,
+and payment history.
+
+5
+00:00:19,111 --> 00:00:23,305
+All of it is protected health information.
+A claim links a person
+
+6
+00:00:23,305 --> 00:00:26,919
+to a diagnosis, which is exactly what the
+rules protect.
+
+7
+00:00:27,199 --> 00:00:30,996
+Billing is administrative work, but the
+obligations are the same.
+
+8
+00:00:32,196 --> 00:00:35,050
+HIPAA allows disclosure for treatment,
+payment,
+
+9
+00:00:35,050 --> 00:00:37,721
+and operations. Billing falls under
+payment.
+
+10
+00:00:38,001 --> 00:00:41,159
+That permission covers what payment needs,
+and nothing more.
+
+11
+00:00:41,439 --> 00:00:45,614
+Send the codes a claim needs, not the
+whole record. Answer a records
+
+12
+00:00:45,614 --> 00:00:48,991
+request with the dates asked for, not the
+entire chart.
+
+13
+00:00:50,191 --> 00:00:54,344
+Opening a record you have no work reason
+to see is a violation,
+
+14
+00:00:54,344 --> 00:00:57,508
+even if you tell no one. Every access is
+logged.
+
+15
+00:00:57,788 --> 00:01:00,657
+A breach can be as simple as emailing a
+claim to the
+
+16
+00:01:00,657 --> 00:01:03,249
+wrong address or leaving a report on a
+printer.
+
+17
+00:01:03,529 --> 00:01:07,345
+Report a suspected breach to your privacy
+officer right away.
+
+18
+00:01:07,345 --> 00:01:10,911
+The law sets deadlines, and delay makes
+everything worse.

@@ -1,0 +1,59 @@
+1
+00:00:00,500 --> 00:00:03,777
+In this lesson, you'll learn what each
+Teams status means,
+
+2
+00:00:03,777 --> 00:00:06,940
+when Teams changes it for you, and how to
+write a status
+
+3
+00:00:06,940 --> 00:00:09,652
+message that tells coworkers when you'll
+answer.
+
+4
+00:00:10,852 --> 00:00:13,762
+Your status is the colored dot on your
+picture.
+
+5
+00:00:13,762 --> 00:00:16,548
+It tells coworkers whether to expect a
+reply.
+
+6
+00:00:16,828 --> 00:00:20,839
+Choose Busy when you're working but
+reachable, and Do not disturb when you
+
+7
+00:00:20,839 --> 00:00:24,741
+shouldn't be interrupted. Teams also sets
+In a meeting and In a call for
+
+8
+00:00:24,741 --> 00:00:28,156
+you, and switches to Do not disturb when
+you share your screen.
+
+9
+00:00:29,356 --> 00:00:32,970
+Select your picture, then Set status
+message. Say what you're
+
+10
+00:00:32,970 --> 00:00:36,524
+doing, when it ends, and who to contact
+for anything urgent.
+
+11
+00:00:36,804 --> 00:00:41,666
+Choose when it clears, so At lunch doesn't
+still show at four PM. And never put
+
+12
+00:00:41,666 --> 00:00:46,404
+patient details in a status message.
+Everyone in the organization can see it.

@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:03,623
+In this lesson, you'll learn the guest
+cycle, why hotels
+
+2
+00:00:03,623 --> 00:00:06,132
+overbook, and the numbers a property runs
+on.
+
+3
+00:00:07,332 --> 00:00:10,660
+Every stay moves through five stages, from
+reservation
+
+4
+00:00:10,660 --> 00:00:13,433
+to follow-up, and each has a typical
+failure.
+
+5
+00:00:13,713 --> 00:00:17,410
+Hotels overbook on purpose, because some
+guests never arrive.
+
+6
+00:00:17,410 --> 00:00:21,107
+When too many do, a guest is walked to a
+comparable hotel, at
+
+7
+00:00:21,107 --> 00:00:24,380
+the property's expense, arranged before
+you tell them.
+
+8
+00:00:25,580 --> 00:00:31,243
+Occupancy is the share of rooms sold. ADR
+is the average rate. Rev par is revenue
+
+9
+00:00:31,243 --> 00:00:35,927
+per available room, and it shows whether
+rooms are sold profitably.
+
+10
+00:00:36,207 --> 00:00:39,279
+And never write down or read aloud a full
+card number.

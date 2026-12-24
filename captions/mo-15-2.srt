@@ -1,0 +1,42 @@
+1
+00:00:00,500 --> 00:00:04,020
+In this lesson, you'll handle a Monday
+task list across
+
+2
+00:00:04,020 --> 00:00:07,476
+scheduling, email, a tracker and the CRM,
+before noon.
+
+3
+00:00:08,676 --> 00:00:12,433
+A calendar invite is a professional
+message. Give it a specific
+
+4
+00:00:12,433 --> 00:00:15,951
+subject, like the client and the purpose,
+not just Meeting.
+
+5
+00:00:16,231 --> 00:00:19,128
+Write each email for its reader: most
+formal for
+
+6
+00:00:19,128 --> 00:00:21,543
+a client, most concise for your manager.
+
+7
+00:00:22,743 --> 00:00:25,960
+Switching between tools is where small
+mistakes happen:
+
+8
+00:00:25,960 --> 00:00:28,417
+a wrong date, a blank field, a vague note.
+
+9
+00:00:28,697 --> 00:00:33,753
+After updating the tracker or the CRM,
+check every change against the scenario.

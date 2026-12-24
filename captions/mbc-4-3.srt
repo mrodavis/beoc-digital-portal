@@ -1,0 +1,117 @@
+1
+00:00:00,500 --> 00:00:04,027
+In this lesson, you'll learn what
+modifiers do, the ones you'll
+
+2
+00:00:04,027 --> 00:00:07,497
+use most, and why two of them are watched
+closely by auditors.
+
+3
+00:00:08,697 --> 00:00:12,638
+A patient comes in for a scheduled joint
+injection and mentions
+
+4
+00:00:12,638 --> 00:00:16,079
+a new, unrelated problem, which the
+provider evaluates.
+
+5
+00:00:16,359 --> 00:00:20,860
+You bill the injection and an office
+visit, and the visit is denied as bundled.
+
+6
+00:00:21,140 --> 00:00:25,320
+By default, the payer assumes any visit on
+the day of a procedure is
+
+7
+00:00:25,320 --> 00:00:29,439
+part of that procedure. A modifier tells
+it this case is different.
+
+8
+00:00:30,639 --> 00:00:34,072
+A modifier is two characters added to a
+procedure code.
+
+9
+00:00:34,072 --> 00:00:37,380
+It doesn't change the code's meaning. It
+adds a fact.
+
+10
+00:00:37,660 --> 00:00:42,012
+Twenty-five marks a separate, significant
+visit on the day of a procedure.
+
+11
+00:00:42,292 --> 00:00:46,516
+Fifty-nine marks a procedure that was
+truly distinct from another one.
+
+12
+00:00:46,796 --> 00:00:51,261
+LT and RT mark the side, fifty means both
+sides, and seventy-six
+
+13
+00:00:51,261 --> 00:00:54,540
+means the same provider repeated the
+procedure.
+
+14
+00:00:55,740 --> 00:00:58,479
+Ask whether the visit work went beyond the
+routine
+
+15
+00:00:58,479 --> 00:01:00,561
+check that comes with every procedure.
+
+16
+00:01:00,841 --> 00:01:04,191
+Here it did, because the provider
+evaluated a different problem.
+
+17
+00:01:04,471 --> 00:01:07,104
+Then confirm the note documents it
+separately,
+
+18
+00:01:07,104 --> 00:01:08,993
+with its own assessment and plan.
+
+19
+00:01:09,273 --> 00:01:13,156
+If both are true, bill the office visit
+with modifier twenty-five.
+
+20
+00:01:14,356 --> 00:01:17,447
+Modifiers twenty-five and fifty-nine are
+the most
+
+21
+00:01:17,447 --> 00:01:20,159
+misused in the field, and both are
+audited.
+
+22
+00:01:20,439 --> 00:01:24,622
+Fifty-nine overrides a payer edit, so it
+claims this case is a
+
+23
+00:01:24,622 --> 00:01:28,737
+real exception. Use a more specific X
+modifier when one fits.
+
+24
+00:01:29,017 --> 00:01:33,220
+Adding it only to get a denied claim paid
+is unbundling, and that's fraud.

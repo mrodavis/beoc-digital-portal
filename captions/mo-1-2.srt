@@ -1,0 +1,38 @@
+1
+00:00:00,500 --> 00:00:03,668
+In this lesson, you'll specify a computer
+for a real
+
+2
+00:00:03,668 --> 00:00:06,409
+workload and budget, and defend every
+choice.
+
+3
+00:00:07,609 --> 00:00:10,568
+Money spent on one part isn't available
+for another,
+
+4
+00:00:10,568 --> 00:00:12,900
+so know which parts affect your workload.
+
+5
+00:00:13,180 --> 00:00:17,291
+A front desk runs many programs at once,
+none of them heavy.
+
+6
+00:00:17,291 --> 00:00:21,265
+So ram matters more than the CPU, and an
+SSD is essential.
+
+7
+00:00:22,465 --> 00:00:26,909
+Start from what the computer will actually
+do. A gaming machine at nine hundred
+
+8
+00:00:26,909 --> 00:00:31,297
+dollars would be poor value for office
+work, and so would the cheapest laptop.

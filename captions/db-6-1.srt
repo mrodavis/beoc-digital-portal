@@ -1,0 +1,171 @@
+1
+00:00:00,500 --> 00:00:05,111
+In this lesson, you'll learn SQL, the
+language underneath every Access query,
+
+2
+00:00:05,111 --> 00:00:09,183
+and read a SELECT statement well enough to
+know what it really does.
+
+3
+00:00:10,383 --> 00:00:13,583
+A query built by someone else returns the
+wrong patients.
+
+4
+00:00:13,863 --> 00:00:19,217
+In Design View, it spans four tables with
+criteria scattered across a dozen columns.
+
+5
+00:00:19,497 --> 00:00:22,582
+Read as SQL, it's eight lines, and the
+mistake,
+
+6
+00:00:22,582 --> 00:00:25,535
+a filter on the wrong table, is easy to
+spot.
+
+7
+00:00:26,735 --> 00:00:30,690
+SQL stands for Structured Query Language.
+It's the standard
+
+8
+00:00:30,690 --> 00:00:33,775
+way to ask questions of a relational
+database.
+
+9
+00:00:34,055 --> 00:00:37,290
+Access's Design View writes SQL for you,
+and you
+
+10
+00:00:37,290 --> 00:00:39,985
+can see it any time with View, SQL View.
+
+11
+00:00:40,265 --> 00:00:45,237
+And SQL travels. The same basics work in
+SQL Server, MySQL, and other
+
+12
+00:00:45,237 --> 00:00:49,993
+databases, so it's one of the most
+portable skills in this course.
+
+13
+00:00:51,193 --> 00:00:54,585
+A basic statement has four clauses, always
+in this order.
+
+14
+00:00:54,865 --> 00:00:56,636
+SELECT names the fields you want.
+
+15
+00:00:56,916 --> 00:00:58,879
+FROM names the table they come from.
+
+16
+00:00:59,159 --> 00:01:01,185
+WHERE filters which rows are returned.
+
+17
+00:01:01,465 --> 00:01:04,579
+And ORDER BY sorts them. JOIN combines
+tables,
+
+18
+00:01:04,579 --> 00:01:07,353
+and GROUP BY summarizes rows into groups.
+
+19
+00:01:07,633 --> 00:01:11,179
+So you can read a statement as a sentence:
+return these fields,
+
+20
+00:01:11,179 --> 00:01:14,161
+from this table, where this is true,
+sorted this way.
+
+21
+00:01:15,361 --> 00:01:17,345
+WHERE uses a handful of operators.
+
+22
+00:01:17,625 --> 00:01:20,656
+Equals and not equals, BETWEEN for ranges,
+LIKE
+
+23
+00:01:20,656 --> 00:01:23,364
+for patterns, and IN for a list of values.
+
+24
+00:01:23,644 --> 00:01:27,463
+IS NULL finds empty fields, and AND and OR
+combine conditions.
+
+25
+00:01:27,743 --> 00:01:31,466
+Two Access differences to remember: it
+uses an asterisk as
+
+26
+00:01:31,466 --> 00:01:34,868
+the LIKE wildcard, and it wraps dates in
+pound signs.
+
+27
+00:01:36,068 --> 00:01:39,588
+To find the bug, open SQL View and read
+the WHERE clause.
+
+28
+00:01:39,868 --> 00:01:43,634
+Check which table each condition applies
+to. A city condition
+
+29
+00:01:43,634 --> 00:01:46,289
+on the wrong table filters the wrong
+thing.
+
+30
+00:01:46,569 --> 00:01:50,924
+Then check how AND and OR are combined.
+AND binds more tightly than
+
+31
+00:01:50,924 --> 00:01:54,953
+OR, so a missing set of parentheses
+returns far too many rows.
+
+32
+00:01:55,233 --> 00:02:00,076
+Fix it in SQL View, then switch back to
+Design View to confirm the change.
+
+33
+00:02:01,276 --> 00:02:02,236
+Let's recap.
+
+34
+00:02:02,516 --> 00:02:07,337
+Every Access query is a SQL statement you
+can read in SQL View.
+
+35
+00:02:07,617 --> 00:02:11,329
+Clauses come in a fixed order, and most
+bugs hide in the WHERE clause.
+
+36
+00:02:11,609 --> 00:02:14,468
+Next, you'll make one query answer many
+questions.

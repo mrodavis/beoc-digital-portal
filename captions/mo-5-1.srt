@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:03,595
+In this lesson, you'll learn the steps
+behind loading
+
+2
+00:00:03,595 --> 00:00:06,281
+a web page, and use them to diagnose
+problems.
+
+3
+00:00:07,481 --> 00:00:12,175
+When you click a link, DNS turns the name
+into a numeric address, your device
+
+4
+00:00:12,175 --> 00:00:16,441
+connects, the browser asks for the page,
+and the server sends it back.
+
+5
+00:00:16,721 --> 00:00:20,135
+Each step can fail on its own, and each
+failure looks different.
+
+6
+00:00:21,335 --> 00:00:26,104
+If the EHR won't load but Outlook is
+receiving mail, the computer's internet
+
+7
+00:00:26,104 --> 00:00:29,932
+connection works. That rules out the
+router and the provider.
+
+8
+00:00:30,212 --> 00:00:34,287
+Noting what works turns a vague complaint
+into a specific diagnosis.

@@ -1,0 +1,29 @@
+1
+00:00:00,500 --> 00:00:03,943
+In this final lab, you'll run every graded
+simulation clean,
+
+2
+00:00:03,943 --> 00:00:07,156
+review your performance history, and wrap
+up the course.
+
+3
+00:00:08,356 --> 00:00:12,742
+Register, verify, document, order, code,
+submit and post. If you can
+
+4
+00:00:12,742 --> 00:00:16,676
+do all seven without looking anything up,
+you can do the job.
+
+5
+00:00:16,956 --> 00:00:20,646
+Keep the reference sheet you built.
+Working coders use references
+
+6
+00:00:20,646 --> 00:00:23,313
+constantly. The skill is knowing where to
+look.

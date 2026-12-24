@@ -1,0 +1,43 @@
+1
+00:00:00,500 --> 00:00:03,690
+In this lesson, you'll review the revenue
+cycle by phase,
+
+2
+00:00:03,690 --> 00:00:06,153
+and trace a denial back to where it
+started.
+
+3
+00:00:07,353 --> 00:00:11,329
+The front end covers scheduling,
+registration, eligibility
+
+4
+00:00:11,329 --> 00:00:15,304
+and authorization. The middle is
+documentation and coding.
+
+5
+00:00:15,304 --> 00:00:17,977
+The back end is claims and collections.
+
+6
+00:00:18,257 --> 00:00:21,521
+Denials show up at the back end, but many
+start at the front.
+
+7
+00:00:22,721 --> 00:00:27,709
+A coverage terminated denial usually means
+eligibility wasn't rechecked. No
+
+8
+00:00:27,709 --> 00:00:32,364
+authorization on file means the service
+was scheduled before approval.
+
+9
+00:00:32,644 --> 00:00:36,548
+Group denials by the phase that caused
+them, and the fix becomes clear.

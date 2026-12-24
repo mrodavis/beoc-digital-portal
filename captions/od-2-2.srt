@@ -1,0 +1,168 @@
+1
+00:00:00,500 --> 00:00:04,422
+In this lesson, you'll keep OneDrive tidy
+by renaming, moving,
+
+2
+00:00:04,422 --> 00:00:07,775
+copying, and deleting files, without
+losing anything.
+
+3
+00:00:08,975 --> 00:00:12,217
+After a busy week, the front desk's
+OneDrive is a mess.
+
+4
+00:00:12,497 --> 00:00:16,959
+There's a scanned invoice called scan0042,
+three patient forms in
+
+5
+00:00:16,959 --> 00:00:21,009
+the wrong place, and an extra copy of a
+flyer nobody needs.
+
+6
+00:00:21,289 --> 00:00:25,015
+And a coworker needs the reminder template
+for her training packet,
+
+7
+00:00:25,015 --> 00:00:28,073
+but the original has to stay with the
+front desk files.
+
+8
+00:00:29,273 --> 00:00:31,705
+There are four commands, and each has a
+job.
+
+9
+00:00:31,985 --> 00:00:34,439
+Rename when the name doesn't say what the
+file is.
+
+10
+00:00:34,719 --> 00:00:36,553
+Move a file when it's in the wrong place.
+
+11
+00:00:36,833 --> 00:00:40,844
+Copy a file when you need a starting point
+for something new, like a template.
+
+12
+00:00:41,124 --> 00:00:44,516
+And delete a file when it's a duplicate or
+no longer needed.
+
+13
+00:00:44,796 --> 00:00:47,633
+Select a file and they all appear in the
+command bar.
+
+14
+00:00:48,833 --> 00:00:51,994
+Moving keeps one file. It just lives
+somewhere else, and
+
+15
+00:00:51,994 --> 00:00:55,041
+its sharing, version history, and comments
+go with it.
+
+16
+00:00:55,321 --> 00:00:58,159
+Copying makes a brand-new file with its
+own history.
+
+17
+00:00:58,439 --> 00:01:02,364
+The copy isn't shared with anyone, and
+changing one doesn't change the other.
+
+18
+00:01:02,644 --> 00:01:06,587
+That's exactly what you want for a
+template, and exactly what you don't
+
+19
+00:01:06,587 --> 00:01:10,196
+want for a schedule, where a copy soon
+becomes the wrong version.
+
+20
+00:01:11,396 --> 00:01:14,316
+To move several files, select the round
+check box
+
+21
+00:01:14,316 --> 00:01:17,177
+on each row first, so you move them in one
+step.
+
+22
+00:01:17,457 --> 00:01:19,292
+Choose Move to in the command bar.
+
+23
+00:01:19,572 --> 00:01:23,156
+Pick the Patient Forms folder in the
+panel, then select Move here.
+
+24
+00:01:23,436 --> 00:01:25,975
+Open the folder to confirm all three
+arrived.
+
+25
+00:01:27,175 --> 00:01:31,185
+Delete sends a file to the Recycle bin,
+not straight into oblivion.
+
+26
+00:01:31,465 --> 00:01:36,969
+In a work account it usually stays there
+for 93 days. In a personal account, 30.
+
+27
+00:01:37,249 --> 00:01:39,735
+Before you delete a file someone else
+might use,
+
+28
+00:01:39,735 --> 00:01:41,857
+check whether it's shared, and ask first.
+
+29
+00:01:42,137 --> 00:01:44,959
+And files shared with you belong to their
+owner.
+
+30
+00:01:44,959 --> 00:01:47,428
+If one is no longer needed, ask the owner.
+
+31
+00:01:48,628 --> 00:01:49,588
+Let's recap.
+
+32
+00:01:49,868 --> 00:01:53,239
+Rename, move, copy, and delete each have
+their own job.
+
+33
+00:01:53,519 --> 00:01:58,596
+Moving keeps one file, and copying makes a
+new one, so copy templates, not schedules.
+
+34
+00:01:58,876 --> 00:02:03,313
+Select several files to act on them at
+once, and check sharing before you delete.
+
+35
+00:02:03,593 --> 00:02:05,855
+Next, you'll find any file in seconds.

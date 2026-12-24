@@ -1,0 +1,48 @@
+1
+00:00:00,500 --> 00:00:03,784
+In this lesson, you'll see how AI fits the
+cloud models you
+
+2
+00:00:03,784 --> 00:00:06,623
+know, and what that means for where your
+data goes.
+
+3
+00:00:07,823 --> 00:00:11,140
+When you submit a prompt, the text travels
+to the provider's
+
+4
+00:00:11,140 --> 00:00:13,241
+data center. It has left your network.
+
+5
+00:00:13,521 --> 00:00:17,725
+Consumer tools often use prompts for
+training by default. Enterprise
+
+6
+00:00:17,725 --> 00:00:20,753
+agreements can exclude that, and limit
+retention.
+
+7
+00:00:21,953 --> 00:00:25,925
+Never put patient information into a
+consumer AI tool. Doing
+
+8
+00:00:25,925 --> 00:00:29,697
+so is a disclosure to a third party, and
+it's reportable.
+
+9
+00:00:29,977 --> 00:00:32,673
+If you need help with a letter's tone,
+describe
+
+10
+00:00:32,673 --> 00:00:35,140
+the situation with made-up details
+instead.

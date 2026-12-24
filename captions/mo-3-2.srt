@@ -1,0 +1,38 @@
+1
+00:00:00,500 --> 00:00:03,665
+In this lesson, you'll design a folder
+structure and
+
+2
+00:00:03,665 --> 00:00:06,708
+naming convention that stays findable as
+it grows.
+
+3
+00:00:07,908 --> 00:00:11,876
+Organize folders the way people search: by
+what kind of thing,
+
+4
+00:00:11,876 --> 00:00:15,780
+then when. Most offices go by function,
+then year, then type.
+
+5
+00:00:16,980 --> 00:00:19,982
+A good name has the date, year first, a
+description,
+
+6
+00:00:19,982 --> 00:00:21,887
+and a version if versions matter.
+
+7
+00:00:22,167 --> 00:00:25,918
+Year-first dates sort in order in every
+file list automatically.
+
+8
+00:00:25,918 --> 00:00:28,908
+After a month, anything else starts to
+look broken.

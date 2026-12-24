@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,467
+In this lesson, you'll attach files in a
+chat, find them on the Shared
+
+2
+00:00:04,467 --> 00:00:07,924
+tab, and learn where Teams stores them and
+who can open them.
+
+3
+00:00:09,124 --> 00:00:13,108
+Select Actions and apps, then Attach file.
+Choose a cloud file or
+
+4
+00:00:13,108 --> 00:00:16,847
+upload one from your computer, and say why
+you're sharing it.
+
+5
+00:00:17,127 --> 00:00:20,177
+Every file shared in the chat collects on
+its Shared tab.
+
+6
+00:00:21,377 --> 00:00:26,283
+A file you upload in a chat goes into your
+OneDrive, shared only with that chat.
+
+7
+00:00:26,283 --> 00:00:31,127
+A file in a channel lives in the team's
+SharePoint site, and the team keeps it.
+
+8
+00:00:31,407 --> 00:00:34,566
+Check a file's contents before you attach
+it. Patient
+
+9
+00:00:34,566 --> 00:00:37,487
+information goes only where your office
+approves.

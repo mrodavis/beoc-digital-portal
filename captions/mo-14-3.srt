@@ -1,0 +1,43 @@
+1
+00:00:00,500 --> 00:00:03,321
+In this lesson, you'll use AI to research
+faster
+
+2
+00:00:03,321 --> 00:00:06,025
+and write better, without trusting it
+blindly.
+
+3
+00:00:07,225 --> 00:00:10,331
+Use AI for a broad overview, then go to
+authoritative
+
+4
+00:00:10,331 --> 00:00:12,324
+sources for the facts that matter.
+
+5
+00:00:12,604 --> 00:00:15,879
+AI can invent statistics and sources.
+Never cite
+
+6
+00:00:15,879 --> 00:00:18,812
+AI itself, and verify every specific
+claim.
+
+7
+00:00:20,012 --> 00:00:24,485
+Write your key points first, then ask AI
+to turn them into a polished draft.
+
+8
+00:00:24,485 --> 00:00:28,311
+That way the content is yours, even when
+the wording is assisted.
+
+9
+00:00:28,591 --> 00:00:32,047
+Then edit for accuracy and tone before it
+goes anywhere.

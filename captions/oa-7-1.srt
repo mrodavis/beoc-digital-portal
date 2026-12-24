@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,597
+In this lesson, you'll create, format and
+share documents in Google
+
+2
+00:00:04,597 --> 00:00:07,839
+Docs, and learn when Docs or Word is the
+better tool.
+
+3
+00:00:09,039 --> 00:00:13,600
+Docs saves continuously, lets several
+people edit at once, and keeps a full
+
+4
+00:00:13,600 --> 00:00:17,615
+version history. That makes it great for
+drafts and collaboration.
+
+5
+00:00:17,895 --> 00:00:22,567
+Word is stronger for precise layout, long
+structured documents, and mail merge.
+
+6
+00:00:23,767 --> 00:00:27,912
+Most shortcuts match Word. Use the heading
+styles, so the document
+
+7
+00:00:27,912 --> 00:00:31,681
+gets an outline and screen reader users
+can move by section.
+
+8
+00:00:31,961 --> 00:00:36,420
+And a personal Google account is never an
+approved place for patient information.

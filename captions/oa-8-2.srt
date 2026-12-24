@@ -1,0 +1,38 @@
+1
+00:00:00,500 --> 00:00:03,352
+In this lesson, you'll find your way
+around Access
+
+2
+00:00:03,352 --> 00:00:05,577
+and learn what each object type is for.
+
+3
+00:00:06,777 --> 00:00:11,676
+Tables store the data. Queries, forms and
+reports only display it. Delete
+
+4
+00:00:11,676 --> 00:00:16,441
+a query and you lose the question. Delete
+a table and the data is gone.
+
+5
+00:00:16,721 --> 00:00:19,751
+Enter data through forms, not straight
+into tables.
+
+6
+00:00:20,951 --> 00:00:25,059
+Access saves each record as soon as you
+move off the row. There's no
+
+7
+00:00:25,059 --> 00:00:28,865
+save button for records, and only your
+last edit can be undone.
+
+8
+00:00:29,145 --> 00:00:32,217
+That's the biggest adjustment for anyone
+coming from Excel.

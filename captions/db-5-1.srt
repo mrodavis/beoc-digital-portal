@@ -1,0 +1,149 @@
+1
+00:00:00,500 --> 00:00:03,551
+In this lesson, you'll set up rules that
+stop common
+
+2
+00:00:03,551 --> 00:00:06,132
+data entry errors before they're ever
+saved.
+
+3
+00:00:07,332 --> 00:00:11,748
+Six months after the database went live,
+the same problems keep coming back.
+
+4
+00:00:12,028 --> 00:00:15,695
+Dates of birth are typed in different
+ways, important fields are
+
+5
+00:00:15,695 --> 00:00:18,961
+left blank, and the same values are
+spelled several ways.
+
+6
+00:00:19,241 --> 00:00:21,716
+Validation stops these errors at the door.
+
+7
+00:00:22,916 --> 00:00:25,412
+Access gives you several layers of
+protection.
+
+8
+00:00:25,692 --> 00:00:30,428
+The data type itself rejects values that
+don't fit, like letters in a date field.
+
+9
+00:00:30,708 --> 00:00:33,139
+A validation rule is a condition you
+write,
+
+10
+00:00:33,139 --> 00:00:35,401
+like a date that can't be in the future.
+
+11
+00:00:35,681 --> 00:00:38,519
+Required stops a record saving without a
+value.
+
+12
+00:00:38,799 --> 00:00:42,074
+And a combo box on a form lets staff pick
+from a list,
+
+13
+00:00:42,074 --> 00:00:44,985
+which is the best way to keep values
+consistent.
+
+14
+00:00:46,185 --> 00:00:50,324
+Open the table in Design View and select
+the field, like date of birth.
+
+15
+00:00:50,604 --> 00:00:54,879
+In the Field Properties pane, type the
+rule. Less than or equal to Date
+
+16
+00:00:54,879 --> 00:00:59,095
+means today or earlier, because a patient
+can't be born in the future.
+
+17
+00:00:59,375 --> 00:01:03,556
+In Validation Text, type the message staff
+will see, and make it helpful.
+
+18
+00:01:03,836 --> 00:01:07,356
+Save, and Access checks the rule against
+existing records.
+
+19
+00:01:07,636 --> 00:01:11,199
+Then test it by entering a future date and
+reading the message.
+
+20
+00:01:12,399 --> 00:01:15,853
+Set Required to Yes only where a blank is
+never acceptable,
+
+21
+00:01:15,853 --> 00:01:17,903
+like the patient on an appointment.
+
+22
+00:01:18,183 --> 00:01:20,906
+Make sure every required field appears on
+the
+
+23
+00:01:20,906 --> 00:01:23,388
+form, or staff get errors they can't fix.
+
+24
+00:01:23,668 --> 00:01:26,632
+An input mask gives a template, like a
+phone number
+
+25
+00:01:26,632 --> 00:01:29,364
+with the parentheses and dash already in
+place.
+
+26
+00:01:29,644 --> 00:01:32,865
+Staff type only the digits, and Access
+fills in the rest.
+
+27
+00:01:34,065 --> 00:01:35,025
+Let's recap.
+
+28
+00:01:35,305 --> 00:01:38,744
+The right data type is your first
+safeguard, and validation
+
+29
+00:01:38,744 --> 00:01:41,833
+rules add your own conditions with a
+helpful message.
+
+30
+00:01:42,113 --> 00:01:46,337
+Use Required sparingly, and input masks
+for formats like phone numbers.
+
+31
+00:01:46,617 --> 00:01:49,113
+Next, you'll back up and protect the
+database.

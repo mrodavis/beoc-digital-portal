@@ -1,0 +1,53 @@
+1
+00:00:00,500 --> 00:00:04,262
+In this lesson, you'll use a channel's
+Shared tab to keep the
+
+2
+00:00:04,262 --> 00:00:07,839
+team's files easy to find, and add apps
+and files as tabs.
+
+3
+00:00:09,039 --> 00:00:11,974
+Every channel has a Shared tab listing its
+files
+
+4
+00:00:11,974 --> 00:00:14,543
+and links. Older guides may call it Files.
+
+5
+00:00:14,823 --> 00:00:17,884
+Channel files live in the team's
+SharePoint site, so
+
+6
+00:00:17,884 --> 00:00:21,005
+they stay when someone leaves. Pin the
+most-used file
+
+7
+00:00:21,005 --> 00:00:23,655
+to the top, and send links instead of
+copies.
+
+8
+00:00:24,855 --> 00:00:28,195
+Select Add a tab to put an app like
+Planner or Lists at
+
+9
+00:00:28,195 --> 00:00:31,595
+the top of the channel. To show one file
+as a tab, share
+
+10
+00:00:31,595 --> 00:00:34,753
+it in the channel first, then add a tab
+for its app.
+
+11
+00:00:35,033 --> 00:00:37,444
+Your team owner may limit who can add
+tabs.

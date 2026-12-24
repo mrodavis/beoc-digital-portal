@@ -1,0 +1,161 @@
+1
+00:00:00,500 --> 00:00:04,316
+In this lesson, you'll back up an Access
+database, build a backup
+
+2
+00:00:04,316 --> 00:00:07,369
+schedule, and protect the file from loss
+and misuse.
+
+3
+00:00:08,569 --> 00:00:12,836
+After a power outage, the computer that
+held the shared database wouldn't start.
+
+4
+00:00:13,116 --> 00:00:16,657
+The Access file on it held 18 months of
+appointment records.
+
+5
+00:00:16,937 --> 00:00:19,821
+An Access database is a single file. If
+that
+
+6
+00:00:19,821 --> 00:00:22,377
+file is lost, everything in it is lost.
+
+7
+00:00:23,577 --> 00:00:25,839
+Data disappears in three common ways.
+
+8
+00:00:26,119 --> 00:00:27,932
+Hard drives fail without warning.
+
+9
+00:00:28,212 --> 00:00:32,820
+Someone deletes a table, or runs an update
+that overwrites hundreds of records.
+
+10
+00:00:33,100 --> 00:00:37,388
+Or the file gets corrupted, for example
+when the power cuts out while it's open.
+
+11
+00:00:37,668 --> 00:00:42,127
+And for a medical office, HIPAA requires
+protecting patient data from loss.
+
+12
+00:00:43,327 --> 00:00:48,063
+Use Access's built-in backup. Choose File,
+Save As, then Back Up Database.
+
+13
+00:00:48,343 --> 00:00:51,457
+Access adds today's date to the file name.
+Keep it.
+
+14
+00:00:51,737 --> 00:00:55,053
+Save the backup somewhere other than the
+original, like
+
+15
+00:00:55,053 --> 00:00:58,308
+a network drive, an external drive, or a
+cloud folder.
+
+16
+00:00:58,588 --> 00:01:03,537
+The backup is a complete copy: every
+table, query, form, report, and record.
+
+17
+00:01:04,737 --> 00:01:06,679
+A backup only helps if it's recent.
+
+18
+00:01:06,959 --> 00:01:09,903
+Back up active databases at the end of
+every day.
+
+19
+00:01:10,183 --> 00:01:12,498
+Keep at least two weeks of backups,
+because
+
+20
+00:01:12,498 --> 00:01:14,705
+corruption is sometimes found days later.
+
+21
+00:01:14,985 --> 00:01:17,780
+Take an extra backup before any design
+change.
+
+22
+00:01:18,060 --> 00:01:21,277
+And once a month, open a backup to confirm
+it works.
+
+23
+00:01:21,277 --> 00:01:23,628
+A backup that won't open is worthless.
+
+24
+00:01:24,828 --> 00:01:27,495
+Beyond backups, control who can get to the
+file.
+
+25
+00:01:27,775 --> 00:01:30,719
+Store it in a folder only the right staff
+can open.
+
+26
+00:01:30,999 --> 00:01:33,693
+Encrypt it with a password from File,
+Info,
+
+27
+00:01:33,693 --> 00:01:36,012
+and make sure IT stores the password.
+
+28
+00:01:36,292 --> 00:01:40,034
+And for several users, IT may split the
+database: the tables
+
+29
+00:01:40,034 --> 00:01:43,652
+on the server, and the forms and reports
+on each computer.
+
+30
+00:01:44,852 --> 00:01:45,812
+Let's recap.
+
+31
+00:01:46,092 --> 00:01:49,505
+Back up with Back Up Database, and save
+the copy somewhere else.
+
+32
+00:01:49,785 --> 00:01:52,473
+Back up daily, keep two weeks, and test
+monthly.
+
+33
+00:01:52,753 --> 00:01:55,121
+Limit who can open the file, and encrypt
+it.
+
+34
+00:01:55,401 --> 00:01:58,153
+Next, you'll learn how long records must
+be kept.

@@ -1,0 +1,138 @@
+1
+00:00:00,500 --> 00:00:04,879
+In this lesson, you'll build queries that
+ask for input when they run and
+
+2
+00:00:04,879 --> 00:00:08,777
+calculate values on the fly, so one query
+answers many questions.
+
+3
+00:00:09,977 --> 00:00:13,028
+The practice manager wants supply usage by
+month.
+
+4
+00:00:13,308 --> 00:00:16,422
+You build a query for January, then
+February, and
+
+5
+00:00:16,422 --> 00:00:19,345
+by June you have six nearly identical
+queries.
+
+6
+00:00:19,625 --> 00:00:23,593
+They differ only by a date, and each one
+can fall out of date on its own.
+
+7
+00:00:24,793 --> 00:00:28,100
+A parameter query asks for a value each
+time it runs.
+
+8
+00:00:28,380 --> 00:00:31,629
+Instead of typing a date in the criteria,
+type a prompt
+
+9
+00:00:31,629 --> 00:00:34,524
+in square brackets, like Start date and
+End date.
+
+10
+00:00:34,804 --> 00:00:38,921
+Access sees that the text isn't a field
+name, and asks the user for it.
+
+11
+00:00:39,201 --> 00:00:42,785
+Now one query covers every date range
+anyone will ask for.
+
+12
+00:00:43,985 --> 00:00:47,207
+A calculated field works out a value from
+other fields.
+
+13
+00:00:47,487 --> 00:00:50,587
+Type a name, a colon, and an expression,
+like
+
+14
+00:00:50,587 --> 00:00:53,481
+TotalCost equals quantity times unit cost.
+
+15
+00:00:53,761 --> 00:00:56,182
+The name becomes the column heading, and
+the
+
+16
+00:00:56,182 --> 00:00:58,327
+expression is worked out for every row.
+
+17
+00:00:59,527 --> 00:01:03,623
+Never store a calculated value in a table
+when a query can compute it.
+
+18
+00:01:03,903 --> 00:01:06,584
+A stored total becomes wrong the moment
+someone
+
+19
+00:01:06,584 --> 00:01:08,980
+edits the quantity, and nothing warns you.
+
+20
+00:01:09,260 --> 00:01:12,140
+Calculated in a query, it's correct every
+time.
+
+21
+00:01:13,340 --> 00:01:15,601
+Turn on Totals to summarize by group.
+
+22
+00:01:15,881 --> 00:01:19,005
+Choose Group By for the field you're
+grouping on, and
+
+23
+00:01:19,005 --> 00:01:21,833
+Sum, Average, Count, Min, or Max for the
+values.
+
+24
+00:01:22,113 --> 00:01:24,865
+And use Where to filter the rows before
+they're grouped.
+
+25
+00:01:26,065 --> 00:01:27,025
+Let's recap.
+
+26
+00:01:27,305 --> 00:01:30,463
+Bracketed prompts let one query replace
+many copies.
+
+27
+00:01:30,743 --> 00:01:33,447
+Calculated fields compute values as the
+query
+
+28
+00:01:33,447 --> 00:01:35,671
+runs, so never store them in a table.
+
+29
+00:01:35,951 --> 00:01:38,660
+Next, you'll build crosstab and action
+queries.

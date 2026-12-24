@@ -1,0 +1,163 @@
+1
+00:00:00,500 --> 00:00:05,355
+In this lesson, you'll read the status
+icons in File Explorer, keep important
+
+2
+00:00:05,355 --> 00:00:09,012
+files on your PC for offline work, and
+free up disk space.
+
+3
+00:00:10,212 --> 00:00:13,058
+You're packing the laptop for a community
+health
+
+4
+00:00:13,058 --> 00:00:15,311
+fair, in a gym with no reliable Wi-Fi.
+
+5
+00:00:15,591 --> 00:00:18,894
+You need the patient forms on the laptop,
+but its drive
+
+6
+00:00:18,894 --> 00:00:21,777
+is almost full, mostly with old training
+videos.
+
+7
+00:00:22,977 --> 00:00:26,160
+Files On-Demand shows every file in your
+OneDrive in
+
+8
+00:00:26,160 --> 00:00:29,036
+File Explorer, without downloading all of
+them.
+
+9
+00:00:29,316 --> 00:00:33,412
+An online-only file takes no space and
+downloads when you open it.
+
+10
+00:00:33,692 --> 00:00:37,105
+A locally available file downloaded
+because you opened it.
+
+11
+00:00:37,385 --> 00:00:40,037
+And an always available file is kept on
+the
+
+12
+00:00:40,037 --> 00:00:42,441
+device on purpose, so it opens offline.
+
+13
+00:00:42,721 --> 00:00:45,303
+Files On-Demand is turned on by default.
+
+14
+00:00:46,503 --> 00:00:50,172
+The Status column in File Explorer tells
+you where each file is.
+
+15
+00:00:50,452 --> 00:00:54,783
+A blue cloud outline means online-only, so
+it needs the internet to open.
+
+16
+00:00:55,063 --> 00:00:59,564
+A green check in a white circle means it's
+on this device and opens offline.
+
+17
+00:00:59,844 --> 00:01:03,449
+A white check in a solid green circle
+means always available.
+
+18
+00:01:03,729 --> 00:01:07,100
+Blue arrows mean it's syncing, and a red X
+means a problem.
+
+19
+00:01:08,300 --> 00:01:12,481
+Right-click the Patient Forms folder and
+choose Always keep on this device.
+
+20
+00:01:12,761 --> 00:01:17,263
+Every form downloads and stays, so it
+opens in a gym with no Wi-Fi.
+
+21
+00:01:17,543 --> 00:01:20,463
+Watch the Status column until each form
+shows the
+
+22
+00:01:20,463 --> 00:01:23,324
+solid green circle, before you leave the
+office.
+
+23
+00:01:23,604 --> 00:01:26,804
+Then right-click the Training folder and
+choose Free up space.
+
+24
+00:01:27,084 --> 00:01:30,375
+The videos become online-only. They still
+show in File
+
+25
+00:01:30,375 --> 00:01:33,057
+Explorer and download if someone opens
+them.
+
+26
+00:01:34,257 --> 00:01:36,668
+Free up space is not the same as Delete.
+
+27
+00:01:36,948 --> 00:01:42,004
+Free up space keeps the file in OneDrive
+and only removes the copy on your PC.
+
+28
+00:01:42,284 --> 00:01:46,892
+Deleting a file in your OneDrive folder
+deletes it from OneDrive everywhere.
+
+29
+00:01:47,172 --> 00:01:49,775
+When the goal is disk space, use Free up
+space.
+
+30
+00:01:50,975 --> 00:01:51,935
+Let's recap.
+
+31
+00:01:52,215 --> 00:01:54,668
+The Status column shows where every file
+is.
+
+32
+00:01:54,948 --> 00:01:58,483
+Use Always keep on this device for files
+you need offline,
+
+33
+00:01:58,483 --> 00:02:00,921
+and Free up space to reclaim disk space.
+
+34
+00:02:01,201 --> 00:02:03,911
+Next, you'll back up your desktop and
+documents.

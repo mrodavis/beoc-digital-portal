@@ -1,0 +1,127 @@
+1
+00:00:00,500 --> 00:00:03,983
+In this lesson, you'll learn how office
+visit levels are
+
+2
+00:00:03,983 --> 00:00:07,590
+chosen today, using medical decision
+making or total time,
+
+3
+00:00:07,590 --> 00:00:10,761
+and why the level must come from the
+documentation.
+
+4
+00:00:11,961 --> 00:00:13,903
+Office visits come in two families.
+
+5
+00:00:14,183 --> 00:00:17,977
+A new patient hasn't been seen by the
+provider, or anyone of the
+
+6
+00:00:17,977 --> 00:00:21,415
+same specialty in the same group, in the
+past three years.
+
+7
+00:00:21,695 --> 00:00:24,388
+An established patient has. New patient
+visits
+
+8
+00:00:24,388 --> 00:00:26,729
+pay more, so getting this right matters.
+
+9
+00:00:27,929 --> 00:00:30,745
+Office visit coding changed in twenty
+twenty-one.
+
+10
+00:00:31,025 --> 00:00:34,129
+The old method counted history and exam
+elements.
+
+11
+00:00:34,129 --> 00:00:37,169
+That no longer sets the level for office
+visits.
+
+12
+00:00:37,449 --> 00:00:41,762
+Now the level comes from either medical
+decision making or the provider's
+
+13
+00:00:41,762 --> 00:00:45,129
+total time that day, whichever supports
+the higher level.
+
+14
+00:00:46,329 --> 00:00:48,825
+Medical decision making has three
+elements.
+
+15
+00:00:49,105 --> 00:00:51,596
+The number and complexity of the problems,
+the
+
+16
+00:00:51,596 --> 00:00:54,033
+data reviewed, and the risk of the
+treatment.
+
+17
+00:00:54,313 --> 00:00:57,137
+Two of the three must reach a level to
+support
+
+18
+00:00:57,137 --> 00:00:59,839
+it: straightforward, low, moderate, or
+high.
+
+19
+00:01:01,039 --> 00:01:05,391
+An established patient has two chronic
+conditions, and one is uncontrolled.
+
+20
+00:01:05,671 --> 00:01:08,700
+The provider reviews labs and adjusts a
+prescription.
+
+21
+00:01:08,980 --> 00:01:13,160
+The problems are moderate, and
+prescription management is
+
+22
+00:01:13,160 --> 00:01:17,193
+moderate risk. Two of three at moderate
+supports 99214.
+
+23
+00:01:17,473 --> 00:01:21,463
+Then check total time too, and use
+whichever supports the higher level.
+
+24
+00:01:22,663 --> 00:01:27,650
+Coding every visit at the same level,
+whether that's always
+
+25
+00:01:27,650 --> 00:01:31,708
+99213 or always 99214, attracts payer
+attention.
+
+26
+00:01:31,988 --> 00:01:36,852
+Real patients produce a mix of levels.
+Code each visit from what's documented.

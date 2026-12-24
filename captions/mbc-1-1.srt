@@ -1,0 +1,164 @@
+1
+00:00:00,500 --> 00:00:04,476
+In this lesson, you'll learn the two jobs
+behind the title medical
+
+2
+00:00:04,476 --> 00:00:08,512
+billing and coding, how a visit becomes a
+payment, and why accuracy
+
+3
+00:00:08,512 --> 00:00:11,103
+is a legal matter, not just a money
+matter.
+
+4
+00:00:12,303 --> 00:00:15,140
+A patient sees Dr. Okafor for knee pain.
+
+5
+00:00:15,420 --> 00:00:20,817
+The provider examines the knee, orders an
+X-ray, and diagnoses osteoarthritis.
+
+6
+00:00:21,097 --> 00:00:25,236
+Clinically, the visit is finished.
+Financially, nothing has happened at all.
+
+7
+00:00:25,516 --> 00:00:29,117
+Until someone turns that visit into codes
+and sends a claim
+
+8
+00:00:29,117 --> 00:00:32,535
+to the right payer, on time, the practice
+is never paid.
+
+9
+00:00:33,735 --> 00:00:35,761
+The title joins two different jobs.
+
+10
+00:00:36,041 --> 00:00:41,264
+A coder reads the provider's documentation
+and turns it into codes: a diagnosis code
+
+11
+00:00:41,264 --> 00:00:46,239
+for why the patient needed care, and a
+procedure code for what the provider did.
+
+12
+00:00:46,519 --> 00:00:49,959
+A biller attaches the insurance
+information, builds the
+
+13
+00:00:49,959 --> 00:00:52,961
+claim, sends it, and follows it until it's
+paid.
+
+14
+00:00:53,241 --> 00:00:56,277
+In a small practice, one person often does
+both.
+
+15
+00:00:56,277 --> 00:00:58,617
+That's why this program teaches both.
+
+16
+00:00:59,817 --> 00:01:02,121
+Every claim moves through the same
+pipeline.
+
+17
+00:01:02,401 --> 00:01:06,561
+It starts before the visit, with
+registration and an eligibility check.
+
+18
+00:01:06,841 --> 00:01:11,087
+Then the provider documents the encounter,
+and the coder turns it into codes.
+
+19
+00:01:11,367 --> 00:01:14,503
+The claim is checked, submitted, and
+decided by the payer.
+
+20
+00:01:14,783 --> 00:01:17,672
+Finally, the payment is posted, denials
+are worked,
+
+21
+00:01:17,672 --> 00:01:20,052
+and the patient is billed for their share.
+
+22
+00:01:20,332 --> 00:01:24,339
+Notice that the first steps happen before
+the patient is even seen.
+
+23
+00:01:24,339 --> 00:01:27,628
+Many billing problems are really
+registration problems.
+
+24
+00:01:28,828 --> 00:01:32,305
+A code is a factual statement about what
+happened to a patient.
+
+25
+00:01:32,585 --> 00:01:36,305
+Upcoding, reporting more than the
+documentation supports, can be
+
+26
+00:01:36,305 --> 00:01:39,967
+a false claim, with penalties far beyond
+paying the money back.
+
+27
+00:01:40,247 --> 00:01:43,506
+Undercoding is not the safe choice either.
+It misstates
+
+28
+00:01:43,506 --> 00:01:46,647
+the care and throws away revenue the
+practice earned.
+
+29
+00:01:46,927 --> 00:01:49,923
+The goal is never the highest code or the
+lowest.
+
+30
+00:01:49,923 --> 00:01:52,431
+It's the code the documentation supports.
+
+31
+00:01:53,631 --> 00:01:57,983
+Here's the rule for this whole field: if
+it wasn't documented, it wasn't done.
+
+32
+00:01:58,263 --> 00:02:01,783
+Code from the record, not from assumptions
+or what would pay better.
+
+33
+00:02:02,063 --> 00:02:05,005
+When the documentation doesn't support a
+code, ask the
+
+34
+00:02:05,005 --> 00:02:07,567
+provider. Never code what you think they
+meant.

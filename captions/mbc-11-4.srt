@@ -1,0 +1,87 @@
+1
+00:00:00,500 --> 00:00:05,540
+In this lesson, you'll review the
+guidelines that decide coding questions:
+
+2
+00:00:05,540 --> 00:00:10,036
+uncertain diagnoses, seventh characters,
+modifiers and E/M levels.
+
+3
+00:00:11,236 --> 00:00:15,201
+In the outpatient setting, never code a
+diagnosis described
+
+4
+00:00:15,201 --> 00:00:18,831
+as rule out, probable or suspected. Code
+the symptoms.
+
+5
+00:00:19,111 --> 00:00:22,473
+Don't code a symptom that's routinely part
+of a confirmed
+
+6
+00:00:22,473 --> 00:00:24,892
+diagnosis, like a sore throat with strep.
+
+7
+00:00:25,172 --> 00:00:28,610
+And hypertension with chronic kidney
+disease is presumed
+
+8
+00:00:28,610 --> 00:00:31,188
+related unless the provider says it isn't.
+
+9
+00:00:32,388 --> 00:00:35,415
+The seventh character A means active
+treatment, D
+
+10
+00:00:35,415 --> 00:00:38,319
+means the healing phase, and S means a
+sequela.
+
+11
+00:00:38,599 --> 00:00:41,808
+Excludes1 means the two conditions are
+never reported
+
+12
+00:00:41,808 --> 00:00:44,956
+together. Excludes2 means the patient may
+have both.
+
+13
+00:00:46,156 --> 00:00:49,659
+Modifier 25 goes on the E/M when it's
+significant
+
+14
+00:00:49,659 --> 00:00:52,876
+and separately identifiable from a
+procedure.
+
+15
+00:00:53,156 --> 00:00:58,212
+Office visit levels are chosen by medical
+decision making or total time.
+
+16
+00:00:58,492 --> 00:01:03,143
+An established visit of 30 to 39 minutes
+is a 99214.
+
+17
+00:01:03,423 --> 00:01:06,140
+And a patient is established if the same
+specialty
+
+18
+00:01:06,140 --> 00:01:08,585
+in the same group saw her within three
+years.

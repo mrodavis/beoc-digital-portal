@@ -1,0 +1,129 @@
+1
+00:00:00,500 --> 00:00:04,361
+In this lesson, you'll summarize data in a
+grid with a crosstab
+
+2
+00:00:04,361 --> 00:00:07,732
+query, and use action queries that change
+data, safely.
+
+3
+00:00:08,932 --> 00:00:12,044
+The practice manager wants supply spending
+shown with
+
+4
+00:00:12,044 --> 00:00:15,097
+departments down the side and months
+across the top.
+
+5
+00:00:15,377 --> 00:00:18,927
+She also wants last year's records moved
+out of the active
+
+6
+00:00:18,927 --> 00:00:22,353
+table into an archive, because the table
+has grown slow.
+
+7
+00:00:23,553 --> 00:00:26,561
+A crosstab query summarizes data in a
+grid.
+
+8
+00:00:26,841 --> 00:00:29,883
+One field gives the row headings, like
+department, and
+
+9
+00:00:29,883 --> 00:00:32,473
+another gives the column headings, like
+month.
+
+10
+00:00:32,753 --> 00:00:36,060
+A third field is added up where they meet,
+like the total cost.
+
+11
+00:00:36,340 --> 00:00:40,265
+It answers how much of something, by
+something else, in one object.
+
+12
+00:00:41,465 --> 00:00:45,583
+Action queries are different. They change
+data instead of just showing it.
+
+13
+00:00:45,863 --> 00:00:50,343
+Make Table creates a new table, and Append
+adds records to an existing one.
+
+14
+00:00:50,623 --> 00:00:54,996
+Update changes values in existing records,
+and Delete removes records.
+
+15
+00:00:55,276 --> 00:00:57,004
+There's no undo for any of them.
+
+16
+00:00:58,204 --> 00:00:59,868
+Here's how to archive safely.
+
+17
+00:01:00,148 --> 00:01:03,321
+Back up the database file first. It takes
+seconds
+
+18
+00:01:03,321 --> 00:01:05,588
+and it's your only real safety net.
+
+19
+00:01:05,868 --> 00:01:10,369
+Build the query as a SELECT and look at
+exactly which records it matches.
+
+20
+00:01:10,649 --> 00:01:14,532
+Convert it to an Append query, target the
+archive table, and run it.
+
+21
+00:01:14,812 --> 00:01:18,759
+Check that the archive's record count
+matches what the SELECT returned.
+
+22
+00:01:19,039 --> 00:01:23,988
+Only then, delete those records from the
+active table, using the same criteria.
+
+23
+00:01:25,188 --> 00:01:26,148
+Let's recap.
+
+24
+00:01:26,428 --> 00:01:30,012
+A crosstab needs a row heading, a column
+heading, and a value.
+
+25
+00:01:30,292 --> 00:01:33,364
+Action queries can't be undone, so back
+up, test
+
+26
+00:01:33,364 --> 00:01:36,052
+as a SELECT, and verify before you delete.
+
+27
+00:01:36,332 --> 00:01:39,319
+Next, you'll design reports with grouping
+and sorting.

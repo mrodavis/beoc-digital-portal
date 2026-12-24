@@ -1,0 +1,48 @@
+1
+00:00:00,500 --> 00:00:04,126
+In this lesson, you'll prepare for what
+these two tests really
+
+2
+00:00:04,126 --> 00:00:07,049
+are: reading passages, graphs, maps and
+documents.
+
+3
+00:00:08,249 --> 00:00:11,135
+Both tests give you a source and ask what
+it shows.
+
+4
+00:00:11,135 --> 00:00:13,625
+The answer is nearly always in front of
+you.
+
+5
+00:00:13,905 --> 00:00:17,195
+Read both axis labels and units first,
+check where the
+
+6
+00:00:17,195 --> 00:00:20,241
+axis starts, and read the legend before
+the lines.
+
+7
+00:00:21,441 --> 00:00:24,049
+Two things rising together is an
+association,
+
+8
+00:00:24,049 --> 00:00:26,135
+not proof that one caused the other.
+
+9
+00:00:26,415 --> 00:00:29,905
+If an answer says X caused Y, and the data
+only show they
+
+10
+00:00:29,905 --> 00:00:33,028
+rose together, it's almost always the
+wrong answer.

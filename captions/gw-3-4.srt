@@ -1,0 +1,43 @@
+1
+00:00:00,500 --> 00:00:04,206
+In this lesson, you'll comment and assign
+tasks, suggest edits
+
+2
+00:00:04,206 --> 00:00:07,433
+instead of making them, and name and
+restore versions.
+
+3
+00:00:08,633 --> 00:00:11,392
+Select text and press Ctrl+Alt+M to
+comment.
+
+4
+00:00:11,392 --> 00:00:13,775
+Resolve comments once they're handled.
+
+5
+00:00:14,055 --> 00:00:17,947
+In Suggesting mode, your edits appear as
+suggestions the owner
+
+6
+00:00:17,947 --> 00:00:21,777
+accepts or rejects. It's the Google
+version of Track Changes.
+
+7
+00:00:22,977 --> 00:00:26,930
+Version history shows every earlier
+version and who changed what.
+
+8
+00:00:26,930 --> 00:00:30,700
+Name the current version after a review,
+so it's easy to find.
+
+9
+00:00:30,980 --> 00:00:34,137
+You can restore any earlier version, and
+nothing is lost.

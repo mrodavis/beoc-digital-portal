@@ -1,0 +1,133 @@
+1
+00:00:00,500 --> 00:00:04,164
+In this lesson, you'll design reports that
+group and sort data,
+
+2
+00:00:04,164 --> 00:00:07,305
+with headers, footers, and totals in the
+right places.
+
+3
+00:00:08,505 --> 00:00:12,232
+Your first quarterly supply report is 340
+rows in the
+
+4
+00:00:12,232 --> 00:00:15,396
+order they were entered, across eleven
+pages.
+
+5
+00:00:15,676 --> 00:00:18,087
+Column headings appear only on page one.
+
+6
+00:00:18,367 --> 00:00:22,911
+It contains every fact the manager asked
+for, and answers none of her questions.
+
+7
+00:00:24,111 --> 00:00:26,223
+Three things turn a list into a report.
+
+8
+00:00:26,503 --> 00:00:30,053
+Grouping collects records under headings,
+sorting orders them
+
+9
+00:00:30,053 --> 00:00:33,137
+within each group, and totals summarize
+each section.
+
+10
+00:00:34,337 --> 00:00:36,407
+Each section prints in a different place.
+
+11
+00:00:36,687 --> 00:00:40,228
+The Report Header prints once at the
+start, so the title goes there.
+
+12
+00:00:40,508 --> 00:00:44,220
+The Page Header prints on every page, so
+column headings go there.
+
+13
+00:00:44,500 --> 00:00:48,064
+Group headers and footers hold each
+group's name and subtotal,
+
+14
+00:00:48,064 --> 00:00:50,708
+and the Detail section prints once per
+record.
+
+15
+00:00:50,988 --> 00:00:55,532
+The Page Footer holds page numbers, and
+the Report Footer holds grand totals.
+
+16
+00:00:56,732 --> 00:00:58,823
+This is the mistake people make most.
+
+17
+00:00:59,103 --> 00:01:02,843
+Put column headings in the Report Header
+and they appear only
+
+18
+00:01:02,843 --> 00:01:06,399
+on page one, leaving the other pages as
+unlabeled numbers.
+
+19
+00:01:06,679 --> 00:01:10,113
+Title in the Report Header, column
+headings in the Page Header.
+
+20
+00:01:11,313 --> 00:01:14,471
+To add a total, place a text box that sums
+the field.
+
+21
+00:01:14,751 --> 00:01:17,094
+In a group footer, it totals that group.
+In
+
+22
+00:01:17,094 --> 00:01:19,273
+the report footer, it totals everything.
+
+23
+00:01:19,553 --> 00:01:23,692
+The same formula means different things
+depending only on where it sits.
+
+24
+00:01:24,892 --> 00:01:25,852
+Let's recap.
+
+25
+00:01:26,132 --> 00:01:29,631
+Group, sort, and total, and put each item
+in the right section.
+
+26
+00:01:29,911 --> 00:01:32,628
+Titles go in the Report Header, column
+headings
+
+27
+00:01:32,628 --> 00:01:35,287
+in the Page Header, and totals in the
+footers.
+
+28
+00:01:35,567 --> 00:01:38,660
+Next, you'll automate repetitive tasks
+with macros.

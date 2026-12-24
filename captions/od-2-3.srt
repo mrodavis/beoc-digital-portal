@@ -1,0 +1,142 @@
+1
+00:00:00,500 --> 00:00:04,508
+In this lesson, you'll find any file in
+seconds, and set up OneDrive
+
+2
+00:00:04,508 --> 00:00:07,455
+so the files you use every day are one
+click away.
+
+3
+00:00:08,655 --> 00:00:10,809
+You start every shift at the check-in
+desk.
+
+4
+00:00:11,089 --> 00:00:14,601
+Every morning, you open the same three
+things: the new patient
+
+5
+00:00:14,601 --> 00:00:18,282
+intake form, the office phone list, and
+the front desk procedures
+
+6
+00:00:18,282 --> 00:00:20,604
+folder your manager shares with the team.
+
+7
+00:00:20,884 --> 00:00:23,106
+And every morning, you click through
+folders
+
+8
+00:00:23,106 --> 00:00:24,873
+to reach them, while patients wait.
+
+9
+00:00:26,073 --> 00:00:28,271
+Where you look depends on what you
+remember.
+
+10
+00:00:28,551 --> 00:00:30,812
+If you remember part of the name, use
+Search.
+
+11
+00:00:31,092 --> 00:00:33,097
+If you opened it recently, check Home.
+
+12
+00:00:33,377 --> 00:00:35,489
+If someone sent it to you, look in Shared.
+
+13
+00:00:35,769 --> 00:00:38,852
+If you remember who you worked on it with,
+try People.
+
+14
+00:00:38,852 --> 00:00:41,764
+And if it came up in a Teams meeting, try
+Meetings.
+
+15
+00:00:42,044 --> 00:00:45,777
+If you get too many search results, add
+another word from the file's name.
+
+16
+00:00:46,977 --> 00:00:50,881
+For files you use all the time,
+right-click and choose Add to favorites.
+
+17
+00:00:51,161 --> 00:00:54,511
+Favorites is a bookmark. It doesn't move
+or copy the file.
+
+18
+00:00:54,791 --> 00:00:57,100
+Files shared with you stay in their
+owner's
+
+19
+00:00:57,100 --> 00:00:59,356
+OneDrive, so they aren't in your My files.
+
+20
+00:00:59,636 --> 00:01:02,425
+For a shared folder you use every day,
+select it
+
+21
+00:01:02,425 --> 00:01:05,097
+in Shared and choose Add shortcut to My
+files.
+
+22
+00:01:05,377 --> 00:01:08,517
+The shortcut works for folders, not single
+files, and
+
+23
+00:01:08,517 --> 00:01:11,479
+the owner's sharing still decides what you
+can do.
+
+24
+00:01:11,759 --> 00:01:14,745
+Removing a shortcut doesn't affect the
+owner's folder.
+
+25
+00:01:15,945 --> 00:01:16,905
+Let's recap.
+
+26
+00:01:17,185 --> 00:01:20,471
+Search, Home, and Shared will find most
+files in seconds.
+
+27
+00:01:20,751 --> 00:01:23,569
+Use Favorites for files you open every
+day, and
+
+28
+00:01:23,569 --> 00:01:26,148
+shortcuts for shared folders you use
+often.
+
+29
+00:01:26,428 --> 00:01:28,625
+Neither one moves or copies anything.
+
+30
+00:01:28,905 --> 00:01:31,935
+Next, you'll share files with exactly the
+right people.

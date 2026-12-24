@@ -1,0 +1,48 @@
+1
+00:00:00,500 --> 00:00:04,467
+In this lesson, you'll plan a small office
+network: the equipment, how
+
+2
+00:00:04,467 --> 00:00:08,095
+it connects, and the separation that
+protects sensitive systems.
+
+3
+00:00:09,295 --> 00:00:12,874
+Start from the internet connection and
+work inward: modem,
+
+4
+00:00:12,874 --> 00:00:16,207
+then router, then switches and wireless
+access points.
+
+5
+00:00:16,487 --> 00:00:18,864
+The router is the boundary of your
+network, and
+
+6
+00:00:18,864 --> 00:00:20,988
+where you keep sensitive systems separate.
+
+7
+00:00:22,188 --> 00:00:25,347
+A flat network puts a patient's phone on
+the same
+
+8
+00:00:25,347 --> 00:00:28,119
+network as a workstation with the EHR
+open.
+
+9
+00:00:28,399 --> 00:00:32,359
+Segmentation is the most valuable security
+step a small practice
+
+10
+00:00:32,359 --> 00:00:35,268
+can take, and most business routers
+support it.

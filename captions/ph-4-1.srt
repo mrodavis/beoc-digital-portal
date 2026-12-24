@@ -1,0 +1,68 @@
+1
+00:00:00,500 --> 00:00:03,842
+In this lesson, you'll simplify, convert,
+and calculate
+
+2
+00:00:03,842 --> 00:00:06,516
+with fractions the way a pharmacy uses
+them.
+
+3
+00:00:07,716 --> 00:00:10,600
+The top number of a fraction is how many
+parts you
+
+4
+00:00:10,600 --> 00:00:13,369
+have. The bottom is how many parts make a
+whole.
+
+5
+00:00:13,649 --> 00:00:16,570
+Simplify by dividing top and bottom by the
+same
+
+6
+00:00:16,570 --> 00:00:19,367
+number, so six eighths becomes three
+fourths.
+
+7
+00:00:19,647 --> 00:00:22,673
+You can only add fractions with the same
+bottom number,
+
+8
+00:00:22,673 --> 00:00:24,873
+so change one half to two fourths first.
+
+9
+00:00:26,073 --> 00:00:28,656
+The prescription says half a tablet in the
+morning
+
+10
+00:00:28,656 --> 00:00:30,980
+and three quarters at night, for thirty
+days.
+
+11
+00:00:31,260 --> 00:00:34,724
+Half plus three quarters is two fourths
+plus three fourths,
+
+12
+00:00:34,724 --> 00:00:38,129
+which is five fourths, or one and a
+quarter tablets a day.
+
+13
+00:00:38,409 --> 00:00:42,801
+Five fourths times thirty is one hundred
+fifty fourths, or thirty-seven
+
+14
+00:00:42,801 --> 00:00:47,007
+and a half tablets. The pharmacist decides
+how to dispense the half.

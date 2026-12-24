@@ -1,0 +1,192 @@
+1
+00:00:00,500 --> 00:00:04,192
+In this lesson, you'll get oriented in
+Microsoft Access, learn
+
+2
+00:00:04,192 --> 00:00:07,647
+its four kinds of objects, and create your
+first database.
+
+3
+00:00:08,847 --> 00:00:11,361
+The practice manager likes your Excel
+reports,
+
+4
+00:00:11,361 --> 00:00:13,711
+but the appointment spreadsheet has
+limits.
+
+5
+00:00:13,991 --> 00:00:18,065
+When two people edit it at once, one
+person's changes overwrite the other's.
+
+6
+00:00:18,345 --> 00:00:22,061
+It's slow at 1,500 rows, and nothing stops
+someone
+
+7
+00:00:22,061 --> 00:00:24,959
+typing N/A in the date of birth column.
+
+8
+00:00:25,239 --> 00:00:29,228
+She asks you to see whether Microsoft
+Access could solve these problems.
+
+9
+00:00:30,428 --> 00:00:33,314
+Access uses the same Ribbon as Word and
+Excel,
+
+10
+00:00:33,314 --> 00:00:35,761
+but it's a database, not a spreadsheet.
+
+11
+00:00:36,041 --> 00:00:40,095
+The Navigation Pane on the left lists
+every object in your database.
+
+12
+00:00:40,375 --> 00:00:42,871
+Objects open in the main area as tabs.
+
+13
+00:00:43,151 --> 00:00:46,125
+Datasheet View shows records in rows and
+columns,
+
+14
+00:00:46,125 --> 00:00:49,039
+and Design View shows the structure behind
+them.
+
+15
+00:00:49,319 --> 00:00:53,173
+And the whole database, every table,
+query, form,
+
+16
+00:00:53,173 --> 00:00:56,871
+and report, lives in one file ending in
+.accdb.
+
+17
+00:00:58,071 --> 00:01:01,505
+Every Access database is built from four
+kinds of objects.
+
+18
+00:01:01,785 --> 00:01:04,857
+Tables store the data. Everything else
+depends on them.
+
+19
+00:01:05,137 --> 00:01:09,660
+Queries are saved questions, like all of
+one provider's appointments in May.
+
+20
+00:01:09,940 --> 00:01:14,292
+Forms are friendly screens for entering
+data, instead of typing into a grid.
+
+21
+00:01:14,572 --> 00:01:18,220
+And reports are formatted pages for
+printing or PDF.
+
+22
+00:01:19,420 --> 00:01:22,257
+From the Access home screen, choose Blank
+Database.
+
+23
+00:01:22,537 --> 00:01:25,164
+Give it a clear name, and save it on the
+shared
+
+24
+00:01:25,164 --> 00:01:27,679
+network drive, not your own Documents
+folder.
+
+25
+00:01:27,959 --> 00:01:31,554
+Access opens a blank table. Switch to
+Design View and save
+
+26
+00:01:31,554 --> 00:01:34,529
+the table with a meaningful name, like
+Patients.
+
+27
+00:01:34,809 --> 00:01:37,941
+Unlike Excel, Access makes you define the
+structure
+
+28
+00:01:37,941 --> 00:01:40,889
+first. That's what lets it enforce data
+quality.
+
+29
+00:01:42,089 --> 00:01:44,770
+An Access database with patient
+information
+
+30
+00:01:44,770 --> 00:01:46,889
+is a system protected under HIPAA.
+
+31
+00:01:47,169 --> 00:01:50,186
+Store it in an access-controlled location,
+back it
+
+32
+00:01:50,186 --> 00:01:53,143
+up, and limit it to staff whose role
+requires it.
+
+33
+00:01:53,423 --> 00:01:57,006
+Access doesn't encrypt its file by
+default, so encrypt it
+
+34
+00:01:57,006 --> 00:02:00,527
+with a password, and let IT store the
+password securely.
+
+35
+00:02:01,727 --> 00:02:02,687
+Let's recap.
+
+36
+00:02:02,967 --> 00:02:06,342
+Tables store data, queries ask questions,
+forms make
+
+37
+00:02:06,342 --> 00:02:09,068
+entry easy, and reports make it printable.
+
+38
+00:02:09,348 --> 00:02:12,763
+Define the structure first, and keep any
+patient database
+
+39
+00:02:12,763 --> 00:02:15,279
+in a protected, backed-up, encrypted file.
+
+40
+00:02:15,559 --> 00:02:18,289
+Next, you'll build tables and choose data
+types.

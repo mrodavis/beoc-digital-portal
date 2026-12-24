@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,279
+In this lesson, you'll take an ungraded
+practice exam across the
+
+2
+00:00:04,279 --> 00:00:07,881
+whole program and use every wrong answer
+to plan your review.
+
+3
+00:00:09,081 --> 00:00:11,705
+Answer all twenty questions without your
+notes.
+
+4
+00:00:11,985 --> 00:00:14,718
+Then read every explanation, including the
+ones
+
+5
+00:00:14,718 --> 00:00:17,276
+you got right. A lucky guess is still a
+gap.
+
+6
+00:00:17,556 --> 00:00:22,292
+Each question names its module, so every
+miss tells you exactly where to review.
+
+7
+00:00:23,492 --> 00:00:27,805
+The exam has three parts: the revenue
+cycle and payers, terminology
+
+8
+00:00:27,805 --> 00:00:30,895
+and coding, and claims, denials, and
+compliance.
+
+9
+00:00:31,175 --> 00:00:33,799
+Good luck. You've practiced every one of
+these skills.

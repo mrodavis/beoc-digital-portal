@@ -1,0 +1,73 @@
+1
+00:00:00,500 --> 00:00:04,259
+In this lesson, you'll take accurate vital
+signs, compare them to
+
+2
+00:00:04,259 --> 00:00:07,903
+the patient's own baseline, and report
+what matters right away.
+
+3
+00:00:09,103 --> 00:00:12,772
+A patient's heart rate is ninety-eight,
+inside the normal range.
+
+4
+00:00:13,052 --> 00:00:15,673
+But it's been sixty-two every shift for
+three
+
+5
+00:00:15,673 --> 00:00:18,236
+days. That jump is a change worth
+reporting.
+
+6
+00:00:18,516 --> 00:00:21,759
+Report the change, not just numbers
+outside the range.
+
+7
+00:00:22,959 --> 00:00:25,263
+Most technique errors push BP up.
+
+8
+00:00:25,543 --> 00:00:29,409
+A cuff that's too small, an arm below
+heart level, a patient who's
+
+9
+00:00:29,409 --> 00:00:32,689
+talking, or no rest first all make the
+reading too high.
+
+10
+00:00:32,969 --> 00:00:35,806
+Let the patient sit quietly for five
+minutes, feet
+
+11
+00:00:35,806 --> 00:00:38,303
+flat and back supported, before you
+measure.
+
+12
+00:00:39,503 --> 00:00:44,893
+Report right away for SpO2 below ninety
+percent, systolic pressure above one
+
+13
+00:00:44,893 --> 00:00:49,999
+eighty or below ninety, or a heart rate
+above one twenty or below fifty.
+
+14
+00:00:50,279 --> 00:00:55,977
+Also respirations below twelve or above
+twenty-four, a temperature above 100.4,
+
+15
+00:00:55,977 --> 00:01:00,881
+any big change from baseline, or any
+abnormal reading with symptoms.

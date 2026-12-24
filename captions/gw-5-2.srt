@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:03,511
+In this lesson, you'll add pictures and
+shapes, change
+
+2
+00:00:03,511 --> 00:00:06,132
+a slide's background, and organize your
+slides.
+
+3
+00:00:07,332 --> 00:00:11,821
+Choose Insert, Image to add a picture, and
+Insert, Shape for arrows
+
+4
+00:00:11,821 --> 00:00:15,908
+and callouts. Slide, Change background
+sets a color or image.
+
+5
+00:00:16,188 --> 00:00:19,297
+Keep strong contrast between text and
+background, and
+
+6
+00:00:19,297 --> 00:00:22,055
+use three short bullets instead of a
+paragraph.
+
+7
+00:00:23,255 --> 00:00:27,043
+Use only pictures you have the right to
+use. A photo of a person
+
+8
+00:00:27,043 --> 00:00:30,359
+needs their permission before it goes on a
+lobby screen.
+
+9
+00:00:30,639 --> 00:00:34,180
+To reuse a slide, right-click it and
+choose Duplicate slide.

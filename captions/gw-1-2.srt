@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,503
+In this lesson, you'll sign in to your
+Google account, approve a 2-Step
+
+2
+00:00:04,503 --> 00:00:08,393
+Verification prompt, and sign out the
+right way on a shared computer.
+
+3
+00:00:09,593 --> 00:00:13,051
+One Google account opens your email, your
+files and your
+
+4
+00:00:13,051 --> 00:00:16,015
+calendar, so protecting it protects all of
+them.
+
+5
+00:00:16,295 --> 00:00:19,758
+With 2-Step Verification, signing in takes
+your password
+
+6
+00:00:19,758 --> 00:00:23,036
+and your phone. A stolen password alone
+isn't enough.
+
+7
+00:00:24,236 --> 00:00:28,613
+If a sign-in prompt appears and you're not
+signing in, tap No, it's not
+
+8
+00:00:28,613 --> 00:00:32,620
+me. Never approve a prompt because a
+caller or text tells you to.
+
+9
+00:00:32,900 --> 00:00:37,359
+On a shared computer, sign out every time,
+and never save your password there.

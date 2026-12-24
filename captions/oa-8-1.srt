@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,249
+In this lesson, you'll learn what a
+database is, when a spreadsheet
+
+2
+00:00:04,249 --> 00:00:07,327
+isn't enough, and the rules that keep data
+trustworthy.
+
+3
+00:00:08,527 --> 00:00:12,498
+When a patient's address is typed in
+eleven rows and she moves, someone
+
+4
+00:00:12,498 --> 00:00:15,631
+updates some of them and the list
+disagrees with itself.
+
+5
+00:00:15,911 --> 00:00:19,389
+A database stores each kind of thing in
+its own table,
+
+6
+00:00:19,389 --> 00:00:22,417
+linked by an ID, so each fact is recorded
+once.
+
+7
+00:00:23,617 --> 00:00:28,912
+A table holds one kind of thing. A record
+is one row, and a field is one column.
+
+8
+00:00:28,912 --> 00:00:33,943
+A primary key uniquely identifies each
+record and links the tables together.

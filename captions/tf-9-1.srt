@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,806
+In this lesson, you'll trace the internet
+from a research network to global
+
+2
+00:00:04,806 --> 00:00:08,308
+infrastructure, and see why its early
+design still shapes it.
+
+3
+00:00:09,508 --> 00:00:14,721
+The internet began as a research network
+connecting universities and defense labs.
+
+4
+00:00:14,721 --> 00:00:19,172
+Data was split into packets, so no single
+failure could stop delivery.
+
+5
+00:00:19,452 --> 00:00:22,851
+TCP/IP let different networks connect, and
+later
+
+6
+00:00:22,851 --> 00:00:26,108
+the World Wide Web made it usable by
+everyone.
+
+7
+00:00:27,308 --> 00:00:32,030
+The early network assumed a few trusted
+users, so security was added later.
+
+8
+00:00:32,030 --> 00:00:36,311
+That's why email isn't encrypted by
+default, and why phishing works.
+
+9
+00:00:36,591 --> 00:00:40,623
+The internet is the network. The web is
+one application running on it.

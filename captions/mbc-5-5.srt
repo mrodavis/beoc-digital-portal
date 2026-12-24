@@ -1,0 +1,93 @@
+1
+00:00:00,500 --> 00:00:03,602
+In this lesson, you'll learn to tell a
+referral from
+
+2
+00:00:03,602 --> 00:00:06,704
+a prior authorization, follow the workflow
+in order,
+
+3
+00:00:06,704 --> 00:00:09,567
+and explain network rules without
+overpromising.
+
+4
+00:00:10,767 --> 00:00:15,589
+A referral comes from the patient's
+primary care provider and sends
+
+5
+00:00:15,589 --> 00:00:19,620
+them to a specialist. HMO and most POS
+plans require it.
+
+6
+00:00:19,900 --> 00:00:24,156
+Prior authorization comes from the payer,
+and approves a specific
+
+7
+00:00:24,156 --> 00:00:27,495
+service, like an MRI or surgery, before it
+happens.
+
+8
+00:00:27,775 --> 00:00:32,212
+A predetermination is an optional request
+asking what the plan would pay.
+
+9
+00:00:33,412 --> 00:00:37,903
+Once a request is approved, record the
+authorization number, the approved service
+
+10
+00:00:37,903 --> 00:00:41,839
+and code, the date range, the number of
+visits, and who you spoke with.
+
+11
+00:00:42,119 --> 00:00:44,999
+The billing office needs every one of
+these on the claim.
+
+12
+00:00:45,279 --> 00:00:49,232
+And remember, an authorization isn't a
+guarantee. The patient must
+
+13
+00:00:49,232 --> 00:00:53,065
+still be eligible, and the service must
+match what was approved.
+
+14
+00:00:54,265 --> 00:00:57,788
+An in-network provider accepts the plan's
+allowed amount and
+
+15
+00:00:57,788 --> 00:01:00,900
+writes off the difference. The patient
+never pays it.
+
+16
+00:01:01,180 --> 00:01:03,758
+An out-of-network provider has no
+contract,
+
+17
+00:01:03,758 --> 00:01:05,916
+so the plan may pay less or nothing.
+
+18
+00:01:06,196 --> 00:01:11,413
+The No Surprises Act protects patients
+from surprise out-of-network bills in most
+
+19
+00:01:11,413 --> 00:01:16,372
+emergencies and in some other situations.
+When unsure, check before you bill.

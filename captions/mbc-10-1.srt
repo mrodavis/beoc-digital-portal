@@ -1,0 +1,54 @@
+1
+00:00:00,500 --> 00:00:04,407
+In this lesson, you'll find your weak
+spots across the program quickly,
+
+2
+00:00:04,407 --> 00:00:07,433
+and review only what you need before the
+practice exam.
+
+3
+00:00:08,633 --> 00:00:11,833
+You don't have time to reread everything,
+and you don't need to.
+
+4
+00:00:12,113 --> 00:00:16,700
+Read each module's skills list and say
+each skill out loud, with an example.
+
+5
+00:00:16,980 --> 00:00:21,417
+Mark any you can't explain, and go back to
+that lesson, not the whole module.
+
+6
+00:00:22,617 --> 00:00:27,072
+Know the code formats on sight. ICD-10-CM
+codes are three to
+
+7
+00:00:27,072 --> 00:00:31,823
+seven characters with a letter first. CPT
+codes are five digits.
+
+8
+00:00:31,823 --> 00:00:35,609
+HCPCS Level two codes are a letter and
+four digits.
+
+9
+00:00:35,889 --> 00:00:40,092
+Medicare's timely filing limit is twelve
+months from the date of service.
+
+10
+00:00:40,372 --> 00:00:43,708
+And on a remittance, CO means the provider
+absorbs
+
+11
+00:00:43,708 --> 00:00:46,644
+it, and PR means the patient is
+responsible.

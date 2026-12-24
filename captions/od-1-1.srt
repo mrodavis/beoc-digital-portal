@@ -1,0 +1,269 @@
+1
+00:00:00,500 --> 00:00:03,958
+In this lesson, you'll learn what OneDrive
+is, what it protects
+
+2
+00:00:03,958 --> 00:00:06,537
+you from, and which of your files belong
+in it.
+
+3
+00:00:07,737 --> 00:00:10,895
+Picture the front desk at Lakeside Medical
+Associates.
+
+4
+00:00:11,175 --> 00:00:14,737
+One morning, the computer at the second
+check-in window won't start.
+
+5
+00:00:15,017 --> 00:00:17,617
+The only copy of the new-patient phone
+script
+
+6
+00:00:17,617 --> 00:00:20,159
+was saved on its desktop, and now it's
+gone.
+
+7
+00:00:20,439 --> 00:00:22,636
+So the office manager sets a new rule.
+
+8
+00:00:22,916 --> 00:00:26,654
+Work files go in OneDrive or the shared
+team library,
+
+9
+00:00:26,654 --> 00:00:29,828
+not on one computer's desktop or a USB
+drive.
+
+10
+00:00:31,028 --> 00:00:35,291
+Cloud storage keeps your files on servers
+you reach over the internet,
+
+11
+00:00:35,291 --> 00:00:38,580
+instead of only on the hard drive inside
+one computer.
+
+12
+00:00:38,860 --> 00:00:41,207
+OneDrive is Microsoft's cloud storage.
+
+13
+00:00:41,487 --> 00:00:44,021
+You sign in with your account, and your
+files
+
+14
+00:00:44,021 --> 00:00:46,500
+are there on any computer, phone, or
+tablet.
+
+15
+00:00:46,780 --> 00:00:51,751
+If a computer breaks, is replaced, or is
+stolen, your files are still in OneDrive.
+
+16
+00:00:52,951 --> 00:00:54,721
+OneDrive gives you five things.
+
+17
+00:00:55,001 --> 00:00:57,348
+You can open your files anywhere you sign
+in.
+
+18
+00:00:57,628 --> 00:01:02,620
+You can share a link, so people open the
+one real file instead of an email copy.
+
+19
+00:01:02,900 --> 00:01:06,761
+Version history lets you go back if
+someone types over the schedule.
+
+20
+00:01:07,041 --> 00:01:10,711
+The Recycle bin brings back a file you
+deleted by mistake.
+
+21
+00:01:10,991 --> 00:01:13,608
+And sync puts OneDrive right in File
+Explorer,
+
+22
+00:01:13,608 --> 00:01:15,599
+so you can save straight from Word.
+
+23
+00:01:16,799 --> 00:01:19,961
+All of this works because there's one copy
+of the file,
+
+24
+00:01:19,961 --> 00:01:22,836
+in one place, that everyone with
+permission opens.
+
+25
+00:01:23,116 --> 00:01:26,913
+That's the habit to build. Save to
+OneDrive, then share the file.
+
+26
+00:01:27,193 --> 00:01:30,244
+Don't save to the desktop and email copies
+around.
+
+27
+00:01:31,444 --> 00:01:35,113
+Microsoft 365 has two main places for
+files.
+
+28
+00:01:35,393 --> 00:01:38,499
+Your OneDrive is yours: drafts, files
+you're working
+
+29
+00:01:38,499 --> 00:01:40,769
+on, and files that belong to your job.
+
+30
+00:01:41,049 --> 00:01:45,995
+A SharePoint site or a Teams channel is
+shared. It holds procedures, forms
+
+31
+00:01:45,995 --> 00:01:50,607
+everyone uses, and files the team keeps
+even when people change jobs.
+
+32
+00:01:50,887 --> 00:01:53,084
+Here's a detail that surprises people.
+
+33
+00:01:53,364 --> 00:01:57,553
+A file you share in a Teams chat is saved
+in your own OneDrive, but a
+
+34
+00:01:57,553 --> 00:02:01,620
+file you add to a Teams channel goes to
+the team's SharePoint site.
+
+35
+00:02:02,820 --> 00:02:05,188
+How much space you get depends on your
+account.
+
+36
+00:02:05,468 --> 00:02:08,583
+A free Microsoft account includes 5
+gigabytes.
+
+37
+00:02:08,863 --> 00:02:14,772
+Microsoft 365 Basic includes 100, and
+Personal includes a full terabyte.
+
+38
+00:02:15,052 --> 00:02:18,123
+At work, your organization sets the
+amount, and on
+
+39
+00:02:18,123 --> 00:02:21,132
+most business plans it's one terabyte per
+person.
+
+40
+00:02:21,412 --> 00:02:26,105
+Plans change, so check Microsoft's page
+before you buy anything for yourself.
+
+41
+00:02:27,305 --> 00:02:29,225
+Now, the rule that matters most.
+
+42
+00:02:29,505 --> 00:02:34,134
+Patient information goes only in locations
+your organization approved,
+
+43
+00:02:34,134 --> 00:02:38,167
+like your work OneDrive or the practice's
+SharePoint library.
+
+44
+00:02:38,447 --> 00:02:41,327
+And it's shared only with the specific
+people who need it.
+
+45
+00:02:41,607 --> 00:02:45,090
+Never put it in a personal OneDrive, and
+never share it with an
+
+46
+00:02:45,090 --> 00:02:48,519
+Anyone link, because an Anyone link works
+for whoever gets it.
+
+47
+00:02:48,799 --> 00:02:50,932
+Before you share, ask three questions.
+
+48
+00:02:51,212 --> 00:02:54,194
+Is this patient information? Is this the
+approved
+
+49
+00:02:54,194 --> 00:02:56,567
+place for it? And who exactly needs it?
+
+50
+00:02:57,767 --> 00:02:58,727
+Let's recap.
+
+51
+00:02:59,007 --> 00:03:02,036
+OneDrive keeps your files safe when a
+computer fails.
+
+52
+00:03:02,316 --> 00:03:05,409
+One file, shared with a link, beats
+emailed copies.
+
+53
+00:03:05,689 --> 00:03:10,383
+Your own work goes in OneDrive, and team
+files go in SharePoint or Teams.
+
+54
+00:03:10,663 --> 00:03:14,069
+And patient information stays in approved
+places, shared
+
+55
+00:03:14,069 --> 00:03:16,807
+with named people, never with an Anyone
+link.
+
+56
+00:03:17,087 --> 00:03:20,095
+Next, you'll sign in and find your way
+around OneDrive.

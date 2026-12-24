@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:03,398
+In this lesson, you'll find tasks worth
+automating,
+
+2
+00:00:03,398 --> 00:00:06,068
+and use beginner-friendly tools to handle
+them.
+
+3
+00:00:07,268 --> 00:00:10,188
+The best candidates happen often, follow
+the same
+
+4
+00:00:10,188 --> 00:00:12,751
+steps every time, and need little
+judgment.
+
+5
+00:00:13,031 --> 00:00:17,040
+Start with what's built in: email rules
+that file invoices into
+
+6
+00:00:17,040 --> 00:00:20,986
+a Billing folder, and recurring calendar
+events. No-code tools
+
+7
+00:00:20,986 --> 00:00:24,423
+like Zapier connect apps with a trigger
+and an action.
+
+8
+00:00:25,623 --> 00:00:30,167
+Never automate complaints, disputes, or
+anything where tone and empathy matter.
+
+9
+00:00:30,447 --> 00:00:34,204
+And test every automation before you turn
+it on. An untested
+
+10
+00:00:34,204 --> 00:00:37,209
+rule can send the wrong message to every
+client.

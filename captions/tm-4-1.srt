@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,356
+In this lesson, you'll learn where Teams
+stores every file you share,
+
+2
+00:00:04,356 --> 00:00:07,988
+and organize your own files so you can
+always find the right one.
+
+3
+00:00:09,188 --> 00:00:12,717
+Teams doesn't have its own file storage.
+Every file lives
+
+4
+00:00:12,717 --> 00:00:16,121
+either in your OneDrive or in a team's
+SharePoint site.
+
+5
+00:00:16,401 --> 00:00:20,839
+Files you upload in a chat go into a
+OneDrive folder called Microsoft
+
+6
+00:00:20,839 --> 00:00:24,956
+Teams Chat Files. That explains files you
+don't remember saving.
+
+7
+00:00:26,156 --> 00:00:30,300
+Open OneDrive in Teams. Create a folder
+for each kind of work, move
+
+8
+00:00:30,300 --> 00:00:34,135
+files into it, and rename them so the name
+says what they are.
+
+9
+00:00:34,415 --> 00:00:39,428
+Patient files stay only in approved
+locations, never in a personal OneDrive.

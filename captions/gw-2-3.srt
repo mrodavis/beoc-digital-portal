@@ -1,0 +1,38 @@
+1
+00:00:00,500 --> 00:00:03,750
+In this lesson, you'll search Drive by
+name and by the
+
+2
+00:00:03,750 --> 00:00:06,879
+words inside files, and narrow results
+with filters.
+
+3
+00:00:08,079 --> 00:00:12,585
+Type a word from the file's name or from
+inside it. Drive searches the text
+
+4
+00:00:12,585 --> 00:00:16,911
+of documents, so an apartment number can
+find a letter that mentions it.
+
+5
+00:00:17,191 --> 00:00:21,671
+Filter chips narrow the results: type of
+file, whose file, and when it changed.
+
+6
+00:00:22,871 --> 00:00:26,625
+Quotes find an exact phrase, and a minus
+sign leaves a word out.
+
+7
+00:00:26,905 --> 00:00:29,258
+When you know where to look, Recent,
+Starred
+
+8
+00:00:29,258 --> 00:00:31,129
+and Shared with me are even faster.

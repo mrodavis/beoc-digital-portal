@@ -1,0 +1,48 @@
+1
+00:00:00,500 --> 00:00:04,410
+In this lesson, you'll sort and filter a
+shared sheet, save a filter
+
+2
+00:00:04,410 --> 00:00:07,860
+view only you see, and highlight what
+matters automatically.
+
+3
+00:00:09,060 --> 00:00:12,667
+Select all the data, including the header
+row, then choose
+
+4
+00:00:12,667 --> 00:00:16,336
+Data, Sort range. If you sort only one
+column, it no longer
+
+5
+00:00:16,336 --> 00:00:19,321
+lines up with its rows and the log is
+scrambled.
+
+6
+00:00:19,601 --> 00:00:22,161
+If that happens, press control Z right
+away.
+
+7
+00:00:23,361 --> 00:00:27,553
+A filter changes what everyone sees. A
+filter view changes only your
+
+8
+00:00:27,553 --> 00:00:31,191
+own view, so a coworker can keep working
+in the same sheet.
+
+9
+00:00:31,471 --> 00:00:35,445
+Use Format, Conditional formatting to
+color cells automatically,
+
+10
+00:00:35,445 --> 00:00:37,743
+like every request still marked Open.

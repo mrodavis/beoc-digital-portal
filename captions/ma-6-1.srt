@@ -1,0 +1,83 @@
+1
+00:00:00,500 --> 00:00:05,057
+In this lesson, you'll learn how drugs are
+named, the common drug classes, and
+
+2
+00:00:05,057 --> 00:00:09,439
+the routes of administration, so you can
+work safely with medication lists.
+
+3
+00:00:10,639 --> 00:00:13,431
+A patient lists both Lipitor and
+atorvastatin.
+
+4
+00:00:13,431 --> 00:00:15,737
+They're the same drug under two names.
+
+5
+00:00:16,017 --> 00:00:19,900
+Every drug has one generic name and may
+have several brand names.
+
+6
+00:00:20,180 --> 00:00:24,034
+Taking the same drug twice under different
+names is a real cause
+
+7
+00:00:24,034 --> 00:00:27,647
+of harm, and medication reconciliation is
+where it's caught.
+
+8
+00:00:28,847 --> 00:00:31,428
+Drugs are grouped into classes by what
+they treat.
+
+9
+00:00:31,708 --> 00:00:36,381
+Analgesics treat pain. Antibiotics treat
+bacterial infections.
+
+10
+00:00:36,381 --> 00:00:40,753
+Antihypertensives lower BP, and statins
+lower cholesterol.
+
+11
+00:00:41,033 --> 00:00:44,614
+Anticoagulants prevent clots, and they're
+one of the high-alert
+
+12
+00:00:44,614 --> 00:00:47,796
+classes that can cause serious harm if
+there's an error.
+
+13
+00:00:48,996 --> 00:00:53,063
+The route tells you how a drug is given:
+by mouth, under the tongue,
+
+14
+00:00:53,063 --> 00:00:56,292
+into a muscle, under the skin, or between
+skin layers.
+
+15
+00:00:56,572 --> 00:01:00,918
+Some abbreviations are on the do-not-use
+list because they're
+
+16
+00:01:00,918 --> 00:01:05,050
+misread, like U for units, or a trailing
+zero like 1.0 mg,
+
+17
+00:01:05,050 --> 00:01:08,327
+which can be read as ten. Write the words
+out.

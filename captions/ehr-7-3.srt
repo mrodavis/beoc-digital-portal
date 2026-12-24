@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,039
+In this lesson, you'll take a registry
+exported from the
+
+2
+00:00:04,039 --> 00:00:07,199
+EHR and answer the care team's questions
+in Excel.
+
+3
+00:00:08,399 --> 00:00:12,759
+Turn on Data, Filter, and filter Last A1c
+to nine or higher, and days
+
+4
+00:00:12,759 --> 00:00:16,740
+since last visit to more than one eighty.
+That's the call list.
+
+5
+00:00:17,020 --> 00:00:21,820
+A PivotTable shows each provider's patient
+count and average, without formulas.
+
+6
+00:00:23,020 --> 00:00:27,331
+A real registry export is full of patient
+information. Save it only
+
+7
+00:00:27,331 --> 00:00:31,127
+where your employer allows, and never
+email it to yourself.
+
+8
+00:00:31,407 --> 00:00:34,969
+The practice file here is invented, so you
+can practice freely.

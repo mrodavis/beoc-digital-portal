@@ -1,0 +1,170 @@
+1
+00:00:00,500 --> 00:00:04,418
+In this lesson, you'll use version history
+to find an earlier version
+
+2
+00:00:04,418 --> 00:00:07,881
+of a file, check it, and restore it,
+without losing anything.
+
+3
+00:00:09,081 --> 00:00:13,085
+At 9:05 this morning, a coworker pasted
+October's shifts
+
+4
+00:00:13,085 --> 00:00:17,017
+over the November staff schedule by
+mistake, and saved.
+
+5
+00:00:17,297 --> 00:00:19,836
+Half the office is now looking at the
+wrong shifts.
+
+6
+00:00:20,116 --> 00:00:23,113
+Nobody made a backup copy, and nobody
+needs to,
+
+7
+00:00:23,113 --> 00:00:25,855
+because OneDrive kept the earlier
+versions.
+
+8
+00:00:27,055 --> 00:00:29,984
+Version history is a list of earlier
+versions of
+
+9
+00:00:29,984 --> 00:00:32,729
+a file, with when each was saved and by
+whom.
+
+10
+00:00:33,009 --> 00:00:36,039
+On the web, right-click the file and
+choose Version history.
+
+11
+00:00:36,319 --> 00:00:39,988
+In File Explorer, right-click the file in
+your OneDrive folder.
+
+12
+00:00:40,268 --> 00:00:43,502
+And in Word, Excel, or PowerPoint, select
+the file
+
+13
+00:00:43,502 --> 00:00:46,348
+name in the title bar, then Version
+History.
+
+14
+00:00:47,548 --> 00:00:49,169
+Here's how to fix the schedule.
+
+15
+00:00:49,449 --> 00:00:52,250
+Open version history and find the version
+saved
+
+16
+00:00:52,250 --> 00:00:54,633
+yesterday, before this morning's change.
+
+17
+00:00:54,913 --> 00:00:59,820
+The Modified and Modified by columns tell
+you which one was the last good version.
+
+18
+00:01:00,100 --> 00:01:02,613
+Open it and read it before you restore it,
+to
+
+19
+00:01:02,613 --> 00:01:05,071
+make sure it really has the November
+shifts.
+
+20
+00:01:05,351 --> 00:01:08,423
+Then select the ellipses next to it and
+choose Restore.
+
+21
+00:01:08,703 --> 00:01:11,644
+The mistaken version stays in the list, so
+nothing
+
+22
+00:01:11,644 --> 00:01:14,527
+is lost. And tell the team the schedule is
+fixed.
+
+23
+00:01:15,727 --> 00:01:19,268
+A personal OneDrive keeps version history
+for 30 days.
+
+24
+00:01:19,548 --> 00:01:22,271
+In a work account, your organization's
+settings
+
+25
+00:01:22,271 --> 00:01:24,241
+decide how many versions are kept.
+
+26
+00:01:24,521 --> 00:01:28,174
+Version history only helps with files
+saved in OneDrive,
+
+27
+00:01:28,174 --> 00:01:31,305
+one more reason not to save work on the
+desktop.
+
+28
+00:01:31,585 --> 00:01:35,209
+And if many files changed at once, Restore
+your OneDrive,
+
+29
+00:01:35,209 --> 00:01:38,071
+later in this module, can roll them all
+back.
+
+30
+00:01:39,271 --> 00:01:40,231
+Let's recap.
+
+31
+00:01:40,511 --> 00:01:43,903
+OneDrive keeps earlier versions as people
+change a file.
+
+32
+00:01:44,183 --> 00:01:47,183
+Find the last good version by its date and
+the person
+
+33
+00:01:47,183 --> 00:01:49,900
+who saved it, and read it before you
+restore it.
+
+34
+00:01:50,180 --> 00:01:53,977
+Restoring loses nothing, because the later
+version stays in the list.
+
+35
+00:01:54,257 --> 00:01:57,308
+Next, you'll bring back files you deleted
+by mistake.

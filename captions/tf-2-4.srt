@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,277
+In this lesson, you'll bring naming,
+archiving, version control
+
+2
+00:00:04,277 --> 00:00:07,455
+and backups together into one file
+management system.
+
+3
+00:00:08,655 --> 00:00:13,988
+Folders full of files named final, final
+two, and real final cause real errors.
+
+4
+00:00:14,268 --> 00:00:17,405
+Use dates to tell drafts apart, and once a
+document
+
+5
+00:00:17,405 --> 00:00:20,049
+is approved, move the drafts to an
+archive.
+
+6
+00:00:21,249 --> 00:00:24,147
+At the end of each month, move closed
+files to an
+
+7
+00:00:24,147 --> 00:00:26,689
+archive folder organized by year and
+month.
+
+8
+00:00:26,969 --> 00:00:32,388
+Remember that network drives are backed up
+nightly, but your local C: usually isn't.

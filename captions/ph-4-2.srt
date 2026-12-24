@@ -1,0 +1,68 @@
+1
+00:00:00,500 --> 00:00:04,087
+In this lesson, you'll calculate with
+decimals, round the way
+
+2
+00:00:04,087 --> 00:00:07,497
+pharmacy does, and write doses so no one
+can misread them.
+
+3
+00:00:08,697 --> 00:00:12,196
+To add or subtract decimals, line up the
+decimal points.
+
+4
+00:00:12,476 --> 00:00:15,491
+To multiply, multiply as whole numbers,
+then
+
+5
+00:00:15,491 --> 00:00:18,300
+count the decimal places in both numbers.
+
+6
+00:00:18,580 --> 00:00:22,192
+To divide, move the decimal to make the
+divisor a whole number,
+
+7
+00:00:22,192 --> 00:00:25,001
+and move the other one the same number of
+places.
+
+8
+00:00:26,201 --> 00:00:30,724
+A handwritten point five milligrams can be
+read as five, ten times the dose.
+
+9
+00:00:31,004 --> 00:00:35,615
+Always put a zero before a decimal point:
+zero point five. Never put
+
+10
+00:00:35,615 --> 00:00:39,751
+a zero after a whole number: write five,
+not five point zero.
+
+11
+00:00:40,951 --> 00:00:44,919
+To round, look only at the digit just to
+the right of the place you need.
+
+12
+00:00:45,199 --> 00:00:48,531
+Two point three four seven, rounded to the
+nearest tenth,
+
+13
+00:00:48,531 --> 00:00:51,513
+is two point three, because four is less
+than five.
+
+14
+00:00:51,793 --> 00:00:54,225
+Follow the pharmacist's direction on
+rounding.

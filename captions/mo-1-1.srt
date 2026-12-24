@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,146
+In this lesson, you'll learn the input,
+process, output model
+
+2
+00:00:04,146 --> 00:00:07,732
+that every computer follows, from a phone
+to a cloud server.
+
+3
+00:00:08,932 --> 00:00:13,873
+A computer accepts input, processes it,
+produces output, and stores data for
+
+4
+00:00:13,873 --> 00:00:18,489
+later. The cloud is just someone else's
+computers doing the same thing.
+
+5
+00:00:18,769 --> 00:00:22,008
+Hardware is the physical parts you could
+pick up. Software
+
+6
+00:00:22,008 --> 00:00:24,465
+is the instructions telling them what to
+do.
+
+7
+00:00:25,665 --> 00:00:30,482
+Ram is the desk you work on. Storage is
+the filing cabinet. A computer
+
+8
+00:00:30,482 --> 00:00:34,817
+that slows down with many programs open
+usually needs more ram.

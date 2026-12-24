@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,176
+In this lesson, you'll search for files
+quickly, and build naming
+
+2
+00:00:04,176 --> 00:00:07,625
+habits that make an office's filing system
+work for everyone.
+
+3
+00:00:08,825 --> 00:00:13,361
+Put the most important identifier first,
+like the last name, so files sort
+
+4
+00:00:13,361 --> 00:00:17,529
+together. Put the date in year-month
+format, so files sort in order.
+
+5
+00:00:17,809 --> 00:00:20,807
+Never put clinical details in a file name.
+Everyone
+
+6
+00:00:20,807 --> 00:00:23,335
+with access to the folder can see the
+name.
+
+7
+00:00:24,535 --> 00:00:28,680
+Use the search box in File Explorer when
+you know roughly where the
+
+8
+00:00:28,680 --> 00:00:32,577
+file is. Sort by date modified to find
+what you just worked on.

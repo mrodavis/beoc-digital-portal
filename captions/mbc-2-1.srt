@@ -1,0 +1,113 @@
+1
+00:00:00,500 --> 00:00:04,947
+In this lesson, you'll learn how medical
+terms are built from roots, prefixes
+
+2
+00:00:04,947 --> 00:00:08,585
+and suffixes, so you can decode words
+you've never seen before.
+
+3
+00:00:09,785 --> 00:00:13,974
+A note reads: patient presents with
+pericarditis, history
+
+4
+00:00:13,974 --> 00:00:17,721
+of pericardiocentesis, no evidence of
+endocarditis.
+
+5
+00:00:18,001 --> 00:00:20,852
+You must code the current condition, not
+the history,
+
+6
+00:00:20,852 --> 00:00:23,057
+and not the condition that was ruled out.
+
+7
+00:00:23,337 --> 00:00:27,049
+Getting that right depends on reading
+three similar words accurately.
+
+8
+00:00:28,249 --> 00:00:31,919
+Medical terms are built from a small set
+of reusable parts.
+
+9
+00:00:32,199 --> 00:00:36,853
+The root names the body part. The prefix
+adds location, number, or time.
+
+10
+00:00:36,853 --> 00:00:40,796
+The suffix tells you whether it's a
+condition or a procedure.
+
+11
+00:00:41,076 --> 00:00:45,087
+A combining vowel, usually o, just makes
+the word easier to say.
+
+12
+00:00:45,367 --> 00:00:49,079
+Learn about a hundred parts, and you can
+decode thousands of terms.
+
+13
+00:00:50,279 --> 00:00:53,863
+Start with the suffix, because it tells
+you what kind of word you're reading.
+
+14
+00:00:54,143 --> 00:00:59,345
+Itis means inflammation, so pericarditis
+and endocarditis are conditions.
+
+15
+00:00:59,345 --> 00:01:04,404
+Centesis means a puncture to draw out
+fluid, so that one's a procedure.
+
+16
+00:01:04,684 --> 00:01:06,881
+All three share the root cardi, the heart.
+
+17
+00:01:07,161 --> 00:01:09,766
+The prefix separates them: peri means
+around
+
+18
+00:01:09,766 --> 00:01:11,897
+the heart, and endo means within it.
+
+19
+00:01:13,097 --> 00:01:15,273
+Three suffixes are easy to confuse.
+
+20
+00:01:15,553 --> 00:01:18,710
+Otomy means cutting into. Ostomy means
+creating
+
+21
+00:01:18,710 --> 00:01:20,993
+an opening. Ectomy means removing.
+
+22
+00:01:21,273 --> 00:01:25,513
+A colotomy, a colostomy, and a colectomy
+are three different operations,
+
+23
+00:01:25,513 --> 00:01:28,399
+with different codes and very different
+payments.
+
+24
+00:01:28,679 --> 00:01:30,577
+Slow down and read every letter.

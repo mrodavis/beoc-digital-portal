@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:04,332
+In this lesson, you'll learn the three
+cloud service models, what you
+
+2
+00:00:04,332 --> 00:00:07,775
+manage in each, and how to tell which one
+a product really is.
+
+3
+00:00:08,975 --> 00:00:13,976
+Infrastructure as a service is rented
+servers you configure and patch.
+
+4
+00:00:13,976 --> 00:00:18,763
+Platform as a service runs code you write.
+Software as a service is
+
+5
+00:00:18,763 --> 00:00:22,692
+a finished app, like Microsoft 365 or
+Google Workspace.
+
+6
+00:00:22,972 --> 00:00:26,819
+Think of transport. IaaS is leasing a car,
+PaaS is
+
+7
+00:00:26,819 --> 00:00:30,204
+a rental with servicing, and SaaS is a
+taxi.
+
+8
+00:00:31,404 --> 00:00:34,505
+In every model, the data is still your
+responsibility:
+
+9
+00:00:34,505 --> 00:00:37,548
+who has access, and whether sharing is set
+correctly.
+
+10
+00:00:37,828 --> 00:00:42,628
+Most cloud breaches come from customer
+misconfiguration, not provider failure.

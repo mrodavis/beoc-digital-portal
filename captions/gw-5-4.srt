@@ -1,0 +1,38 @@
+1
+00:00:00,500 --> 00:00:04,517
+In this lesson, you'll skip unready
+slides, present with presenter
+
+2
+00:00:04,517 --> 00:00:08,351
+view or in Google Meet, and share or
+download the presentation.
+
+3
+00:00:09,551 --> 00:00:12,334
+Skip a slide that isn't ready instead of
+deleting
+
+4
+00:00:12,334 --> 00:00:14,607
+it. It stays in the file with its notes.
+
+5
+00:00:14,887 --> 00:00:17,894
+Presenter view shows your notes, a timer
+and the next
+
+6
+00:00:17,894 --> 00:00:20,561
+slide, while the audience sees only the
+slides.
+
+7
+00:00:21,761 --> 00:00:26,215
+Share the Google file when people should
+see the current version. Download a
+
+8
+00:00:26,215 --> 00:00:30,551
+copy when someone needs a separate file. A
+downloaded copy doesn't update.

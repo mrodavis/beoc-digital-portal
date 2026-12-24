@@ -1,0 +1,141 @@
+1
+00:00:00,500 --> 00:00:04,464
+In this lesson, you'll learn where Teams
+stores the files you share in
+
+2
+00:00:04,464 --> 00:00:08,201
+chats, channels, and meetings, and how to
+find them from OneDrive.
+
+3
+00:00:09,401 --> 00:00:13,049
+Last week, a coworker sent you a billing
+spreadsheet in a Teams chat.
+
+4
+00:00:13,329 --> 00:00:16,409
+Your manager posted the updated procedures
+in the Front
+
+5
+00:00:16,409 --> 00:00:19,153
+Desk channel, and the Monday huddle was
+recorded.
+
+6
+00:00:19,433 --> 00:00:22,889
+Today you need all three, and you only
+have OneDrive open.
+
+7
+00:00:24,089 --> 00:00:26,991
+Where Teams stores a file depends on where
+you shared it.
+
+8
+00:00:27,271 --> 00:00:30,903
+A file shared in a chat is stored in the
+sender's OneDrive,
+
+9
+00:00:30,903 --> 00:00:33,735
+in a folder called Microsoft Teams Chat
+Files.
+
+10
+00:00:34,015 --> 00:00:38,132
+A file shared in a standard channel is
+stored in the team's SharePoint site.
+
+11
+00:00:38,412 --> 00:00:41,011
+A meeting recording goes to the
+organizer's
+
+12
+00:00:41,011 --> 00:00:43,127
+OneDrive, in the Recordings folder.
+
+13
+00:00:43,407 --> 00:00:46,905
+And a channel meeting recording goes to
+the team's SharePoint site.
+
+14
+00:00:48,105 --> 00:00:51,160
+From OneDrive, files you sent in chats are
+in
+
+15
+00:00:51,160 --> 00:00:54,079
+My files, under Microsoft Teams Chat
+Files.
+
+16
+00:00:54,359 --> 00:00:57,260
+Files others sent you are in Shared, then
+Shared with you.
+
+17
+00:00:57,540 --> 00:01:00,804
+Meeting files are under Browse files by,
+then Meetings.
+
+18
+00:01:01,084 --> 00:01:04,092
+Quick access lists the team libraries you
+use often.
+
+19
+00:01:04,372 --> 00:01:08,191
+And a team folder you use every day can
+get a shortcut in My files.
+
+20
+00:01:09,391 --> 00:01:14,319
+When people leave an organization, their
+OneDrive is usually removed after a while.
+
+21
+00:01:14,599 --> 00:01:17,052
+The chat files and recordings in it go
+with it.
+
+22
+00:01:17,332 --> 00:01:20,261
+So files the team must keep belong in the
+team's
+
+23
+00:01:20,261 --> 00:01:23,007
+channel or library, not in one person's
+chat.
+
+24
+00:01:24,207 --> 00:01:25,167
+Let's recap.
+
+25
+00:01:25,447 --> 00:01:28,454
+Chat files live in the sender's OneDrive,
+and channel
+
+26
+00:01:28,454 --> 00:01:30,780
+files live in the team's SharePoint site.
+
+27
+00:01:31,060 --> 00:01:35,604
+Meeting recordings go to the organizer, or
+to the channel for channel meetings.
+
+28
+00:01:35,884 --> 00:01:39,148
+And anything the team must keep belongs in
+the team's library.
+
+29
+00:01:39,428 --> 00:01:41,945
+Next, you'll send links instead of
+attachments.

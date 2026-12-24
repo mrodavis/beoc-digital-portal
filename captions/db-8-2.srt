@@ -1,0 +1,155 @@
+1
+00:00:00,500 --> 00:00:04,892
+In this lesson, you'll meet VBA, the
+programming language inside Access,
+
+2
+00:00:04,892 --> 00:00:08,308
+and learn when code is the right tool and
+when it isn't.
+
+3
+00:00:09,508 --> 00:00:13,737
+The manager wants a button that checks
+every supply item, finds the ones
+
+4
+00:00:13,737 --> 00:00:17,849
+below their reorder level, groups them by
+vendor, and emails the list.
+
+5
+00:00:18,129 --> 00:00:21,866
+Macros can open forms and apply filters,
+but they can't loop
+
+6
+00:00:21,866 --> 00:00:25,041
+through records and make a decision about
+each one.
+
+7
+00:00:25,321 --> 00:00:26,623
+That takes VBA.
+
+8
+00:00:27,823 --> 00:00:31,771
+VBA stands for Visual Basic for
+Applications. It's built
+
+9
+00:00:31,771 --> 00:00:35,225
+into Access, Excel, Word, and the rest of
+Office.
+
+10
+00:00:35,505 --> 00:00:39,687
+You write it in the Visual Basic Editor,
+opened with Alt F11.
+
+11
+00:00:39,967 --> 00:00:44,895
+It can loop through records, handle errors
+properly, and express any logic you need.
+
+12
+00:00:46,095 --> 00:00:50,297
+A Sub is a procedure that does something.
+A Function returns a value.
+
+13
+00:00:50,577 --> 00:00:52,732
+Dim declares a variable and its type.
+
+14
+00:00:53,012 --> 00:00:56,743
+A recordset is a set of records your code
+moves through one
+
+15
+00:00:56,743 --> 00:01:00,031
+at a time, and EOF means it has passed the
+last one.
+
+16
+00:01:00,311 --> 00:01:04,044
+And an event procedure runs when something
+happens, like a button click.
+
+17
+00:01:05,244 --> 00:01:09,340
+Before you write any code, put Option
+Explicit at the top of every module.
+
+18
+00:01:09,620 --> 00:01:12,706
+Turn on Require Variable Declaration in
+Tools,
+
+19
+00:01:12,706 --> 00:01:15,188
+Options, so it's added automatically.
+
+20
+00:01:15,468 --> 00:01:18,602
+Without it, a misspelled variable silently
+becomes
+
+21
+00:01:18,602 --> 00:01:21,548
+a new, empty one, and that bug is hard to
+find.
+
+22
+00:01:22,748 --> 00:01:25,777
+Use the simplest tool that does the job
+correctly.
+
+23
+00:01:26,057 --> 00:01:29,257
+To show items below their reorder level,
+use a query.
+
+24
+00:01:29,537 --> 00:01:32,417
+To open a form filtered to today, use a
+macro.
+
+25
+00:01:32,697 --> 00:01:36,943
+To check every item, group by vendor, and
+email the list, use VBA.
+
+26
+00:01:37,223 --> 00:01:41,008
+And to block a quantity below zero, use a
+validation rule on
+
+27
+00:01:41,008 --> 00:01:44,604
+the field. It works everywhere, even in
+the table itself.
+
+28
+00:01:45,804 --> 00:01:46,764
+Let's recap.
+
+29
+00:01:47,044 --> 00:01:50,863
+VBA handles loops, decisions, and errors
+that macros can't.
+
+30
+00:01:51,143 --> 00:01:55,537
+Always use Option Explicit, and always
+pick the simplest tool that works.
+
+31
+00:01:55,817 --> 00:02:00,162
+That's the end of the Intro to Database
+course. You can now design,
+
+32
+00:02:00,162 --> 00:02:03,988
+query, report on, protect, and automate a
+working database.

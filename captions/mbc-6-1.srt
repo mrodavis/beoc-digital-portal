@@ -1,0 +1,98 @@
+1
+00:00:00,500 --> 00:00:03,494
+In this lesson, you'll learn the
+professional claim
+
+2
+00:00:03,494 --> 00:00:06,488
+form, the electronic transaction behind
+it, and the
+
+3
+00:00:06,488 --> 00:00:09,012
+fields that most often get claims
+rejected.
+
+4
+00:00:10,212 --> 00:00:13,788
+The CMS-1500 is the claim form for
+professional
+
+5
+00:00:13,788 --> 00:00:16,527
+services, like a physician practice.
+
+6
+00:00:16,807 --> 00:00:20,092
+Hospitals and other facilities use the
+UB-04.
+
+7
+00:00:20,372 --> 00:00:24,961
+Almost every claim is sent electronically
+now, as an 837P
+
+8
+00:00:24,961 --> 00:00:28,905
+or 837I transaction, but the fields are
+the same.
+
+9
+00:00:30,105 --> 00:00:33,781
+Twelve claims come back rejected the same
+afternoon:
+
+10
+00:00:33,781 --> 00:00:37,528
+invalid subscriber ID, a missing NPI, and
+a diagnosis
+
+11
+00:00:37,528 --> 00:00:40,921
+pointer to a diagnosis that wasn't on the
+claim.
+
+12
+00:00:41,201 --> 00:00:44,764
+None of them are coding problems, and all
+of them were preventable.
+
+13
+00:00:45,044 --> 00:00:49,002
+Check these fields first: the member ID,
+the patient's legal
+
+14
+00:00:49,002 --> 00:00:52,696
+name and birth date, the relationship to
+the subscriber,
+
+15
+00:00:52,696 --> 00:00:55,796
+the diagnosis pointers, and the provider's
+NPI.
+
+16
+00:00:56,996 --> 00:01:00,550
+A rejection failed a format or data check,
+so the payer
+
+17
+00:01:00,550 --> 00:01:03,716
+never made a decision. Fix the data and
+resubmit.
+
+18
+00:01:03,996 --> 00:01:07,911
+A denial is a decision. Sending the same
+claim again gets the
+
+19
+00:01:07,911 --> 00:01:11,505
+same denial, so you appeal it or send a
+corrected claim.
+
+20
+00:01:11,785 --> 00:01:15,049
+Mixing these up creates weeks of work and
+very little payment.

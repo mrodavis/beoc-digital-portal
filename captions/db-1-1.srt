@@ -1,0 +1,189 @@
+1
+00:00:00,500 --> 00:00:05,062
+In this lesson, you'll learn what data is,
+how it becomes useful information,
+
+2
+00:00:05,062 --> 00:00:08,201
+and why managing it well matters in a
+medical office.
+
+3
+00:00:09,401 --> 00:00:13,732
+Lakeside Medical Associates has 1,200
+active patients.
+
+4
+00:00:14,012 --> 00:00:17,731
+Their records live in paper forms, sticky
+notes, a spreadsheet,
+
+5
+00:00:17,731 --> 00:00:20,092
+two email inboxes, and a scheduling app.
+
+6
+00:00:20,372 --> 00:00:24,703
+When a patient calls about a past charge,
+finding the answer takes 15 minutes.
+
+7
+00:00:24,983 --> 00:00:27,991
+This is what unstructured data looks like
+in practice.
+
+8
+00:00:29,191 --> 00:00:34,695
+Data is raw facts, like a date, a last
+name, an insurance company, or a ZIP code.
+
+9
+00:00:34,975 --> 00:00:36,959
+On their own, they don't tell you much.
+
+10
+00:00:37,239 --> 00:00:39,904
+Information is data that's been organized
+and
+
+11
+00:00:39,904 --> 00:00:42,273
+given context, so it answers a question.
+
+12
+00:00:42,553 --> 00:00:46,119
+A patient's name, birth date, insurance,
+and next appointment,
+
+13
+00:00:46,119 --> 00:00:48,420
+together, form a picture you can act on.
+
+14
+00:00:48,700 --> 00:00:52,515
+Getting from data to information takes
+structure: a consistent
+
+15
+00:00:52,515 --> 00:00:55,100
+format and a defined place for each piece.
+
+16
+00:00:56,300 --> 00:00:59,137
+The quality of the data affects how the
+practice runs.
+
+17
+00:00:59,417 --> 00:01:02,916
+An inaccurate insurance ID gets a claim
+rejected.
+
+18
+00:01:03,196 --> 00:01:06,055
+A missing phone number means you can't
+reach the patient.
+
+19
+00:01:06,335 --> 00:01:09,215
+And a duplicate record, the same patient
+entered
+
+20
+00:01:09,215 --> 00:01:11,796
+twice, causes confusion and double
+billing.
+
+21
+00:01:12,076 --> 00:01:16,279
+Everyone who enters data either protects
+its quality or wears it down.
+
+22
+00:01:17,479 --> 00:01:20,188
+A medical office keeps five main kinds of
+data.
+
+23
+00:01:20,468 --> 00:01:23,257
+Patient demographics, like name, birth
+date, and
+
+24
+00:01:23,257 --> 00:01:25,929
+phone, are the foundation for everything
+else.
+
+25
+00:01:26,209 --> 00:01:31,031
+Clinical data covers diagnoses,
+procedures, medications, and allergies.
+
+26
+00:01:31,311 --> 00:01:34,804
+Billing data covers insurance, claims, and
+payments, and
+
+27
+00:01:34,804 --> 00:01:37,860
+scheduling data covers appointments and
+no-shows.
+
+28
+00:01:38,140 --> 00:01:41,724
+And administrative data covers staff,
+vendors, and policies.
+
+29
+00:01:42,924 --> 00:01:45,463
+Good data management pays off in four
+ways.
+
+30
+00:01:45,743 --> 00:01:48,644
+Staff answer questions in seconds instead
+of minutes.
+
+31
+00:01:48,924 --> 00:01:51,463
+Clean data gets claims paid the first
+time.
+
+32
+00:01:51,743 --> 00:01:55,455
+Organized, complete records are ready for
+an audit at any time.
+
+33
+00:01:55,735 --> 00:01:59,389
+And accurate medication and allergy lists
+prevent clinical
+
+34
+00:01:59,389 --> 00:02:02,540
+errors. Data management is a patient
+safety issue.
+
+35
+00:02:03,740 --> 00:02:07,452
+Every piece of data you handle becomes
+part of an official record.
+
+36
+00:02:07,732 --> 00:02:11,442
+Careless entries create errors that affect
+patients, and accessing
+
+37
+00:02:11,442 --> 00:02:14,196
+data you're not authorized to see violates
+HIPAA.
+
+38
+00:02:14,476 --> 00:02:18,956
+Treat every entry as part of a patient's
+permanent health record, because it is.
+
+39
+00:02:19,236 --> 00:02:22,244
+Next, you'll map the types of records an
+office creates.

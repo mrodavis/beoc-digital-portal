@@ -1,0 +1,103 @@
+1
+00:00:00,500 --> 00:00:04,747
+In this lesson, you'll learn to read both
+sides of an insurance card and
+
+2
+00:00:04,747 --> 00:00:08,521
+register every patient so the claim goes
+through the first time.
+
+3
+00:00:09,721 --> 00:00:13,732
+A claim comes back rejected: subscriber or
+insured not found.
+
+4
+00:00:14,012 --> 00:00:17,340
+The patient is a fourteen-year-old on his
+mother's plan.
+
+5
+00:00:17,620 --> 00:00:20,921
+Whoever registered him listed him as the
+subscriber and
+
+6
+00:00:20,921 --> 00:00:23,743
+left off the two-digit suffix on his
+member ID.
+
+7
+00:00:24,023 --> 00:00:26,962
+Most rejections aren't coding problems.
+They're
+
+8
+00:00:26,962 --> 00:00:29,527
+data problems that start at registration.
+
+9
+00:00:30,727 --> 00:00:35,083
+The front of the card tells you who is
+covered, by which plan: the payer,
+
+10
+00:00:35,083 --> 00:00:38,663
+plan type, member name, member ID, group
+number, and copays.
+
+11
+00:00:38,943 --> 00:00:43,650
+The back tells you how to reach the payer:
+phone lines, prior authorization,
+
+12
+00:00:43,650 --> 00:00:46,623
+the electronic payer ID, and the claims
+address.
+
+13
+00:00:46,903 --> 00:00:50,209
+Scan both sides, and a photo ID, at every
+visit.
+
+14
+00:00:51,409 --> 00:00:55,399
+The subscriber holds the policy. The
+patient is the person treated.
+
+15
+00:00:55,679 --> 00:00:59,028
+They're the same person only when the
+relationship is self.
+
+16
+00:00:59,308 --> 00:01:03,970
+Enter names and I Ds exactly as printed,
+including suffixes like
+
+17
+00:01:03,970 --> 00:01:08,268
+-03, which tells the payer which family
+member was treated.
+
+18
+00:01:09,468 --> 00:01:11,964
+Ask every returning patient three
+questions.
+
+19
+00:01:12,244 --> 00:01:15,318
+Has your address or phone changed? Has
+your insurance
+
+20
+00:01:15,318 --> 00:01:18,217
+changed? And is this still your primary
+insurance?
+
+21
+00:01:18,497 --> 00:01:21,825
+Then scan the card again, even if they say
+nothing changed.

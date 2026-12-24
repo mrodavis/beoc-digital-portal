@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:04,170
+In this lesson, you'll share with the
+right people and role, set
+
+2
+00:00:04,170 --> 00:00:07,668
+general access, and remove access when
+it's no longer needed.
+
+3
+00:00:08,868 --> 00:00:11,721
+Click Share, add a name, and pick a role.
+Viewers
+
+4
+00:00:11,721 --> 00:00:14,457
+read, commenters review, and editors
+co-author.
+
+5
+00:00:14,737 --> 00:00:18,780
+General access controls who else can open
+the link. Restricted,
+
+6
+00:00:18,780 --> 00:00:22,567
+only people you added, is the safest
+choice for most files.
+
+7
+00:00:23,767 --> 00:00:27,327
+A file set to anyone with the link can be
+opened by whoever
+
+8
+00:00:27,327 --> 00:00:30,465
+gets the link, including people it was
+forwarded to.
+
+9
+00:00:30,745 --> 00:00:35,205
+Sharing a folder shares everything inside
+it, even files added later.
+
+10
+00:00:35,205 --> 00:00:39,535
+When a job ends, remove access and set the
+link back to Restricted.

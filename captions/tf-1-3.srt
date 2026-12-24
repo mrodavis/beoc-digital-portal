@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:04,365
+In this lesson, you'll install and remove
+programs the right way,
+
+2
+00:00:04,365 --> 00:00:08,052
+keep them updated, and handle a program
+that stops responding.
+
+3
+00:00:09,252 --> 00:00:14,116
+If a program says Not Responding, wait up
+to a minute. It may just be busy saving.
+
+4
+00:00:14,396 --> 00:00:18,069
+Then open Task Manager, find the frozen
+app, and select
+
+5
+00:00:18,069 --> 00:00:21,743
+End task. Your other programs stay open.
+Reopen the app
+
+6
+00:00:21,743 --> 00:00:24,615
+and save the recovered document right
+away.
+
+7
+00:00:25,815 --> 00:00:30,819
+Install software only from the vendor's
+official site, and only if IT or your
+
+8
+00:00:30,819 --> 00:00:35,628
+supervisor has approved it. Even a browser
+extension can bring in malware.
+
+9
+00:00:35,908 --> 00:00:38,867
+Updates include security patches, so don't
+put them
+
+10
+00:00:38,867 --> 00:00:41,711
+off. Check with your supervisor before a
+restart.

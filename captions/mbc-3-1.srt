@@ -1,0 +1,128 @@
+1
+00:00:00,500 --> 00:00:03,491
+In this lesson, you'll learn how a
+diagnosis code
+
+2
+00:00:03,491 --> 00:00:06,360
+is built, what each character position
+carries,
+
+3
+00:00:06,360 --> 00:00:08,863
+and why an incomplete code gets rejected.
+
+4
+00:00:10,063 --> 00:00:13,116
+A patient returns for a healing wrist
+fracture, and
+
+5
+00:00:13,116 --> 00:00:15,929
+the claim goes out with S fifty-two point
+five.
+
+6
+00:00:16,209 --> 00:00:18,364
+It's rejected as an invalid code.
+
+7
+00:00:18,644 --> 00:00:22,166
+The chart was read correctly. But that
+code is only a category
+
+8
+00:00:22,166 --> 00:00:25,631
+header, and it's missing the characters
+for which wrist, what
+
+9
+00:00:25,631 --> 00:00:28,244
+kind of fracture, and which encounter this
+is.
+
+10
+00:00:29,444 --> 00:00:33,264
+ICD-10-CM codes run from three to seven
+characters,
+
+11
+00:00:33,264 --> 00:00:36,036
+with a decimal point after the third.
+
+12
+00:00:36,316 --> 00:00:40,072
+The first three characters form the
+category. Characters four
+
+13
+00:00:40,072 --> 00:00:43,335
+through six add detail like site,
+severity, and side.
+
+14
+00:00:43,615 --> 00:00:45,995
+And for injuries, a seventh character
+tells
+
+15
+00:00:45,995 --> 00:00:48,265
+the payer what kind of encounter this is.
+
+16
+00:00:48,545 --> 00:00:52,897
+A three-character code is billable only
+when nothing more specific exists.
+
+17
+00:00:54,097 --> 00:00:56,572
+For injuries, the seventh character
+matters.
+
+18
+00:00:56,852 --> 00:01:01,733
+A means initial encounter, while the
+patient is getting active treatment.
+
+19
+00:01:01,733 --> 00:01:06,013
+D means a subsequent encounter for routine
+healing care. S means
+
+20
+00:01:06,013 --> 00:01:09,289
+a sequela, a condition left behind by the
+injury.
+
+21
+00:01:09,569 --> 00:01:12,580
+If a code needs a seventh character but is
+shorter,
+
+22
+00:01:12,580 --> 00:01:14,647
+the letter X fills the empty spots.
+
+23
+00:01:15,847 --> 00:01:20,412
+Here's the most common mistake: initial
+encounter does not mean the first visit.
+
+24
+00:01:20,692 --> 00:01:23,223
+It means the patient is still receiving
+active
+
+25
+00:01:23,223 --> 00:01:25,535
+treatment, which can cover several visits.
+
+26
+00:01:25,815 --> 00:01:28,382
+The wrist follow-up in our example is
+routine
+
+27
+00:01:28,382 --> 00:01:30,892
+healing care, so its seventh character is
+D.

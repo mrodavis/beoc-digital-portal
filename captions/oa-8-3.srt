@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:03,731
+In this lesson, you'll build a table with
+the right data
+
+2
+00:00:03,731 --> 00:00:06,559
+types, a form for entry, and a report for
+output.
+
+3
+00:00:07,759 --> 00:00:11,405
+If every field is text, the quantity field
+fills with twelve,
+
+4
+00:00:11,405 --> 00:00:14,991
+twelve boxes and approx twelve, and
+nothing can be added up.
+
+5
+00:00:15,271 --> 00:00:17,774
+A Number field won't accept the word
+twelve,
+
+6
+00:00:17,774 --> 00:00:20,220
+and a Date field won't accept next
+Tuesday.
+
+7
+00:00:21,420 --> 00:00:26,289
+If you'd never add two of them together,
+store it as text. A Number field
+
+8
+00:00:26,289 --> 00:00:30,892
+turns zip code zero seven zero three zero
+into seven zero three zero.

@@ -1,0 +1,210 @@
+1
+00:00:00,500 --> 00:00:04,218
+In this lesson, you'll share files with
+exactly the access each
+
+2
+00:00:04,218 --> 00:00:07,583
+person needs, and share patient
+information the safe way.
+
+3
+00:00:08,783 --> 00:00:10,852
+Before lunch, four requests come in.
+
+4
+00:00:11,132 --> 00:00:15,027
+Your office manager wants to edit the flu
+clinic flyer, and billing
+
+5
+00:00:15,027 --> 00:00:18,108
+needs to read the staff schedule without
+changing it.
+
+6
+00:00:18,388 --> 00:00:21,395
+The whole office needs the phone list, and
+an imaging
+
+7
+00:00:21,395 --> 00:00:23,721
+center needs a patient's referral packet.
+
+8
+00:00:24,001 --> 00:00:28,688
+Attaching four files to four emails would
+make four copies. Sharing from
+
+9
+00:00:28,688 --> 00:00:32,919
+OneDrive gives each person the right
+access to the one real file.
+
+10
+00:00:34,119 --> 00:00:35,804
+Select a file and choose Share.
+
+11
+00:00:36,084 --> 00:00:39,827
+At the top, you share with specific
+people. Type their names or
+
+12
+00:00:39,827 --> 00:00:43,273
+emails, pick a permission, add a message,
+and select Send.
+
+13
+00:00:43,553 --> 00:00:48,268
+At the bottom, Copy link makes a link you
+can paste into an email or a Teams chat.
+
+14
+00:00:48,548 --> 00:00:52,729
+The gear next to it opens Link settings,
+where you choose who the link works for.
+
+15
+00:00:53,929 --> 00:00:55,807
+Next, choose what people can do.
+
+16
+00:00:56,087 --> 00:00:59,479
+Can edit lets them make any change, and
+share the file further.
+
+17
+00:00:59,759 --> 00:01:02,212
+Can view lets them read it without
+changing it.
+
+18
+00:01:02,492 --> 00:01:06,652
+Can review lets them comment and suggest
+changes in a Word document.
+
+19
+00:01:06,932 --> 00:01:09,712
+And in a work account, Can't download lets
+people
+
+20
+00:01:09,712 --> 00:01:12,265
+read a sensitive file without keeping a
+copy.
+
+21
+00:01:12,545 --> 00:01:17,153
+Start with the least access that gets the
+job done. You can always give more later.
+
+22
+00:01:18,353 --> 00:01:20,700
+Link settings decide who a link works for.
+
+23
+00:01:20,980 --> 00:01:24,156
+Anyone means whoever has the link, with no
+sign-in,
+
+24
+00:01:24,156 --> 00:01:27,145
+so use it only for public material like a
+flyer.
+
+25
+00:01:27,425 --> 00:01:29,866
+People in your organization works for
+anyone
+
+26
+00:01:29,866 --> 00:01:31,863
+signed in with a work account there.
+
+27
+00:01:32,143 --> 00:01:36,879
+People with existing access only points
+someone to a file they can already open.
+
+28
+00:01:37,159 --> 00:01:39,761
+And People you choose works only for the
+names
+
+29
+00:01:39,761 --> 00:01:42,193
+you enter. Use that for anything
+sensitive.
+
+30
+00:01:42,473 --> 00:01:45,801
+If an option is grayed out, your
+administrators turned it off.
+
+31
+00:01:47,001 --> 00:01:48,345
+Now the patient file.
+
+32
+00:01:48,625 --> 00:01:51,507
+First, confirm your practice shares with
+that office
+
+33
+00:01:51,507 --> 00:01:54,279
+this way. If you aren't sure, ask your
+supervisor.
+
+34
+00:01:54,559 --> 00:01:58,825
+Share with the scheduler's email address,
+so only that person can open it.
+
+35
+00:01:59,105 --> 00:02:03,137
+Set the permission to Can view, and keep
+patient details out of the message.
+
+36
+00:02:03,417 --> 00:02:07,574
+And never switch to an Anyone link to save
+time. It can be forwarded,
+
+37
+00:02:07,574 --> 00:02:10,585
+pasted in the wrong chat, or seen over a
+shoulder.
+
+38
+00:02:10,865 --> 00:02:13,501
+If you share with the wrong person, remove
+the
+
+39
+00:02:13,501 --> 00:02:15,964
+access right away and tell your
+supervisor.
+
+40
+00:02:17,164 --> 00:02:18,124
+Let's recap.
+
+41
+00:02:18,404 --> 00:02:21,561
+Share the one real file instead of
+emailing copies.
+
+42
+00:02:21,841 --> 00:02:24,316
+Give the least access that gets the job
+done.
+
+43
+00:02:24,596 --> 00:02:27,199
+Anyone links are for public material only.
+
+44
+00:02:27,479 --> 00:02:32,300
+And patient files go to named people, with
+Can view, and never with an Anyone link.

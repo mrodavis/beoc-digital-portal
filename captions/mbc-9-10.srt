@@ -1,0 +1,78 @@
+1
+00:00:00,500 --> 00:00:03,848
+In this lesson, you'll work a hospital
+DNFB report in
+
+2
+00:00:03,848 --> 00:00:07,196
+Excel, find the accounts past the bill
+hold, and tell
+
+3
+00:00:07,196 --> 00:00:10,228
+each department what it owes the billing
+office.
+
+4
+00:00:11,428 --> 00:00:15,229
+DNFB stands for discharged not final
+billed: patients who
+
+5
+00:00:15,229 --> 00:00:18,831
+have gone home, but whose final bill
+hasn't been sent.
+
+6
+00:00:19,111 --> 00:00:21,821
+Until it goes out, the hospital can't be
+paid,
+
+7
+00:00:21,821 --> 00:00:24,060
+and the filing deadline keeps running.
+
+8
+00:00:24,340 --> 00:00:28,372
+Accounts inside the bill hold are normal.
+Accounts past it are stuck.
+
+9
+00:00:29,572 --> 00:00:33,391
+Each stuck account has a reason, and each
+reason belongs to someone.
+
+10
+00:00:33,671 --> 00:00:37,881
+Awaiting coding goes to the coding team.
+An open physician query
+
+11
+00:00:37,881 --> 00:00:41,500
+or an unsigned discharge summary goes to
+the physician.
+
+12
+00:00:41,780 --> 00:00:45,151
+Late charges go back to the department
+that hasn't entered them.
+
+13
+00:00:46,351 --> 00:00:50,788
+Turn on filters, and filter days since
+discharge to more than the bill hold.
+
+14
+00:00:51,068 --> 00:00:55,569
+Total the charges by hold reason, with a
+PivotTable or with subtotals.
+
+15
+00:00:55,849 --> 00:01:00,141
+Highlight anything more than a week old.
+Now you can tell your supervisor
+
+16
+00:01:00,141 --> 00:01:03,316
+how much is stuck, why, and which
+departments to call.

@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,169
+In this lesson, you'll get oriented for
+the final simulation:
+
+2
+00:00:04,169 --> 00:00:06,815
+how it's structured, and how it's
+evaluated.
+
+3
+00:00:08,015 --> 00:00:11,840
+Real offices don't hand you one task at a
+time. The simulation
+
+4
+00:00:11,840 --> 00:00:14,863
+tests whether you can do several skills
+together.
+
+5
+00:00:15,143 --> 00:00:18,837
+Your work is judged on accuracy,
+completeness, professional
+
+6
+00:00:18,837 --> 00:00:21,905
+presentation, and doing tasks in the right
+order.
+
+7
+00:00:23,105 --> 00:00:27,326
+Use whichever platform you're more
+comfortable with. You're welcome to use
+
+8
+00:00:27,326 --> 00:00:31,148
+AI, as long as the final work meets your
+own professional standard.

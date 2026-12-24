@@ -1,0 +1,119 @@
+1
+00:00:00,500 --> 00:00:04,478
+In this lesson, you'll learn to tell plan
+types apart and calculate
+
+2
+00:00:04,478 --> 00:00:07,625
+exactly what a patient owes, the same way
+every time.
+
+3
+00:00:08,825 --> 00:00:12,324
+Most private plans are one of four types,
+printed on the card.
+
+4
+00:00:12,604 --> 00:00:16,396
+An HMO needs a primary care provider and
+referrals, and
+
+5
+00:00:16,396 --> 00:00:20,049
+doesn't cover out-of-network care except
+emergencies.
+
+6
+00:00:20,329 --> 00:00:23,493
+A PPO doesn't usually need referrals and
+covers
+
+7
+00:00:23,493 --> 00:00:25,983
+out-of-network care at a higher cost.
+
+8
+00:00:26,263 --> 00:00:29,728
+An EPO is like a PPO without
+out-of-network
+
+9
+00:00:29,728 --> 00:00:32,065
+coverage, and a POS is a mix.
+
+10
+00:00:33,265 --> 00:00:38,036
+The allowed amount is $900. The deductible
+is $500, and
+
+11
+00:00:38,036 --> 00:00:42,460
+$200 is already met. Coinsurance is twenty
+percent.
+
+12
+00:00:42,740 --> 00:00:48,287
+First, find what's left of the deductible:
+$300. The patient pays that first.
+
+13
+00:00:48,567 --> 00:00:52,279
+Subtract it from the allowed amount, which
+leaves $600.
+
+14
+00:00:52,559 --> 00:00:58,398
+Twenty percent of $600 is $120. So the
+patient
+
+15
+00:00:58,398 --> 00:01:02,841
+owes $300 plus $120, which is $420.
+
+16
+00:01:04,041 --> 00:01:07,581
+Back to the patient with the MRI. Her
+deductible
+
+17
+00:01:07,581 --> 00:01:10,015
+is $2,000, and none of it is met.
+
+18
+00:01:10,295 --> 00:01:14,112
+The allowed amount, $1,200, is less than
+her deductible,
+
+19
+00:01:14,112 --> 00:01:16,567
+so all of it goes to her deductible.
+
+20
+00:01:16,847 --> 00:01:21,215
+She pays $1,200 now, and has $800 left to
+meet this year.
+
+21
+00:01:21,215 --> 00:01:24,740
+Saying it in numbers calms most patients
+down.
+
+22
+00:01:25,940 --> 00:01:30,028
+When a child is covered by both parents'
+plans, the plan of the parent
+
+23
+00:01:30,028 --> 00:01:33,940
+whose birthday comes first in the calendar
+year is usually primary.
+
+24
+00:01:34,220 --> 00:01:37,962
+Only the month and day count, not the
+year. Custody orders can
+
+25
+00:01:37,962 --> 00:01:41,281
+change this, so confirm with the parents
+and the plans.

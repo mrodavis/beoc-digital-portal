@@ -1,0 +1,115 @@
+1
+00:00:00,500 --> 00:00:04,458
+In this lesson, you'll learn the two-step
+lookup every diagnosis
+
+2
+00:00:04,458 --> 00:00:08,106
+code needs, the difference between
+Excludes1 and Excludes2,
+
+3
+00:00:08,106 --> 00:00:10,889
+and how to choose the first-listed
+diagnosis.
+
+4
+00:00:12,089 --> 00:00:15,396
+ICD-10-CM has two parts, and you need
+both.
+
+5
+00:00:15,676 --> 00:00:18,506
+The Alphabetic Index is organized by
+condition,
+
+6
+00:00:18,506 --> 00:00:20,433
+and it points you toward a code.
+
+7
+00:00:20,713 --> 00:00:24,309
+The Tabular List holds the actual code,
+with the instructional
+
+8
+00:00:24,309 --> 00:00:26,281
+notes that control how you use it.
+
+9
+00:00:26,561 --> 00:00:29,745
+The index never shows those notes. That's
+why coding
+
+10
+00:00:29,745 --> 00:00:32,193
+from the index alone gets claims denied.
+
+11
+00:00:33,393 --> 00:00:37,084
+These two notes look almost identical and
+mean opposite things.
+
+12
+00:00:37,364 --> 00:00:41,487
+Excludes1 means the conditions can't be
+reported together. The one
+
+13
+00:00:41,487 --> 00:00:45,172
+exception is when the provider documents
+them as unrelated.
+
+14
+00:00:45,452 --> 00:00:48,636
+Excludes2 means the other condition isn't
+part of this
+
+15
+00:00:48,636 --> 00:00:51,703
+code, so if the patient has both, you may
+code both.
+
+16
+00:00:51,983 --> 00:00:56,175
+Claim scrubbers often catch Excludes1
+pairs automatically, so getting
+
+17
+00:00:56,175 --> 00:00:59,577
+this wrong can reject a claim with no one
+looking at it.
+
+18
+00:01:00,777 --> 00:01:04,996
+In outpatient coding, the first-listed
+diagnosis is the main reason
+
+19
+00:01:04,996 --> 00:01:08,585
+for this visit. It's not always the most
+serious problem.
+
+20
+00:01:08,865 --> 00:01:11,952
+When a diagnosis is confirmed, code the
+diagnosis,
+
+21
+00:01:11,952 --> 00:01:14,113
+not the symptoms that come with it.
+
+22
+00:01:14,393 --> 00:01:17,145
+When there's no diagnosis yet, code the
+symptoms.
+
+23
+00:01:17,425 --> 00:01:22,041
+And words like probable, suspected, or
+rule out mean you code the symptoms
+
+24
+00:01:22,041 --> 00:01:26,407
+instead. Hospital inpatient rules are
+different, so don't mix them up.

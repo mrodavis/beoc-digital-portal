@@ -1,0 +1,102 @@
+1
+00:00:00,500 --> 00:00:04,669
+In this lesson, you'll learn the rights of
+medication administration,
+
+2
+00:00:04,669 --> 00:00:08,415
+a reliable dosage formula, and what to do
+if an error happens.
+
+3
+00:00:09,615 --> 00:00:13,775
+Your state decides whether medical
+assistants may give medications at all.
+
+4
+00:00:14,055 --> 00:00:18,748
+In New York, State Education Department
+guidance says unlicensed staff may
+
+5
+00:00:18,748 --> 00:00:23,377
+not administer medications, draw them up,
+or give injections of any kind.
+
+6
+00:00:23,657 --> 00:00:26,403
+Even so, knowing these checks lets you
+support
+
+7
+00:00:26,403 --> 00:00:28,969
+licensed staff and catch errors around
+you.
+
+8
+00:00:30,169 --> 00:00:34,311
+Two patients with similar names are in
+rooms next to each other. Checking
+
+9
+00:00:34,311 --> 00:00:38,169
+the name and birth date catches the wrong
+room before it's too late.
+
+10
+00:00:38,449 --> 00:00:41,283
+Check the right patient, drug, dose,
+route, and
+
+11
+00:00:41,283 --> 00:00:43,996
+time, and document right after, never
+before.
+
+12
+00:00:44,276 --> 00:00:47,017
+And never give a medication someone else
+prepared.
+
+13
+00:00:47,017 --> 00:00:48,991
+The person who draws it up gives it.
+
+14
+00:00:50,191 --> 00:00:53,814
+Use one reliable formula: the desired
+dose, divided by
+
+15
+00:00:53,814 --> 00:00:57,103
+the dose on hand, times the quantity it
+comes in.
+
+16
+00:00:57,383 --> 00:01:02,544
+An order for 500 mg, with 250 mg per 5 mL
+on hand,
+
+17
+00:01:02,544 --> 00:01:07,601
+is five hundred divided by two fifty,
+times 5 mL.
+
+18
+00:01:07,881 --> 00:01:09,183
+That's 10 mL.
+
+19
+00:01:10,383 --> 00:01:14,223
+If an error happens, stay with the patient
+and watch for any reaction.
+
+20
+00:01:14,503 --> 00:01:19,327
+Tell the provider right away, follow their
+instructions, and then document the
+
+21
+00:01:19,327 --> 00:01:23,719
+facts and file an incident report.
+Reporting protects the next patient.

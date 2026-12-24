@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,470
+In this lesson, you'll build and deliver
+presentations in Google
+
+2
+00:00:04,470 --> 00:00:07,881
+Slides, using the same design discipline
+as PowerPoint.
+
+3
+00:00:09,081 --> 00:00:12,837
+Everything about good slide design still
+applies: short text,
+
+4
+00:00:12,837 --> 00:00:16,100
+consistent layouts, and details in the
+speaker notes.
+
+5
+00:00:16,380 --> 00:00:20,434
+What Slides changes is access. The deck
+lives in Drive, several
+
+6
+00:00:20,434 --> 00:00:24,167
+people build it at once, and it presents
+from any browser.
+
+7
+00:00:25,367 --> 00:00:29,282
+If a deck must be delivered in PowerPoint,
+build it in PowerPoint.
+
+8
+00:00:29,282 --> 00:00:32,663
+If it must be built together, Slides is
+the better start.

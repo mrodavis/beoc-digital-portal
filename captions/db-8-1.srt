@@ -1,0 +1,137 @@
+1
+00:00:00,500 --> 00:00:03,643
+In this lesson, you'll use Access macros
+to automate
+
+2
+00:00:03,643 --> 00:00:05,940
+repetitive work, without writing code.
+
+3
+00:00:07,140 --> 00:00:11,851
+Every morning, the front desk does the
+same nine steps: open the appointments
+
+4
+00:00:11,851 --> 00:00:15,951
+form, filter it to today, sort by time,
+and open the check-in form.
+
+5
+00:00:16,231 --> 00:00:19,616
+Five staff do it every day, two of them do
+it differently,
+
+6
+00:00:19,616 --> 00:00:21,543
+and one often forgets the filter.
+
+7
+00:00:22,743 --> 00:00:26,668
+An Access macro is a saved list of actions
+that runs in order.
+
+8
+00:00:26,948 --> 00:00:30,747
+You pick actions from a list, like
+OpenForm or ApplyFilter,
+
+9
+00:00:30,747 --> 00:00:33,967
+and fill in the details. No programming is
+needed.
+
+10
+00:00:34,247 --> 00:00:37,751
+The biggest benefit isn't speed. It's that
+the steps happen
+
+11
+00:00:37,751 --> 00:00:41,137
+the same way every time, so nobody can
+forget the filter.
+
+12
+00:00:42,337 --> 00:00:44,257
+A few actions cover most needs.
+
+13
+00:00:44,537 --> 00:00:48,761
+OpenForm and OpenReport open objects,
+filtered if you like.
+
+14
+00:00:49,041 --> 00:00:52,646
+ApplyFilter filters records, GoToRecord
+moves to a new
+
+15
+00:00:52,646 --> 00:00:55,783
+or next record, and MessageBox shows a
+message.
+
+16
+00:00:56,063 --> 00:01:01,759
+OpenQuery runs a saved query. Be careful:
+if it's an action query, it changes data.
+
+17
+00:01:02,959 --> 00:01:07,737
+Macros are easy to learn, and they're best
+for navigation and simple automation.
+
+18
+00:01:08,017 --> 00:01:11,755
+VBA, a real programming language, is for
+looping through
+
+19
+00:01:11,755 --> 00:01:15,292
+records, handling errors properly, and
+complex logic.
+
+20
+00:01:15,572 --> 00:01:19,945
+Start with a macro, and move to VBA only
+when a macro can't do the job.
+
+21
+00:01:21,145 --> 00:01:23,535
+Only automate a process once it's correct.
+
+22
+00:01:23,815 --> 00:01:27,121
+If step four has a mistake, a macro will
+repeat that
+
+23
+00:01:27,121 --> 00:01:30,236
+mistake five times a day without anyone
+noticing.
+
+24
+00:01:30,516 --> 00:01:33,460
+Get the manual process right first, then
+automate it.
+
+25
+00:01:34,660 --> 00:01:35,620
+Let's recap.
+
+26
+00:01:35,900 --> 00:01:39,804
+A macro is a list of actions that runs the
+same way every time.
+
+27
+00:01:40,084 --> 00:01:43,753
+Use macros for simple tasks, VBA for logic
+and loops,
+
+28
+00:01:43,753 --> 00:01:46,591
+and automate only what's already correct.
+
+29
+00:01:46,871 --> 00:01:48,940
+Next, you'll write your first VBA.

@@ -1,0 +1,61 @@
+1
+00:00:00,500 --> 00:00:04,500
+In this lesson, you'll move between
+percents, decimals and fractions, and
+
+2
+00:00:04,500 --> 00:00:08,116
+turn a percent strength on a label into an
+amount you can measure.
+
+3
+00:00:09,316 --> 00:00:12,766
+Two percent lidocaine, one percent
+hydrocortisone
+
+4
+00:00:12,766 --> 00:00:15,652
+cream, and D5W are all percent strengths.
+
+5
+00:00:15,932 --> 00:00:19,960
+Weight in volume means grams per one
+hundred milliliters. Weight
+
+6
+00:00:19,960 --> 00:00:23,484
+in weight means grams per one hundred
+grams, for creams.
+
+7
+00:00:23,764 --> 00:00:29,524
+So D5W, five percent dextrose, has five
+grams in every hundred milliliters.
+
+8
+00:00:30,724 --> 00:00:34,124
+To make a weaker solution from a stronger
+one,
+
+9
+00:00:34,124 --> 00:00:36,932
+use C-I times V1 equals C-II times V2.
+
+10
+00:00:37,212 --> 00:00:41,620
+For one hundred milliliters of two percent
+from a ten percent stock,
+
+11
+00:00:41,620 --> 00:00:45,575
+ten times V1 equals two hundred, so V1 is
+twenty milliliters.
+
+12
+00:00:45,855 --> 00:00:48,264
+Add eighty milliliters of diluent. The
+final
+
+13
+00:00:48,264 --> 00:00:50,399
+strength must be weaker than the stock.

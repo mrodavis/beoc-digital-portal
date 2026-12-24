@@ -1,0 +1,73 @@
+1
+00:00:00,500 --> 00:00:05,064
+In this lesson, you'll learn to write
+documentation that's accurate, objective,
+
+2
+00:00:05,064 --> 00:00:08,415
+and defensible, and how to correct an
+error the right way.
+
+3
+00:00:09,615 --> 00:00:13,977
+A note that says the patient seems anxious
+and is probably overreacting
+
+4
+00:00:13,977 --> 00:00:16,804
+may be read aloud in a deposition years
+later.
+
+5
+00:00:17,084 --> 00:00:19,713
+The record serves patient care, but it's
+also
+
+6
+00:00:19,713 --> 00:00:22,225
+a legal document and the basis for
+billing.
+
+7
+00:00:22,505 --> 00:00:26,431
+Everything you enter carries your name and
+a timestamp, and it's permanent.
+
+8
+00:00:27,631 --> 00:00:31,577
+Write the measurement and how you took it,
+not that the BP was high.
+
+9
+00:00:31,857 --> 00:00:35,505
+Quote what the patient said, rather than
+labeling them non-compliant.
+
+10
+00:00:35,785 --> 00:00:39,435
+Never write an assessment or a diagnosis,
+like appears
+
+11
+00:00:39,435 --> 00:00:42,207
+dehydrated. That's outside an MA's scope.
+
+12
+00:00:43,407 --> 00:00:46,725
+Errors are corrected, never erased. In the
+EHR, use
+
+13
+00:00:46,725 --> 00:00:49,913
+the amendment function, which keeps the
+original.
+
+14
+00:00:50,193 --> 00:00:53,667
+Never chart something before you do it,
+and never sign for
+
+15
+00:00:53,667 --> 00:00:57,020
+a coworker's work. Both are falsifying a
+medical record.

@@ -1,0 +1,43 @@
+1
+00:00:00,500 --> 00:00:03,338
+In this lesson, you'll learn the tools
+good sites use
+
+2
+00:00:03,338 --> 00:00:05,748
+to catch the next accident before it
+happens.
+
+3
+00:00:06,948 --> 00:00:11,158
+A job hazard analysis breaks a job into
+steps, lists the hazards,
+
+4
+00:00:11,158 --> 00:00:14,201
+and sets a control for each before work
+starts.
+
+5
+00:00:14,481 --> 00:00:19,213
+A near miss is a free warning. When a load
+slides off a forklift and nobody
+
+6
+00:00:19,213 --> 00:00:23,377
+is hurt, report it, find out why, and fix
+it before the next lift.
+
+7
+00:00:24,577 --> 00:00:26,994
+Pick the job, break it into steps, find
+the
+
+8
+00:00:26,994 --> 00:00:29,185
+hazards, and choose a control for each.
+
+9
+00:00:29,465 --> 00:00:33,391
+Then review it with the crew. They often
+know hazards that aren't on paper.

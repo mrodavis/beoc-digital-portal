@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,548
+In this lesson, you'll read room status
+codes, keep housekeeping and the
+
+2
+00:00:04,548 --> 00:00:08,372
+front desk in step, and know what a room
+must pass before it's sold.
+
+3
+00:00:09,572 --> 00:00:13,553
+Vacant clean can be sold. Vacant dirty
+can't. Out of order means the
+
+4
+00:00:13,553 --> 00:00:17,124
+room can't be used, like a leaking toilet
+waiting for a part.
+
+5
+00:00:17,404 --> 00:00:20,672
+If housekeeping and the front desk don't
+match, guests wait
+
+6
+00:00:20,672 --> 00:00:23,441
+for ready rooms, or get sent to rooms that
+aren't.
+
+7
+00:00:24,641 --> 00:00:29,100
+A clean room has fresh linen, a clean, dry
+bathroom, and everything working.
+
+8
+00:00:29,380 --> 00:00:34,073
+Anything the last guest left behind is
+logged in lost and found, never kept.

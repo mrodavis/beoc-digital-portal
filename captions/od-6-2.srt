@@ -1,0 +1,161 @@
+1
+00:00:00,500 --> 00:00:04,881
+In this lesson, you'll send coworkers a
+link to the one real file instead
+
+2
+00:00:04,881 --> 00:00:08,543
+of an attached copy, and learn when a copy
+is the right call.
+
+3
+00:00:09,743 --> 00:00:12,622
+Last month, you attached the monthly
+supply report
+
+4
+00:00:12,622 --> 00:00:15,097
+to an email for the practice
+administrator.
+
+5
+00:00:15,377 --> 00:00:18,278
+She forwarded it, one coworker made
+changes and
+
+6
+00:00:18,278 --> 00:00:21,116
+sent it back, and another edited her own
+copy.
+
+7
+00:00:21,396 --> 00:00:25,236
+By the end of the week there were five
+versions, and nobody knew which was right.
+
+8
+00:00:26,436 --> 00:00:28,911
+A link and an attachment are very
+different.
+
+9
+00:00:29,191 --> 00:00:33,335
+A link points to one file that's always
+current. An attachment makes
+
+10
+00:00:33,335 --> 00:00:36,871
+a copy for every person, out of date the
+moment it's sent.
+
+11
+00:00:37,151 --> 00:00:41,165
+A link opens only for the people it works
+for, while an attachment
+
+12
+00:00:41,165 --> 00:00:44,511
+opens for anyone the email reaches,
+including forwards.
+
+13
+00:00:44,791 --> 00:00:49,292
+And you can remove access to a link
+anytime, but you can't take a copy back.
+
+14
+00:00:50,492 --> 00:00:53,174
+From OneDrive, select the file and choose
+Share,
+
+15
+00:00:53,174 --> 00:00:55,633
+add people, choose the permission, and
+send.
+
+16
+00:00:55,913 --> 00:00:59,056
+Or select Copy link, check who it works
+for with the
+
+17
+00:00:59,056 --> 00:01:02,079
+gear, and paste it into an email or Teams
+message.
+
+18
+00:01:02,359 --> 00:01:05,817
+In the new Outlook for Windows, choose
+Attach file and pick
+
+19
+00:01:05,817 --> 00:01:08,865
+a file from OneDrive, and you can send it
+as a link.
+
+20
+00:01:09,145 --> 00:01:13,067
+Check the link's permission before you
+send. In a business account,
+
+21
+00:01:13,067 --> 00:01:16,463
+the default often lets everyone in your
+organization edit.
+
+22
+00:01:17,663 --> 00:01:19,284
+Sometimes a copy is right.
+
+23
+00:01:19,564 --> 00:01:23,706
+Send a copy, often a PDF, when someone
+needs a fixed record that
+
+24
+00:01:23,706 --> 00:01:27,329
+shouldn't change, like a signed form or a
+final invoice.
+
+25
+00:01:27,609 --> 00:01:32,547
+For patient information, follow your
+office's approved secure method. It might
+
+26
+00:01:32,547 --> 00:01:37,359
+be a link shared with one named person, or
+a secure messaging or fax system.
+
+27
+00:01:37,639 --> 00:01:42,161
+And never attach patient information to a
+regular email because it's faster.
+
+28
+00:01:43,361 --> 00:01:44,321
+Let's recap.
+
+29
+00:01:44,601 --> 00:01:47,531
+A link shares the one real file, and an
+attachment
+
+30
+00:01:47,531 --> 00:01:49,465
+makes copies you can't take back.
+
+31
+00:01:49,745 --> 00:01:51,793
+Check the link's permission before you
+send.
+
+32
+00:01:52,073 --> 00:01:56,660
+And patient information always goes by
+your office's approved secure method.
+
+33
+00:01:56,940 --> 00:01:59,884
+Next, you'll keep AutoSave working in the
+Office apps.

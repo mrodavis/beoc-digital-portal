@@ -1,0 +1,69 @@
+1
+00:00:00,500 --> 00:00:04,559
+In this lesson, you'll learn how the
+provider-patient relationship works
+
+2
+00:00:04,559 --> 00:00:08,393
+as a contract, who can give consent, and
+the three kinds of consent.
+
+3
+00:00:09,593 --> 00:00:12,771
+A sixteen-year-old arrives alone for a
+procedure her
+
+4
+00:00:12,771 --> 00:00:15,887
+mother scheduled, and the consent form is
+unsigned.
+
+5
+00:00:16,167 --> 00:00:20,199
+The provider, running late, says just have
+her sign it, we'll explain it after.
+
+6
+00:00:20,479 --> 00:00:25,038
+In New York, the age of majority is
+eighteen, and some minors can consent to
+
+7
+00:00:25,038 --> 00:00:29,417
+certain care on their own. Know your
+state's rules, and ask the provider.
+
+8
+00:00:30,617 --> 00:00:35,140
+Expressed consent is stated out loud or in
+writing. Implied consent
+
+9
+00:00:35,140 --> 00:00:39,257
+is shown by actions, like rolling up a
+sleeve for a flu shot.
+
+10
+00:00:39,537 --> 00:00:43,060
+Informed consent comes after the provider
+explains the
+
+11
+00:00:43,060 --> 00:00:46,257
+procedure, its risks, benefits, and
+alternatives.
+
+12
+00:00:47,457 --> 00:00:51,596
+A medical assistant can give the patient
+the form and witness the signature.
+
+13
+00:00:51,876 --> 00:00:55,488
+If the patient says they don't understand,
+or no one explained
+
+14
+00:00:55,488 --> 00:00:58,809
+it, stop and tell the provider before
+anything is signed.

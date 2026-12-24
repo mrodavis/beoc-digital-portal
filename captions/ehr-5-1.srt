@@ -1,0 +1,29 @@
+1
+00:00:00,500 --> 00:00:04,326
+In this lesson, you'll learn how to
+approach the midterm, then take
+
+2
+00:00:04,326 --> 00:00:08,095
+an ungraded practice midterm with an
+explanation for every answer.
+
+3
+00:00:09,295 --> 00:00:15,255
+ICD-10-CM codes start with a letter and
+have a decimal point. CPT codes
+
+4
+00:00:15,255 --> 00:00:20,964
+are five digits. HCPCS Level Two codes are
+a letter and four digits.
+
+5
+00:00:21,244 --> 00:00:25,695
+Coding questions often turn on one word,
+like outpatient or established.
+
+6
+00:00:25,695 --> 00:00:29,095
+Read the whole scenario before you look at
+the options.

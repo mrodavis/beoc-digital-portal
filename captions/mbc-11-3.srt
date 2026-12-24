@@ -1,0 +1,71 @@
+1
+00:00:00,500 --> 00:00:04,466
+In this lesson, you'll review the
+electronic transactions, work out what
+
+2
+00:00:04,466 --> 00:00:07,881
+a patient owes, and put two or three plans
+in the right order.
+
+3
+00:00:09,081 --> 00:00:13,689
+Eligibility comes before the visit, with
+the 270 and 271.
+
+4
+00:00:13,969 --> 00:00:19,097
+Prior authorization uses the 278. The
+claim is the 837P,
+
+5
+00:00:19,097 --> 00:00:23,676
+and the payment explanation comes back as
+the 835.
+
+6
+00:00:24,876 --> 00:00:27,721
+Always start from the allowed amount, not
+the charge.
+
+7
+00:00:27,721 --> 00:00:29,975
+In network, the difference is written off.
+
+8
+00:00:30,255 --> 00:00:34,095
+Finish the deductible first, then apply
+coinsurance to what's left.
+
+9
+00:00:34,375 --> 00:00:37,226
+Check your math: the patient's share plus
+the plan's
+
+10
+00:00:37,226 --> 00:00:39,473
+payment always equals the allowed amount.
+
+11
+00:00:40,673 --> 00:00:43,668
+A plan that covers you as the employee is
+primary
+
+12
+00:00:43,668 --> 00:00:46,113
+over one that covers you as a dependent.
+
+13
+00:00:46,393 --> 00:00:50,681
+For children, the birthday rule looks only
+at month and day, never the year.
+
+14
+00:00:50,961 --> 00:00:55,882
+For working people 65 and older at an
+employer with 20 or more employees,
+
+15
+00:00:55,882 --> 00:01:00,668
+the group plan pays first. Medicaid is
+always the payer of last resort.

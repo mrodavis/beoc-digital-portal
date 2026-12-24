@@ -1,0 +1,90 @@
+1
+00:00:00,500 --> 00:00:04,656
+In this lesson, you'll learn to recognize
+each code set on sight and
+
+2
+00:00:04,656 --> 00:00:08,628
+link every service on a claim to the
+diagnosis that justifies it.
+
+3
+00:00:09,828 --> 00:00:12,004
+A claim's codes answer three questions.
+
+4
+00:00:12,284 --> 00:00:17,712
+ICD-10-CM codes answer why: a letter,
+numbers, and a decimal
+
+5
+00:00:17,712 --> 00:00:21,692
+point after the third character, like
+J02.0.
+
+6
+00:00:21,972 --> 00:00:26,815
+CPT codes answer what: five digits, like
+99213.
+
+7
+00:00:27,095 --> 00:00:31,010
+HCPCS Level two codes answer with what:
+one letter
+
+8
+00:00:31,010 --> 00:00:34,220
+and four digits, like E0114 for crutches.
+
+9
+00:00:35,420 --> 00:00:38,474
+An established patient has a sore throat
+and fever,
+
+10
+00:00:38,474 --> 00:00:40,689
+and the rapid strep test is positive.
+
+11
+00:00:40,969 --> 00:00:44,841
+Code the confirmed diagnosis, J02.0. Don't
+also code
+
+12
+00:00:44,841 --> 00:00:48,415
+the sore throat and fever, which are part
+of it.
+
+13
+00:00:48,695 --> 00:00:51,835
+Code the visit at the level the
+documentation
+
+14
+00:00:51,835 --> 00:00:54,348
+supports, and the strep test, 87880.
+
+15
+00:00:54,628 --> 00:00:59,257
+Then link both services to the strep
+diagnosis, so each service has a reason.
+
+16
+00:01:00,457 --> 00:01:05,321
+Add-on codes, marked with a plus sign, are
+only reported with their main procedure.
+
+17
+00:01:05,601 --> 00:01:08,993
+Services included in another code aren't
+billed separately.
+
+18
+00:01:09,273 --> 00:01:13,776
+And every line on the claim points to a
+diagnosis that explains it. A
+
+19
+00:01:13,776 --> 00:01:18,148
+service linked to the wrong reason is
+denied for medical necessity.

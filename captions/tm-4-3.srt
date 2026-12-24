@@ -1,0 +1,54 @@
+1
+00:00:00,500 --> 00:00:05,031
+In this lesson, you'll edit Word, Excel
+and PowerPoint files at the same
+
+2
+00:00:05,031 --> 00:00:09,311
+time as coworkers, and review with
+comments instead of extra copies.
+
+3
+00:00:10,511 --> 00:00:13,896
+When a file is in OneDrive or a team's
+SharePoint site,
+
+4
+00:00:13,896 --> 00:00:17,466
+several people can edit it at once. You
+see their initials
+
+5
+00:00:17,466 --> 00:00:20,175
+at the top and their changes as they
+happen.
+
+6
+00:00:20,455 --> 00:00:24,661
+There's only one file, so there's nothing
+to combine afterward. Open it
+
+7
+00:00:24,661 --> 00:00:28,689
+from the Shared tab, or choose Desktop app
+when you need more tools.
+
+8
+00:00:29,889 --> 00:00:33,408
+A comment is a note, not a change to the
+text. Use it to
+
+9
+00:00:33,408 --> 00:00:36,801
+ask a question or suggest something the
+owner decides.
+
+10
+00:00:37,081 --> 00:00:40,115
+Don't download a copy and upload a second
+one, and don't
+
+11
+00:00:40,115 --> 00:00:42,607
+rewrite someone else's section without
+asking.

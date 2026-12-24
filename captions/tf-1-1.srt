@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:04,228
+In this lesson, you'll learn the main
+parts of a computer, so you
+
+2
+00:00:04,228 --> 00:00:07,497
+can answer IT's questions and describe a
+problem clearly.
+
+3
+00:00:08,697 --> 00:00:14,728
+The CPU runs every instruction. Ram is
+short-term memory for the programs you
+
+4
+00:00:14,728 --> 00:00:20,367
+have open. Storage, an SSD or an older,
+slower HDD, is where files live.
+
+5
+00:00:20,647 --> 00:00:24,905
+Input devices, like the keyboard, mouse
+and scanner, send information
+
+6
+00:00:24,905 --> 00:00:28,732
+in. Output devices, like the monitor and
+printer, send it out.
+
+7
+00:00:29,932 --> 00:00:33,375
+When a computer is slow, restart it first.
+Task Manager,
+
+8
+00:00:33,375 --> 00:00:36,695
+control shift escape, shows what's using
+the computer.
+
+9
+00:00:36,975 --> 00:00:40,827
+Never open a computer case unless IT
+authorizes it. Write down
+
+10
+00:00:40,827 --> 00:00:44,057
+what's happening and when it started, and
+report it.

@@ -1,0 +1,43 @@
+1
+00:00:00,500 --> 00:00:03,693
+In this lesson, you'll control who gets
+in, every time,
+
+2
+00:00:03,693 --> 00:00:06,537
+so the system can't be beaten by a
+friendly face.
+
+3
+00:00:07,737 --> 00:00:11,259
+Employees scan a valid badge, one badge
+per person.
+
+4
+00:00:11,259 --> 00:00:14,159
+Visitors show ID, and their host confirms.
+
+5
+00:00:14,439 --> 00:00:17,707
+Tailgating, following someone through a
+door without your
+
+6
+00:00:17,707 --> 00:00:20,860
+own badge, is the most common way access
+control fails.
+
+7
+00:00:22,060 --> 00:00:25,644
+Most people who walk past the desk aren't
+a threat. They're in a hurry.
+
+8
+00:00:25,924 --> 00:00:30,273
+A calm, consistent script works: good
+morning, I just need to sign you in.
+
+9
+00:00:30,273 --> 00:00:34,564
+Who are you here to see? If the host can't
+be reached, the visitor waits.

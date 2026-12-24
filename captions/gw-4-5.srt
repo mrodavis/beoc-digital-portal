@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,195
+In this lesson, you'll use dropdowns,
+protect formulas, leave
+
+2
+00:00:04,195 --> 00:00:07,284
+notes and comments, and download a sheet
+for Excel.
+
+3
+00:00:08,484 --> 00:00:12,836
+A dropdown stops four people typing the
+same category five different
+
+4
+00:00:12,836 --> 00:00:17,060
+ways. A protected range stops someone from
+typing over the totals.
+
+5
+00:00:17,340 --> 00:00:20,452
+Protection prevents accidents, but it
+isn't security.
+
+6
+00:00:20,452 --> 00:00:23,271
+Anyone who can view the sheet can still
+copy it.
+
+7
+00:00:24,471 --> 00:00:28,808
+To send the sheet to someone who uses
+Excel, choose File, Download,
+
+8
+00:00:28,808 --> 00:00:32,044
+Microsoft Excel. The file in Drive doesn't
+change.

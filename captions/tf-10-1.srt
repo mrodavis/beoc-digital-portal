@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:04,607
+In this lesson, you'll tell native apps,
+web apps and OEM software
+
+2
+00:00:04,607 --> 00:00:07,967
+apart, and learn how software is built and
+maintained.
+
+3
+00:00:09,167 --> 00:00:12,569
+A native app is installed, like Word on
+your computer.
+
+4
+00:00:12,569 --> 00:00:15,908
+A web app runs in a browser, like Outlook
+on the web.
+
+5
+00:00:16,188 --> 00:00:20,022
+OEM software comes with the hardware, like
+a printer utility,
+
+6
+00:00:20,022 --> 00:00:23,164
+and is often abandoned when the model is
+replaced.
+
+7
+00:00:24,364 --> 00:00:27,925
+Software is planned, designed, built,
+tested and released.
+
+8
+00:00:27,925 --> 00:00:31,425
+Then comes maintenance, where it spends
+most of its life.
+
+9
+00:00:31,705 --> 00:00:36,363
+For software that touches patient data,
+ask where the data is stored and how
+
+10
+00:00:36,363 --> 00:00:40,836
+long the vendor commits to security
+updates. A demo answers none of that.

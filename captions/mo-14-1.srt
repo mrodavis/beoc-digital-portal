@@ -1,0 +1,48 @@
+1
+00:00:00,500 --> 00:00:03,693
+In this lesson, you'll get a practical
+overview of the main
+
+2
+00:00:03,693 --> 00:00:06,345
+AI tools, and where each fits in your
+daily work.
+
+3
+00:00:07,545 --> 00:00:11,230
+A chat assistant is a tool you go to.
+Copilot and Gemini
+
+4
+00:00:11,230 --> 00:00:15,310
+are built into the apps you already use,
+so they can summarize
+
+5
+00:00:15,310 --> 00:00:18,468
+an email thread or a document right where
+it is.
+
+6
+00:00:18,748 --> 00:00:22,567
+What you get with Copilot depends on your
+work account and subscription.
+
+7
+00:00:23,767 --> 00:00:28,206
+Use a chat assistant for first drafts, the
+integrated tool when the content
+
+8
+00:00:28,206 --> 00:00:32,172
+is already in your app, and a writing
+assistant for a final review.
+
+9
+00:00:32,452 --> 00:00:35,249
+AI makes confident mistakes. Review
+everything
+
+10
+00:00:35,249 --> 00:00:37,743
+before it goes to a client or supervisor.

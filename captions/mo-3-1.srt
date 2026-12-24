@@ -1,0 +1,48 @@
+1
+00:00:00,500 --> 00:00:03,465
+In this lesson, you'll move through
+Windows quickly with
+
+2
+00:00:03,465 --> 00:00:06,324
+the keyboard, and set it up for how you
+actually work.
+
+3
+00:00:07,524 --> 00:00:11,755
+Press the Windows key and start typing.
+Apps, files and settings
+
+4
+00:00:11,755 --> 00:00:15,524
+all appear. That one habit replaces most
+menu navigation.
+
+5
+00:00:15,804 --> 00:00:19,674
+Windows plus left and right arrows put two
+windows side by side,
+
+6
+00:00:19,674 --> 00:00:23,484
+so you can compare the EHR and a
+spreadsheet without switching.
+
+7
+00:00:24,684 --> 00:00:28,416
+Make Windows plus L automatic. Lock the
+computer every time
+
+8
+00:00:28,416 --> 00:00:31,959
+you step away, to the printer, the phone,
+or the window.
+
+9
+00:00:32,239 --> 00:00:35,522
+A patient record on an unattended screen
+is a privacy
+
+10
+00:00:35,522 --> 00:00:38,063
+exposure, whether or not anyone reads it.

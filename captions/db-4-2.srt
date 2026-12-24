@@ -1,0 +1,165 @@
+1
+00:00:00,500 --> 00:00:03,748
+In this lesson, you'll build an Access
+form that makes
+
+2
+00:00:03,748 --> 00:00:06,815
+data entry fast, consistent, and hard to
+get wrong.
+
+3
+00:00:08,015 --> 00:00:11,236
+Three staff members enter new patients
+straight into the table.
+
+4
+00:00:11,516 --> 00:00:15,633
+Dates come in five formats, and phone
+numbers have no consistent format.
+
+5
+00:00:15,913 --> 00:00:19,689
+The supervisor asks for something easier
+to use. That's a form.
+
+6
+00:00:20,889 --> 00:00:23,720
+A form shows one record at a time, so it's
+hard
+
+7
+00:00:23,720 --> 00:00:26,009
+to edit the wrong patient by accident.
+
+8
+00:00:26,289 --> 00:00:29,100
+It guides entry with dropdowns, required
+field
+
+9
+00:00:29,100 --> 00:00:31,665
+markers, and a tab order that makes sense.
+
+10
+00:00:31,945 --> 00:00:35,039
+It can show related data, like a patient's
+appointments.
+
+11
+00:00:35,319 --> 00:00:38,583
+And it hides fields staff shouldn't touch,
+like the primary key.
+
+12
+00:00:39,783 --> 00:00:43,537
+On the Create tab, choose Form Wizard and
+pick the Patients table.
+
+13
+00:00:43,817 --> 00:00:46,548
+Choose only the fields needed for
+registration.
+
+14
+00:00:46,828 --> 00:00:49,690
+Pick the Columnar layout, which shows one
+patient
+
+15
+00:00:49,690 --> 00:00:51,735
+at a time with a field on each row.
+
+16
+00:00:52,015 --> 00:00:56,111
+Name it clearly and select Finish. Access
+opens the working form.
+
+17
+00:00:57,311 --> 00:00:59,103
+Then improve it in Design View.
+
+18
+00:00:59,383 --> 00:01:02,263
+Change the labels to plain words, like
+First Name.
+
+19
+00:01:02,543 --> 00:01:06,959
+Set the tab order so the Tab key moves
+through the fields in a logical order.
+
+20
+00:01:07,239 --> 00:01:10,148
+Turn the insurance plan field into a combo
+box,
+
+21
+00:01:10,148 --> 00:01:12,871
+so staff pick from a list instead of
+typing.
+
+22
+00:01:13,151 --> 00:01:15,625
+And mark required fields with an asterisk.
+
+23
+00:01:16,825 --> 00:01:19,620
+At the bottom of the form is the
+navigation bar.
+
+24
+00:01:19,900 --> 00:01:23,711
+Train staff to use the New Record button
+to start a new patient,
+
+25
+00:01:23,711 --> 00:01:26,449
+and the search box to jump to an existing
+one.
+
+26
+00:01:26,729 --> 00:01:29,413
+Changes save when you move to another
+record,
+
+27
+00:01:29,413 --> 00:01:31,977
+so press Escape first to discard a
+mistake.
+
+28
+00:01:32,257 --> 00:01:35,597
+And a subform can show the current
+patient's appointments,
+
+29
+00:01:35,597 --> 00:01:38,188
+changing as you move from patient to
+patient.
+
+30
+00:01:39,388 --> 00:01:40,348
+Let's recap.
+
+31
+00:01:40,628 --> 00:01:43,977
+Forms make data entry safer than typing
+into a table.
+
+32
+00:01:44,257 --> 00:01:47,067
+Start with the wizard, then add plain
+labels,
+
+33
+00:01:47,067 --> 00:01:49,377
+a logical tab order, and combo boxes.
+
+34
+00:01:49,657 --> 00:01:52,004
+And build one focused form for each task.
+
+35
+00:01:52,284 --> 00:01:54,396
+Next, you'll build a printable report.

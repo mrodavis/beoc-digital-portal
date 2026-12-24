@@ -1,0 +1,92 @@
+1
+00:00:00,500 --> 00:00:04,796
+In this lesson, you'll connect the major
+body systems to the parts of the code
+
+2
+00:00:04,796 --> 00:00:08,927
+sets that describe them, and learn the
+positional words that change a code.
+
+3
+00:00:10,127 --> 00:00:15,823
+Both ICD-10-CM and CPT are organized
+mostly by body system.
+
+4
+00:00:16,103 --> 00:00:20,035
+So once you know a condition is
+cardiovascular, or respiratory,
+
+5
+00:00:20,035 --> 00:00:23,655
+or musculoskeletal, you know roughly where
+its code lives.
+
+6
+00:00:23,935 --> 00:00:26,378
+That turns searching through seventy
+thousand
+
+7
+00:00:26,378 --> 00:00:28,713
+codes into navigating to the right
+section.
+
+8
+00:00:29,913 --> 00:00:33,824
+Documentation uses precise positional
+words, always relative
+
+9
+00:00:33,824 --> 00:00:36,953
+to the body standing upright and facing
+forward.
+
+10
+00:00:37,233 --> 00:00:41,073
+Anterior means toward the front, and
+posterior means toward the back.
+
+11
+00:00:41,353 --> 00:00:44,724
+Medial is toward the midline, and lateral
+is away from it.
+
+12
+00:00:45,004 --> 00:00:49,126
+Proximal means nearer the point of
+attachment, and distal means
+
+13
+00:00:49,126 --> 00:00:52,855
+farther away. A distal radius fracture is
+near the wrist.
+
+14
+00:00:54,055 --> 00:00:56,774
+Many diagnosis codes have separate
+versions
+
+15
+00:00:56,774 --> 00:00:59,431
+for right, left, and sometimes both sides.
+
+16
+00:00:59,711 --> 00:01:03,163
+A note that says only knee pain forces an
+unspecified
+
+17
+00:01:03,163 --> 00:01:05,769
+code, which pays less and may be denied.
+
+18
+00:01:06,049 --> 00:01:09,733
+Missing laterality is one of the most
+common reasons to query
+
+19
+00:01:09,733 --> 00:01:12,812
+a provider, and one of the easiest
+problems to fix.

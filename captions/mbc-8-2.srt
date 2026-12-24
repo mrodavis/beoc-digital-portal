@@ -1,0 +1,101 @@
+1
+00:00:00,500 --> 00:00:03,653
+In this lesson, you'll learn the
+difference between error,
+
+2
+00:00:03,653 --> 00:00:06,697
+abuse, and fraud, the laws behind claims,
+and what to do
+
+3
+00:00:06,697 --> 00:00:09,524
+if you're asked to code something you
+can't support.
+
+4
+00:00:10,724 --> 00:00:13,753
+An error is an honest mistake, and it gets
+corrected.
+
+5
+00:00:14,033 --> 00:00:19,132
+Abuse is a practice that adds unnecessary
+cost, without proof of intent to deceive.
+
+6
+00:00:19,412 --> 00:00:23,067
+Fraud is knowingly misrepresenting what
+happened to get paid.
+
+7
+00:00:23,067 --> 00:00:26,601
+A coder who knows the rules and submits
+anyway is in a very
+
+8
+00:00:26,601 --> 00:00:29,417
+different position from one who made a
+mistake.
+
+9
+00:00:30,617 --> 00:00:34,231
+The False Claims Act penalizes knowingly
+submitting false claims
+
+10
+00:00:34,231 --> 00:00:37,337
+to government programs, and it protects
+whistleblowers.
+
+11
+00:00:37,617 --> 00:00:40,376
+The Anti-Kickback Statute prohibits paying
+or
+
+12
+00:00:40,376 --> 00:00:42,951
+receiving anything of value for referrals.
+
+13
+00:00:43,231 --> 00:00:46,331
+The Stark Law limits physician referrals
+to businesses
+
+14
+00:00:46,331 --> 00:00:48,628
+they have a financial relationship with.
+
+15
+00:00:49,828 --> 00:00:57,017
+A provider asks you to change a 99213 to a
+99215 on a note that doesn't support it.
+
+16
+00:00:57,297 --> 00:01:00,352
+Start in good faith: the note doesn't
+support that level
+
+17
+00:01:00,352 --> 00:01:03,079
+yet. Was there more work that wasn't
+written down?
+
+18
+00:01:03,359 --> 00:01:06,419
+If so, the provider can amend the note
+properly.
+
+19
+00:01:06,419 --> 00:01:08,777
+If not, the code stays as documented.
+
+20
+00:01:09,057 --> 00:01:12,627
+If the pressure continues, take it to the
+compliance officer.
+
+21
+00:01:12,627 --> 00:01:15,436
+Following instructions has never been a
+defense.

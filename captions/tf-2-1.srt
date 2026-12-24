@@ -1,0 +1,47 @@
+1
+00:00:00,500 --> 00:00:03,892
+In this lesson, you'll learn how a
+computer organizes
+
+2
+00:00:03,892 --> 00:00:06,196
+data into files, folders and drives.
+
+3
+00:00:07,396 --> 00:00:10,671
+Every file has a name and an extension.
+The extension
+
+4
+00:00:10,671 --> 00:00:12,772
+tells you what kind of file it is.
+
+5
+00:00:13,052 --> 00:00:17,804
+Folders work like a filing cabinet. The
+drive is the cabinet, the top-level
+
+6
+00:00:17,804 --> 00:00:21,543
+folders are drawers, and subfolders are
+the folders inside.
+
+7
+00:00:22,743 --> 00:00:26,804
+A local C: is only on your computer and
+usually isn't backed
+
+8
+00:00:26,804 --> 00:00:30,188
+up. A network drive is shared and backed
+up by IT.
+
+9
+00:00:30,468 --> 00:00:34,116
+Patient documents go only in approved
+locations, never on
+
+10
+00:00:34,116 --> 00:00:37,380
+your desktop, a flash drive, or a personal
+account.

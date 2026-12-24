@@ -1,0 +1,139 @@
+1
+00:00:00,500 --> 00:00:03,890
+In this lesson, you'll see who has access
+to your files, change
+
+2
+00:00:03,890 --> 00:00:06,580
+what they can do, and stop sharing when
+it's time.
+
+3
+00:00:07,780 --> 00:00:10,489
+You've been asked to clean up sharing on
+the front desk's files.
+
+4
+00:00:10,769 --> 00:00:13,572
+A temporary receptionist finished last
+week but
+
+5
+00:00:13,572 --> 00:00:16,017
+can still edit the holiday coverage plan.
+
+6
+00:00:16,297 --> 00:00:19,184
+A coworker can edit a plan he should only
+read, and
+
+7
+00:00:19,184 --> 00:00:22,015
+someone made an Anyone link to the staff
+schedule.
+
+8
+00:00:22,295 --> 00:00:26,775
+And a supply vendor whose contract ended
+still has access to the order log.
+
+9
+00:00:27,975 --> 00:00:30,670
+Start in Shared, then Shared by you. It
+lists
+
+10
+00:00:30,670 --> 00:00:32,945
+your files that other people can open.
+
+11
+00:00:33,225 --> 00:00:35,401
+Then open Manage access for a file.
+
+12
+00:00:35,681 --> 00:00:38,917
+Right-click it and choose Manage access,
+or open the
+
+13
+00:00:38,917 --> 00:00:41,655
+details pane and select Manage access
+there.
+
+14
+00:00:42,855 --> 00:00:46,247
+Manage access shows everyone with access
+and every link.
+
+15
+00:00:46,527 --> 00:00:49,266
+On the People tab, select someone's
+permission
+
+16
+00:00:49,266 --> 00:00:51,945
+to change it, or choose Remove direct
+access.
+
+17
+00:00:52,225 --> 00:00:55,575
+The Links tab lists every link. Remove
+link deletes one.
+
+18
+00:00:55,855 --> 00:00:59,972
+You can't change a link from edit to view.
+Remove it, then create a new one.
+
+19
+00:01:00,252 --> 00:01:05,265
+And Stop sharing removes everyone's access
+and every link at once. You keep yours.
+
+20
+00:01:06,465 --> 00:01:08,492
+Here's how to remove the temp's access.
+
+21
+00:01:08,772 --> 00:01:12,441
+Right-click the holiday coverage plan and
+choose Manage access.
+
+22
+00:01:12,721 --> 00:01:17,671
+On the People tab, select her permission,
+choose Remove direct access, and confirm.
+
+23
+00:01:17,951 --> 00:01:20,852
+Then check the Links tab, because a person
+can have
+
+24
+00:01:20,852 --> 00:01:23,241
+access through a link as well as directly.
+
+25
+00:01:24,441 --> 00:01:27,577
+Review sharing when someone leaves the
+team or changes
+
+26
+00:01:27,577 --> 00:01:30,073
+roles, and when a project or contract
+ends.
+
+27
+00:01:30,353 --> 00:01:34,513
+Review it whenever you spot an Anyone link
+on a file that isn't public.
+
+28
+00:01:34,793 --> 00:01:37,951
+And follow the schedule your office sets
+for sensitive files.
+
+29
+00:01:38,231 --> 00:01:41,879
+Next, you'll edit a document at the same
+time as your coworkers.

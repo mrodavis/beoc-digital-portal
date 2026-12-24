@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:04,137
+In this lesson, you'll use the
+accessibility tools built into
+
+2
+00:00:04,137 --> 00:00:07,177
+Teams, and use the Teams mobile app safely
+at work.
+
+3
+00:00:08,377 --> 00:00:13,812
+Immersive Reader opens a post full screen
+with larger text, and can read it aloud.
+
+4
+00:00:13,812 --> 00:00:18,319
+Live captions help in a noisy room. Themes
+and zoom help with glare.
+
+5
+00:00:18,599 --> 00:00:23,207
+Writing clear posts with headings and
+lists helps everyone who uses these tools.
+
+6
+00:00:24,407 --> 00:00:28,964
+The Teams mobile app uses the same work
+account, so your chats and meetings
+
+7
+00:00:28,964 --> 00:00:32,428
+are all there. Follow your office's mobile
+device policy.
+
+8
+00:00:32,708 --> 00:00:37,027
+Lock your phone, don't open patient
+information in public, and remember
+
+9
+00:00:37,027 --> 00:00:40,495
+that notifications can show previews on
+your lock screen.

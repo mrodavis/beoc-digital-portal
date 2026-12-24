@@ -1,0 +1,49 @@
+1
+00:00:00,500 --> 00:00:03,685
+In this lesson, you'll learn what makes a
+device smart, where
+
+2
+00:00:03,685 --> 00:00:06,452
+it helps at work, and the security problem
+it brings.
+
+3
+00:00:07,652 --> 00:00:11,425
+The Internet of Things means everyday
+objects with a processor,
+
+4
+00:00:11,425 --> 00:00:15,077
+sensors and a network connection, like a
+vaccine refrigerator
+
+5
+00:00:15,077 --> 00:00:17,892
+that alerts staff before a temperature
+problem.
+
+6
+00:00:18,172 --> 00:00:21,731
+These devices are often the weakest link
+on a network. They
+
+7
+00:00:21,731 --> 00:00:24,807
+ship with default passwords and rarely get
+updates.
+
+8
+00:00:26,007 --> 00:00:29,573
+Change every default password, keep a list
+of every device,
+
+9
+00:00:29,573 --> 00:00:32,837
+and put them on a separate network, so a
+hacked device
+
+10
+00:00:32,837 --> 00:00:35,436
+can't reach computers with patient
+records.

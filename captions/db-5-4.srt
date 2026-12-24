@@ -1,0 +1,156 @@
+1
+00:00:00,500 --> 00:00:03,501
+In this lesson, you'll put everything
+together into
+
+2
+00:00:03,501 --> 00:00:06,089
+a data management plan for a medical
+office.
+
+3
+00:00:07,289 --> 00:00:10,319
+Start with an inventory of the data the
+practice has.
+
+4
+00:00:10,599 --> 00:00:13,316
+List each kind: patient details,
+insurance,
+
+5
+00:00:13,316 --> 00:00:15,655
+schedules, billing, payroll, vendors.
+
+6
+00:00:15,935 --> 00:00:19,583
+Note where each one lives today, and who
+uses it and how often.
+
+7
+00:00:19,863 --> 00:00:22,465
+The inventory shows the gaps and the
+duplicates.
+
+8
+00:00:23,665 --> 00:00:25,628
+Use each tool for what it does best.
+
+9
+00:00:25,908 --> 00:00:30,836
+Access for shared, related, everyday data
+like patients, appointments, and billing.
+
+10
+00:00:31,116 --> 00:00:34,039
+Excel for analysis, charts, and reference
+lists.
+
+11
+00:00:34,319 --> 00:00:38,905
+SharePoint or a network drive for
+documents like signed forms and policies.
+
+12
+00:00:39,185 --> 00:00:41,383
+And the EHR for clinical records.
+
+13
+00:00:42,583 --> 00:00:45,356
+Write the standards down before anyone
+enters data.
+
+14
+00:00:45,636 --> 00:00:47,727
+Use clear field names without spaces.
+
+15
+00:00:48,007 --> 00:00:51,429
+Keep fixed lists, like insurance plans, in
+combo boxes,
+
+16
+00:00:51,429 --> 00:00:53,980
+and update the list when a plan is added.
+
+17
+00:00:54,260 --> 00:00:58,399
+Use one date format everywhere, and pick
+one way to capitalize names.
+
+18
+00:00:59,599 --> 00:01:01,071
+Give everyone a clear role.
+
+19
+00:01:01,351 --> 00:01:03,953
+Data entry staff work through forms only.
+
+20
+00:01:04,233 --> 00:01:07,016
+Managers and billing staff run saved
+queries
+
+21
+00:01:07,016 --> 00:01:09,609
+and reports, but can't change the design.
+
+22
+00:01:09,889 --> 00:01:14,348
+One database administrator handles
+structure, new queries, and backups.
+
+23
+00:01:14,628 --> 00:01:18,447
+And a compliance officer owns retention
+and the destruction log.
+
+24
+00:01:19,647 --> 00:01:22,185
+A data system needs routine maintenance.
+
+25
+00:01:22,465 --> 00:01:24,556
+Every day, confirm the backup ran.
+
+26
+00:01:24,836 --> 00:01:29,295
+Every week, run the standard reports and
+check for appointments missing a patient.
+
+27
+00:01:29,575 --> 00:01:32,839
+Every month, spot-check twenty records and
+archive backups.
+
+28
+00:01:33,119 --> 00:01:37,172
+And every year, review the retention
+schedule and the database design.
+
+29
+00:01:38,372 --> 00:01:39,332
+Let's recap.
+
+30
+00:01:39,612 --> 00:01:42,440
+Inventory the data, match each kind to the
+right
+
+31
+00:01:42,440 --> 00:01:44,796
+tool, write standards, and assign roles.
+
+32
+00:01:45,076 --> 00:01:46,783
+Then maintain it on a schedule.
+
+33
+00:01:47,063 --> 00:01:50,304
+Done well, the system becomes invisible:
+staff enter
+
+34
+00:01:50,304 --> 00:01:53,420
+data quickly, and managers get answers in
+seconds.

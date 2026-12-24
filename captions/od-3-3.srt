@@ -1,0 +1,154 @@
+1
+00:00:00,500 --> 00:00:04,128
+In this lesson, you'll edit a document at
+the same time as your
+
+2
+00:00:04,128 --> 00:00:07,583
+coworkers, and use comments instead of
+email back-and-forth.
+
+3
+00:00:08,783 --> 00:00:12,135
+Updating the check-in procedures used to
+mean emailing
+
+4
+00:00:12,135 --> 00:00:15,240
+a document around, collecting three edited
+copies,
+
+5
+00:00:15,240 --> 00:00:17,785
+and spending an afternoon combining them.
+
+6
+00:00:18,065 --> 00:00:21,265
+Now the document is in OneDrive, shared
+with the team.
+
+7
+00:00:21,545 --> 00:00:25,786
+Your manager is editing one section right
+now, a coworker left a question
+
+8
+00:00:25,786 --> 00:00:29,097
+in a comment, and another coworker has
+finished her part.
+
+9
+00:00:30,297 --> 00:00:34,101
+When a file is in OneDrive and shared with
+edit permission, several
+
+10
+00:00:34,101 --> 00:00:36,996
+people can work in it at once. That's
+co-authoring.
+
+11
+00:00:37,276 --> 00:00:39,946
+Changes appear for everyone within
+moments, and
+
+12
+00:00:39,946 --> 00:00:42,161
+colored flags show who's working where.
+
+13
+00:00:42,441 --> 00:00:46,815
+Word for the web saves as you type, so
+nobody saves and sends a new copy.
+
+14
+00:00:48,015 --> 00:00:51,641
+To comment, click in the paragraph, then
+choose Review, New comment.
+
+15
+00:00:51,921 --> 00:00:54,981
+To get someone's attention, type the at
+sign and the first
+
+16
+00:00:54,981 --> 00:00:57,724
+letters of their name, then pick them from
+the list.
+
+17
+00:00:58,004 --> 00:01:01,012
+They get a notification with a link
+straight to your comment.
+
+18
+00:01:01,292 --> 00:01:04,876
+Reply in the thread, and when the question
+is settled, resolve it.
+
+19
+00:01:05,156 --> 00:01:07,897
+Comment instead of rewriting someone
+else's
+
+20
+00:01:07,897 --> 00:01:10,511
+section. A comment asks; an edit decides.
+
+21
+00:01:11,711 --> 00:01:15,017
+Word for the web has three modes, chosen
+near the top right.
+
+22
+00:01:15,297 --> 00:01:18,455
+In Editing, your changes go straight into
+the document.
+
+23
+00:01:18,735 --> 00:01:21,602
+In Reviewing, your changes show as
+suggestions
+
+24
+00:01:21,602 --> 00:01:23,535
+the owner can accept or reject.
+
+25
+00:01:23,815 --> 00:01:27,633
+And in Viewing, you can read without
+changing anything by accident.
+
+26
+00:01:27,913 --> 00:01:30,998
+If a co-author makes a mistake, version
+history can
+
+27
+00:01:30,998 --> 00:01:33,780
+undo it, but agree on who edits which
+section.
+
+28
+00:01:34,980 --> 00:01:35,940
+Let's recap.
+
+29
+00:01:36,220 --> 00:01:39,911
+Work in one shared file together instead
+of emailing copies.
+
+30
+00:01:40,191 --> 00:01:43,605
+Use comments and mentions to ask
+questions, and Reviewing
+
+31
+00:01:43,605 --> 00:01:46,420
+mode to suggest changes to someone else's
+work.
+
+32
+00:01:46,700 --> 00:01:50,092
+Next, you'll learn how to bring back an
+earlier version of a file.

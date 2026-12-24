@@ -1,0 +1,172 @@
+1
+00:00:00,500 --> 00:00:03,805
+In this lesson, you'll use OneDrive from
+File Explorer,
+
+2
+00:00:03,805 --> 00:00:07,049
+check that files are synced, and handle
+sync problems.
+
+3
+00:00:08,249 --> 00:00:10,937
+You've been opening OneDrive in a browser
+all morning.
+
+4
+00:00:11,217 --> 00:00:15,249
+Then your manager points to the cloud icon
+at the bottom right of your screen.
+
+5
+00:00:15,529 --> 00:00:18,479
+The OneDrive sync app is already set up,
+and your
+
+6
+00:00:18,479 --> 00:00:20,948
+OneDrive is right there in File Explorer.
+
+7
+00:00:22,148 --> 00:00:25,049
+The OneDrive sync app comes with Windows
+11.
+
+8
+00:00:25,329 --> 00:00:29,046
+Once you sign in, File Explorer gets a
+folder named for your
+
+9
+00:00:29,046 --> 00:00:32,391
+account, like OneDrive, then your
+organization's name.
+
+10
+00:00:32,671 --> 00:00:37,090
+That folder is your OneDrive. Files you
+save there upload automatically,
+
+11
+00:00:37,090 --> 00:00:40,649
+and changes made on another device
+download automatically.
+
+12
+00:00:40,929 --> 00:00:43,852
+You can save into it from any app with
+File, Save As.
+
+13
+00:00:45,052 --> 00:00:48,209
+Select the cloud icon to open the activity
+center.
+
+14
+00:00:48,489 --> 00:00:51,903
+It shows recent uploads, sync status, and
+any problems.
+
+15
+00:00:52,183 --> 00:00:55,074
+A paused symbol or a red mark on the icon
+means
+
+16
+00:00:55,074 --> 00:00:57,473
+syncing is paused or something's wrong.
+
+17
+00:00:58,673 --> 00:01:00,337
+Syncing uses your network.
+
+18
+00:01:00,617 --> 00:01:05,929
+If you need all of it for a moment, like
+during a video visit on a slow connection,
+
+19
+00:01:05,929 --> 00:01:10,729
+right-click the cloud icon and choose
+Pause syncing, for 2, 8, or 24 hours.
+
+20
+00:01:11,009 --> 00:01:15,617
+To start again early, open the activity
+center and select the paused message.
+
+21
+00:01:15,897 --> 00:01:18,786
+While syncing is paused, your changes are
+only on
+
+22
+00:01:18,786 --> 00:01:21,380
+this computer, so resume as soon as you
+can.
+
+23
+00:01:22,580 --> 00:01:25,427
+A file with a problem shows a red circle
+with
+
+24
+00:01:25,427 --> 00:01:28,084
+an X, and the cloud icon shows a red mark.
+
+25
+00:01:28,364 --> 00:01:31,244
+Open the activity center to see which
+file, and why.
+
+26
+00:01:31,524 --> 00:01:35,232
+Common causes are a name OneDrive won't
+allow, not enough
+
+27
+00:01:35,232 --> 00:01:38,095
+space, or a file that's open in another
+app.
+
+28
+00:01:38,375 --> 00:01:42,632
+Fix the cause and OneDrive tries again. At
+work, if you can't tell
+
+29
+00:01:42,632 --> 00:01:46,503
+what's wrong, contact IT before you move
+or delete anything.
+
+30
+00:01:46,783 --> 00:01:49,940
+And if a setting is grayed out, your IT
+department set it.
+
+31
+00:01:51,140 --> 00:01:52,100
+Let's recap.
+
+32
+00:01:52,380 --> 00:01:55,025
+Your OneDrive is a folder in File
+Explorer,
+
+33
+00:01:55,025 --> 00:01:57,116
+and anything you save there syncs.
+
+34
+00:01:57,396 --> 00:01:59,849
+The cloud icon shows status and problems.
+
+35
+00:02:00,129 --> 00:02:04,311
+Pause only briefly, and fix the cause of
+any red X, or ask IT.
+
+36
+00:02:04,591 --> 00:02:07,321
+Next, you'll choose which files stay on
+your PC.

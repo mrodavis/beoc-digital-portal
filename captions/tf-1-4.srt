@@ -1,0 +1,44 @@
+1
+00:00:00,500 --> 00:00:03,313
+In this lesson, you'll find the Windows
+settings you
+
+2
+00:00:03,313 --> 00:00:05,748
+need most, and understand why updates
+matter.
+
+3
+00:00:06,948 --> 00:00:11,752
+Open Settings with Windows key plus I.
+Display scale makes everything
+
+4
+00:00:11,752 --> 00:00:15,929
+larger. Accessibility, Text size makes
+only the text larger.
+
+5
+00:00:16,209 --> 00:00:19,388
+Sound settings choose your headset and
+test your microphone.
+
+6
+00:00:20,588 --> 00:00:25,108
+Microsoft releases security updates on the
+second Tuesday of every month.
+
+7
+00:00:25,108 --> 00:00:29,441
+A computer months behind has known
+weaknesses that attackers look for.
+
+8
+00:00:29,721 --> 00:00:33,381
+If a setting is grayed out and says your
+organization manages
+
+9
+00:00:33,381 --> 00:00:36,740
+it, IT locked it on purpose. Don't try to
+get around it.

@@ -1,0 +1,39 @@
+1
+00:00:00,500 --> 00:00:04,400
+In this lesson, you'll move between the
+Google apps, start a file from
+
+2
+00:00:04,400 --> 00:00:08,244
+a blank page or a template, and learn the
+screen every editor shares.
+
+3
+00:00:09,444 --> 00:00:13,037
+The grid of dots at the top right switches
+between apps. Each
+
+4
+00:00:13,037 --> 00:00:16,100
+app's home screen offers a blank file or a
+template.
+
+5
+00:00:16,380 --> 00:00:19,695
+A new file is called Untitled. Click the
+name and give
+
+6
+00:00:19,695 --> 00:00:22,887
+it a clear one right away, so coworkers
+can find it.
+
+7
+00:00:24,087 --> 00:00:28,567
+Can't find a command? Press Alt+/ and type
+what you want, like word count.
+
+8
+00:00:28,847 --> 00:00:32,004
+You never need control S. Google saves as
+you work.

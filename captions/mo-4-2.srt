@@ -1,0 +1,43 @@
+1
+00:00:00,500 --> 00:00:04,257
+In this lesson, you'll share cloud
+documents at the right permission
+
+2
+00:00:04,257 --> 00:00:06,964
+level, and manage access over the life of
+a file.
+
+3
+00:00:08,164 --> 00:00:12,539
+A link made in five seconds keeps working,
+travels wherever it's forwarded,
+
+4
+00:00:12,539 --> 00:00:15,631
+and grants access to whatever the folder
+holds later.
+
+5
+00:00:15,911 --> 00:00:19,113
+Give viewers view access, reviewers
+comment access,
+
+6
+00:00:19,113 --> 00:00:21,436
+and only real co-authors edit access.
+
+7
+00:00:22,636 --> 00:00:26,594
+Share with named people instead of an
+anyone with the link setting,
+
+8
+00:00:26,594 --> 00:00:29,548
+so you can see and remove access person by
+person.
+
+9
+00:00:29,828 --> 00:00:32,943
+And when a project ends, remove the access
+you granted.

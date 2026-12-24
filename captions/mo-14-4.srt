@@ -1,0 +1,29 @@
+1
+00:00:00,500 --> 00:00:04,507
+In this lesson, you'll complete three
+office tasks with AI, document
+
+2
+00:00:04,507 --> 00:00:07,689
+your process, and show the judgment behind
+the output.
+
+3
+00:00:08,889 --> 00:00:13,348
+A documented workflow shows the human
+decisions behind the AI output.
+
+4
+00:00:13,628 --> 00:00:17,617
+Record the task, the tool and why you
+chose it, the exact prompt, the
+
+5
+00:00:17,617 --> 00:00:21,201
+raw output, your edits and fact-checks,
+and the final version.
+
+6
+00:00:22,401 --> 00:00:26,540
+A strong prompt says who it's for, what to
+include, and what should happen next.
