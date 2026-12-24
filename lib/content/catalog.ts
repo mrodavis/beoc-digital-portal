@@ -42,6 +42,17 @@ export const ehrSimulatorPath: CatalogItem = {
   icon: "🖥️",
 };
 
+export const paperTradingPath: CatalogItem = {
+  title: "Paper Trading Lab",
+  area: "Business",
+  abbr: "PT",
+  description:
+    "Learn how investing works with pretend money: stocks, funds, and spreading risk first, then shorting and options.",
+  href: "/paper-trading",
+  status: "available",
+  icon: "📈",
+};
+
 export const academicPrograms: CatalogItem[] = [
   {
     title: "ENG0300 Reading for Academics",

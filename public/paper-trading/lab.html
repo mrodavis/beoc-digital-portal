@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" data-site="beoc" data-theme="light" data-home="/paper-trading" data-home-name="BEOC Digital">
+<head>
+<meta charset="utf-8">
+<title>Paper Trading Lab · BEOC Digital</title>
+<meta name="description" content="Practice investing with pretend money: stocks, funds, and, after the basics, shorting and options.">
+<link rel="icon" href="/icon.svg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Marcellus&family=Space+Grotesk:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1220);--panel:light-dark(#f5f6f8,#142036);--ink:light-dark(#0b1b33,#eef2fb);--soft:light-dark(#475467,#b3bfd4);--line:light-dark(#d9dee6,#2b3a55);--top:light-dark(#0b1b33,#10203c);--main:light-dark(#2f5bff,#9db2ff);--onmain:light-dark(#fff,#0b1b33);--gold:#ffb020;--up:light-dark(#0a7346,#64d6a0);--down:light-dark(#b93219,#ff9a84);--hd:"Space Grotesk","Inter",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-brand=lotus]{color-scheme:dark;--bg:#0f0e10;--panel:#1c1a1e;--ink:#f3eee3;--soft:#b9b0a1;--line:#3b363d;--top:#19171b;--main:#d9b45f;--onmain:#17130a;--gold:#d9b45f;--up:#7fd6a3;--down:#ff9d88;--hd:Marcellus,Georgia,serif}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Inter",system-ui,sans-serif;overflow-x:clip;padding-bottom:92px}
+h1,h2,h3{font-family:var(--hd);line-height:1.15;margin:0}h2{font-size:26px}h3{font-size:19px}p{margin:0 0 10px;max-width:68ch}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}.n{font-variant-numeric:tabular-nums}.up{color:var(--up)}.down{color:var(--down)}.soft{color:var(--soft)}small,.small{font-size:14px}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:8px 14px}
+button.go{background:var(--main);color:var(--onmain);border-color:var(--main);font-weight:700}button:disabled{opacity:.5;cursor:default}
+input,select,textarea{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:8px 11px}label{display:block;font-size:14px;font-weight:600}label>*{margin-top:4px;font-weight:400;font-size:16px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.panel{background:var(--panel);border-radius:14px;padding:18px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.seg{display:flex;gap:4px;overflow-x:auto;padding:3px}.seg button{flex:1 0 auto;border-color:transparent;background:none}.seg button[aria-pressed=true]{background:var(--main);color:var(--onmain);font-weight:700}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:9px 6px;border-bottom:1px solid var(--line)}th{font-size:14px;color:var(--soft);font-weight:600}th:first-child,td:first-child{text-align:left}
+svg{display:block;width:100%}svg text{fill:var(--soft);font:13px "Inter",sans-serif}
+@media(max-width:600px){.stack table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--soft);font-size:14px}.stack td:first-child::before{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--top);color:#fff}header .w{padding-block:18px 0}header h1{font-size:22px}#back{display:inline-block;color:#dbe3f2;padding:10px 0;margin-top:-10px;font-size:15px}#back[hidden]{display:none}
+.acct{display:flex;flex-wrap:wrap;gap:6px 34px;align-items:end;margin:12px 0 14px}.acct b{display:block;font-size:clamp(34px,7vw,50px);line-height:1.05;font-family:var(--hd)}.acct div{font-size:14px;color:#c9d3e6}.acct .k strong{display:block;font-size:19px;color:#fff}
+nav{display:flex;overflow-x:auto}nav button{flex:none;background:none;color:#dbe3f2;border:0;border-bottom:4px solid transparent;border-radius:0;font-weight:600;padding:10px 14px}nav button[aria-current=page]{color:#fff;border-color:var(--gold)}
+main{padding-block:22px}
+#bar{position:fixed;inset:auto 0 0;background:var(--panel);border-top:1px solid var(--line);padding:9px 0 max(9px,env(safe-area-inset-bottom,0px));z-index:5}#bar .w{display:flex;gap:7px;align-items:center}#bar span{margin-right:auto;font-weight:700;white-space:nowrap}#bar button{padding-inline:12px;white-space:nowrap}
+#msg{position:fixed;left:16px;right:16px;bottom:78px;max-width:560px;margin:auto;background:var(--ink);color:var(--bg);border-radius:10px;padding:13px 16px;z-index:6}#msg[hidden]{display:none}
+</style>
+<header><div class="w"><a id="back" hidden></a><h1>Paper trading lab</h1><div class="acct n" id="acct"></div><nav id="nav" aria-label="Sections"></nav></div></header>
+<div id="bar"><div class="w"><span id="dayno">Day 0</span><button data-a="adv" data-v="1">+1 day</button><button data-a="adv" data-v="5">+1 week</button><button class="go" data-a="adv" data-v="21">+1 month</button></div></div>
+<div id="msg" role="status" hidden></div>
+<style>
+.trade{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.trade{grid-template-columns:260px minmax(0,1fr) 350px}.trade .list{order:-1}}
+.list button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:9px 8px;background:none}.list button[aria-pressed=true]{background:var(--panel);box-shadow:inset 0 0 0 2px var(--main);border-radius:8px}.list small{color:var(--soft)}.list .r{text-align:right}
+.quote{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin:8px 0}.quote b{font-size:36px;line-height:1.1}
+.acct b{color:#fff}.panel .seg{gap:1px;padding:3px 0}.panel .seg button{padding-inline:8px;font-size:15px}.pick{margin-bottom:16px}@media(min-width:900px){.pick{display:none}}.panel form{display:grid;gap:12px;margin-top:12px}.facts{margin:0;display:grid;gap:5px}.facts div{display:flex;justify-content:space-between;gap:14px}.facts dt{color:var(--soft)}.facts dd{margin:0;font-weight:700;text-align:right}
+.chain td,.chain th{padding:0 6px;height:44px}.chain tr[aria-selected=true]{background:var(--main);color:var(--onmain)}.chain tbody tr{cursor:pointer}.chain button{border:0;background:none;color:inherit;padding:0 4px;font-weight:700;min-width:54px;text-align:left}
+.err{color:var(--down);font-weight:700}.news{list-style:none;margin:10px 0 0;padding:0}.news li{padding:9px 0;border-bottom:1px solid var(--line)}.news b{margin-right:8px}
+section{margin-bottom:34px}.les{border-bottom:1px solid var(--line)}.les summary{cursor:pointer;padding:15px 0;display:flex;gap:12px;align-items:center;font-weight:700;font-size:18px;list-style:none}.les summary::-webkit-details-marker{display:none}.les summary span{margin-left:auto;font-size:14px;font-weight:600;white-space:nowrap}.les .in{display:grid;gap:18px;padding-bottom:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.les dt{font-weight:700}.les dd{margin:0 0 10px}
+.q button{display:block;width:100%;text-align:left;margin-top:7px}.q button.ok{border:2px solid var(--up)}.q button.no{border:2px solid var(--down)}
+.meter{height:14px;border-radius:7px;background:var(--line);overflow:hidden;margin:8px 0 14px}.meter i{display:block;height:100%;background:var(--gold)}
+.bars div{margin:10px 0}.bars i{display:block;height:26px;border-radius:5px;background:var(--main)}.bars div:last-child i{background:var(--gold)}
+textarea{min-height:190px}
+</style>
+<main class="w" id="main"></main>
+<footer class="w small soft"><p>Pretend money, invented companies and computer-made prices. Nothing here is a real trade, a prediction or investment advice.</p></footer>
+
+<script id="engine">
+/* Engine: no page code in here. Same class code = same market for everyone. */
+const H=252,N=1260,RF=.04,MV=.16;
+const I=[
+["GROCR","Cornerstone Grocers","Neighborhood supermarkets. Steady sales in good times and bad.",48,.5,.16,.028,.01],
+["PWRLN","Harborlight Power","Electric utility. Slow growth, regular dividends.",62,.4,.14,.038,.01],
+["CLINX","Meridian Clinics","Chain of outpatient clinics.",124,.7,.22,.012,.01],
+["FERRY","Old Ferry Bank","Regional bank. Moves with the economy.",54,1.1,.22,.03,.01],
+["BRDGE","Bridgeline Freight","Trucking and warehouses.",86,1,.22,.015,.01],
+["KCHIP","Kestrel Chips","Computer chip maker. Fast growth, big swings.",212,1.6,.36,0,.015],
+["LOOPC","Loopcast Media","Streaming service fighting for subscribers.",37,1.3,.42,0,.05],
+["MOONR","Moonrise Motors","Electric vehicle startup with no profit yet. Very risky.",14,1.9,.7,0,.22],
+["TOTAL","Total Market Index Fund","Owns a small piece of the whole market. Yearly fee 0.04%.",100,1,0,.013,0,.0004],
+["BONDS","Bond Index Fund","Thousands of loans to governments and companies. Yearly fee 0.05%.",50,.03,.05,.04,0,.0005],
+["TARGT","Target Date 2060 Fund","Mostly stocks now, with some bonds. Yearly fee 0.12%.",75,.85,.015,.018,0,.0012],
+["CHIPX","Technology Sector Fund","Only technology companies. Yearly fee 0.35%.",90,1.4,.12,.004,0,.0035],
+["GROWX","Star Manager Growth Fund","Managers pick the stocks. Yearly fee 1.05%.",60,1.15,.05,.004,0,.0105]
+].map(([sym,name,about,p0,beta,vol,yld,borrow,fee],i)=>({sym,name,about,p0,beta,vol,yld,borrow,fee:fee||0,fund:fee!=null,i}));
+const BY=Object.fromEntries(I.map(x=>[x.sym,x])),SCN=["Steady growth","Choppy and sideways","Crash and recovery","Boom, then bust"];
+function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function phase(sc,d){ // yearly drift, volatility
+  if(d<1)return[.09,.15];
+  if(sc==0)return[.12,.13];if(sc==1)return[.01,.2];
+  if(sc==2)return d<45?[.1,.13]:d<95?[-1.9,.34]:d<330?[.42,.21]:[.1,.15];
+  return d<170?[.34,.15]:d<250?[-1.25,.31]:[.11,.17]}
+const earnDay=(x,d)=>!x.fund&&d>0&&(d-10-x.i*7)%63==0,earnJ=x=>x.vol*.2;
+const GOOD=["wins a big new contract","raises its sales forecast","announces a popular new service"],BAD=["loses a major customer","cuts its sales forecast","faces a safety investigation"];
+function makeMarket(code){
+  const r=rng(code*7919+13),z=()=>Math.sqrt(-2*Math.log(1-r()))*Math.cos(2*Math.PI*r()),sc=code%4,P={},news={},add=(d,t)=>(news[d]=news[d]||[]).push(t);
+  for(const x of I)P[x.sym]=[0];
+  for(let k=1;k<=H+N;k++){const d=k-H,[mu,mv]=phase(sc,d),m=z();
+    for(const x of I){const e=z(),u=r(),j=z(),pick=Math.floor(r()*3);
+      const sv=x.vol*(d>0&&mv>.3?1.3:1),drift=RF+x.beta*(mu-RF)-x.yld-x.fee;
+      let g=(drift-.5*(x.beta*x.beta*mv*mv+sv*sv))/252+(x.beta*mv*m+sv*e)/Math.sqrt(252);
+      if(earnDay(x,d)){const J=earnJ(x)*j;g+=J;add(d,`${x.name} reports earnings ${J>0?"above":"below"} expectations (${J>0?"+":"−"}${Math.abs((Math.exp(J)-1)*100).toFixed(1)}% on the report)`)}
+      else if(!x.fund&&u<.006){const J=(j>0?1:-1)*(.03+x.vol*.12);g+=J;if(d>0)add(d,`${x.name} ${(J>0?GOOD:BAD)[pick]}`)}
+      P[x.sym].push(P[x.sym][k-1]+g)}}
+  for(const x of I){const b=P[x.sym][H];P[x.sym]=P[x.sym].map(v=>Math.max(.05,Math.round(x.p0*Math.exp(v-b)*100)/100))}
+  if(sc==2){add(45,"Recession fears spread and markets start to slide");add(95,"Central bank steps in. Investors begin buying again")}
+  if(sc==3){add(20,"New investors rush in as prices keep climbing");add(170,"Company profits disappoint. Heavy selling across the market")}
+  return{P,news,sc}}
+// does a code's market really look like its type? used when making instructor codes
+const fits=c=>{const t=makeMarket(c).P.TOTAL,a=d=>t[H+d]/t[H],y=t.slice(H,H+253),lo=Math.min(...y)/t[H],hi=Math.max(...y)/t[H];
+  return[a(252)>1.07&&lo>.93,Math.abs(a(252)-1)<.07&&lo>.8&&hi<1.17&&hi-lo>.12,a(95)<.8&&a(45)>.95&&a(330)>.95,a(170)>1.18&&a(250)<.88*a(170)][c%4]};
+let M=null,Mc=null;const market=c=>Mc===c?M:(Mc=c,M=makeMarket(c));
+const px=(S,s,d=S.day)=>market(S.code).P[s][H+d];
+const ncdf=x=>{const t=1/(1+.2316419*Math.abs(x)),q=.3989422804*Math.exp(-x*x/2)*t*(.31938153+t*(-.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return x>0?1-q:q};
+function quote(S,sym,type,K,exp){const x=BY[sym],p=px(S,sym),T=(exp-S.day)/252;
+  if(T<=0){const v=Math.max(0,type=="call"?p-K:K-p);return{mid:v,bid:v,ask:v,delta:0,iv:0}}
+  let vr=(x.beta*x.beta*MV*MV+x.vol*x.vol)*1.15*T;for(let d=S.day+1;d<=exp;d++)if(earnDay(x,d))vr+=earnJ(x)**2;
+  const s=Math.sqrt(vr),d1=(Math.log(p/K)+RF*T+vr/2)/s,d2=d1-s,D=K*Math.exp(-RF*T);
+  const mid=type=="call"?p*ncdf(d1)-D*ncdf(d2):D*ncdf(-d2)-p*ncdf(-d1),h=Math.max(.02,mid*.015),c=v=>Math.round(v*100)/100;
+  return{mid:Math.max(0,mid),bid:Math.max(0,c(mid-h)),ask:c(mid+h),delta:type=="call"?ncdf(d1):ncdf(d1)-1,iv:Math.sqrt(vr/T)}}
+const strikes=p=>{const s=p<8?.5:p<20?1:p<50?2.5:p<150?5:10,c=Math.round(p/s)*s;return[-3,-2,-1,0,1,2,3].map(i=>c+i*s).filter(k=>k>0)};
+const exps=d=>{let e=Math.ceil((d+5)/21)*21;return[e,e+21,e+42].filter(v=>v<=N)};
+const FEE=.65;
+const newAcct=(code=1024,start=10000,name="")=>({v:1,code,adv:"",start,name,day:0,cash:start,pos:{},opts:[],orders:[],auto:null,hist:[start],log:[],feed:[],done:{},quiz:{},call:null,seq:1,divs:0,costs:0});
+const held=(S,s)=>S.pos[s]?.q||0,shortVal=S=>-Object.entries(S.pos).reduce((a,[s,p])=>a+(p.q<0?p.q*px(S,s):0),0),longVal=S=>Object.entries(S.pos).reduce((a,[s,p])=>a+(p.q>0?p.q*px(S,s):0),0);
+const putHold=S=>S.opts.reduce((a,o)=>a+(o.type=="put"&&o.q<0?-o.q*100*o.K:0),0),lockd=(S,s)=>S.opts.reduce((a,o)=>a+(o.sym==s&&o.type=="call"&&o.q<0?-o.q*100:0),0);
+const avail=S=>S.cash-1.5*shortVal(S)-putHold(S);
+const optVal=S=>S.opts.reduce((a,o)=>a+o.q*100*quote(S,o.sym,o.type,o.K,o.exp).mid,0),value=S=>S.cash+longVal(S)-shortVal(S)+optVal(S);
+const m2=n=>(n<0?"−":"")+"$"+Math.abs(n).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2}),qn=q=>+(+q).toFixed(3);
+const say=(S,t)=>{S.feed.unshift({d:S.day,t});S.feed.length=Math.min(S.feed.length,80)};
+const log=(S,t,pl,note)=>S.log.unshift({d:S.day,t,pl,note:note||""});
+function move(S,s,dq,p){ // change share count, return profit or loss that became final
+  const o=S.pos[s]||{q:0,c:0};let pl=0;
+  if(o.q*dq>=0)o.c=(o.c*Math.abs(o.q)+p*Math.abs(dq))/(Math.abs(o.q)+Math.abs(dq)||1);
+  else{const n=Math.min(Math.abs(o.q),Math.abs(dq));pl=n*(p-o.c)*Math.sign(o.q);if(Math.abs(dq)>Math.abs(o.q))o.c=p}
+  o.q=+(o.q+dq).toFixed(6);if(Math.abs(o.q)<1e-5)delete S.pos[s];else S.pos[s]=o;S.cash-=dq*p;return pl}
+function check(S,s,side,q){const x=BY[s],p=px(S,s),h=held(S,s);
+  if(!(q>0)||!isFinite(q))return"Enter how many shares.";
+  if(side=="buy"){if(h<0)return"You are short this stock. Use Cover to buy shares back.";if(q*p>avail(S)+.005)return`That costs ${m2(q*p)}. You have ${m2(Math.max(0,avail(S)))} free to use.`}
+  if(side=="sell"){if(h<=0)return"You do not own any shares to sell.";if(q>h-lockd(S,s)+1e-6)return lockd(S,s)?`${lockd(S,s)} of your shares are locked behind a covered call. Close the call first.`:`You own ${qn(h)} shares.`}
+  if(side=="short"){if(x.fund)return"Short selling is for single stocks here.";if(h>0)return"You own this stock. Sell your shares before you short it.";if(q%1)return"Short sales use whole shares.";if(q*p*.5>avail(S)+.005)return`This needs a ${m2(q*p*.5)} deposit. You have ${m2(Math.max(0,avail(S)))} free to use.`}
+  if(side=="cover"){if(h>=0)return"You have no short position in this stock.";if(q>-h+1e-6)return`You are short ${-h} shares.`;if(q*p>S.cash+.005)return"Not enough cash to buy the shares back. Sell something first."}
+  return""}
+function trade(S,s,side,q,note){const e=check(S,s,side,q);if(e)return e;const p=px(S,s),pl=move(S,s,side=="buy"||side=="cover"?q:-q,p);
+  log(S,`${{buy:"Bought",sell:"Sold",short:"Shorted",cover:"Covered"}[side]} ${qn(q)} ${s} at ${m2(p)}`,side=="sell"||side=="cover"?pl:null,note);
+  if(side=="buy")S.done[BY[s].fund?"fund":"stock"]=1;if(side=="cover")S.done.short=1;lessons(S);return""}
+function place(S,s,side,q,kind,at,note){if(kind=="market")return trade(S,s,side,q,note);
+  if(!(at>0))return"Enter a trigger price.";const e=check(S,s,side,q);if(e&&!/costs|deposit|cash/.test(e))return e;
+  S.orders.push({id:S.seq++,s,side,q,kind,at,note});S.done.order=1;return""}
+const hit=(o,p)=>(o.side=="buy"||o.side=="cover")==(o.kind=="limit")?p<=o.at:p>=o.at;
+const ON={bc:"Buy call",bp:"Buy put",cc:"Sell covered call",csp:"Sell cash-secured put"};
+function optCheck(S,k,s,K,exp,n){const t=k=="bc"||k=="cc"?"call":"put",Q=quote(S,s,t,K,exp);
+  if(!(n>0)||n%1)return"Enter a whole number of contracts.";if(!(K>0)||!(exp>S.day))return"Pick a strike and an expiration.";
+  if((k=="bc"||k=="bp")&&n*(100*Q.ask+FEE)>avail(S)+.005)return`That costs ${m2(n*(100*Q.ask+FEE))}. You have ${m2(Math.max(0,avail(S)))} free to use.`;
+  if(k=="cc"&&held(S,s)-lockd(S,s)<100*n-1e-6)return`You need ${100*n} unlocked shares of ${s}. You have ${qn(Math.max(0,held(S,s)-lockd(S,s)))}.`;
+  if(k=="csp"){if(held(S,s)<0)return"Cover your short position in this stock first.";if(n*(100*K-100*Q.bid+FEE)>avail(S)+.005)return`This sets aside ${m2(100*K*n)} in cash. You have ${m2(Math.max(0,avail(S)))} free to use.`}
+  if((k=="cc"||k=="csp")&&Q.bid<=0)return"No one is paying for this contract. Pick another strike.";
+  return""}
+function optTrade(S,k,s,K,exp,n,note){const e=optCheck(S,k,s,K,exp,n);if(e)return e;const type=k=="bc"||k=="cc"?"call":"put",b=k[0]=="b",Q=quote(S,s,type,K,exp),p=b?Q.ask:Q.bid,q=b?n:-n;
+  S.cash-=q*100*p+n*FEE;S.costs+=n*FEE;S.opts.push({id:S.seq++,sym:s,type,K,exp,q,c:p});
+  log(S,`${b?"Bought":"Sold"} ${n} ${s} ${m2(K)} ${type} for ${m2(p)} a share`,null,note);
+  if(k=="bc")S.done.call=1;if(k=="cc")S.done.cc=1;if(k=="csp")S.done.csp=1;lessons(S);return""}
+function closeOpt(S,id){const o=S.opts.find(o=>o.id==id);if(!o)return"";const Q=quote(S,o.sym,o.type,o.K,o.exp),p=o.q>0?Q.bid:Q.ask,n=Math.abs(o.q);
+  if(o.q<0&&n*(100*p+FEE)>S.cash)return"Not enough cash to buy this contract back.";
+  S.cash+=o.q*100*p-n*FEE;S.costs+=n*FEE;S.opts=S.opts.filter(v=>v!==o);log(S,`Closed ${n} ${o.sym} ${m2(o.K)} ${o.type} at ${m2(p)} a share`,o.q*100*(p-o.c));return""}
+function lessons(S){const L=Object.entries(S.pos).filter(([,p])=>p.q>0).map(([s,p])=>p.q*px(S,s)),t=L.reduce((a,b)=>a+b,0);
+  if(L.length>=4&&Math.max(...L)<=.4*t)S.done.mix=1;if(S.opts.some(o=>o.type=="put"&&o.q>0&&held(S,o.sym)>=100*o.q))S.done.put=1}
+function step(S){if(S.day>=N)return"end";S.day++;const d=S.day;let stop="";
+  for(const[s,p]of Object.entries(S.pos)){const x=BY[s],P=px(S,s);
+    if(p.q<0){const f=-p.q*P*x.borrow/252;S.cash-=f;S.costs+=f}
+    if(x.yld&&d%63==20){const v=p.q*P*x.yld/4;S.cash+=v;S.divs+=v;say(S,v>0?`${s} paid you a ${m2(v)} dividend`:`You are short ${s}, so you paid its ${m2(-v)} dividend`)}}
+  for(const o of S.opts.filter(o=>o.exp<=d)){const P=px(S,o.sym),v=Math.max(0,o.type=="call"?P-o.K:o.K-P),n=Math.abs(o.q),nm=`${n} ${o.sym} ${m2(o.K)} ${o.type}`;S.opts=S.opts.filter(y=>y!==o);
+    if(o.q>0){S.cash+=v*100*n;log(S,`${nm} expired ${v?`worth ${m2(v*100*n)}`:"worthless"}`,(v-o.c)*100*n);say(S,`Your ${nm} expired ${v?`with a value of ${m2(v*100*n)}`:"worthless"}`)}
+    else if(!v){log(S,`${nm} you sold expired worthless`,o.c*100*n);say(S,`The ${nm} you sold expired worthless. You keep the full premium`)}
+    else{const pl=move(S,o.sym,o.type=="call"?-100*n:100*n,o.K);log(S,`${nm} assigned`,pl+o.c*100*n);say(S,o.type=="call"?`Your ${100*n} ${o.sym} shares were sold at ${m2(o.K)} because of your covered call`:`You had to buy ${100*n} ${o.sym} shares at ${m2(o.K)} because of the put you sold`)}}
+  for(const o of[...S.orders])if(hit(o,px(S,o.s))){S.orders=S.orders.filter(y=>y!==o);const e=trade(S,o.s,o.side,o.q,o.note);say(S,e?`Your ${o.kind} order to ${o.side} ${o.s} was canceled. ${e}`:`Your ${o.kind} order filled: ${o.side} ${qn(o.q)} ${o.s} at ${m2(px(S,o.s))}`)}
+  if(S.auto&&(d-S.auto.from)%21==0){const q=Math.floor(S.auto.amt/px(S,S.auto.s)*1e3)/1e3,e=trade(S,S.auto.s,"buy",q,"Automatic investment");say(S,e?`Automatic investment skipped. ${e}`:`Automatic investment: ${m2(q*px(S,S.auto.s))} into ${S.auto.s}`)}
+  const sv=shortVal(S),short=S.cash+.75*longVal(S)-putHold(S)<1.3*sv&&sv>0;
+  if(short&&S.call!=null){liquidate(S);S.call=null;stop="The broker closed your short positions because the margin call was not met."}
+  else if(short){S.call=d;stop="Margin call. Cover some shares or sell something before the next day ends, or the broker will close your shorts.";say(S,stop)}else S.call=null;
+  S.hist.push(Math.round(value(S)*100)/100);lessons(S);return stop}
+function liquidate(S){for(const[s,p]of Object.entries(S.pos))if(p.q<0){const n=-p.q,P=px(S,s),pl=move(S,s,n,P);log(S,`Broker forced you to cover ${n} ${s} at ${m2(P)}`,pl);say(S,`The broker bought back your ${s} short. Result: ${m2(pl)}`)}
+  if(S.cash<0)for(const o of[...S.opts]){const Q=quote(S,o.sym,o.type,o.K,o.exp),p=o.q>0?Q.bid:Q.ask;S.cash+=o.q*100*p;log(S,`Broker closed ${o.sym} ${o.type}`,o.q*100*(p-o.c));S.opts=S.opts.filter(y=>y!==o)}
+  if(S.cash<0)for(const[s,p]of Object.entries(S.pos)){if(S.cash>=0)break;const P=px(S,s),n=Math.min(p.q,-S.cash/P),pl=move(S,s,-n,P);log(S,`Broker sold ${qn(n)} ${s} at ${m2(P)}`,pl)}}
+const bench=(S,d=S.day)=>S.start*px(S,"TOTAL",d)/px(S,"TOTAL",0);
+const drawdown=h=>{let t=0,w=0;for(const v of h){t=Math.max(t,v);w=Math.max(w,1-v/t)}return w};
+</script>
+
+<script id="content">
+const LES=[
+["stock","Buy a stock","One share is a small piece of a company. If the company does well, the piece can be worth more. Some companies also pay you cash, called a dividend.","The price can fall, even to zero. The most you can lose is what you paid.","Buy a few shares of any company.",{sym:"GROCR",mode:"buy",q:10},"You buy 10 shares at $48. What is the most you can lose?",["$48","$480","There is no limit"],1,"10 shares × $48 = $480. A share price cannot go below zero."],
+["order","Use limit and stop orders","A limit order sets the worst price you will accept. A stop order waits, then trades once the price crosses your line. People use stops to cut a loss.","A stop is not a promise. If the price jumps past your line overnight, you trade at the new price.","Place a limit or stop order, then move time forward.",{sym:"BRDGE",mode:"buy",q:5,kind:"limit"},"You own a stock at $50 with a stop at $45. Bad news hits and it closes at $40. What price do you get here?",["$45, the stop price","$50, what you paid","About $40, the new price"],2,"The stop only starts the sale. The sale happens at the price that is there."],
+["fund","Invest in a fund","A fund pools money from many people and buys many investments. An index fund simply copies a market, so its fee is low.","You still lose money when the whole market falls. Fees come out every year, good or bad.","Buy some of the Total Market Index Fund.",{sym:"TOTAL",mode:"buy",q:10},"Two funds hold the same stocks. One charges 0.04% a year and one charges 1.05%. Which leaves you with more?",["The 0.04% fund","The 1.05% fund","They end up the same"],0,"With the same holdings, the lower fee always leaves more in your account."],
+["auto","Invest on a schedule","Putting in the same amount every month is called dollar cost averaging. You buy more shares when prices are low and fewer when they are high.","It does not stop losses. It helps you keep going without guessing the best day.","Set an automatic monthly investment on any fund page.",{sym:"TOTAL",mode:"buy"},"You invest $100 every month. The fund price drops by half. What does your next $100 do?",["Buys half as many shares","Buys twice as many shares","Buys the same number of shares"],1,"At half the price, the same $100 buys twice the shares."],
+["mix","Spread your risk","When you own different kinds of investments, one bad company cannot sink you. This is called diversification.","It lowers the damage from one company. It cannot remove the risk of the whole market falling.","Own at least four investments, with none bigger than 40% of what you have invested.",{sym:"BONDS",mode:"buy",q:20},"Which mix is spread out the most?",["Three computer chip companies","All your money in your employer's stock","A total market fund and a bond fund"],2,"Those two funds hold many companies plus loans. The other choices depend on one industry or one company."],
+["short","Short a stock","You borrow shares, sell them now and must buy them back later. You profit if the price falls.","A price can rise forever, so your loss has no limit. You also pay a borrowing fee and any dividends. If losses grow, the broker can close your trade.","Short a stock, move time forward, then cover it.",{sym:"LOOPC",mode:"short",q:20},"You short 10 shares at $20. The price rises to $50. What is your result?",["You lose $300","You gain $300","You lose $200, the most possible"],0,"You sold at $20 and must buy back at $50. That is $30 lost on each of 10 shares."],
+["call","Buy a call option","A call gives you the right to buy 100 shares at a set price, called the strike, until a set date. You pay a premium for that right.","Time works against you. If the stock is not above the strike at the end, you lose the whole premium.","Buy one call.",{sym:"LOOPC",mode:"opt",k:"bc",q:1},"You pay $2 a share for a $40 call. At expiration, what stock price lets you break even?",["$40","$42","$38"],1,"Strike $40 plus the $2 premium is $42, before fees."],
+["put","Protect shares with a put","A put gives you the right to sell 100 shares at the strike. If you own the shares, it works like insurance: it sets a floor under your loss.","You pay the premium even if nothing goes wrong, the same as car insurance.","Own 100 shares of a stock and buy one put on it. Moonrise Motors is the cheapest to try.",{sym:"MOONR",mode:"opt",k:"bp",q:1},"You own 100 shares at $14 and hold a $12 put. The stock falls to $5. What can you sell your shares for?",["$5 each","$14 each","$12 each"],2,"The put locks in the $12 strike, however low the stock goes."],
+["cc","Sell a covered call","You own 100 shares and sell someone the right to buy them at the strike. You are paid the premium right away.","You keep the risk of the stock falling, and you give up gains above the strike.","Own 100 shares and sell one call against them.",{sym:"MOONR",mode:"opt",k:"cc",q:1},"You sell a $16 covered call and the stock jumps to $25. What happens at expiration?",["Your shares are sold at $16","Your shares are sold at $25","You keep the shares and the gain"],0,"The buyer uses the right to buy at $16. You keep the premium but miss the rest of the rise."],
+["csp","Sell a cash-secured put","You are paid a premium to promise you will buy 100 shares at the strike. The cash for it is set aside.","If the stock crashes, you still have to pay the strike price. The loss can be large.","Sell one put on a stock you would be willing to own.",{sym:"MOONR",mode:"opt",k:"csp",q:1},"You sell a $13 put for $1 a share. The stock ends at $15. What do you make, before fees?",["$1,300","$100","$200"],1,"The put expires worthless, so you keep the premium: $1 × 100 shares = $100."]];
+</script>
+
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),pc=n=>(n>=0?"+":"−")+Math.abs(n*100).toFixed(1)+"%",cl=n=>n>=0?"up":"down",sg=n=>(n>=0?"+":"")+m2(n);
+const KEY="paper-trading-lab",blank=()=>({tab:"trade",sym:"GROCR",mode:"buy",kind:"market",at:"",q:10,range:63,k:"bc",K:null,exp:null,note:"",brand:"beoc",lvl:"",teach:0,open:"",sc:"",code:"",bal:10000,c:{m:100,y:30,r:7,a:.04,b:1.05}});
+let S,U,armed=false,mt;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({S,U}))}catch{}};
+function load(o){ // accept only a well-formed account
+  const a=o?.S,n=v=>typeof v=="number"&&isFinite(v);
+  if(!a||!Number.isInteger(a.code)||a.code<0||!Number.isInteger(a.day)||a.day<0||a.day>N||!n(a.cash)||!n(a.start)||a.start<=0||!Array.isArray(a.hist)||a.hist.length!=a.day+1||!a.hist.every(n))return false;
+  const b=newAcct(a.code,a.start,String(a.name||"").slice(0,60));
+  for(const k of["day","cash","hist","call","divs","costs","seq"])if(a[k]!=null)b[k]=a[k];
+  for(const[s,p]of Object.entries(a.pos||{}))if(BY[s]&&n(p.q)&&n(p.c))b.pos[s]={q:p.q,c:p.c};
+  b.opts=(a.opts||[]).filter(o=>BY[o.sym]&&["call","put"].includes(o.type)&&[o.id,o.K,o.exp,o.q,o.c].every(n));
+  b.orders=(a.orders||[]).filter(o=>BY[o.s]&&["buy","sell","short","cover"].includes(o.side)&&["limit","stop"].includes(o.kind)&&[o.id,o.q,o.at].every(n));
+  if(a.auto&&BY[a.auto.s]&&n(a.auto.amt)&&n(a.auto.from))b.auto=a.auto;
+  b.log=(a.log||[]).filter(l=>n(l.d)&&(l.pl==null||n(l.pl)));b.feed=(a.feed||[]).filter(l=>n(l.d));b.done=a.done||{};b.quiz=a.quiz||{};if(["a","b"].includes(a.adv))b.adv=a.adv;S=b;return true}
+function msg(t){$("msg").textContent=t;$("msg").hidden=false;clearTimeout(mt);mt=setTimeout(()=>$("msg").hidden=true,Math.max(4000,t.length*70))}
+
+function chart(id,ser,o={}){const el=$(id);if(!el)return;const W=el.clientWidth||320,Hh=o.h||250,all=ser.flatMap(s=>s.v),lo0=Math.min(...all),hi0=Math.max(...all),pad=(hi0-lo0||hi0*.05||1)*.1,lo=lo0-pad,hi=hi0+pad,L=ser[0].v.length,x=i=>58+(W-70)*(L>1?i/(L-1):0),y=v=>10+(Hh-38)*(1-(v-lo)/(hi-lo)),f=v=>"$"+(hi>=1000?Math.round(v).toLocaleString("en-US"):v.toFixed(hi<60?2:0));
+  let g="";for(let i=0;i<4;i++){const v=lo+pad+(hi-lo-2*pad)*i/3;g+=`<line x1="58" x2="${W-12}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="52" y="${y(v)+4}" text-anchor="end">${f(v)}</text>`}
+  ser.forEach((s,k)=>{const d=s.v.map((v,i)=>(i?"L":"M")+x(i).toFixed(1)+" "+y(v).toFixed(1)).join("");if(!k&&o.fill)g+=`<path d="${d}L${x(L-1)} ${Hh-28}L58 ${Hh-28}Z" fill="${s.c}" opacity=".13"/>`;g+=`<path d="${d}" fill="none" stroke="${s.c}" stroke-width="${k?2:2.6}"${k?' stroke-dasharray="5 4"':""}/>`;if(L==1)g+=`<circle cx="58" cy="${y(s.v[0])}" r="4" fill="${s.c}"/>`});
+  if(o.mark)g+=`<line x1="58" x2="${W-12}" y1="${y(o.mark)}" y2="${y(o.mark)}" stroke="var(--gold)" stroke-width="2"/>`;
+  g+=`<text x="58" y="${Hh-8}">${o.a||""}</text><text x="${W-12}" y="${Hh-8}" text-anchor="end">${o.b||""}</text><g class="cur"></g>`;
+  el.setAttribute("viewBox",`0 0 ${W} ${Hh}`);el.style.height=Hh+"px";el.innerHTML=g;
+  el.onpointermove=e=>{const i=Math.max(0,Math.min(L-1,Math.round((e.clientX-el.getBoundingClientRect().left-58)/(W-70)*(L-1)))),X=x(i),right=X>W/2;el.querySelector(".cur").innerHTML=`<line x1="${X}" x2="${X}" y1="10" y2="${Hh-28}" stroke="var(--soft)"/>`+ser.map((s,k)=>`<circle cx="${X}" cy="${y(s.v[i])}" r="4" fill="${s.c}"/><text x="${X+(right?-8:8)}" y="${22+k*17}" text-anchor="${right?"end":"start"}" style="fill:var(--ink);font-weight:700">${s.n?s.n+" ":""}${m2(s.v[i])}</text>`).join("")};
+  el.onpointerleave=()=>el.querySelector(".cur").innerHTML=""}
+
+function pick(){const E=exps(S.day);if(!E.includes(U.exp))U.exp=E[1]||E[0];const p=px(S,U.sym),K=strikes(p);if(!K.includes(U.K))U.K=K.reduce((a,b)=>Math.abs(b-p)<Math.abs(a-p)?b:a);return{E,K}}
+function plan(){ // what the ticket means, in plain words, plus profit at each ending price
+  const p=px(S,U.sym),q=+U.q||0;
+  if(U.mode=="opt"){pick();const t=U.k=="bc"||U.k=="cc"?"call":"put",Q=quote(S,U.sym,t,U.K,U.exp),n=100*q,K=U.K,b=U.k[0]=="b",pr=b?Q.ask:Q.bid,fee=q*FEE,prem=pr*n;
+    const err=optCheck(S,U.k,U.sym,K,U.exp,q);
+    if(U.k=="bc")return{err,rows:[["You pay",m2(prem+fee)],["Most you can lose",m2(prem+fee)],["Most you can gain","No limit"],["Break-even at expiration",m2(K+pr)]],f:x=>Math.max(0,x-K)*n-prem-fee};
+    if(U.k=="bp")return{err,rows:[["You pay",m2(prem+fee)],["Most you can lose on the put",m2(prem+fee)],["Most you can gain on the put",m2(K*n-prem-fee)],["Break-even at expiration",m2(K-pr)]],f:x=>Math.max(0,K-x)*n-prem-fee};
+    if(U.k=="cc")return{err,rows:[["You receive",m2(prem-fee)],["Most you can lose from today",m2(p*n-prem+fee)],["Most you can gain from today",m2((K-p)*n+prem-fee)],["Shares may be sold at",m2(K)]],f:x=>(Math.min(x,K)-p)*n+prem-fee,cap:"shares and call together"};
+    return{err,rows:[["You receive",m2(prem-fee)],["Cash set aside",m2(K*n)],["Most you can lose",m2(K*n-prem+fee)],["Most you can gain",m2(prem-fee)],["Break-even at expiration",m2(K-pr)]],f:x=>prem-fee-Math.max(0,K-x)*n}}
+  const ep=U.kind=="market"?p:+U.at||p,err=U.kind!="market"&&!(+U.at>0)?"":check(S,U.sym,U.mode,q),c=S.pos[U.sym]?.c;
+  if(U.mode=="buy")return{err,rows:[["Estimated cost",m2(q*ep)],["Most you can lose",m2(q*ep)],["Most you can gain","No limit"]],f:x=>(x-ep)*q};
+  if(U.mode=="short")return{err,rows:[["Deposit held",m2(q*ep*.5)],["Most you can lose","No limit"],["Most you can gain",m2(q*ep)],["Yearly borrowing fee",(BY[U.sym].borrow*100).toFixed(1)+"%"]],f:x=>(ep-x)*q};
+  return{err,rows:[[U.mode=="sell"?"You receive":"You pay",m2(q*ep)],["Your average price",c?m2(c):"None held"],["Profit or loss locked in",c?sg((ep-c)*q*(U.mode=="sell"?1:-1)):"None"]]}}
+function payoff(P){const el=$("pay");if(!el)return;if(!P.f||!(+U.q>0)){el.innerHTML="";el.style.height=0;$("payt").textContent="";return}
+  const p=px(S,U.sym),W=el.clientWidth||300,hh=170,a=p*.6,b=p*1.4,n=80,X=[...Array(n+1)].map((_,i)=>a+(b-a)*i/n),V=X.map(P.f),lo=Math.min(0,...V),hi=Math.max(0,...V),g=(hi-lo)*.08||1,x=v=>10+(W-20)*(v-a)/(b-a),y=v=>8+(hh-38)*(1-(v-lo+g)/(hi-lo+2*g)),z=y(0),d=V.map((v,i)=>(i?"L":"M")+x(X[i]).toFixed(1)+" "+y(v).toFixed(1)).join(""),ar=d+`L${x(b)} ${z}L${x(a)} ${z}Z`;
+  el.style.height=hh+"px";el.setAttribute("viewBox",`0 0 ${W} ${hh}`);
+  el.innerHTML=`<clipPath id="ca"><rect width="${W}" height="${z}"/></clipPath><clipPath id="cb"><rect y="${z}" width="${W}" height="${hh}"/></clipPath><path d="${ar}" fill="var(--up)" opacity=".3" clip-path="url(#ca)"/><path d="${ar}" fill="var(--down)" opacity=".3" clip-path="url(#cb)"/><line x1="10" x2="${W-10}" y1="${z}" y2="${z}" stroke="var(--soft)"/><line x1="${x(p)}" x2="${x(p)}" y1="8" y2="${hh-30}" stroke="var(--gold)" stroke-width="2" stroke-dasharray="4 3"/><path d="${d}" fill="none" stroke="var(--ink)" stroke-width="2.5"/><text x="10" y="${hh-8}">${m2(a)}</text><text x="${x(p)}" y="${hh-8}" text-anchor="middle">now ${m2(p)}</text><text x="${W-10}" y="${hh-8}" text-anchor="end">${m2(b)}</text>`;
+  $("payt").textContent=`Your profit (green) or loss (red) at each ${U.mode=="opt"?"stock price at expiration":"future price"}${P.cap?", "+P.cap:""}.`}
+function preview(){const P=plan();$("facts").innerHTML=P.rows.map(r=>`<div><dt>${r[0]}</dt><dd class="n">${r[1]}</dd></div>`).join("");$("terr").textContent=+U.q>0?P.err:"";payoff(P)}
+
+function vTrade(){const x=BY[U.sym],p=px(S,U.sym),y=px(S,U.sym,S.day-1),h=held(S,U.sym);if((x.fund||!adv())&&(U.mode=="short"||U.mode=="cover"||U.mode=="opt")){if(U.mode=="opt")U.q=10;U.mode="buy"}
+  const modes=x.fund||!adv()?[["buy","Buy"],["sell","Sell"]]:[["buy","Buy"],["sell","Sell"],["short","Short"],["cover","Cover"],["opt","Options"]],o=U.mode=="opt"?pick():null,t=U.k=="bc"||U.k=="cc"?"call":"put";
+  const quick=U.mode=="buy"?[["$500","d500"],["$1,000","d1000"],["Max","max"]]:U.mode=="opt"?[]:U.mode=="short"?[["10","n10"],["50","n50"],["100","n100"]]:[["Half","half"],["All","all"]];
+  const list=(ti,f)=>`<h3 style="margin:14px 0 4px">${ti}</h3>`+I.filter(f).map(i=>{const a=px(S,i.sym),c=a/px(S,i.sym,S.day-1)-1;return`<button data-a="sym" data-v="${i.sym}" aria-pressed="${i.sym==U.sym}"><b>${i.sym}</b><span class="r n">${m2(a)}</span><small>${i.name}</small><small class="r n ${cl(c)}">${pc(c)}</small></button>`}).join("");
+  return`<div class="trade"><div><label class="pick">Choose an investment<select id="psym">${I.map(i=>`<option value="${i.sym}"${i.sym==U.sym?" selected":""}>${i.name} (${i.sym}) ${m2(px(S,i.sym))}</option>`).join("")}</select></label><h2>${x.name}</h2><div class="quote n"><b>${m2(p)}</b><span class="${cl(p-y)}">${sg(p-y)} (${pc(p/y-1)}) today</span></div><svg id="pc" role="img" aria-label="${x.name} price history"></svg>
+  <div class="seg" style="max-width:380px">${[[21,"1 month"],[63,"3 months"],[252,"1 year"],[0,"All"]].map(r=>`<button data-a="range" data-v="${r[0]}" aria-pressed="${U.range==r[0]}">${r[1]}</button>`).join("")}</div>
+  <p style="margin-top:12px">${x.about}${x.yld?` Pays about ${(x.yld*100).toFixed(1)}% a year in dividends.`:" Pays no dividend."}${h?` <b>${h>0?"You own":"You are short"} ${qn(Math.abs(h))} shares</b>, average price ${m2(S.pos[U.sym].c)}.`:""}</p>
+  ${x.fund?`<div class="panel"><h3>Invest every month</h3>${S.auto?`<p style="margin-top:8px">${m2(S.auto.amt)} goes into ${S.auto.s} every 21 trading days.</p><button data-a="autoff">Stop automatic investing</button>`:`<div class="row" style="margin-top:10px;align-items:end"><label style="flex:1 1 140px">Dollars each month<input id="amt" type="number" min="1" inputmode="decimal" value="250"></label><button class="go" data-a="auto">Start with ${x.sym}</button></div>`}</div>`:""}
+  <h3 style="margin-top:20px">News</h3>${news()}</div>
+  <div class="panel"><h3>Place a pretend trade</h3><div class="seg" style="margin-top:8px">${modes.map(m=>`<button data-a="mode" data-v="${m[0]}" aria-pressed="${U.mode==m[0]}">${m[1]}</button>`).join("")}</div>
+  <form id="tk">${o?`<label>Strategy<select id="k">${Object.entries(ON).map(([k,v])=>`<option value="${k}"${U.k==k?" selected":""}>${v}</option>`).join("")}</select></label><label>Expires<select id="exp">${o.E.map(e=>`<option value="${e}"${U.exp==e?" selected":""}>Day ${e} (${e-S.day} trading days left)</option>`).join("")}</select></label>
+   ${o.E.length?`<table class="chain"><thead><tr><th>Strike</th><th>Buy at</th><th>Sell at</th><th>Delta</th></tr></thead><tbody>${o.K.map(K=>{const Q=quote(S,U.sym,t,K,U.exp);return`<tr data-a="K" data-v="${K}" aria-selected="${K==U.K}"><td><button type="button" data-a="K" data-v="${K}">${m2(K).replace(".00","")}</button></td><td>${Q.ask.toFixed(2)}</td><td>${Q.bid.toFixed(2)}</td><td>${Q.delta.toFixed(2)}</td></tr>`}).join("")}</tbody></table><small class="soft">Prices are per share. One contract covers 100 shares and costs a $${FEE} fee. Delta is about how much the option moves when the stock moves $1.</small>`:"<p>The simulation is almost over, so no new options are listed.</p>"}`
+  :`<label>Order type<select id="kind">${[["market","Market: trade now"],["limit","Limit: at this price or better"],["stop","Stop: once the price crosses a line"]].map(k=>`<option value="${k[0]}"${U.kind==k[0]?" selected":""}>${k[1]}</option>`).join("")}</select></label>${U.kind!="market"?`<label>${U.kind=="limit"?"Limit":"Stop"} price<input id="at" type="number" step="0.01" min="0" inputmode="decimal" value="${esc(U.at)}"></label><small class="soft">Checked at the end of each day.</small>`:""}`}
+  <label>${o?"Contracts":"Shares"}<input id="q" type="number" min="0" step="${o||U.mode=="short"?1:"any"}" inputmode="decimal" value="${esc(U.q)}"></label>${quick.length?`<div class="row">${quick.map(b=>`<button type="button" data-a="quick" data-v="${b[1]}">${b[0]}</button>`).join("")}</div>`:""}
+  <dl class="facts" id="facts"></dl><div><svg id="pay" role="img" aria-label="Profit or loss at each price"></svg><small class="soft" id="payt"></small></div>
+  <label>Why are you making this trade?<input id="note" maxlength="200" value="${esc(U.note)}" placeholder="Optional, saved in your journal"></label><div class="err" id="terr" role="alert"></div>
+  <button class="go" ${o&&!o.E.length?"disabled":""}>${o?ON[U.k]:({buy:"Buy",sell:"Sell",short:"Short",cover:"Cover"})[U.mode]+" "+U.sym}</button></form></div>
+  <div class="list">${list("Companies",i=>!i.fund)}${list("Funds",i=>i.fund)}</div></div>`}
+function news(){const Nn=market(S.code).news,a=S.feed.slice(0,12).map(f=>({d:f.d,t:f.t,me:1}));for(let d=S.day;d>0&&d>S.day-64&&a.length<20;d--)for(const t of Nn[d]||[])a.push({d,t});
+  a.sort((x,y)=>y.d-x.d||(y.me||0)-(x.me||0));return a.length?`<ul class="news">${a.slice(0,9).map(n=>`<li><b class="n">Day ${n.d}</b>${esc(n.t)}</li>`).join("")}</ul>`:`<p class="soft" style="margin-top:8px">No news yet. Move time forward with the buttons at the bottom.</p>`}
+
+function vPort(){const P=Object.entries(S.pos),v=value(S),td=(l,c,k="")=>`<td data-l="${l}" class="${k}">${c}</td>`;
+  return`<section><h2>You against the index fund</h2><p class="soft" style="margin-top:6px">Solid line: your account. Dashed line: the same ${m2(S.start)} left alone in the Total Market Index Fund.</p><svg id="ec" role="img" aria-label="Account value compared with the index fund"></svg></section>
+  ${S.call!=null?`<p class="err">Margin call: cover shares or sell something before you move to the next day.</p>`:""}
+  <section><h2>What you hold</h2>${P.length||S.opts.length?`<div class="stack"><table><thead><tr><th>Investment</th><th>Amount</th><th>Average price</th><th>Price now</th><th>Value</th><th>Gain or loss</th><th></th></tr></thead><tbody>${P.map(([s,p])=>{const n=px(S,s),g=p.q*(n-p.c);return`<tr>${td("","<b>"+s+"</b> "+(p.q<0?"short":BY[s].fund?"fund":"stock"))}${td("Amount",qn(Math.abs(p.q))+" shares")}${td("Average price",m2(p.c))}${td("Price now",m2(n))}${td("Value",m2(p.q*n))}${td("Gain or loss",sg(g),cl(g))}${td("",`<button data-a="out" data-v="${s}">${p.q>0?"Sell":"Cover"}</button>`)}</tr>`}).join("")}${S.opts.map(o=>{const m=quote(S,o.sym,o.type,o.K,o.exp).mid,g=o.q*100*(m-o.c);return`<tr>${td("",`<b>${o.sym} ${m2(o.K).replace(".00","")} ${o.type}</b> ${o.q>0?"bought":"sold"}, expires day ${o.exp}`)}${td("Amount",Math.abs(o.q)+" contract"+(Math.abs(o.q)>1?"s":""))}${td("Average price",m2(o.c))}${td("Price now",m2(m))}${td("Value",m2(o.q*100*m))}${td("Gain or loss",sg(g),cl(g))}${td("",`<button data-a="copt" data-v="${o.id}">Close</button>`)}</tr>`}).join("")}</tbody></table></div>`:`<p style="margin-top:8px">You have not bought anything yet. All ${m2(S.cash)} is in cash.</p><button class="go" data-a="tab" data-v="learn">Start with lesson one</button>`}</section>
+  ${S.orders.length?`<section><h2>Waiting orders</h2><ul class="news">${S.orders.map(o=>`<li class="row"><span style="margin-right:auto">${o.side[0].toUpperCase()+o.side.slice(1)} ${qn(o.q)} ${o.s}, ${o.kind} ${m2(o.at)}</span><button data-a="cxl" data-v="${o.id}">Cancel</button></li>`).join("")}</ul></section>`:""}
+  <section><h2>Where your money is</h2><dl class="facts" style="max-width:520px;margin-top:12px">${[["Cash",S.cash],["Free to use",Math.max(0,avail(S))],["Stocks and funds",longVal(S)],["Owed on shorts",-shortVal(S)],["Options",optVal(S)],["Total",v]].map(r=>`<div><dt>${r[0]}</dt><dd class="n">${m2(r[1]||0)}</dd></div>`).join("")}</dl></section>
+  <section><h2>Trade journal</h2>${S.log.length?`<ul class="news">${S.log.slice(0,60).map(l=>`<li><b class="n">Day ${l.d}</b>${esc(l.t)}${l.pl!=null?` <b class="n ${cl(l.pl)}">${sg(l.pl)}</b>`:""}${l.note?`<br><span class="soft">Reason: ${esc(l.note)}</span>`:""}</li>`).join("")}</ul>`:`<p style="margin-top:8px">Every trade and your reason for it will show here.</p>`}</section>`}
+
+const passed=l=>S.done[l[0]]&&S.quiz[l[0]]===l[8],BASIC=LES.slice(0,5),MORE=LES.slice(5),cnt=L=>L.filter(passed).length;
+// SITE sets what a class code with no letter does on each site: "after" = opens after the basics, "open" = open from the start
+const FIXED=document.documentElement.dataset.site||"";
+const SITE={beoc:"after",lotus:"open"},access=()=>S.adv=="a"?"open":S.adv=="b"?"off":SITE[U.brand]||"after";
+const adv=()=>access()=="open"||cnt(BASIC)==5&&access()!="off"||S.opts.length>0||Object.values(S.pos).some(p=>p.q<0)||MORE.some(l=>S.done[l[0]]);
+const LS=()=>adv()?LES:BASIC,nDone=()=>cnt(LS()),codeText=()=>S.code+S.adv.toUpperCase();
+function vLearn(){const nx=LS().find(l=>!passed(l)),op=U.open||nx?.[0],T=LS().length,left=BASIC.filter(l=>!passed(l)),card=l=>{const a=S.quiz[l[0]];return`<details class="les" data-l="${l[0]}"${op==l[0]?" open":""}><summary>${l[1]}<span class="${passed(l)?"up":"soft"}">${passed(l)?"Finished":S.done[l[0]]?"Trade done":a===l[8]?"Question done":"To do"}</span></summary><div class="in"><div><dl style="margin:0"><dt>How it works</dt><dd>${l[2]}</dd><dt>What can go wrong</dt><dd>${l[3]}</dd><dt>Try it</dt><dd>${l[4]}</dd></dl><button class="go" data-a="try" data-v="${l[0]}">${S.done[l[0]]?"Try it again":"Set up this trade"}</button></div><div class="q panel"><b>${l[6]}</b>${l[7].map((o,i)=>`<button data-a="ans" data-v="${l[0]}:${i}" class="${a===i?(i==l[8]?"ok":"no"):""}">${o}</button>`).join("")}<p style="margin:10px 0 0" role="status">${a==null?"":a===l[8]?"Correct. "+l[9]:"Not yet. Read the lesson again and pick another answer."}</p></div></div></details>`};
+  return`<section><h2>The basics</h2><p style="margin-top:8px">Each lesson has a trade to try and one question. You finish it when both are done.</p><div class="meter" role="img" aria-label="${nDone()} of ${T} lessons finished"><i style="width:${nDone()/T*100}%"></i></div>${BASIC.map(card).join("")}</section>
+  ${adv()?`<section><h2>Advanced: shorting and options</h2><p style="margin-top:8px">These trades can lose money faster than buying a stock or fund. Take them one at a time.</p>${MORE.map(card).join("")}</section>`:access()=="off"?"":`<section class="panel"><h2>Advanced: shorting and options</h2><p style="margin-top:8px"><b>Opens when you finish the basics.</b> Still to do: ${left.map(l=>l[1]).join(", ")}.</p><p style="margin:0">You will learn to ${["short a stock","buy a call","protect shares with a put","sell a covered call","sell a cash-secured put"].join(", ")}.</p></section>`}
+  <section><h2>What a fund fee costs over time</h2><p style="margin-top:8px">Two funds earn the same return before fees. Only the fee is different.</p><div class="two" style="max-width:760px">${[["m","Dollars each month",1],["y","Years",1],["r","Yearly return before fees, %",.1],["a","Fund A yearly fee, %",.01],["b","Fund B yearly fee, %",.01]].map(c=>`<label>${c[1]}<input id="c_${c[0]}" type="number" min="0" step="${c[2]}" inputmode="decimal" value="${esc(U.c[c[0]])}"></label>`).join("")}</div><div class="bars n" id="bars"></div><p class="soft small">This assumes the same return every year. Real returns go up and down.</p></section>`}
+function calc(){const el=$("bars");if(!el)return;const c=U.c,yrs=Math.min(60,Math.max(0,+c.y||0)),g=f=>{const i=Math.pow(1+Math.max(-.9,((+c.r||0)-(+f||0))/100),1/12)-1;let v=0;for(let k=0;k<yrs*12;k++)v=(v+(+c.m||0))*(1+i);return v},A=g(c.a),B=g(c.b),mx=Math.max(A,B)||1,w=v=>"$"+Math.round(v).toLocaleString("en-US");
+  el.innerHTML=`<div>Fund A: <b>${w(A)}</b><i style="width:${A/mx*100}%"></i></div><div>Fund B: <b>${w(B)}</b><i style="width:${B/mx*100}%"></i></div>`;el.insertAdjacentHTML("afterbegin",`<p><b>The fee difference comes to ${w(Math.abs(A-B))}.</b> You put in ${w((+c.m||0)*Math.floor(yrs*12))}.</p>`)}
+
+const report=()=>{const v=value(S),r=S.log.filter(l=>l.pl!=null);return`Paper trading lab results
+Name: ${S.name||"(add your name)"}
+Class code: ${codeText()}   Day: ${S.day}
+Account value: ${m2(v)} (started with ${m2(S.start)})
+Your return: ${pc(v/S.start-1)}
+Index fund return: ${pc(bench(S)/S.start-1)}
+Biggest drop from a high point: ${(drawdown(S.hist)*100).toFixed(1)}%
+Closed trades: ${r.length}, with ${r.filter(l=>l.pl>0).length} at a profit
+Dividends: ${m2(S.divs)}   Fees and borrowing: ${m2(S.costs)}
+Basic lessons: ${cnt(BASIC)} of 5${adv()?`   Advanced lessons: ${cnt(MORE)} of 5`:""}
+Finished: ${LES.filter(passed).map(l=>l[1]).join("; ")||"none yet"}`};
+function vRes(){return`<section><h2>Your results</h2><div class="two" style="margin:12px 0;max-width:760px"><label>Your name<input id="name" maxlength="60" value="${esc(S.name)}"></label></div><textarea id="rep" readonly aria-label="Results to copy">${esc(report())}</textarea><div class="row" style="margin-top:10px"><button class="go" data-a="copy" data-v="rep">Copy results</button></div></section>
+  <section><h2>Start a new market</h2><p style="margin-top:8px">Everyone who enters the same class code gets the same prices and news, so a class can compare decisions fairly.</p><div class="two" style="max-width:760px"><label>Class code<input id="code" maxlength="6" autocomplete="off" autocapitalize="characters" value="${esc(U.code)}" placeholder="Example: 1024"></label><label>Starting money<select id="bal">${[10000,25000,100000].map(b=>`<option value="${b}"${U.bal==b?" selected":""}>$${b.toLocaleString("en-US")}</option>`).join("")}</select></label></div>
+  <details id="teach" style="margin:14px 0"${U.teach?" open":""}><summary style="cursor:pointer;padding:10px 0;font-weight:700">For instructors: make a class code</summary><label style="max-width:480px">Shorting and options<select id="lvl">${[["","Site default: "+(SITE[U.brand]=="open"?"open from the start":"open after the basics")],["b","Basics only, never shown"],["a","Open from the start"]].map(o=>`<option value="${o[0]}"${U.lvl==o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label><p style="margin:12px 0 6px;font-weight:600">Pick a market to make the code</p><div class="row">${SCN.map((s,i)=>`<button data-a="scn" data-v="${i}">${s}</button>`).join("")}</div><p class="small soft" style="margin-top:8px">Students do not see the market type. A letter at the end of the code sets the lessons: A opens everything, B keeps it to the basics.</p>${FIXED?"":`
+  <p style="margin:12px 0 6px;font-weight:600">Site version</p><div class="seg" style="max-width:380px"><button data-a="brand" data-v="beoc" aria-pressed="${U.brand=="beoc"}">BEOC Digital</button><button data-a="brand" data-v="lotus" aria-pressed="${U.brand=="lotus"}">Black Lotus</button></div>`}</details>
+  <button class="${armed?"go":""}" data-a="new">${armed?"Yes, erase this account and start over":"Start new market"}</button></section>
+  <section><h2>Move to another device</h2><p style="margin-top:8px">Progress is saved in this browser only. Copy your save code and paste it on the other device.</p><div class="row"><button data-a="copysave">Copy save code</button></div><label style="margin-top:12px;max-width:760px">Paste a save code<input id="imp" autocomplete="off"></label><button style="margin-top:8px" data-a="imp">Load it</button></section>
+  <section><h2>How this differs from real trading</h2><p style="margin-top:8px">Prices change once a day and every order fills at that day's closing price. Taxes are not included.${adv()?` Options you bought are paid out in cash at expiration instead of turning into shares, and options you sold are only assigned on the last day. Short sales hold 150% of the position's value, and a margin call comes when your cushion falls below 130%, counting three quarters of the value of what you own.`:""} Real brokers set their own rules.</p></section>`}
+
+function draw(){const c1="var(--main)";if(U.tab=="trade"){const e=H+S.day+1,a=U.range?Math.max(0,e-U.range-1):0,v=market(S.code).P[U.sym].slice(a,e);chart("pc",[{v,c:c1}],{fill:1,a:`${v.length-1} trading days ago`,b:"Today",mark:null});preview()}
+  if(U.tab=="port")chart("ec",[{v:S.hist,c:c1,n:"You"},{v:S.hist.map((_,d)=>bench(S,d)),c:"var(--soft)",n:"Index"}],{a:"Day 0",b:S.day?"Day "+S.day:"",h:270});if(U.tab=="learn")calc()}
+function top(){const v=value(S),r=v/S.start-1,b=bench(S)/S.start-1,d=S.day?v-S.hist[S.day-1]:0;
+  $("acct").innerHTML=`<div>Pretend account<b>${m2(v)}</b></div><div class="k">Since start<strong>${pc(r)}</strong></div><div class="k">Index fund<strong>${pc(b)}</strong></div><div class="k">Last day<strong>${sg(d)}</strong></div><div class="k">Free to use<strong>${m2(Math.max(0,avail(S)))}</strong></div>`;
+  $("nav").innerHTML=[["trade","Trade"],["port","Portfolio"],["learn",`Learn ${nDone()}/${LS().length}`],["res","Results"]].map(t=>`<button data-a="tab" data-v="${t[0]}"${U.tab==t[0]?' aria-current="page"':""}>${t[1]}</button>`).join("");$("dayno").textContent="Day "+S.day;document.documentElement.dataset.brand=U.brand}
+let was=null;function render(){const o=adv();if(was===false&&o&&access()=="after")setTimeout(()=>msg("You finished the basics. Shorting and options are now open."),60);was=o;top();$("main").innerHTML=({trade:vTrade,port:vPort,learn:vLearn,res:vRes}[U.tab]||vTrade)();draw();save()}
+const go=t=>{U.tab=t;render();scrollTo(0,0)};
+async function copy(t,ok){try{await navigator.clipboard.writeText(t);msg(ok)}catch{msg("Copying was blocked. Select the text and copy it by hand.")}}
+const A={
+ tab:v=>go(v),sym:v=>{U.sym=v;U.K=null;U.at="";render();if(innerWidth<900)scrollTo({top:$("main").offsetTop-8})},range:v=>{U.range=+v;render()},
+ mode:v=>{if((v=="opt")!=(U.mode=="opt"))U.q=v=="opt"?1:10;U.mode=v;if((v=="sell"||v=="cover")&&held(S,U.sym))U.q=qn(Math.abs(held(S,U.sym)));render()},K:v=>{U.K=+v;render()},
+ quick:v=>{const p=px(S,U.sym),h=Math.abs(held(S,U.sym)),f=n=>Math.floor(n*1000)/1000;U.q=v[0]=="d"?f(+v.slice(1)/p):v[0]=="n"?+v.slice(1):v=="max"?f(Math.max(0,avail(S))/p):v=="all"?h:held(S,U.sym)<0?Math.floor(h/2):f(h/2);$("q").value=U.q;preview();save()},
+ adv:v=>{let s="",n=0;for(;n<+v&&!s;n++)s=step(S);if(s=="end")msg("Five years are over. See how you did under Results, then start a new market.");else msg(s||S.feed.find(f=>f.d==S.day)?.t||`Moved to day ${S.day}.`);render()},
+ auto:()=>{const a=+$("amt").value;if(!(a>0))return msg("Enter a monthly amount.");S.auto={s:U.sym,amt:a,from:S.day};S.done.auto=1;render();msg(`${m2(a)} will go into ${U.sym} every month, starting next month.`)},autoff:()=>{S.auto=null;render()},
+ out:v=>{U.sym=v;U.K=null;U.mode=held(S,v)>0?"sell":"cover";U.kind="market";U.q=qn(Math.abs(held(S,v)));go("trade")},
+ copt:v=>{const e=closeOpt(S,+v);render();msg(e||S.log[0].t)},cxl:v=>{S.orders=S.orders.filter(o=>o.id!=v);render()},
+ try:v=>{const l=LES.find(l=>l[0]==v);Object.assign(U,{kind:"market",at:"",K:null,exp:null},l[5]);if(U.kind=="limit")U.at=(px(S,U.sym)*.98).toFixed(2);const h=held(S,U.sym);go("trade");if((v=="put"||v=="cc")&&h<100)msg(`First buy 100 shares of ${U.sym}, then come back to Options.`)},
+ ans:v=>{const[k,i]=v.split(":");U.open=k;S.quiz[k]=+i;render()},copy:()=>copy(report(),"Results copied."),
+ copysave:()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify({S})))),"Save code copied."),imp:()=>{let ok=false;try{ok=load(JSON.parse(decodeURIComponent(escape(atob($("imp").value.trim())))))}catch{}if(ok)go("port");msg(ok?"Account loaded.":"That save code did not work. Copy the whole code and try again.")},
+ scn:v=>{for(let i=0;i<80;i++){U.code=1000+Math.floor(Math.random()*2200)*4+ +v;if(fits(U.code))break}U.code+=U.lvl.toUpperCase();render();msg(`Class code ${U.code}: ${SCN[v]}`)},
+ new:()=>{const cm=/^(\d{1,5})([ab]?)$/i.exec(String(U.code).trim()),c=cm?+cm[1]:0;if(!c)return msg("Enter a class code: up to 5 digits, with A or B at the end if your instructor gave you one.");if(!armed){armed=true;return render()}armed=false;was=null;S=newAcct(c,+U.bal,S.name);S.adv=cm[2].toLowerCase();U.open="";U.mode="buy";U.q=10;U.code="";go("trade");msg("New market started. Good luck.")},
+ brand:v=>{U.brand=v;U.teach=1;render()}};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;e.preventDefault();if(b.dataset.a!="new")armed=false;A[b.dataset.a]?.(b.dataset.v)});
+document.addEventListener("submit",e=>{e.preventDefault();const q=+U.q,er=U.mode=="opt"?optTrade(S,U.k,U.sym,U.K,U.exp,q,U.note):place(S,U.sym,U.mode,q,U.kind,+U.at,U.note);if(er){$("terr").textContent=er;return}const w=U.mode!="opt"&&U.kind!="market";S.hist[S.day]=value(S);U.note="";render();msg(w?"Order placed. It will wait until the price is right.":S.log[0].t)});
+document.addEventListener("input",e=>{const i=e.target.id,v=e.target.value;if(["q","at","note"].includes(i)){U[i]=v;if(i!="note")preview()}else if(i.startsWith("c_")){U.c[i[2]]=v;calc()}else if(i=="name"){S.name=v;$("rep").value=report()}else if(i=="code")U.code=v;else return;save()});
+document.addEventListener("change",e=>{const i=e.target.id,v=e.target.value;if(i=="psym")A.sym(v);else if(i=="k"||i=="kind"){U[i]=v;if(i=="kind"&&v!="market"&&!U.at)U.at=px(S,U.sym).toFixed(2);render()}else if(i=="exp"){U.exp=+v;render()}else if(i=="lvl"){U.lvl=v;U.code="";$("code").value="";save()}else if(i=="bal"){U.bal=+v;save()}});
+document.addEventListener("toggle",e=>{if(e.target.id=="teach")U.teach=e.target.open?1:0;if(e.target.matches?.(".les")&&e.target.open){U.open=e.target.dataset.l;document.querySelectorAll(".les[open]").forEach(d=>{if(d!==e.target)d.open=false})}},true);
+let rw=0;const ro=new ResizeObserver(()=>{if(innerWidth!=rw){rw=innerWidth;if(S)draw()}});ro.observe(document.body);
+{const r=document.documentElement.dataset;if(r.home){$("back").href=r.home;$("back").textContent="Back to "+r.homeName;$("back").hidden=false}}
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,U}));
+const site=()=>{const h=FIXED||location.hash.slice(1);if(SITE[h])U.brand=h};addEventListener("hashchange",()=>{site();was=null;render()});
+const start=d=>{let o=d?.S?d:null;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch{}U=Object.assign(blank(),o?.U);if(!BY[U.sym])U.sym="GROCR";if(!load(o))S=newAcct();site();render()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
