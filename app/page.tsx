@@ -5,6 +5,7 @@ import {
   msOfficePath,
   googleWorkspacePath,
   ehrSimulatorPath,
+  paperTradingPath,
   academicPrograms,
   technicalPrograms,
 } from "@/lib/content/catalog";
@@ -89,8 +90,8 @@ export default function Home() {
       {/* Featured tools */}
       <section className="container-x pt-16">
         <h2 className="font-display text-4xl font-bold tracking-tight text-ink">Practice tools</h2>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
-          {[msOfficePath, googleWorkspacePath, ehrSimulatorPath].map((p) => (
+        <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
+          {[msOfficePath, googleWorkspacePath, ehrSimulatorPath, paperTradingPath].map((p) => (
             <Link key={p.title} href={p.href} className="surface card-hover block p-6">
               <p className="font-display text-[22px] font-semibold tracking-tight text-ink">{p.title}</p>
               <p className="mt-2 text-[15px] leading-relaxed text-ink-muted">{p.description}</p>
