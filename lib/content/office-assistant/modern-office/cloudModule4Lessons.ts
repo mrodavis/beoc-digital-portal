@@ -7,7 +7,7 @@ export const cloudModule4Lessons: Lesson[] = [
     title: "SaaS in Action: Google Cloud Applications",
     description:
       "Use Google Drive, Docs, Sheets, and Slides as a working example of software as a service, and understand what changes when the application lives in a browser.",
-    duration: "24 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/EWejxotGBXw",
     objectives: [
       "Navigate Google Drive and organize files in it",
@@ -72,6 +72,70 @@ export const cloudModule4Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Working safely in a document that saves itself",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "In a SaaS application, every change is saved as you type, and anyone you share with sees the same file. That removes the \"which copy is current\" problem and replaces it with two new habits: share instead of attaching, and use version history instead of \"don't save\"."
+          },
+          {
+            type: "worked-example",
+            title: "Undoing a bad edit in a shared sheet",
+            task: "You share a supply tracker in Google Sheets with a coworker. The next morning, a whole column of quantities has been overwritten with the wrong numbers.",
+            steps: [
+              {
+                move: "Open File > Version history > See version history.",
+                why: "Google keeps earlier versions automatically. Nothing has to have been saved by hand."
+              },
+              {
+                move: "Select versions in the list on the right until you find the one from before the change.",
+                why: "Each version shows who edited and what changed, so you can see exactly when it happened."
+              },
+              {
+                move: "Select Restore this version.",
+                why: "The file goes back to that version for everyone, and the newer version stays in the history in case you need it."
+              },
+              {
+                move: "Tell your coworker what happened and agree who edits which columns.",
+                why: "Restoring fixes the file; talking to each other stops it happening again."
+              }
+            ],
+            result: "The tracker is back to the right numbers, and nobody emailed a single copy.",
+            takeaway: "Version history is your safety net. Make a copy before experiments."
+          },
+          {
+            type: "table",
+            caption: "Desktop habits and what replaces them",
+            columns: [
+              "Desktop habit",
+              "In Google Workspace"
+            ],
+            rows: [
+              [
+                "Attach a file to an email",
+                "Share the file and choose Viewer, Commenter or Editor"
+              ],
+              [
+                "Save As to keep a copy",
+                "File > Make a copy"
+              ],
+              [
+                "Close without saving to undo",
+                "Undo, or restore an earlier version from version history"
+              ],
+              [
+                "Ask which copy is the latest",
+                "There is only one file, so everyone always sees the latest"
+              ],
+              [
+                "Work offline by default",
+                "Turn on offline access in Drive settings before you need it"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

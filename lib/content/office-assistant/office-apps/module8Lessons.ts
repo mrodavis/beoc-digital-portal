@@ -206,7 +206,7 @@ export const module8Lessons: Lesson[] = [
     title: "The Access Window and Database Objects",
     description:
       "Navigate the Access interface and learn what each of the four object types is for.",
-    duration: "18 min",
+    duration: "21 min",
     videoUrl: "https://www.youtube.com/embed/EkbLHFzFwhM",
     objectives: [
       "Identify the Navigation Pane, Ribbon, and object tabs",
@@ -306,6 +306,66 @@ export const module8Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Reading a Navigation Pane",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Many databases name objects with a short prefix that tells you the type: tbl for tables, qry for queries, frm for forms, and rpt for reports. Even without prefixes, the icon next to each name tells you the same thing."
+          },
+          {
+            type: "worked-example",
+            title: "Which object do you open?",
+            task: "The clinic's supply database shows tblSupplies, tblVendors, qryLowStock, frmSupplyEntry, and rptMonthlyOrder. The office manager asks you for the items running low, then asks you to add a new item.",
+            steps: [
+              {
+                move: "For the low-stock items, open qryLowStock.",
+                why: "A query is a saved question. It shows only the records that match, here the supplies below their reorder level."
+              },
+              {
+                move: "To add the new item, open frmSupplyEntry, not tblSupplies.",
+                why: "The form shows one record at a time with labeled fields, so you can't type into the wrong row."
+              },
+              {
+                move: "Fill in the form and move to a new record.",
+                why: "Access saves the record when you move off it. There is no Save button to forget."
+              },
+              {
+                move: "To print this month's order, open rptMonthlyOrder.",
+                why: "A report is laid out for printing and uses the current data every time it opens."
+              }
+            ],
+            result: "You answered both requests without opening a table directly.",
+            takeaway: "Open the object made for the job: queries to ask, forms to enter, reports to print."
+          },
+          {
+            type: "table",
+            caption: "I need to... so I open...",
+            columns: [
+              "I need to",
+              "Open"
+            ],
+            rows: [
+              [
+                "See only some records, such as overdue or low stock",
+                "A query"
+              ],
+              [
+                "Add or change one record",
+                "A form"
+              ],
+              [
+                "Print or share a formatted page",
+                "A report"
+              ],
+              [
+                "Change what fields exist, or how they are stored",
+                "A table, in Design View, and only with permission"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

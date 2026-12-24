@@ -196,7 +196,7 @@ export const module1Lessons: Lesson[] = [
       "Explain why many billing problems start at the front desk",
       "Describe what happens to a claim after it leaves the practice",
     ],
-    duration: "20 min",
+    duration: "23 min",
     videoUrl: "https://www.youtube.com/embed/idn-5VfXmfQ",
     slides: [
       {
@@ -355,6 +355,50 @@ export const module1Lessons: Lesson[] = [
             text: "Front-end staff (registration, scheduling) directly affect back-end revenue. Accuracy at check-in prevents costly denials at billing.",
           },
         ],
+      },
+      {
+        heading: "Tracing a denial back to where it started",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "\"Coverage terminated\"",
+            task: "Six weeks after a visit, a claim for your fictional patient, Daniel Okafor, comes back denied: coverage terminated. The visit itself was documented and coded correctly.",
+            steps: [
+              {
+                move: "Find the date the coverage ended in the denial and compare it with the date of service.",
+                why: "If the coverage ended before the visit, the problem started at registration, not at billing."
+              },
+              {
+                move: "Open the registration for that visit and check when eligibility was last verified.",
+                why: "It was verified at his previous visit three months earlier, not on the day of this one."
+              },
+              {
+                move: "Ask the patient whether his insurance changed, and get the new card.",
+                why: "He changed jobs. His new plan was active on the date of service."
+              },
+              {
+                move: "Update the registration with the new plan, verify eligibility for the date of service, and send a new claim to the right payer.",
+                why: "The original claim was correct apart from the payer. Fixing the source fixes the claim."
+              }
+            ],
+            result: "The claim goes to the payer that actually covered the visit.",
+            takeaway: "Every denial has a first step where it could have been caught. Find that step."
+          },
+          {
+            type: "list",
+            items: [
+              "Confirm the patient's name and date of birth exactly as they appear on the insurance card.",
+              "Scan the front and back of the card at every visit, not only the first.",
+              "Verify eligibility for the date of service, every visit.",
+              "Ask whether the patient has any other coverage, and which plan pays first.",
+              "Collect the copay at check-in, and tell the patient about any balance before the visit."
+            ]
+          },
+          {
+            type: "tip",
+            text: "Most of this checklist takes seconds at the front desk. Fixing any one of these items after a denial takes weeks."
+          }
+        ]
       },
       {
         heading: "Practice",

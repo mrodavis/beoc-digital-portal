@@ -14,7 +14,7 @@ export const module5Lessons: Lesson[] = [
       "Describe computerized provider order entry and the errors it prevents",
       "Explain how CPOE changes the work of clinical support staff",
     ],
-    duration: "25 min",
+    duration: "28 min",
     videoUrl: "https://www.youtube.com/embed/3O95PECSC30",
     sections: [
       {
@@ -98,6 +98,76 @@ export const module5Lessons: Lesson[] = [
             text: "CPOE was a core objective of the original Meaningful Use program, the EHR incentive payments created by the HITECH Act. That program is now called Promoting Interoperability. The last incentive payments were made in 2021, and Medicare now reduces payments to hospitals that do not meet the program's requirements. CPOE is no longer one of the program's objectives, which are electronic prescribing, health information exchange, patient access to their own data, and public health reporting. CPOE did not go away: it is now simply how orders are placed in a certified EHR.",
           },
         ],
+      },
+      {
+        heading: "Following an order until it is finished",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "In CPOE, entering an order is the start of the work, not the end. Staff keep track of every order until the result is back, reviewed, and shared with the patient."
+          },
+          {
+            type: "worked-example",
+            title: "A lab order that went missing",
+            task: "The provider orders a hemoglobin A1c for your fictional patient, Maria Santos. Two weeks later she calls to ask about her result, and there is no result in her chart.",
+            steps: [
+              {
+                move: "Open the order in the chart and check its status.",
+                why: "The order shows as placed, but no specimen was ever collected."
+              },
+              {
+                move: "Check the visit: the patient left before going to the lab.",
+                why: "An order with no specimen will never produce a result. Nothing alerted anyone."
+              },
+              {
+                move: "Tell the provider, and call the patient to arrange collection.",
+                why: "The provider decides whether the order still stands. You make sure the patient knows what to do."
+              },
+              {
+                move: "Note in the chart what you found and what was done.",
+                why: "The next person who opens the chart can see where things stand."
+              }
+            ],
+            result: "The order is either completed or closed, and nobody is waiting for a result that won't come.",
+            takeaway: "An order placed is not a result received. Track it to the end."
+          },
+          {
+            type: "table",
+            caption: "Where an order can stall",
+            columns: [
+              "Stage",
+              "What can go wrong",
+              "What to check"
+            ],
+            rows: [
+              [
+                "Placed",
+                "The order is for the wrong patient or wrong test",
+                "Patient identity and test name in the order"
+              ],
+              [
+                "Specimen collected or service done",
+                "The patient never went",
+                "The order status, then call the patient"
+              ],
+              [
+                "Resulted",
+                "The result came back but wasn't filed to the chart",
+                "Results waiting to be matched to a patient"
+              ],
+              [
+                "Reviewed",
+                "The provider hasn't seen it",
+                "The provider's results inbox"
+              ],
+              [
+                "Patient told",
+                "Nobody contacted the patient",
+                "Documentation that the patient was notified"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

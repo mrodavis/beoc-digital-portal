@@ -156,7 +156,7 @@ export const cloudModule5Lessons: Lesson[] = [
     title: "Networking: LAN, WAN, and How They Connect",
     description:
       "Distinguish local from wide area networks, understand how a LAN moves data, and see how the two connect to reach the internet.",
-    duration: "22 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/eINEF85Gp5s",
     objectives: [
       "Distinguish a LAN from a WAN",
@@ -233,6 +233,71 @@ export const cloudModule5Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Using LAN and WAN to describe a problem",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "When something stops working, the most useful thing you can tell IT is how far the problem reaches. One workstation, one office, or the link between offices each points to a different part of the network."
+          },
+          {
+            type: "worked-example",
+            title: "\"The EHR is down\"",
+            task: "At the second office, staff say the EHR won't load. The EHR server sits at the main office, and the two offices are joined by a VPN over the internet.",
+            steps: [
+              {
+                move: "Ask whether it is one workstation or everyone.",
+                why: "If only one computer is affected, the problem is that device or its cable or Wi-Fi, not the network."
+              },
+              {
+                move: "It is everyone at the second office. Check whether the local printer still works.",
+                why: "The printer is on the office LAN. If it prints, the local network is fine."
+              },
+              {
+                move: "Check whether a public website loads.",
+                why: "If the web works, the internet connection is up. What is left is the link to the main office."
+              },
+              {
+                move: "Report it as: everyone at the second office can print and browse, but nobody can reach the EHR at the main office.",
+                why: "That points IT straight at the VPN between the offices instead of the whole network."
+              }
+            ],
+            result: "A report that tells IT where to look before anyone opens a laptop.",
+            takeaway: "Narrow the problem down by what still works."
+          },
+          {
+            type: "table",
+            caption: "Where a problem probably sits",
+            columns: [
+              "What you see",
+              "Likely place",
+              "Tell IT"
+            ],
+            rows: [
+              [
+                "One computer can't reach anything",
+                "That device, its cable, or its Wi-Fi connection",
+                "The computer name and what you were doing"
+              ],
+              [
+                "Everyone in one office is offline",
+                "That office's router or internet service",
+                "Which office, and when it started"
+              ],
+              [
+                "Local printing works, nothing outside does",
+                "The internet connection",
+                "That the LAN works but the internet doesn't"
+              ],
+              [
+                "Everything works except systems at the other office",
+                "The link between offices (the VPN)",
+                "Which systems at the other office fail"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

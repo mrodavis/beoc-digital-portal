@@ -7,7 +7,7 @@ export const cloudModule3Lessons: Lesson[] = [
     title: "Navigating the Windows Environment",
     description:
       "Work confidently with the desktop, Start menu, taskbar, and window management, and customize the environment for how you actually work.",
-    duration: "20 min",
+    duration: "23 min",
     videoUrl: "https://www.youtube.com/embed/6WjP0urB8pA",
     objectives: [
       "Navigate the desktop, Start menu, and taskbar",
@@ -75,6 +75,70 @@ export const cloudModule3Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Set up a workspace you can return to",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Knowing the shortcuts is half of it. The other half is setting up your screen the same way every morning, so your hands know where everything is."
+          },
+          {
+            type: "worked-example",
+            title: "Building a two-desktop workday",
+            task: "You keep the EHR, Outlook, a claims spreadsheet, and a browser open all day. You want clinical work and office work separated, and the EHR beside the spreadsheet when you compare them.",
+            steps: [
+              {
+                move: "On the first desktop, open the EHR and press Windows + Left. Windows shows your other open windows on the right; select the spreadsheet.",
+                why: "Snap Assist fills the other half for you, so two windows share the screen without dragging or resizing."
+              },
+              {
+                move: "Press Windows + Ctrl + D to create a second desktop, and open Outlook and the browser there.",
+                why: "Office work now lives on its own desktop and stays out of the way while you work in a chart."
+              },
+              {
+                move: "Switch between the two with Windows + Ctrl + Left and Windows + Ctrl + Right.",
+                why: "Each desktop keeps its own layout, so switching back returns you to exactly where you were."
+              },
+              {
+                move: "Before you walk away, press Windows + L.",
+                why: "Locking takes one second and keeps the chart on screen private until you sign back in."
+              }
+            ],
+            result: "A screen that is arranged the same way every time, with the two windows you compare side by side.",
+            takeaway: "Arrange once, then switch with the keyboard instead of rearranging all day."
+          },
+          {
+            type: "table",
+            caption: "Pick the right tool for the moment",
+            columns: [
+              "You need to",
+              "Use"
+            ],
+            rows: [
+              [
+                "Compare two windows",
+                "Snap them side by side with Windows + Left and Windows + Right"
+              ],
+              [
+                "Jump to one of many open windows",
+                "Alt + Tab, or Windows + the window's number on the taskbar"
+              ],
+              [
+                "Keep two kinds of work apart",
+                "A second virtual desktop"
+              ],
+              [
+                "Open a program or setting you rarely use",
+                "Press the Windows key and type its name"
+              ],
+              [
+                "Step away for any reason",
+                "Windows + L"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

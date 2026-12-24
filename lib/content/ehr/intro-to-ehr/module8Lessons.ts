@@ -12,7 +12,7 @@ export const module8Lessons: Lesson[] = [
       "Describe how de-identified clinical data is used",
       "Explain a patient's right of access to their record",
     ],
-    duration: "25 min",
+    duration: "28 min",
     videoUrl: "https://www.youtube.com/embed/-SQfN9fbR20",
     sections: [
       {
@@ -96,6 +96,71 @@ export const module8Lessons: Lesson[] = [
             text: "Administrative staff play a role in data quality. Accurate registration, coding, and documentation directly impact the validity of clinical data analysis.",
           },
         ],
+      },
+      {
+        heading: "Handling a request for records",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "A patient asks for her records",
+            task: "Your fictional patient, Lena Novak, emails asking for a copy of her last two years of visit notes and lab results, sent electronically to her personal email.",
+            steps: [
+              {
+                move: "Verify her identity the way your practice's policy requires.",
+                why: "Releasing records to the wrong person is a breach. Checking first protects her."
+              },
+              {
+                move: "Log the request with the date it was received.",
+                why: "Under HIPAA, the practice generally has 30 days to act on it, with one 30-day extension if it explains the delay to her in writing."
+              },
+              {
+                move: "Provide the records in the electronic form she asked for, if the practice can produce it that way.",
+                why: "Patients may choose the form and format when the practice can readily produce it."
+              },
+              {
+                move: "Before sending by unencrypted email, tell her the risk and confirm she still wants it that way.",
+                why: "A patient may choose unencrypted email after being told the risk. Note her choice."
+              },
+              {
+                move: "If there is a fee, keep it to a reasonable, cost-based amount, as HIPAA allows.",
+                why: "Unreasonable fees and slow responses can count as getting in the way of access."
+              }
+            ],
+            result: "Her records reach her, in the form she asked for, within the time the law allows.",
+            takeaway: "Verify, log, and respond. Access delayed can count as access denied."
+          },
+          {
+            type: "table",
+            caption: "Records requests and what to do",
+            columns: [
+              "Request",
+              "What to do"
+            ],
+            rows: [
+              [
+                "The patient asks for their own records",
+                "Verify identity, log the date, and provide them in the form requested if possible"
+              ],
+              [
+                "The patient asks you to send records to someone else",
+                "Get the request in writing and send to the person named"
+              ],
+              [
+                "A relative asks for a patient's records",
+                "Release only if the relative is the patient's personal representative or the patient has authorized it"
+              ],
+              [
+                "A request you are not sure about",
+                "Ask your privacy officer before releasing anything"
+              ]
+            ]
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "State law can add rules, such as shorter deadlines or fee limits. Follow whichever rule gives the patient more access, and ask your privacy officer when in doubt."
+          }
+        ]
       },
       {
         heading: "Practice",

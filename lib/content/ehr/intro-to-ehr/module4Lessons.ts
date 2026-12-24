@@ -270,7 +270,7 @@ export const module4Lessons: Lesson[] = [
       "Identify which topics you can explain and which you can only recognize",
       "Prepare using the material's own structure rather than rereading",
     ],
-    duration: "25 min",
+    duration: "28 min",
     videoUrl: "https://www.youtube.com/embed/vbe8EHUikjE",
     sections: [
       {
@@ -399,6 +399,66 @@ export const module4Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "A study plan for the week before the midterm",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A study plan built from what you couldn't recall works better than one built from the table of contents. It also takes less time, because you skip what you already know."
+          },
+          {
+            type: "worked-example",
+            title: "Turning a retrieval drill into a plan",
+            task: "You went through the table above out loud. You answered most rows quickly but hesitated on CPT modifiers, the difference between eligibility and authorization, and HCPCS code categories.",
+            steps: [
+              {
+                move: "Write the three weak topics at the top of one page.",
+                why: "That page is your whole study plan. Everything else gets a quick check, not more reading."
+              },
+              {
+                move: "Day one: for each weak topic, reread only its lesson section, then close it and explain it out loud.",
+                why: "Explaining without the notes shows whether it stuck."
+              },
+              {
+                move: "Day two: redo the drag-and-drop activities for those topics and the matching simulator steps.",
+                why: "Practice in a different form shows whether you understand it, not just remember the words."
+              },
+              {
+                move: "Day three: go through the whole table again out loud, then take the knowledge checks.",
+                why: "Coming back after a gap is what makes it last until exam day."
+              }
+            ],
+            result: "A short plan aimed at your gaps, finished in a few short sessions.",
+            takeaway: "Study what you couldn't recall, and test yourself again later."
+          },
+          {
+            type: "table",
+            caption: "Retrieval or rereading?",
+            columns: [
+              "Rereading",
+              "Retrieval instead"
+            ],
+            rows: [
+              [
+                "Reading the lesson again",
+                "Closing it and explaining the main idea out loud"
+              ],
+              [
+                "Highlighting",
+                "Writing three questions and answering them the next day"
+              ],
+              [
+                "Reviewing every topic equally",
+                "Spending your time on the topics you hesitated on"
+              ],
+              [
+                "Studying everything the night before",
+                "Several short sessions spread over the week"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Topics Covered on the Midterm",

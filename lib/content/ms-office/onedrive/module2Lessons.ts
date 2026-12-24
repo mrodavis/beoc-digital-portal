@@ -347,7 +347,7 @@ export const onedriveModule2Lessons: Lesson[] = [
       "Find files others shared with you in Shared, People, and Meetings",
       "Add a shortcut to a shared folder to My files, and remove it",
     ],
-    duration: "15 min",
+    duration: "18 min",
     videoUrl: "https://www.youtube.com/embed/U9mDtuB4_zE",
     slides: slides("finding-files", [
       "Four ways to find a file: Search, Home, Shared, and Browse files by",
@@ -410,6 +410,70 @@ export const onedriveModule2Lessons: Lesson[] = [
             text: "Search looks through your OneDrive and the files shared with you. If you get too many results, add another word from the file's name.",
           },
         ],
+      },
+      {
+        heading: "Set up your morning files once",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "Three files, one click each",
+            task: "Every morning you open the New Patient Intake Form and the Office Phone List, which are in your own OneDrive, and the Front Desk Procedures folder, which Maria shares with the team.",
+            steps: [
+              {
+                move: "Find the New Patient Intake Form with Search, right-click it, and choose Add to favorites.",
+                why: "Favorites is a bookmark. The file stays exactly where it is."
+              },
+              {
+                move: "Do the same for the Office Phone List.",
+                why: "Both now appear in the Favorites view, one click from the left side of OneDrive."
+              },
+              {
+                move: "Open Shared, find the Front Desk Procedures folder, and choose Add shortcut to My files.",
+                why: "Shortcuts are for folders that someone else shares with you, and they put the folder in your My files."
+              },
+              {
+                move: "Tomorrow, open Favorites for the two files and My files for the folder.",
+                why: "No searching and no clicking through folders while a patient waits."
+              }
+            ],
+            result: "Your three everyday items are each one click away, and nothing was moved or copied.",
+            takeaway: "Bookmark files, add shortcuts to shared folders, and leave the originals where they are."
+          },
+          {
+            type: "table",
+            caption: "Favorite, shortcut or copy?",
+            columns: [
+              "Option",
+              "Works for",
+              "What you get",
+              "Watch out for"
+            ],
+            rows: [
+              [
+                "Add to favorites",
+                "Files and folders you can open",
+                "A bookmark in the Favorites view",
+                "Removing the favorite doesn't delete the file"
+              ],
+              [
+                "Add shortcut to My files",
+                "Folders shared with you",
+                "The shared folder in your My files",
+                "The owner's sharing still decides what you can do"
+              ],
+              [
+                "Copy to",
+                "Files and folders",
+                "A separate copy you own",
+                "The copy doesn't get the owner's later changes, so it goes out of date"
+              ]
+            ]
+          },
+          {
+            type: "tip",
+            text: "Choose a copy only when you need your own version to change. For everything you just open and read, a favorite or a shortcut keeps you on the current file."
+          }
+        ]
       },
       {
         heading: "Knowledge Check",

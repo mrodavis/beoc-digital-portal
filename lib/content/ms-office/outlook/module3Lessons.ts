@@ -486,7 +486,7 @@ export const outlookModule3Lessons: Lesson[] = [
       "Act on a search result and leave search",
       "Filter a folder to show only unread, flagged or attached messages",
     ],
-    duration: "14 min",
+    duration: "17 min",
     videoUrl: "https://www.youtube.com/embed/W5TY_Tp9Sc0",
     slides: outlookSlides["module-3/search-filter"],
     sections: [
@@ -554,6 +554,70 @@ export const outlookModule3Lessons: Lesson[] = [
             text: "Never search by a patient's full name and date of birth on a shared screen where others can see the results. Use claim numbers or account numbers when you can.",
           },
         ],
+      },
+      {
+        heading: "When the first search doesn't find it",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Most searches work on the first try. When one doesn't, the fix is almost always to change how much you asked for, not to start scrolling."
+          },
+          {
+            type: "worked-example",
+            title: "Finding Luis's fridge log",
+            task: "Luis says he emailed the vaccine fridge log a few weeks ago. You type fridge in the Search box and get more than 40 results: alerts, temperature reminders, and a thread about a new refrigerator.",
+            steps: [
+              {
+                move: "Add who sent it: change the search to fridge from:luis and press Enter.",
+                why: "Most of the 40 results came from other people. Naming the sender removes them in one step."
+              },
+              {
+                move: "Add that it had a file: fridge from:luis hasattachment:yes.",
+                why: "A log is a file, so a message without an attachment can't be the one you want."
+              },
+              {
+                move: "Open the message. Someone had filed it in Archive.",
+                why: "Search looks in Archive too, which is why you found it without knowing where it was."
+              },
+              {
+                move: "Open the message, save or forward the attachment, then select the X in the Search box.",
+                why: "Leaving search returns you to your Inbox, so you don't mistake search results for your mail."
+              }
+            ],
+            result: "One message, found in under a minute, without opening a single folder.",
+            takeaway: "Add one fact you remember at a time, and stop as soon as the list is short enough to read."
+          },
+          {
+            type: "table",
+            caption: "Fixing a search that isn't working",
+            columns: [
+              "What happened",
+              "Try this"
+            ],
+            rows: [
+              [
+                "Too many results",
+                "Add the sender with from:, a word from the subject with subject:, or hasattachment:yes"
+              ],
+              [
+                "No results at all",
+                "Check the spelling of names, then search for one distinctive word or number instead of a phrase"
+              ],
+              [
+                "You remember a claim or account number",
+                "Search for the number alone; numbers are more distinctive than words"
+              ],
+              [
+                "The folder looks half empty after searching",
+                "A filter or search is still on. Select the X on the filter label or in the Search box"
+              ],
+              [
+                "Results include the right thread but the wrong reply",
+                "Open the conversation and read down to the reply that has the detail you need"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Knowledge Check",

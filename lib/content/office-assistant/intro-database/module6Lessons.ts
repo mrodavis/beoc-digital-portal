@@ -194,7 +194,7 @@ ORDER BY LastName ASC;`,
     title: "Parameter Queries and Calculated Fields",
     description:
       "Build queries that prompt for input and that compute values on the fly, so one query answers many questions.",
-    duration: "22 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/2FoidhxKL4g",
     objectives: [
       "Create a parameter query that prompts the user for a value",
@@ -271,6 +271,67 @@ ORDER BY OrderDate;`,
             ],
           },
         ],
+      },
+      {
+        heading: "One query for every month's supply report",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "Supply cost by date range",
+            task: "The practice manager wants supply cost for any date range she chooses, with a cost for each line and a total at the bottom.",
+            steps: [
+              {
+                move: "In the OrderDate column's Criteria row, type Between [Enter start date:] And [Enter end date:].",
+                why: "Access asks for both dates each time the query runs, so one query covers every month."
+              },
+              {
+                move: "In an empty column, type LineCost: [Quantity]*[UnitCost].",
+                why: "LineCost becomes the column heading, and the cost is worked out for every row from the current numbers."
+              },
+              {
+                move: "Run the query and enter 1/1/2027 and 1/31/2027.",
+                why: "Only January's orders appear, each with its line cost."
+              },
+              {
+                move: "To add a total, open the query in Datasheet View and select Totals on the Home tab, then choose Sum under LineCost.",
+                why: "The Totals row adds up the column without storing anything in a table."
+              }
+            ],
+            result: "One saved query that answers \"what did we spend?\" for any dates.",
+            takeaway: "Ask for what changes; calculate what can be worked out."
+          },
+          {
+            type: "table",
+            caption: "Common surprises and their causes",
+            columns: [
+              "What happens",
+              "Why",
+              "Fix"
+            ],
+            rows: [
+              [
+                "Access asks for a value you never meant to ask for",
+                "A field name in an expression is misspelled, so Access treats it as a prompt",
+                "Check the spelling against the table's field names"
+              ],
+              [
+                "Your prompt never appears",
+                "The bracketed text matches a real field name, so Access uses the field",
+                "Reword the prompt, for example [Enter start date:]"
+              ],
+              [
+                "No records come back",
+                "The dates were entered in a form Access didn't read as a date",
+                "Enter dates as month/day/year"
+              ],
+              [
+                "A name search misses partial matches",
+                "The criterion asks for an exact match",
+                "Use Like \"*\" & [Enter part of the name:] & \"*\""
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",
