@@ -7,6 +7,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Learn the key components inside and outside a computer — CPU, RAM, storage, and peripherals — so you can speak confidently about the technology you use every day.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/Zwc5rYR1vKw",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -178,6 +179,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Get confident with the Windows desktop, Start menu, taskbar, and File Explorer — the everyday environment every office professional lives in.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/RVaAj-F-B7I",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -329,6 +331,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Learn to install, uninstall, update, and switch between programs efficiently — keeping your workstation organized and running smoothly.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/M1-2999NtK0",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -477,6 +480,7 @@ export const module1Lessons: Lesson[] = [
     description:
       "Navigate Windows Settings confidently — adjust display, sound, and accessibility options, and understand the update process that keeps your workstation secure.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/d0oP2kBwGk8",
     sections: [
       {
         heading: "Real-World Scenario",

@@ -289,6 +289,7 @@ export const gwModule1Lessons: Lesson[] = [
       "Find the Security & sign-in page in your Google Account and check whether 2-Step Verification is on",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/zIGbEzZHJd0",
     slides: slides("signing-in-and-staying-secure", [
       "Signing in: email, password, then a second step",
       "2-Step Verification: something you know plus something you have",
@@ -480,6 +481,7 @@ export const gwModule1Lessons: Lesson[] = [
       "Find any command with Search the menus (Alt+/)",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/TRzZXBmoQvA",
     slides: slides("getting-around-the-apps", [
       "Getting around: the Google apps menu and each app's home screen",
       "A home screen: Start a new file, Template gallery, Recent files",
@@ -664,6 +666,7 @@ export const gwModule1Lessons: Lesson[] = [
       "Choose the right format to send to someone outside your company",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/BYW_hZUkD3g",
     slides: slides("working-with-office-files", [
       "Office files in Google Workspace: open, edit, convert, download",
       "Office editing: the .DOCX chip means it stays a Word file",

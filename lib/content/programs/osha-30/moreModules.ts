@@ -20,6 +20,7 @@ export const m3: Lesson[] = [
     description:
       "The hazards that hurt you slowly: silica dust, noise, heat and lead. Recognize them on site and use the controls that actually work.",
     duration: "28 min",
+    videoUrl: "https://www.youtube.com/embed/cJN8uySWNDI",
     objectives: [
       "Tell a safety hazard from a health hazard",
       "Recognize tasks that create respirable crystalline silica, and the controls for them",
@@ -148,6 +149,7 @@ export const m3: Lesson[] = [
     description:
       "Choose the right ladder, set it up at the right angle and height, climb it safely, and know when a stairway is required.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/PR6eg_yb1uE",
     objectives: [
       "Inspect a ladder before use",
       "Set an extension ladder at the 4-to-1 angle and 3 feet above the landing",
@@ -253,6 +255,7 @@ export const m4: Lesson[] = [
     description:
       "How good sites prevent injuries: a safety and health program, job hazard analysis, near-miss reporting, competent persons, and the toolbox talk.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/TOVZMUk8ojc",
     objectives: [
       "Name the core elements of a safety and health program",
       "Break a task into steps, hazards and controls in a job hazard analysis",
@@ -355,6 +358,7 @@ export const m4: Lesson[] = [
     description:
       "Recognize a safe scaffold before you climb it: capacity, planking, guardrails, access, and the competent person's inspection.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/4Jl4G7fr0II",
     objectives: [
       "Know when scaffold fall protection is required",
       "Check planking, guardrails and access before you climb",
@@ -493,6 +497,7 @@ export const m4: Lesson[] = [
     description:
       "Why trenches kill, when a protective system is required, how to get in and out, and what the competent person checks before anyone enters.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/kNWju9JThQs",
     objectives: [
       "Explain why trench collapses are so deadly",
       "Know when a protective system is required",

@@ -202,6 +202,7 @@ export const gwModule7Lessons: Lesson[] = [
       "Schedule an event in another time zone and show a secondary time zone on your calendar",
     ],
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/Pldjx-bZFcQ",
     slides: slides("invite-and-find-a-time", [
       "Invite guests: Guests panel, optional guests, permissions",
       "Find a time: everyone's busy times side by side",
@@ -365,6 +366,7 @@ export const gwModule7Lessons: Lesson[] = [
       "Copy a booking page link to share",
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/e4214sHmRyg",
     slides: slides("share-calendars-and-booking", [
       "Share a calendar: Settings and sharing › Shared with",
       "Five permission levels, from free/busy to manage sharing",

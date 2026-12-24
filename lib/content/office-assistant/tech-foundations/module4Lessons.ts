@@ -157,6 +157,7 @@ export const module4Lessons: Lesson[] = [
     description:
       "Write clear, correctly structured professional emails that represent Lakeside Medical Associates with competence and credibility.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/aiw-1gMjXnQ",
     sections: [
       {
         heading: "Real-World Scenario",

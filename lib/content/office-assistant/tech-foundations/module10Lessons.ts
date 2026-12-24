@@ -14,6 +14,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "Understand the basic principles of application development, and the real differences between an app, OEM software, and a web application.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/6Kt5QknivbQ",
     objectives: [
       "Describe the stages of the software development lifecycle",
       "Distinguish native apps, web apps, and OEM software",
@@ -183,6 +184,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "Understand what makes a device 'smart,' where IoT genuinely helps in a workplace, and the security problem these devices introduce.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/d4BhEuild9Y",
     objectives: [
       "Define the Internet of Things and give workplace examples",
       "Explain how an IoT device differs from a conventional appliance",
@@ -334,6 +336,7 @@ export const module10Lessons: Lesson[] = [
     description:
       "Plan a small office network: the equipment, how the pieces connect, and the segmentation that keeps sensitive systems separate.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/TnOYS8j_TgM",
     objectives: [
       "Identify the components of a small office network and what each does",
       "Distinguish LAN from WAN, and wired from wireless",

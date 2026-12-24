@@ -15,6 +15,7 @@ export const cloudModule6Lessons: Lesson[] = [
     description:
       "Separate artificial intelligence, machine learning, and large language models, and understand what these systems do rather than what they appear to do.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/77aVHJ8WqLs",
     objectives: [
       "Distinguish AI, machine learning, and large language models",
       "Explain in plain terms how a language model produces text",
@@ -171,6 +172,7 @@ export const cloudModule6Lessons: Lesson[] = [
     description:
       "See how AI fits the cloud service models you already know, and what that means for where your data goes.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/K3lwnKavICU",
     objectives: [
       "Place AI services within the IaaS, PaaS, and SaaS framework",
       "Explain what happens to a prompt after you submit it",

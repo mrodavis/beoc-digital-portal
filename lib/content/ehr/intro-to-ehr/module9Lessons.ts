@@ -193,6 +193,7 @@ export const module9Lessons: Lesson[] = [
       "Identify any remaining gaps before the course ends",
     ],
     duration: "80 min",
+    videoUrl: "https://www.youtube.com/embed/8PBl7IFwX14",
     sections: [
       {
         heading: "The whole workflow, one more time",

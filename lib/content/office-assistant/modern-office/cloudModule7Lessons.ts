@@ -8,6 +8,7 @@ export const cloudModule7Lessons: Lesson[] = [
     description:
       "Get useful output from an AI tool by supplying the context, role, format, and constraints it cannot infer.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/YhneXyiC9ww",
     objectives: [
       "Identify the components of a well-formed prompt",
       "Supply context and constraints that shape output usefully",
@@ -162,6 +163,7 @@ export const cloudModule7Lessons: Lesson[] = [
     description:
       "Build the checking habit that makes AI safe to use at work, and learn which tasks are appropriate to delegate to it at all.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/WgY47uHROXE",
     objectives: [
       "Explain what a hallucination is and why it occurs",
       "Apply a verification process proportionate to the stakes",

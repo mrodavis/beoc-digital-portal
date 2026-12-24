@@ -7,6 +7,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Get a practical overview of the leading AI tools and learn where each one fits into your daily office workflow.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/EoGQ3FEIv94",
 
     sections: [
       {
@@ -191,6 +192,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Learn how to identify tasks worth automating and use beginner-friendly tools to reclaim your time.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/MdM32qlYG9I",
 
     sections: [
       {
@@ -399,6 +401,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Learn how to use AI to research faster, write better, and produce professional documents in a fraction of the time.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/bUuV8UX3tM0",
 
     sections: [
       {
@@ -588,6 +591,7 @@ export const module7Lessons: Lesson[] = [
     description:
       "Complete 3 real office tasks using AI tools, document your process, and reflect on how AI fits into your professional practice.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/XV4PGjk_McI",
 
     sections: [
       {

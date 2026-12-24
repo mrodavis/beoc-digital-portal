@@ -12,6 +12,7 @@ export const module7Lessons: Lesson[] = [
       "Connect CPOE to the documentation that supports a claim",
     ],
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/j3BqPeBKJgw",
     sections: [
       {
         heading: "Three phases, one cycle",

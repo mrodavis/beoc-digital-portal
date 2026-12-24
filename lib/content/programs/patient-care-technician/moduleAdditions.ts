@@ -413,6 +413,7 @@ export const module2ExtraLessons: Lesson[] = [
     description:
       "The agencies and laws that shape a PCT's day: OSHA and bloodborne pathogens, SDS, CLIA waived tests, the Joint Commission, EMTALA and the ADA, fraud and abuse, and incident reports.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/DxTYW5itNyk",
     objectives: [
       "Name what OSHA, CLIA, the FDA, the DEA and the Joint Commission each regulate",
       "Follow the Bloodborne Pathogens Standard after a needlestick",

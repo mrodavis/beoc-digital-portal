@@ -345,6 +345,7 @@ export const teamsModule3Lessons: Lesson[] = [
       "Add an app such as Planner or Lists as a tab in a channel",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/3oU5Wsmun1g",
     slides: slides("shared-tab-and-tabs", [
       "Every channel has a Shared tab",
       "Channel files live in the team's SharePoint site",

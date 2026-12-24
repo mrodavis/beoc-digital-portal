@@ -20,6 +20,7 @@ export const practiceMidtermLesson: Lesson = {
     "Use every wrong answer to choose what to review",
   ],
   duration: "40 min",
+  videoUrl: "https://www.youtube.com/embed/OkL4h6rOk6I",
   sections: [
     {
       heading: "About the midterm",
@@ -225,6 +226,7 @@ export const practiceFinalLesson: Lesson = {
     "Find the topics to review before the graded final",
   ],
   duration: "40 min",
+  videoUrl: "https://www.youtube.com/embed/1TRzAXj5LCg",
   sections: [
     {
       heading: "About the final",

@@ -15,6 +15,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Understand what a database is, why a spreadsheet stops being adequate, and the design rules that keep data trustworthy.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/XDXDZvEfZjM",
     objectives: [
       "Explain how a database differs from a spreadsheet, and when each is right",
       "Define table, record, field, primary key, and relationship",
@@ -206,6 +207,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Navigate the Access interface and learn what each of the four object types is for.",
     duration: "18 min",
+    videoUrl: "https://www.youtube.com/embed/EkbLHFzFwhM",
     objectives: [
       "Identify the Navigation Pane, Ribbon, and object tabs",
       "Describe what tables, queries, forms, and reports each do",
@@ -349,6 +351,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Build the three core objects of a working database: a table with proper data types, a form for entry, and a report for output.",
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/pGKVJpfT6ZA",
     objectives: [
       "Create a table in Design view and choose appropriate data types",
       "Set a primary key and basic field properties",

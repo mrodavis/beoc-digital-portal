@@ -8,6 +8,7 @@ export const cloudModule4Lessons: Lesson[] = [
     description:
       "Use Google Drive, Docs, Sheets, and Slides as a working example of software as a service, and understand what changes when the application lives in a browser.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/EWejxotGBXw",
     objectives: [
       "Navigate Google Drive and organize files in it",
       "Create and edit documents, spreadsheets, and presentations in the browser",
@@ -120,6 +121,7 @@ export const cloudModule4Lessons: Lesson[] = [
     description:
       "Share cloud documents with the right people at the right permission level, and manage access over the life of a file.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/ZQOKHpg8Aa0",
     objectives: [
       "Share files and folders with specific people or by link",
       "Choose the appropriate permission level for a situation",

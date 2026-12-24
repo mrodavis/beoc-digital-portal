@@ -11,6 +11,7 @@ export const cloudModule1Lessons: Lesson[] = [
     description:
       "Identify the components of a computer, distinguish hardware from software, and understand the input-process-output model everything else is built on.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/rwHeXf27cW8",
     objectives: [
       "Define what a computer is and identify its main components",
       "Distinguish hardware from software",
@@ -151,6 +152,7 @@ export const cloudModule1Lessons: Lesson[] = [
     description:
       "Specify a complete computer for a defined purpose and budget, and defend every component choice.",
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/YCSKVZIs09U",
     objectives: [
       "Match component specifications to a stated use case",
       "Read and compare technical specifications",

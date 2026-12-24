@@ -18,6 +18,7 @@ const m1: Lesson[] = [
     description:
       "What technicians do, what only a pharmacist may do, and why the boundary is drawn where it is.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/u-dlsiljQrk",
     objectives: [
       "Describe the duties of a pharmacy technician",
       "Identify the tasks reserved to a pharmacist",
@@ -108,6 +109,7 @@ const m1: Lesson[] = [
     description:
       "The abbreviations, the parts of a prescription, and the ones that are no longer safe to use.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/k5DAFHWPM0U",
     objectives: [
       "Identify the required elements of a valid prescription",
       "Interpret common sig abbreviations",
@@ -231,6 +233,7 @@ const m2: Lesson[] = [
     description:
       "Days supply, concentrations, and dosing — the arithmetic that must be right every time.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/48Ukdt0cAYU",
     objectives: [
       "Calculate days supply for solid and liquid dosage forms",
       "Work with ratio strengths and percentage concentrations",
@@ -330,6 +333,7 @@ const m2: Lesson[] = [
     description:
       "The name pairs that cause dispensing errors, and the checks that catch them.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/BPkwZMDaGPw",
     objectives: [
       "Recognize look-alike and sound-alike drug name pairs",
       "Apply the checks that catch a selection error",
@@ -429,6 +433,7 @@ const m3: Lesson[] = [
     description:
       "Processing claims, managing controlled substances, and the regulations that govern both.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/rsaiCEOl-QA",
     objectives: [
       "Process a claim and interpret a common rejection",
       "Describe the controlled substance schedules",

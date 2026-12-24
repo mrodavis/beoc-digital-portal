@@ -17,6 +17,7 @@ export const teamsModule4Lessons: Lesson[] = [
       "Choose the right home for a file based on who owns it",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/Zmc9ixOB_hI",
     slides: slides("where-files-live", [
       "Where your files live in Microsoft 365",
       "Three homes for files: your OneDrive, a chat, a channel",
@@ -325,6 +326,7 @@ export const teamsModule4Lessons: Lesson[] = [
       "Explain why co-authoring one shared file beats emailing copies",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/ojQ2Ybi7d_s",
     slides: slides("co-authoring", [
       "One file, many editors, no copies",
       "Open a file in Teams",

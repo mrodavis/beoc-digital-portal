@@ -18,6 +18,7 @@ export const mathLessons: Lesson[] = [
     description:
       "Simplify, convert and calculate with fractions the way a pharmacy uses them: half tablets, quarter doses and quantities to dispense.",
     duration: "26 min",
+    videoUrl: "https://www.youtube.com/embed/uFkjFKC3JYA",
     objectives: [
       "Name the parts of a fraction and tell proper, improper and mixed numbers apart",
       "Simplify a fraction and convert between mixed numbers and improper fractions",
@@ -144,6 +145,7 @@ export const mathLessons: Lesson[] = [
     description:
       "Calculate with decimals, round the way pharmacy does, and write doses so nobody can misread them by a factor of ten.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/zEIVvBrWa60",
     objectives: [
       "Add, subtract, multiply and divide decimals",
       "Convert a fraction to a decimal",
@@ -309,6 +311,7 @@ export const mathLessons: Lesson[] = [
     description:
       "Set up a proportion, solve for the unknown, and use it to find how many tablets or milliliters deliver an ordered dose.",
     duration: "28 min",
+    videoUrl: "https://www.youtube.com/embed/jtKoy2XvZ-s",
     objectives: [
       "Write a ratio and set up a proportion",
       "Solve a proportion by cross-multiplying",
@@ -457,6 +460,7 @@ export const mathLessons: Lesson[] = [
     description:
       "Move between percents, decimals and fractions, and read percent strengths on solutions and creams as grams and milligrams.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/Md8Px96VKDA",
     objectives: [
       "Convert between percents, decimals and fractions",
       "Find a percent of a number",
@@ -636,6 +640,7 @@ export const mathLessons: Lesson[] = [
     description:
       "Convert metric and household units, read every part of a medication label, and solve days-supply and weight-based problems from start to finish.",
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/ZVtTRRx856Y",
     objectives: [
       "Convert between kg, g, mg and mcg, and between L and mL",
       "Use the household equivalents pharmacies use",

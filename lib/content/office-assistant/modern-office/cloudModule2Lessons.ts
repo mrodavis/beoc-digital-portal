@@ -8,6 +8,7 @@ export const cloudModule2Lessons: Lesson[] = [
     description:
       "Understand what the cloud is, what changes when computing moves off your machine, and what it costs as well as what it saves.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/4VwxZg3WZFg",
     objectives: [
       "Define cloud computing and its essential characteristics",
       "Explain what changes when computing moves off local hardware",
@@ -138,6 +139,7 @@ export const cloudModule2Lessons: Lesson[] = [
     description:
       "Learn the three cloud service models, what you manage in each, and how to tell which one a product actually is.",
     duration: "24 min",
+    videoUrl: "https://www.youtube.com/embed/-easWNtSd78",
     objectives: [
       "Define IaaS, PaaS, and SaaS and give examples of each",
       "Identify what the customer manages versus the provider in each model",
