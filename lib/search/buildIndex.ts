@@ -5,6 +5,7 @@ import {
   ehrSimulatorPath,
   googleWorkspacePath,
   msOfficePath,
+  paperTradingPath,
   technicalPrograms,
 } from "@/lib/content/catalog";
 import { programList } from "@/lib/content/programs";
@@ -328,6 +329,16 @@ export function buildSearchIndex(): SearchDoc[] {
       keywords: "task board · CRM · Trello · HubSpot · inbox · calendar · class code",
       area: "Business",
       catalogHref: "/workspace-simulator",
+    },
+    {
+      id: "/paper-trading",
+      title: paperTradingPath.title,
+      crumbs: [],
+      description: paperTradingPath.description,
+      keywords:
+        "financial literacy · investing · stocks · stock market · index fund · mutual fund · dividends · diversification · short selling · options · calls · puts · simulator",
+      area: paperTradingPath.area,
+      catalogHref: paperTradingPath.href,
     },
     {
       id: "/typing-lab",
