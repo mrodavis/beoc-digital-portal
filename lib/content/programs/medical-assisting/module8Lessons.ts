@@ -128,7 +128,7 @@ export const module8Lessons: Lesson[] = [
     title: "Professionalism and Patient Communication",
     description:
       "Communicate with patients and colleagues in ways that build trust, and handle the difficult conversations the role guarantees.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/T5HlA2ftPSI",
     objectives: [
       "Communicate clearly with patients of varying health literacy",
@@ -205,6 +205,70 @@ export const module8Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "The phone is patient care too",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Many patient contacts happen by phone. A rushed call or an incomplete message can delay care as surely as a mistake in the exam room. Use the same structure every time."
+          },
+          {
+            type: "table",
+            caption: "A complete phone message",
+            columns: [
+              "Include",
+              "Example"
+            ],
+            rows: [
+              [
+                "Caller's name, and the patient's name and date of birth",
+                "Maria Ortiz calling about her son, Diego Ortiz, DOB 03/14/2019"
+              ],
+              [
+                "Callback number, checked by reading it back",
+                "555-0142, best after 3 PM"
+              ],
+              [
+                "The reason, in the caller's words",
+                "\"He's had a fever since last night\""
+              ],
+              [
+                "Anything your office protocol lists as urgent",
+                "Trouble breathing, chest pain, signs of a stroke"
+              ],
+              [
+                "Date, time and your initials",
+                "12/04, 10:15 AM, AB"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A voicemail that protects privacy",
+            task: "You need to tell a fictional patient, James Lee, to call back about his results. He is not answering.",
+            steps: [
+              {
+                move: "Check what the patient agreed to for messages.",
+                why: "Patients can state how they want to be contacted, and the office records it."
+              },
+              {
+                move: "Leave only your name, the practice name and a callback number.",
+                why: "Anyone in the household may hear a voicemail."
+              },
+              {
+                move: "Do not mention test results, diagnoses or the reason for the call.",
+                why: "Even \"about your HIV test\" discloses PHI."
+              },
+              {
+                move: "Document that you left a message, and when.",
+                why: "If he does not call back, the record shows the office tried."
+              }
+            ],
+            result: "Mr. Lee knows to call, and nobody else learns why.",
+            takeaway: "Say enough to get a callback, and nothing more."
+          }
+        ]
       },
     ],
     challenge: [

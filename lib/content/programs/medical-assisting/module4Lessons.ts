@@ -6,7 +6,7 @@ export const module4Lessons: Lesson[] = [
     title: "Documenting in the Electronic Health Record",
     description:
       "Write documentation that is accurate, objective, and defensible, and understand what the record is actually for.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/-hUjlBXoHEY",
     objectives: [
       "Distinguish objective from subjective documentation",
@@ -95,6 +95,71 @@ export const module4Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "When you make a mistake in the record",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Everyone makes documentation errors. What matters is how they are fixed. A medical record is a legal document, so an error is corrected in a way that shows what was changed, by whom and when. Nothing is ever deleted to hide it."
+          },
+          {
+            type: "table",
+            caption: "Fixing documentation the right way",
+            columns: [
+              "Situation",
+              "Correct fix",
+              "Never"
+            ],
+            rows: [
+              [
+                "Wrong value entered, such as a typo in a pulse",
+                "Correct it in the EHR so the original and the change are both kept, with your name and the time",
+                "Overwrite it with no trace"
+              ],
+              [
+                "Something you forgot to chart",
+                "A late entry, labeled as late, with the actual date and time you write it",
+                "Backdate it to look on time"
+              ],
+              [
+                "Entry made on the wrong patient's chart",
+                "Mark it entered in error per policy, chart on the right patient, and tell your supervisor",
+                "Delete it and move on"
+              ],
+              [
+                "Text copied forward from an old note",
+                "Update it to today's facts or remove it",
+                "Leave old findings that are no longer true"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Vitals on the wrong chart",
+            task: "You realize you recorded Ms. Chen's vital signs in Mr. Chen's chart. Both are fictional patients with appointments today.",
+            steps: [
+              {
+                move: "Stop and confirm which entries are wrong.",
+                why: "Fix only what was wrong; do not change anything else in a hurry."
+              },
+              {
+                move: "Follow the office's entered-in-error process on Mr. Chen's chart.",
+                why: "The EHR keeps an audit trail, and the correction must show in it."
+              },
+              {
+                move: "Record Ms. Chen's vitals on her own chart, noting the time you actually entered them.",
+                why: "Her chart needs the data, and the timing must be honest."
+              },
+              {
+                move: "Tell your supervisor or the provider.",
+                why: "If anyone acted on the wrong numbers, the care team needs to know now."
+              }
+            ],
+            result: "Both charts are accurate, and the audit trail shows exactly what happened.",
+            takeaway: "Correct openly. A hidden fix is worse than the original error."
+          }
+        ]
       },
     ],
     challenge: [

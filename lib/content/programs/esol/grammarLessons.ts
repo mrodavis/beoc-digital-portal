@@ -218,7 +218,7 @@ export const grammarLessons: Lesson[] = [
     title: "Capitalization",
     description:
       "Know when a word starts with a capital letter, especially names, titles, places, days and the names of medicines and companies.",
-    duration: "20 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/EZ1vSA7rlmc",
     objectives: [
       "Capitalize the first word of a sentence and the word \"I\"",
@@ -334,6 +334,66 @@ export const grammarLessons: Lesson[] = [
             text: "Do not type a whole message in capital letters. In email and chat, ALL CAPITALS reads as shouting, and it is harder to read. Do not capitalize every important word in a sentence either: \"Please Bring Your Insurance Card\" looks like a mistake.",
           },
         ],
+      },
+      {
+        heading: "Capitals in titles and headings",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Titles of books, articles, reports and email subjects follow one of two styles. Title case capitalizes most words. Sentence case capitalizes only the first word and names, the same as a sentence. Your workplace or instructor may prefer one. The important thing is to use one style consistently."
+          },
+          {
+            type: "table",
+            caption: "Two styles for the same title",
+            columns: [
+              "Style",
+              "Example"
+            ],
+            rows: [
+              [
+                "Title case",
+                "How to Prepare for Your First Day at Work"
+              ],
+              [
+                "Sentence case",
+                "How to prepare for your first day at work"
+              ]
+            ]
+          },
+          {
+            type: "list",
+            items: [
+              "In title case, capitalize the first and last word, and nouns, verbs, adjectives and adverbs.",
+              "In most title case styles, short words like a, an, the, and, but, or, in, on, at, to and of stay lowercase unless they are first or last.",
+              "Names keep their capitals in both styles: \"Meeting with Dr. Patel in Brooklyn.\""
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Fixing a report title",
+            task: "A coworker typed the title of a report as \"monthly safety report for the brooklyn office\".",
+            steps: [
+              {
+                move: "Choose the style: the office uses title case for reports.",
+                why: "Consistency matters more than which style you choose."
+              },
+              {
+                move: "Capitalize the first word and the main words: Monthly, Safety, Report, Office.",
+                why: "These are the nouns and adjectives."
+              },
+              {
+                move: "Keep the short words lowercase: for, the.",
+                why: "They are not first or last."
+              },
+              {
+                move: "Capitalize the place name: Brooklyn.",
+                why: "A name is always capitalized."
+              }
+            ],
+            result: "Monthly Safety Report for the Brooklyn Office",
+            takeaway: "Pick one style for titles and use it every time."
+          }
+        ]
       },
       {
         heading: "Practice",

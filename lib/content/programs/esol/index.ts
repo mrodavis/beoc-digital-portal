@@ -124,7 +124,7 @@ const m1: Lesson[] = [
     title: "English in Healthcare Settings",
     description:
       "Describing symptoms, understanding instructions, and knowing your right to an interpreter.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/39GEcSX2eFo",
     objectives: [
       "Describe symptoms with the detail a clinician needs",
@@ -201,6 +201,96 @@ const m1: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "At the pharmacy: reading the label and asking questions",
+        blocks: [
+          {
+            type: "table",
+            caption: "What a prescription label tells you",
+            columns: [
+              "On the label",
+              "Means"
+            ],
+            rows: [
+              [
+                "Your name",
+                "Check it is yours before you leave"
+              ],
+              [
+                "Drug name and strength",
+                "For example, amoxicillin 500 mg"
+              ],
+              [
+                "Directions",
+                "How much, how often, and how: \"Take 1 capsule by mouth 3 times a day\""
+              ],
+              [
+                "Quantity and refills",
+                "How many you got, and how many more times you can fill it"
+              ],
+              [
+                "Warning stickers",
+                "For example, \"Take with food\" or \"May cause drowsiness\""
+              ]
+            ]
+          },
+          {
+            type: "table",
+            caption: "Useful questions for the pharmacist",
+            columns: [
+              "Question",
+              "Use it to"
+            ],
+            rows: [
+              [
+                "\"How should I take this?\"",
+                "Check the directions"
+              ],
+              [
+                "\"Should I take it with food?\"",
+                "Avoid an upset stomach or a problem with how it works"
+              ],
+              [
+                "\"What should I do if I miss a dose?\"",
+                "Know the plan before it happens"
+              ],
+              [
+                "\"Can I take it with my other medicines?\"",
+                "Check for problems with what you already take"
+              ],
+              [
+                "\"Is there a label in my language?\"",
+                "Many pharmacies can print labels or information in other languages"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Picking up a new prescription",
+            task: "A fictional patient, Mrs. Nguyen, picks up a new medicine. She is not sure what \"BID\" on the paper means.",
+            steps: [
+              {
+                move: "She checks that the name on the label is hers.",
+                why: "Mistakes with names happen, and she is the last check."
+              },
+              {
+                move: "She asks, \"What does BID mean?\"",
+                why: "It means twice a day. Asking is always better than guessing."
+              },
+              {
+                move: "She asks the pharmacist to repeat the directions, then says them back: \"One tablet in the morning and one at night.\"",
+                why: "Saying it back proves she understood."
+              },
+              {
+                move: "She asks if she can get the information sheet in Vietnamese.",
+                why: "Many pharmacies have translated information or can use an interpreter line."
+              }
+            ],
+            result: "Mrs. Nguyen knows exactly how to take her medicine.",
+            takeaway: "Read the label, ask, and say the directions back."
+          }
+        ]
       },
     ],
     challenge: [
@@ -341,7 +431,7 @@ const m2: Lesson[] = [
     title: "Reading Forms and Official Documents",
     description:
       "Getting through the paperwork of daily life without missing what matters.",
-    duration: "20 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/lI_ZCqkQY0Y",
     objectives: [
       "Recognize the vocabulary that recurs on official forms",
@@ -406,6 +496,77 @@ const m2: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Filling out a form",
+        blocks: [
+          {
+            type: "table",
+            caption: "Form conventions in the United States",
+            columns: [
+              "You see",
+              "Means",
+              "Example"
+            ],
+            rows: [
+              [
+                "Date (MM/DD/YYYY)",
+                "Month first, then day, then year",
+                "March 5, 2026 is 03/05/2026"
+              ],
+              [
+                "Please print",
+                "Write in clear separate letters, often capitals",
+                "MARIA LOPEZ"
+              ],
+              [
+                "Signature",
+                "Your usual handwritten name",
+                "Not the same as printing"
+              ],
+              [
+                "N/A",
+                "Not applicable: the question does not apply to you",
+                "Write N/A instead of leaving it blank"
+              ],
+              [
+                "*",
+                "A required field",
+                "You must answer it"
+              ],
+              [
+                "Last name / First name / M.I.",
+                "Family name, given name, middle initial",
+                "LOPEZ / MARIA / R"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "The first section of a clinic form",
+            task: "A fictional new patient, Ahmed Rahman, fills in the patient information section of an intake form.",
+            steps: [
+              {
+                move: "He writes his family name under Last name: RAHMAN.",
+                why: "US forms usually ask for the family name first."
+              },
+              {
+                move: "He writes his date of birth as month, day, year: 07/22/1990.",
+                why: "Writing 22/07/1990 could be read as an impossible date or the wrong one."
+              },
+              {
+                move: "He writes N/A for \"Name of employer,\" because he is not working right now.",
+                why: "N/A tells the reader he read the question."
+              },
+              {
+                move: "He asks the front desk what \"emergency contact\" means.",
+                why: "It means a person they can call if something happens to him. Asking is normal."
+              }
+            ],
+            result: "A complete, correct section that the clinic can read.",
+            takeaway: "Month first, family name first, and N/A instead of blank."
+          }
+        ]
       },
     ],
     challenge: [

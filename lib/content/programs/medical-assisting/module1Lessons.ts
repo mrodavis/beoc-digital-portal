@@ -6,7 +6,7 @@ export const module1Lessons: Lesson[] = [
     title: "The Medical Assistant Role",
     description:
       "Understand what medical assistants do on both the administrative and clinical sides, and where they sit in the care team.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/bR7csNk5Yik",
     objectives: [
       "Describe the administrative and clinical duties of a medical assistant",
@@ -105,6 +105,81 @@ export const module1Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Staying in scope: a morning of decisions",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The hardest part of the role is not any single task. It is knowing, many times a day, whether a request is yours to handle or belongs to a licensed provider. The rule of thumb: you gather, record, prepare and route. The provider assesses, diagnoses, prescribes and decides."
+          },
+          {
+            type: "table",
+            caption: "Yours, or the provider's?",
+            columns: [
+              "Request",
+              "Who handles it",
+              "What you do"
+            ],
+            rows: [
+              [
+                "Take and record vital signs",
+                "You",
+                "Measure, record exactly, and flag abnormal readings per office protocol"
+              ],
+              [
+                "A patient asks, \"Is my blood pressure bad?\"",
+                "The provider",
+                "Tell her the reading, and that the provider will review it with her"
+              ],
+              [
+                "A caller reports new chest pain",
+                "The provider or nurse, under the office's triage protocol",
+                "Follow the protocol; if it says to, tell the caller to call 911"
+              ],
+              [
+                "A refill request",
+                "The provider",
+                "Pull the chart, note the last visit and route the request"
+              ],
+              [
+                "Give an injection the provider ordered",
+                "You, where state law and your employer allow and you are trained",
+                "Check the order and the medication, give it, and document"
+              ],
+              [
+                "Explain what a lab result means",
+                "The provider",
+                "Schedule a call or visit with the provider"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "The question you should not answer",
+            task: "While you take a fictional patient's vitals, Ms. Lopez sees 162/98 on the monitor and asks, \"Is that a stroke coming?\"",
+            steps: [
+              {
+                move: "Tell her the reading and recheck it the way the office protocol says.",
+                why: "Accurate data is your job, and a second reading is often part of the protocol."
+              },
+              {
+                move: "Say, \"The doctor will go over this with you today,\" and do not guess.",
+                why: "Saying it is fine, or that it is dangerous, is an assessment, and assessments belong to licensed providers."
+              },
+              {
+                move: "Flag the reading for the provider before the visit starts.",
+                why: "The provider should know before walking in, not discover it in the note."
+              },
+              {
+                move: "Document the readings exactly as measured.",
+                why: "Rounding or leaving out a high reading changes the clinical picture."
+              }
+            ],
+            result: "The patient feels heard, the provider is alerted, and you stayed within your role.",
+            takeaway: "Report what you measured. Leave what it means to the provider."
+          }
+        ]
       },
     ],
     challenge: [

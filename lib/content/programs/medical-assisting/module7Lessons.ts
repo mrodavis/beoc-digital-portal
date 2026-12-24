@@ -122,7 +122,7 @@ export const module7Lessons: Lesson[] = [
     title: "Specimen Handling and Point-of-Care Testing",
     description:
       "Label, store, and transport specimens correctly, and understand the regulations governing testing in the office.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/lfx8BKUzcyc",
     objectives: [
       "Label and handle specimens to preserve integrity",
@@ -202,6 +202,76 @@ export const module7Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Running a waived test from start to finish",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A waived test is simple, but the result is only as reliable as the process around it. The manufacturer's instructions are the procedure, and quality control proves the test is working before you trust a patient result."
+          },
+          {
+            type: "table",
+            caption: "Quality control and records",
+            columns: [
+              "Step",
+              "What you do",
+              "Why"
+            ],
+            rows: [
+              [
+                "Check the kit",
+                "Expiration date and storage temperature",
+                "Expired or overheated kits can give false results"
+              ],
+              [
+                "Run controls",
+                "When the manufacturer and office policy require, such as with each new lot or shipment",
+                "Controls prove the test detects what it should"
+              ],
+              [
+                "Follow the timing exactly",
+                "Read the result in the window the instructions give",
+                "Reading early or late changes the result"
+              ],
+              [
+                "Record everything",
+                "The result, the time, the lot number and your initials",
+                "The record lets the office trace a bad lot or a questioned result"
+              ],
+              [
+                "Report",
+                "Give the result to the provider",
+                "Interpreting it for the patient is the provider's job"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A rapid strep test",
+            task: "The provider orders a rapid strep test for a fictional patient, Lily Grant.",
+            steps: [
+              {
+                move: "Check the kit's expiration date and confirm controls are current for this lot.",
+                why: "No patient result is trustworthy if the kit is not."
+              },
+              {
+                move: "Collect the throat swab as the instructions describe, and label the specimen in front of the patient.",
+                why: "Collection technique affects accuracy, and labeling at the bedside prevents mix-ups."
+              },
+              {
+                move: "Run the test with a timer, and read it inside the result window.",
+                why: "A line that appears after the window is not a valid result."
+              },
+              {
+                move: "Record the result, time, lot number and your initials, and give the result to the provider.",
+                why: "The record and the provider's review complete the test."
+              }
+            ],
+            result: "A valid result, documented so it could be traced if anyone questions it.",
+            takeaway: "Waived means simple, not careless."
+          }
+        ]
       },
     ],
     challenge: [

@@ -138,7 +138,7 @@ export const m2: Lesson[] = [
     title: "Medical Emergencies, Threats and Suspicious Items",
     description:
       "Respond to a medical emergency within your training, handle a bomb threat call, recognize a suspicious item, and follow Run, Hide, Fight in an active-threat event.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/w2-9vBIuTkE",
     objectives: [
       "Call 911 with the right information and guide responders in",
@@ -239,6 +239,70 @@ export const m2: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Evacuation and an active threat",
+        blocks: [
+          {
+            type: "table",
+            caption: "Evacuate or shelter in place?",
+            columns: [
+              "Situation",
+              "Usual action",
+              "Your role"
+            ],
+            rows: [
+              [
+                "Fire or smoke in the building",
+                "Evacuate by the nearest safe exit",
+                "Guide people out, check assigned areas if safe, and meet at the assembly point"
+              ],
+              [
+                "Severe weather or an outside hazard",
+                "Shelter in place",
+                "Move people away from windows to interior areas, as your post orders say"
+              ],
+              [
+                "Active threat inside",
+                "Run, hide, fight",
+                "Follow your site's plan and call 911 when it is safe"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "For an active threat, federal guidance teaches three options. Run if there is a safe way out, and help others leave. Hide if you cannot get out: lock or block doors, silence phones, and stay out of sight. Fight only as a last resort, if your life is in immediate danger. When police arrive, keep your hands visible and follow their commands."
+          },
+          {
+            type: "worked-example",
+            title: "A fire alarm in the lobby",
+            task: "The fire alarm sounds while you are posted at the front desk of a busy office building.",
+            steps: [
+              {
+                move: "Follow the building's emergency plan and your post orders.",
+                why: "The plan assigns who does what, so nobody has to improvise."
+              },
+              {
+                move: "Keep the entrance clear for firefighters and direct people to the exits, not the elevators.",
+                why: "Elevators can fail or open onto a fire floor."
+              },
+              {
+                move: "Do not let anyone back in until the fire department says it is safe.",
+                why: "People often try to go back for belongings."
+              },
+              {
+                move: "Meet the fire department and give them what you know: alarm location, anyone who needs help, and access.",
+                why: "Firefighters act faster with information from someone on site."
+              },
+              {
+                move: "Write a report after the event.",
+                why: "The building and the fire department may need a record."
+              }
+            ],
+            result: "People are out, firefighters have access and information, and the event is documented.",
+            takeaway: "Know the plan before the alarm, and follow it when it sounds."
+          }
+        ]
+      },
     ],
     challenge: [
       {
@@ -256,7 +320,7 @@ export const m3: Lesson[] = [
     title: "Access Control and Visitor Management",
     description:
       "Control who gets in: check credentials, sign in visitors and deliveries, stop tailgating, and handle keys and badges so the system cannot be beaten by a friendly face.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/7z07vwPGR3o",
     objectives: [
       "Check identification and credentials consistently",
@@ -354,6 +418,71 @@ export const m3: Lesson[] = [
             optionRationales: ["Anyone who finds it can use it.", "Correct.", "Never share credentials.", "A propped door defeats the whole system."],
           },
         ],
+      },
+      {
+        heading: "Badges, logs and tailgating",
+        blocks: [
+          {
+            type: "table",
+            caption: "Keeping access records",
+            columns: [
+              "Record",
+              "What it holds",
+              "Why"
+            ],
+            rows: [
+              [
+                "Visitor log",
+                "Name, company, person visited, time in and time out, badge number",
+                "Shows who was in the building and when"
+              ],
+              [
+                "Temporary badges",
+                "Issued at check-in, returned at check-out",
+                "An unreturned badge can let someone back in later"
+              ],
+              [
+                "Lost badge reports",
+                "Whose badge, when it was lost, and when it was deactivated",
+                "A lost badge must stop working quickly"
+              ],
+              [
+                "Key log",
+                "Who signed out each key, and when it came back",
+                "Keys are as important as badges"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Tailgating (also called piggybacking) is when someone follows an authorized person through a secured door without using their own credential. It is one of the most common ways unauthorized people get in, because stopping it feels rude."
+          },
+          {
+            type: "worked-example",
+            title: "Someone following through the door",
+            task: "You see a woman with no visible badge walk through a secured door right behind an employee who badged in.",
+            steps: [
+              {
+                move: "Approach politely: \"Hi, can I see your badge, please?\"",
+                why: "A friendly, direct question is usually all it takes."
+              },
+              {
+                move: "If she has no badge, direct her to the visitor desk to sign in.",
+                why: "Every visitor follows the same process."
+              },
+              {
+                move: "If she refuses or leaves quickly, note her description and direction, and report it per your post orders.",
+                why: "Your job is to observe and report, not to chase or restrain."
+              },
+              {
+                move: "Write it up, and remind employees at the next briefing not to hold doors for people without badges.",
+                why: "Tailgating is stopped mostly by changing habits."
+              }
+            ],
+            result: "The person is either properly signed in or reported, and the gap is addressed.",
+            takeaway: "Everyone badges in, every time."
+          }
+        ]
       },
     ],
     challenge: [

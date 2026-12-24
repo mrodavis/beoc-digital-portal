@@ -134,7 +134,7 @@ const m1: Lesson[] = [
     title: "Observation, Reporting, and Professional Conduct",
     description:
       "Writing a report that holds up, and handling people without escalating.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/ryxVCETXkEA",
     objectives: [
       "Write an incident report that is factual and defensible",
@@ -214,6 +214,66 @@ const m1: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Writing the narrative",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The narrative is the part of the report a supervisor, police officer or lawyer reads most closely. Write it in order, with only what you saw, heard and did. Cover who, what, when, where and how. Leave why to the investigators unless someone told you directly."
+          },
+          {
+            type: "worked-example",
+            title: "Rewriting a weak report",
+            task: "A first draft reads: \"A suspicious man was acting nervous and probably trying to steal from the lobby store.\"",
+            steps: [
+              {
+                move: "Replace the conclusion with what you saw: \"At 2:14 PM, a man in a gray hooded sweatshirt entered the lobby store.\"",
+                why: "\"Suspicious\" is an opinion. Clothing and time are facts."
+              },
+              {
+                move: "Describe actions, not intentions: \"He picked up two phone chargers, looked toward the register three times, and put them in his jacket pocket.\"",
+                why: "Actions can be described and confirmed by video. Intentions cannot."
+              },
+              {
+                move: "Record what you did and said: \"I approached and said, 'Sir, can I help you find something?'\"",
+                why: "Your conduct is part of the record."
+              },
+              {
+                move: "Record what happened next and who was notified: \"He returned the chargers to the shelf and left at 2:17 PM. I notified the store manager at 2:18 PM.\"",
+                why: "The report ends with the outcome and the notifications."
+              }
+            ],
+            result: "A report that a stranger could read and know exactly what happened, in order.",
+            takeaway: "Write what a camera would have recorded."
+          },
+          {
+            type: "table",
+            caption: "Radio basics",
+            columns: [
+              "Do",
+              "Avoid"
+            ],
+            rows: [
+              [
+                "Think before you key the mic",
+                "Long pauses with the button pressed"
+              ],
+              [
+                "Identify yourself and who you are calling",
+                "Talking over other traffic"
+              ],
+              [
+                "Use plain language, short and clear",
+                "Slang or codes your site does not use"
+              ],
+              [
+                "Repeat important details back, such as locations",
+                "Saying personal information over an open channel"
+              ]
+            ]
+          }
+        ]
       },
     ],
     challenge: [

@@ -14,7 +14,7 @@ export const module1ExtraLessons: Lesson[] = [
     title: "The Healthcare System and Your Care Team",
     description:
       "Map the system you are entering: levels of care, settings, who is on the team and what each person does, and where a PCT's scope begins and ends.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/fBMsBVGXsEc",
     objectives: [
       "Name the four players in U.S. health care: patients, providers, payers and regulators",
@@ -122,6 +122,70 @@ export const module1ExtraLessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Accepting a delegated task",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Nurses delegate tasks to PCTs every shift. Delegation works only when both people check that the task fits. Many nursing programs teach five rights of delegation, and they are a good check for the person receiving a task too."
+          },
+          {
+            type: "table",
+            caption: "The five rights of delegation",
+            columns: [
+              "Right",
+              "Ask yourself"
+            ],
+            rows: [
+              [
+                "Right task",
+                "Is this within my training and my facility's PCT job description?"
+              ],
+              [
+                "Right circumstance",
+                "Is the patient stable enough for me to do it?"
+              ],
+              [
+                "Right person",
+                "Have I been trained and checked off on it?"
+              ],
+              [
+                "Right direction and communication",
+                "Do I know exactly what to do and what to report?"
+              ],
+              [
+                "Right supervision",
+                "Do I know who to call if something changes?"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A task you should not accept",
+            task: "A busy nurse asks you to give a fictional patient, Mr. Okafor, his 10 AM pills while she handles an emergency.",
+            steps: [
+              {
+                move: "Recognize that giving medications is outside a PCT's scope in most settings.",
+                why: "Scope is set by state law, training and facility policy, not by how busy the floor is."
+              },
+              {
+                move: "Say so clearly and respectfully: \"I'm not allowed to give medications. Can I take his vitals or get the charge nurse?\"",
+                why: "Offering what you can do keeps care moving."
+              },
+              {
+                move: "Tell the charge nurse if the medication is time-sensitive.",
+                why: "Someone licensed needs to know it is waiting."
+              },
+              {
+                move: "Document only what you actually did.",
+                why: "You are accountable for your own tasks."
+              }
+            ],
+            result: "Mr. Okafor gets his medication from a licensed nurse, and you stayed within your scope.",
+            takeaway: "Saying no to a task outside your scope protects the patient and you."
+          }
+        ]
       },
     ],
     challenge: [
@@ -289,7 +353,7 @@ export const module1ExtraLessons: Lesson[] = [
     title: "Therapeutic Communication and Patient Behavior",
     description:
       "Listen and respond in ways that help, avoid the phrases that shut patients down, understand fear, grief and defense mechanisms, and calm an angry patient safely.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/t1C-e9J6AEE",
     objectives: [
       "Use active listening, open-ended questions, reflecting and teach-back",
@@ -395,6 +459,72 @@ export const module1ExtraLessons: Lesson[] = [
             optionRationales: ["Subjective.", "Correct.", "Subjective, even though it is a number the patient chose.", "Subjective."],
           },
         ],
+      },
+      {
+        heading: "Communicating when there is a barrier",
+        blocks: [
+          {
+            type: "table",
+            caption: "Adjusting how you communicate",
+            columns: [
+              "Barrier",
+              "Do",
+              "Avoid"
+            ],
+            rows: [
+              [
+                "Hearing loss",
+                "Face the person, speak clearly at a normal pace, and reduce background noise",
+                "Shouting, which distorts words"
+              ],
+              [
+                "Low vision",
+                "Say your name when you enter, and describe what you are doing",
+                "Moving the person's belongings without telling them"
+              ],
+              [
+                "Dementia or confusion",
+                "Use short sentences, one step at a time, and a calm tone",
+                "Arguing or correcting them over and over"
+              ],
+              [
+                "Trouble speaking (aphasia)",
+                "Ask yes-or-no questions, and give them time",
+                "Finishing their sentences for them"
+              ],
+              [
+                "A different language",
+                "Use a qualified medical interpreter",
+                "Relying on family members, especially children"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "\"I need to go home\"",
+            task: "A fictional patient with dementia, Mrs. Fischer, keeps trying to get out of bed, saying she has to go home and feed her children.",
+            steps: [
+              {
+                move: "Approach calmly from the front and use her name.",
+                why: "Startling a confused person increases fear."
+              },
+              {
+                move: "Respond to the feeling, not the facts: \"You're worried about your family.\"",
+                why: "Correcting her (\"Your children are grown\") often causes more distress."
+              },
+              {
+                move: "Redirect gently: offer a drink, a walk with assistance, or a familiar activity.",
+                why: "Redirection meets the need behind the words."
+              },
+              {
+                move: "Report the behavior and when it happened to the nurse, and document it.",
+                why: "Changes in behavior can signal pain, infection or another medical problem."
+              }
+            ],
+            result: "Mrs. Fischer is calmer and safe, and the nurse knows about the behavior.",
+            takeaway: "Meet the person where they are."
+          }
+        ]
       },
     ],
     challenge: [

@@ -286,7 +286,7 @@ export const module9Lessons: Lesson[] = [
     title: "Opening and Closing the Office, Supplies and Inventory",
     description:
       "Open the office safely, close it securely, and keep supplies stocked without running out or wasting money on expired items.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/PcPoO6L8LNc",
     objectives: [
       "Follow an opening checklist for the reception area, front desk and exam rooms",
@@ -389,6 +389,66 @@ export const module9Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "When to reorder: the reorder point",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Running out of a supply stops patient care, and over-ordering ties up money in items that expire on the shelf. A reorder point tells you exactly when to order: when stock falls to the amount you will use while waiting for the delivery, plus a cushion."
+          },
+          {
+            type: "table",
+            caption: "Reorder point",
+            columns: [
+              "Piece",
+              "Means"
+            ],
+            rows: [
+              [
+                "Daily use",
+                "How many you use on an average day"
+              ],
+              [
+                "Lead time",
+                "How many days an order takes to arrive"
+              ],
+              [
+                "Safety stock",
+                "A cushion for busy days and late deliveries"
+              ],
+              [
+                "Reorder point",
+                "Daily use × lead time + safety stock"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Exam gloves",
+            task: "The office uses about 2 boxes of medium gloves a day. The supplier takes 5 business days to deliver, and the office keeps 4 extra boxes as safety stock.",
+            steps: [
+              {
+                move: "Multiply daily use by lead time: 2 × 5 = 10 boxes.",
+                why: "That is what you will use while the order is on its way."
+              },
+              {
+                move: "Add the safety stock: 10 + 4 = 14 boxes.",
+                why: "The cushion covers a busy week or a late truck."
+              },
+              {
+                move: "Mark 14 boxes as the reorder point on the inventory sheet.",
+                why: "Anyone doing the count knows when to order, not just you."
+              },
+              {
+                move: "When new stock arrives, put it behind the older boxes.",
+                why: "First in, first out keeps older stock from expiring unused."
+              }
+            ],
+            result: "Gloves are reordered at 14 boxes, so the office never runs out and nothing expires on the shelf.",
+            takeaway: "Order before you need it, and use the oldest first."
+          }
+        ]
       },
     ],
     challenge: [

@@ -135,7 +135,7 @@ const m1: Lesson[] = [
     title: "Navigating the Institution",
     description:
       "Who to ask, what the offices do, and how to get a problem solved without being sent in a circle.",
-    duration: "18 min",
+    duration: "23 min",
     videoUrl: "https://www.youtube.com/embed/OdS8_9bARD4",
     objectives: [
       "Identify which office handles which kind of problem",
@@ -198,6 +198,70 @@ const m1: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Getting an answer from a college office",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "College offices handle hundreds of requests a week. A clear email or visit gets your problem solved faster, and it leaves a written record if something goes wrong later."
+          },
+          {
+            type: "table",
+            caption: "An email a busy office can act on",
+            columns: [
+              "Part",
+              "Example"
+            ],
+            rows: [
+              [
+                "A subject line that names the problem",
+                "Financial aid not applied: Fall registration hold"
+              ],
+              [
+                "Who you are",
+                "Your full name, student ID number and program"
+              ],
+              [
+                "What happened, briefly",
+                "\"My aid shows as awarded but has not paid my balance, so I have a hold.\""
+              ],
+              [
+                "What you already tried",
+                "\"I spoke with the Bursar's Office on Monday; they said to contact you.\""
+              ],
+              [
+                "What you are asking for",
+                "\"Can you tell me what is missing, and how to fix it before the registration deadline on the 15th?\""
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A registration hold",
+            task: "A fictional student, Keisha, cannot register because of a hold on her account.",
+            steps: [
+              {
+                move: "Find out what kind of hold it is in the student portal.",
+                why: "Holds come from different offices: a balance, a missing document or an advising requirement."
+              },
+              {
+                move: "Contact the office that placed the hold, not the registrar.",
+                why: "The registrar cannot remove another office's hold."
+              },
+              {
+                move: "Send a clear email with her ID number, and keep a copy.",
+                why: "A written request has a date on it."
+              },
+              {
+                move: "If there is no reply in two business days, call or visit, and bring the email.",
+                why: "Following up politely is expected, especially near a deadline."
+              }
+            ],
+            result: "The hold is cleared by the office that can clear it, before registration closes.",
+            takeaway: "Find the right office, put it in writing, and follow up."
+          }
+        ]
+      },
     ],
     challenge: [
       { type: "paragraph", text: "Find the real answers for the institution you are attending or applying to." },
@@ -221,7 +285,7 @@ const m2: Lesson[] = [
     title: "Managing Time and Workload",
     description:
       "Planning a term when you also work, and what to do when the plan stops working.",
-    duration: "20 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/8WogNQ9WkoQ",
     objectives: [
       "Build a realistic weekly schedule around fixed commitments",
@@ -294,6 +358,70 @@ const m2: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "A week that holds up",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Many colleges suggest about two hours of study outside class for each credit hour. A student taking 12 credits would plan for about 24 hours of study a week, on top of class time. If you also work, the only way that fits is on a written schedule."
+          },
+          {
+            type: "table",
+            caption: "Building a weekly schedule",
+            columns: [
+              "Step",
+              "Do this"
+            ],
+            rows: [
+              [
+                "1",
+                "Block the fixed hours first: classes, work shifts, commute and family duties"
+              ],
+              [
+                "2",
+                "Find study blocks of at least an hour, and put each one on the schedule with a course name"
+              ],
+              [
+                "3",
+                "Put the hardest course in your most alert hours"
+              ],
+              [
+                "4",
+                "Leave one open block as a buffer for the week that goes wrong"
+              ],
+              [
+                "5",
+                "Review it every Sunday and adjust"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Fitting school around a job",
+            task: "A fictional student, Marco, takes 9 credits (three classes) and works 30 hours a week.",
+            steps: [
+              {
+                move: "Estimate his study time: 9 credits × 2 hours = about 18 hours a week.",
+                why: "Knowing the number makes the problem concrete."
+              },
+              {
+                move: "Block his classes and shifts, then count the free hours that remain.",
+                why: "He finds 16 usable hours, which is not quite enough."
+              },
+              {
+                move: "Use short gaps for review: flashcards on the train, reading at lunch.",
+                why: "Small blocks add up and keep the material fresh."
+              },
+              {
+                move: "Decide what to do about the shortfall: ask about fewer work hours during finals, or take one fewer class next term.",
+                why: "Choosing on purpose beats discovering it in week 10."
+              }
+            ],
+            result: "A written week with study blocks for each class and an honest plan for the gap.",
+            takeaway: "Put study time on the schedule the way you put work shifts on it."
+          }
+        ]
       },
     ],
     challenge: [

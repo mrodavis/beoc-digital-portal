@@ -154,7 +154,7 @@ export const module5Lessons: Lesson[] = [
     title: "Assisting with Minor Procedures",
     description:
       "Support the provider during minor office procedures, maintaining sterile technique and anticipating what is needed next.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/mrZL8tJmZqU",
     objectives: [
       "Distinguish medical asepsis from surgical asepsis",
@@ -234,6 +234,66 @@ export const module5Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Before and after: setup, time-out and turnover",
+        blocks: [
+          {
+            type: "table",
+            caption: "Around the procedure",
+            columns: [
+              "Stage",
+              "Your tasks"
+            ],
+            rows: [
+              [
+                "Before",
+                "Confirm the signed consent form is in the chart, gather supplies, check expiration dates, and ask about allergies to latex, tape and local anesthetics"
+              ],
+              [
+                "Time-out",
+                "Everyone in the room confirms the right patient, the right procedure and the right site before it starts"
+              ],
+              [
+                "During",
+                "Keep the field sterile, anticipate instruments, and watch the patient for distress"
+              ],
+              [
+                "After",
+                "Discard sharps in the sharps container, label any specimen in front of the patient, give written care instructions the provider approved, and document"
+              ],
+              [
+                "Turnover",
+                "Remove used supplies, send reusable instruments for reprocessing, and disinfect surfaces before the next patient"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A time-out before a skin biopsy",
+            task: "The provider is about to remove a mole from a fictional patient, Ruth Adler. You call the time-out.",
+            steps: [
+              {
+                move: "Ask Ms. Adler to state her full name and date of birth, and compare them with the chart.",
+                why: "Two identifiers, from the patient, not read to her."
+              },
+              {
+                move: "Confirm the procedure and the site against the consent form, with the site marked where policy requires.",
+                why: "Wrong-site procedures happen when nobody checks the mark against the paperwork."
+              },
+              {
+                move: "Confirm allergies, especially to local anesthetic and latex.",
+                why: "A reaction is easier to prevent than to treat."
+              },
+              {
+                move: "Get a verbal agreement from everyone before the provider begins.",
+                why: "A time-out is only useful if anyone can stop the procedure when something does not match."
+              }
+            ],
+            result: "A procedure that starts only after the patient, procedure and site are confirmed by everyone in the room.",
+            takeaway: "Anyone in the room can stop a time-out. That is the point of it."
+          }
+        ]
       },
     ],
     challenge: [

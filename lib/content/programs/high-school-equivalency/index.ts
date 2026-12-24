@@ -473,7 +473,7 @@ const m3: Lesson[] = [
     title: "Science and Social Studies",
     description:
       "Both tests are mostly reading and data interpretation. Prepare for that rather than memorizing facts.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/6hXLzCd8GnA",
     objectives: [
       "Read a scientific passage and identify the claim and the evidence",
@@ -546,6 +546,88 @@ const m3: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Reading an experiment",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Many science questions describe an experiment and ask what it tested or what its results show. You do not need to know the topic. You need to find the parts of the experiment."
+          },
+          {
+            type: "table",
+            caption: "The parts of an experiment",
+            columns: [
+              "Part",
+              "Means",
+              "Ask yourself"
+            ],
+            rows: [
+              [
+                "Hypothesis",
+                "The prediction being tested",
+                "What did the scientist expect to happen?"
+              ],
+              [
+                "Independent variable",
+                "What the scientist changed on purpose",
+                "What was different between the groups?"
+              ],
+              [
+                "Dependent variable",
+                "What was measured",
+                "What was the result they recorded?"
+              ],
+              [
+                "Control group",
+                "The group that did not get the change",
+                "What are the results compared against?"
+              ],
+              [
+                "Constants",
+                "Everything kept the same",
+                "What was kept equal so the test is fair?"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Plants and light",
+            task: "A student puts 10 bean plants in sunlight and 10 in a dark closet. All get the same water and soil. After two weeks, she measures how tall each plant is.",
+            steps: [
+              {
+                move: "Find the change: the amount of light.",
+                why: "That is the independent variable."
+              },
+              {
+                move: "Find the measurement: the height of the plants.",
+                why: "That is the dependent variable."
+              },
+              {
+                move: "Find what stayed the same: water and soil.",
+                why: "These are constants, so light is the only difference."
+              },
+              {
+                move: "Ask what a fair conclusion is: light affected the height of these plants.",
+                why: "Avoid answers that go beyond the data, such as claims about all plants everywhere."
+              }
+            ],
+            result: "Independent variable: light. Dependent variable: height. Constants: water and soil.",
+            takeaway: "Find what changed, what was measured, and what stayed the same."
+          },
+          {
+            type: "knowledge-check",
+            question: "In the bean plant experiment, which group is the control group?",
+            options: [
+              "The plants in sunlight, the normal growing condition",
+              "The plants in the dark closet",
+              "Both groups",
+              "Neither group"
+            ],
+            correctIndex: 0,
+            explanation: "The plants in normal conditions are the comparison group; the dark closet is the change being tested."
+          }
+        ]
       },
     ],
     challenge: [

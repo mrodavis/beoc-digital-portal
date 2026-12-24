@@ -15,7 +15,7 @@ export const m2: Lesson[] = [
     title: "Housekeeping and Room Status",
     description:
       "Read room status codes, keep housekeeping and the front desk in step, and know what a room must pass before it is sold.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/TR4TwMUwKvI",
     objectives: [
       "Read common room status codes",
@@ -107,6 +107,70 @@ export const m2: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Planning the day's cleaning",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Each morning, the housekeeping manager plans how many room attendants are needed. The plan starts from the number of rooms to clean and the property's standard for how many rooms one attendant cleans in a shift."
+          },
+          {
+            type: "worked-example",
+            title: "Staffing for a busy day",
+            task: "The fictional Harborview Inn has 120 rooms. Today there are 38 departures and 57 stayovers. The property's standard is 15 rooms per attendant per shift.",
+            steps: [
+              {
+                move: "Add the rooms to clean: 38 departures + 57 stayovers = 95 rooms.",
+                why: "Both need cleaning, though departures take longer."
+              },
+              {
+                move: "Divide by the standard: 95 ÷ 15 = 6.33.",
+                why: "A partial attendant is still a person you need."
+              },
+              {
+                move: "Round up to 7 attendants.",
+                why: "Rounding down would leave rooms unready at check-in time."
+              },
+              {
+                move: "Assign departures first, grouped by floor, and tell the front desk which rooms will be ready first.",
+                why: "Grouping saves walking time, and the desk can match early arrivals to ready rooms."
+              }
+            ],
+            result: "Seven attendants scheduled, and the front desk knows which rooms come first.",
+            takeaway: "Rooms to clean ÷ the standard, then round up."
+          },
+          {
+            type: "table",
+            caption: "A room attendant's cleaning order",
+            columns: [
+              "Step",
+              "Why"
+            ],
+            rows: [
+              [
+                "Knock, announce, and check the room status",
+                "Respect guest privacy and avoid walking in on a guest"
+              ],
+              [
+                "Strip the bed and remove trash and used linens",
+                "Clears the way for clean work"
+              ],
+              [
+                "Clean from top to bottom, and dry to wet areas last",
+                "Dust falls down, and the bathroom is cleaned last so you do not spread germs"
+              ],
+              [
+                "Make the bed and restock supplies",
+                "The guest's first impression"
+              ],
+              [
+                "Do a final check and update the room status",
+                "The front desk can sell the room as soon as you report it ready"
+              ]
+            ]
+          }
+        ]
+      },
     ],
     challenge: [
       {
@@ -122,7 +186,7 @@ export const m2: Lesson[] = [
     title: "Food and Beverage Service",
     description:
       "Serve guests in the right order, handle allergies with care, upsell without pushing, and read food cost and check average.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/zW50c0kK5Rw",
     objectives: [
       "Describe the steps of table service",
@@ -219,6 +283,66 @@ export const m2: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Serving alcohol responsibly",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Servers who pour alcohol have legal responsibilities. In New York, it is illegal to sell alcohol to anyone under 21 or to anyone who is visibly intoxicated, and a business can be held responsible when a person it served unlawfully goes on to injure someone. Many employers require responsible-service training."
+          },
+          {
+            type: "table",
+            caption: "Signs of intoxication to watch for",
+            columns: [
+              "Sign",
+              "Examples"
+            ],
+            rows: [
+              [
+                "Speech",
+                "Slurred, very loud, or repeating themselves"
+              ],
+              [
+                "Movement",
+                "Stumbling, swaying or spilling drinks"
+              ],
+              [
+                "Behavior",
+                "Arguing, rudeness or sudden mood changes"
+              ],
+              [
+                "Judgment",
+                "Ordering doubles quickly, or encouraging others to drink fast"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Cutting off a guest",
+            task: "A fictional guest at the hotel bar is slurring his words and asks for another drink.",
+            steps: [
+              {
+                move: "Tell your manager or a coworker before you speak to him.",
+                why: "Backup helps if the conversation goes badly, and the manager should know."
+              },
+              {
+                move: "Speak privately and calmly: \"I can't serve you another drink tonight, but I'd be happy to get you water or something to eat.\"",
+                why: "A calm, private message avoids embarrassing him in front of others."
+              },
+              {
+                move: "Do not argue or debate how much he has had.",
+                why: "The decision is made; arguing invites escalation."
+              },
+              {
+                move: "Offer to call a taxi or rideshare, and note the incident per policy.",
+                why: "Making sure he gets home safely is part of the responsibility."
+              }
+            ],
+            result: "The guest is refused politely, offered a safe way home, and the incident is recorded.",
+            takeaway: "Refuse the drink, not the guest."
+          }
+        ]
+      },
     ],
     challenge: [
       {
@@ -236,7 +360,7 @@ export const m3: Lesson[] = [
     title: "Group Sales, Room Blocks and Events",
     description:
       "Read a room block, a cutoff date and an attrition clause, and use a banquet event order to run an event.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/f28Jwu7qcCA",
     objectives: [
       "Explain a room block, pickup and a cutoff date",
@@ -278,6 +402,70 @@ export const m3: Lesson[] = [
             takeaway: "Explain attrition with the numbers in front of the planner. Clear math keeps the relationship.",
           },
         ],
+      },
+      {
+        heading: "Reading the pickup report",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "After a group signs a contract, the hotel tracks how many rooms the group's members actually book. This is called pickup. A pickup report compares the booked rooms with the block, so the sales team can act before the cutoff date."
+          },
+          {
+            type: "table",
+            caption: "Pickup terms",
+            columns: [
+              "Term",
+              "Means"
+            ],
+            rows: [
+              [
+                "Block",
+                "The rooms held for the group, often counted in room nights"
+              ],
+              [
+                "Pickup",
+                "The rooms group members have actually reserved"
+              ],
+              [
+                "Pickup percentage",
+                "Pickup ÷ block × 100"
+              ],
+              [
+                "Cutoff date",
+                "After this date, unbooked rooms go back to general sale"
+              ],
+              [
+                "Attrition",
+                "The shortfall the group may have to pay for, under the contract"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Four weeks before the cutoff",
+            task: "A group's block is 80 room nights. Four weeks before the cutoff, 50 room nights have been picked up.",
+            steps: [
+              {
+                move: "Calculate pickup: 50 ÷ 80 = 62.5%.",
+                why: "The number tells you whether to worry."
+              },
+              {
+                move: "Compare with past groups of the same type at the same point.",
+                why: "Some groups always book late; others do not."
+              },
+              {
+                move: "Contact the group's planner, share the numbers, and offer to send a reminder to their members.",
+                why: "The planner wants to avoid an attrition charge as much as the hotel wants the rooms filled."
+              },
+              {
+                move: "Track it weekly until the cutoff.",
+                why: "Steady follow-up keeps surprises small."
+              }
+            ],
+            result: "The planner knows the pickup is behind, and both sides have a plan before the cutoff.",
+            takeaway: "Watch pickup against the block, and act before the cutoff."
+          }
+        ]
       },
       {
         heading: "The banquet event order",

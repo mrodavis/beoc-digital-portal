@@ -139,7 +139,7 @@ export const module3Lessons: Lesson[] = [
     title: "Patient Intake and Medical History",
     description:
       "Gather an accurate history, use open and closed questions well, and document what the patient actually said.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/nOiFO6j5LrU",
     objectives: [
       "Conduct a structured intake interview",
@@ -237,6 +237,95 @@ export const module3Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Asking about a symptom: OLDCARTS",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "When a patient comes in with a symptom, providers want the same details every time. The OLDCARTS mnemonic is a checklist for asking about them in order, so nothing is missed and the patient's own words are recorded."
+          },
+          {
+            type: "table",
+            caption: "OLDCARTS",
+            columns: [
+              "Letter",
+              "Ask about",
+              "Sample question"
+            ],
+            rows: [
+              [
+                "O",
+                "Onset",
+                "\"When did it start?\""
+              ],
+              [
+                "L",
+                "Location",
+                "\"Where do you feel it? Can you point to it?\""
+              ],
+              [
+                "D",
+                "Duration",
+                "\"How long does it last when it comes?\""
+              ],
+              [
+                "C",
+                "Character",
+                "\"What does it feel like?\""
+              ],
+              [
+                "A",
+                "Aggravating or alleviating factors",
+                "\"What makes it better or worse?\""
+              ],
+              [
+                "R",
+                "Radiation",
+                "\"Does it spread anywhere?\""
+              ],
+              [
+                "T",
+                "Timing",
+                "\"Is it constant, or does it come and go?\""
+              ],
+              [
+                "S",
+                "Severity",
+                "\"On a scale of 0 to 10, how bad is it?\""
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Rooming a patient with a headache",
+            task: "A fictional patient, Andre Wilson, says, \"I've had a bad headache for three days.\"",
+            steps: [
+              {
+                move: "Record the chief complaint in his words: \"I've had a bad headache for three days.\"",
+                why: "His words are data. Your summary of them is not."
+              },
+              {
+                move: "Work through OLDCARTS with open questions, then use closed questions to fill gaps.",
+                why: "Open questions get the story; closed questions confirm details."
+              },
+              {
+                move: "Ask about medications he took for it, and whether they helped.",
+                why: "Over-the-counter drugs count, and they belong on the medication list."
+              },
+              {
+                move: "Confirm allergies with the reaction for each one.",
+                why: "The provider may prescribe today, and needs to know what the reaction was."
+              },
+              {
+                move: "If he mentions anything your office protocol lists as urgent, such as the worst headache of his life, tell the provider right away.",
+                why: "Some answers cannot wait for the provider to read the note."
+              }
+            ],
+            result: "A complete, quoted history that the provider can act on.",
+            takeaway: "Ask the same questions in the same order, and record the answers in the patient's words."
+          }
+        ]
       },
     ],
     challenge: [

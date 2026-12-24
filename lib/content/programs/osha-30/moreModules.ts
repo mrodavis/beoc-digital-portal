@@ -148,7 +148,7 @@ export const m3: Lesson[] = [
     title: "Stairways and Ladders",
     description:
       "Choose the right ladder, set it up at the right angle and height, climb it safely, and know when a stairway is required.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/PR6eg_yb1uE",
     objectives: [
       "Inspect a ladder before use",
@@ -194,6 +194,96 @@ export const m3: Lesson[] = [
             takeaway: "The right ladder, set up the right way, every time, even for one minute.",
           },
         ],
+      },
+      {
+        heading: "Inspecting a ladder and using a stepladder",
+        blocks: [
+          {
+            type: "table",
+            caption: "Check before every use",
+            columns: [
+              "Look at",
+              "Take it out of service if"
+            ],
+            rows: [
+              [
+                "Rails and rungs",
+                "Cracked, bent, split or missing"
+              ],
+              [
+                "Feet",
+                "Worn, missing or loose"
+              ],
+              [
+                "Locks and spreaders",
+                "Do not lock or are bent"
+              ],
+              [
+                "Rungs and steps",
+                "Oily, muddy or slippery"
+              ],
+              [
+                "Labels",
+                "Missing, so you cannot check the load rating"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "A damaged ladder must be marked as defective or tagged \"Do Not Use\" and removed from service until it is repaired. Never leave it where someone else might grab it."
+          },
+          {
+            type: "table",
+            caption: "Stepladder rules",
+            columns: [
+              "Rule",
+              "Why"
+            ],
+            rows: [
+              [
+                "Open it fully and lock the spreaders",
+                "A partly opened stepladder can fold under you"
+              ],
+              [
+                "Do not stand on the top cap or the step below it, if the label says not to",
+                "Those positions are unstable"
+              ],
+              [
+                "Do not use it folded as a straight ladder",
+                "It is not designed to lean against a wall"
+              ],
+              [
+                "Keep your body between the side rails",
+                "Leaning out shifts your weight and tips the ladder"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A cracked rung",
+            task: "On your morning check, you find a cracked rung on an extension ladder the crew uses every day.",
+            steps: [
+              {
+                move: "Do not use it, even for a quick job.",
+                why: "A cracked rung can fail without warning under load."
+              },
+              {
+                move: "Tag it \"Do Not Use\" and move it away from the work area.",
+                why: "Tagging stops a coworker from grabbing it."
+              },
+              {
+                move: "Tell your supervisor.",
+                why: "The supervisor arranges a repair or replacement and a substitute ladder."
+              },
+              {
+                move: "Use a ladder that passes inspection for the job.",
+                why: "The work gets done without the risk."
+              }
+            ],
+            result: "The damaged ladder is out of service, and nobody climbs it.",
+            takeaway: "Inspect every time, and tag what fails."
+          }
+        ]
       },
       {
         heading: "Check yourself",
@@ -254,7 +344,7 @@ export const m4: Lesson[] = [
     title: "Managing Safety and Health on the Job",
     description:
       "How good sites prevent injuries: a safety and health program, job hazard analysis, near-miss reporting, competent persons, and the toolbox talk.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/TOVZMUk8ojc",
     objectives: [
       "Name the core elements of a safety and health program",
@@ -341,6 +431,70 @@ export const m4: Lesson[] = [
             optionRationales: ["Experience alone is not enough.", "Correct.", "A card does not make someone competent.", "A foreman may or may not be designated."],
           },
         ],
+      },
+      {
+        heading: "A job hazard analysis, step by step",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A job hazard analysis (JHA) breaks a task into steps, names the hazards in each step, and picks controls. Controls are chosen from the hierarchy of controls, starting with the most effective."
+          },
+          {
+            type: "table",
+            caption: "The hierarchy of controls, most to least effective",
+            columns: [
+              "Control",
+              "Example"
+            ],
+            rows: [
+              [
+                "Elimination",
+                "Prefabricate a part so nobody cuts it on a roof"
+              ],
+              [
+                "Substitution",
+                "Use a less toxic product"
+              ],
+              [
+                "Engineering controls",
+                "Guardrails, ventilation, or a saw with dust collection"
+              ],
+              [
+                "Administrative controls",
+                "Training, job rotation, and warning signs"
+              ],
+              [
+                "PPE",
+                "Hard hats, gloves, eye protection and respirators"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Cutting an opening in a floor deck",
+            task: "Your crew must cut an opening for a stairway in a second-floor deck.",
+            steps: [
+              {
+                move: "List the steps: mark the opening, cut it, remove the cut piece, protect the hole.",
+                why: "Hazards hide in the steps, so name each one."
+              },
+              {
+                move: "Name the hazards: a fall through the opening, saw kickback, dust and noise.",
+                why: "Each step can have more than one hazard."
+              },
+              {
+                move: "Choose controls from the top of the hierarchy: guardrails around the opening (engineering) before relying on PPE.",
+                why: "A guardrail protects everyone, every minute; PPE only protects the person wearing it correctly."
+              },
+              {
+                move: "Add administrative controls and PPE: a toolbox talk on the plan, eye and hearing protection, and a cover for the hole that is secured and labeled.",
+                why: "Layers of controls catch what one layer misses."
+              }
+            ],
+            result: "A written plan where the biggest hazard, the fall, is controlled by a guardrail, not by luck.",
+            takeaway: "Start at the top of the hierarchy and work down."
+          }
+        ]
       },
     ],
     challenge: [

@@ -17,7 +17,7 @@ const m1: Lesson[] = [
     title: "The Technician Role and Scope",
     description:
       "What technicians do, what only a pharmacist may do, and why the boundary is drawn where it is.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/u-dlsiljQrk",
     objectives: [
       "Describe the duties of a pharmacy technician",
@@ -87,6 +87,74 @@ const m1: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Prescription intake: what a technician checks",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Intake is where most problems are caught cheaply. Before a prescription moves on to be filled, a technician checks that it is complete. A technician does not guess at missing information or interpret unclear orders. Anything missing or questionable goes to the pharmacist."
+          },
+          {
+            type: "table",
+            caption: "Elements of a complete prescription",
+            columns: [
+              "Element",
+              "Check"
+            ],
+            rows: [
+              [
+                "Patient",
+                "Full name and date of birth, matched to the profile"
+              ],
+              [
+                "Drug, strength and dosage form",
+                "All three present, such as lisinopril 10 mg tablets"
+              ],
+              [
+                "Directions (sig)",
+                "Clear dose, route and frequency"
+              ],
+              [
+                "Quantity and refills",
+                "Stated, and allowed for the drug's schedule"
+              ],
+              [
+                "Prescriber",
+                "Name, contact information and signature; DEA number for controlled substances"
+              ],
+              [
+                "Date written",
+                "Present, and still within the time the prescription is valid"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A prescription with no strength",
+            task: "A paper prescription for a fictional patient, Linda Park, reads \"metformin, 1 tablet twice daily, #60.\" No strength is written.",
+            steps: [
+              {
+                move: "Do not fill it with the strength she had last time.",
+                why: "Choosing the strength is a clinical decision, and the dose may have changed."
+              },
+              {
+                move: "Flag it for the pharmacist.",
+                why: "The pharmacist decides how to resolve a missing or unclear element."
+              },
+              {
+                move: "If asked, help by pulling the patient's history and the prescriber's contact information.",
+                why: "Technicians support the call; the pharmacist handles the clinical conversation."
+              },
+              {
+                move: "Record the clarification as pharmacy policy requires.",
+                why: "The record shows where the strength came from."
+              }
+            ],
+            result: "The strength is confirmed with the prescriber before anything is filled.",
+            takeaway: "If it is not written, do not assume it."
+          }
+        ]
       },
     ],
     challenge: [
@@ -232,7 +300,7 @@ const m2: Lesson[] = [
     title: "Pharmacy Calculations",
     description:
       "Days supply, concentrations, and dosing — the arithmetic that must be right every time.",
-    duration: "26 min",
+    duration: "31 min",
     videoUrl: "https://www.youtube.com/embed/48Ukdt0cAYU",
     objectives: [
       "Calculate days supply for solid and liquid dosage forms",
@@ -312,6 +380,74 @@ const m2: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "Conversions and weight-based doses",
+        blocks: [
+          {
+            type: "table",
+            caption: "Conversions to know cold",
+            columns: [
+              "From",
+              "To"
+            ],
+            rows: [
+              [
+                "1 kilogram (kg)",
+                "2.2 pounds (lb)"
+              ],
+              [
+                "1 gram (g)",
+                "1,000 milligrams (mg)"
+              ],
+              [
+                "1 milligram (mg)",
+                "1,000 micrograms (mcg)"
+              ],
+              [
+                "1 teaspoon (tsp)",
+                "5 milliliters (mL)"
+              ],
+              [
+                "1 tablespoon (tbsp)",
+                "15 mL"
+              ],
+              [
+                "1 fluid ounce (fl oz)",
+                "About 30 mL"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A dose by weight",
+            task: "A prescriber orders an antibiotic at 10 mg/kg per dose for a fictional child who weighs 44 lb. The suspension is 100 mg/5 mL. How many mL is one dose?",
+            steps: [
+              {
+                move: "Convert pounds to kilograms: 44 ÷ 2.2 = 20 kg.",
+                why: "Weight-based doses use kilograms."
+              },
+              {
+                move: "Multiply by the dose: 20 kg × 10 mg/kg = 200 mg.",
+                why: "This is the dose in milligrams."
+              },
+              {
+                move: "Convert to volume: 200 mg ÷ 100 mg × 5 mL = 10 mL.",
+                why: "The concentration tells you how many mg are in each 5 mL."
+              },
+              {
+                move: "Check that the answer makes sense, and have the pharmacist verify it.",
+                why: "A misplaced decimal in a child's dose can cause serious harm."
+              }
+            ],
+            result: "One dose is 10 mL, confirmed by the pharmacist.",
+            takeaway: "Convert to kilograms first, then milligrams, then milliliters."
+          },
+          {
+            type: "tip",
+            text: "Write every unit at every step. If the units do not cancel to the unit you want, the setup is wrong."
+          }
+        ]
+      },
     ],
     challenge: [
       { type: "paragraph", text: "Show every step. Calculation errors hide in skipped steps." },
@@ -332,7 +468,7 @@ const m2: Lesson[] = [
     title: "Medication Safety and Look-Alike Names",
     description:
       "The name pairs that cause dispensing errors, and the checks that catch them.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/BPkwZMDaGPw",
     objectives: [
       "Recognize look-alike and sound-alike drug name pairs",
@@ -409,6 +545,76 @@ const m2: Lesson[] = [
           },
         ],
       },
+      {
+        heading: "When an error happens: report it, learn from it",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Errors and near misses happen in every pharmacy. Safe pharmacies treat each one as information about the process, not as a reason to hide it. This is called a just culture: people are expected to report, and the focus is on fixing the system."
+          },
+          {
+            type: "table",
+            caption: "Error types and the check that catches them",
+            columns: [
+              "Error",
+              "Example",
+              "Caught by"
+            ],
+            rows: [
+              [
+                "Wrong drug",
+                "Hydroxyzine filled for hydralazine",
+                "Scanning the product barcode against the prescription"
+              ],
+              [
+                "Wrong strength",
+                "25 mg tablets filled for 50 mg",
+                "Comparing strength on the label, the bottle and the prescription"
+              ],
+              [
+                "Wrong patient",
+                "Two patients with the same last name",
+                "Two identifiers at pickup"
+              ],
+              [
+                "Wrong directions",
+                "Daily typed instead of weekly",
+                "Pharmacist review of the sig against the prescription"
+              ],
+              [
+                "Wrong quantity",
+                "30 counted instead of 90",
+                "Counting twice, or a counting machine"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A near miss at product verification",
+            task: "You pull a bottle of a fictional patient's medication and the barcode scan fails: you grabbed the 50 mg bottle instead of the 25 mg, which sit side by side.",
+            steps: [
+              {
+                move: "Put back the wrong bottle and pull the right one.",
+                why: "The scan worked as designed and stopped the error."
+              },
+              {
+                move: "Tell the pharmacist and report the near miss as your pharmacy requires.",
+                why: "Near misses show where the next real error will happen."
+              },
+              {
+                move: "Suggest a fix, such as separating the two strengths on the shelf or adding a shelf alert.",
+                why: "Changing the shelf protects the next person who reaches for it."
+              },
+              {
+                move: "Do not skip the scan to save time.",
+                why: "Most selection errors happen when a check is skipped."
+              }
+            ],
+            result: "No error reached the patient, and the shelf is changed so it is less likely to happen again.",
+            takeaway: "Report near misses. They are free lessons."
+          }
+        ]
+      },
     ],
     challenge: [
       { type: "paragraph", text: "Learn the pairs cold. This is the part of the job where errors reach patients." },
@@ -432,7 +638,7 @@ const m3: Lesson[] = [
     title: "Insurance, Inventory, and Pharmacy Law",
     description:
       "Processing claims, managing controlled substances, and the regulations that govern both.",
-    duration: "24 min",
+    duration: "29 min",
     videoUrl: "https://www.youtube.com/embed/rsaiCEOl-QA",
     objectives: [
       "Process a claim and interpret a common rejection",
@@ -506,6 +712,71 @@ const m3: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Prior authorizations and controlled substance rules",
+        blocks: [
+          {
+            type: "worked-example",
+            title: "A \"prior authorization required\" rejection",
+            task: "A fictional patient's insurance rejects a new prescription with \"prior authorization required.\"",
+            steps: [
+              {
+                move: "Tell the patient what the rejection means and that the pharmacy will contact the prescriber.",
+                why: "Patients often think the pharmacy is refusing the medication."
+              },
+              {
+                move: "Send the prior authorization request to the prescriber's office, as your pharmacy's process requires.",
+                why: "The prescriber submits the clinical information the plan wants."
+              },
+              {
+                move: "Ask the pharmacist whether the plan covers an alternative, and offer the cash price.",
+                why: "The patient may not be able to wait days for the approval."
+              },
+              {
+                move: "Note the rejection and the follow-up date on the profile.",
+                why: "Someone needs to check back when the approval should arrive."
+              }
+            ],
+            result: "The patient knows what happens next, and the request is moving.",
+            takeaway: "Explain the rejection, start the request, and offer options."
+          },
+          {
+            type: "table",
+            caption: "Controlled substance rules technicians see",
+            columns: [
+              "Rule",
+              "Detail"
+            ],
+            rows: [
+              [
+                "Ordering Schedule II",
+                "DEA Form 222, or its electronic version (CSOS)"
+              ],
+              [
+                "Refills, Schedule II",
+                "None; a new prescription is needed"
+              ],
+              [
+                "Refills, Schedules III and IV",
+                "Up to 5 refills within 6 months of the date written"
+              ],
+              [
+                "Inventory",
+                "A complete count of controlled substances at least every two years (biennial), plus any state requirements"
+              ],
+              [
+                "Theft or significant loss",
+                "Reported to the DEA on Form 106, and to the pharmacist immediately"
+              ]
+            ]
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "State law can be stricter than federal law, and when it is, the stricter rule applies. Learn New York's rules along with the federal ones."
+          }
+        ]
       },
     ],
     challenge: [
