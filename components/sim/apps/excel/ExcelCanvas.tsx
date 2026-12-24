@@ -1049,14 +1049,14 @@ export function ExcelCanvas({ doc: rawDoc, ui, onSelect, onCommit, onContextMenu
         fmt.decimals = virtual.fmt.decimals;
         delete (fmt as XCellFormat).custom;
       }
-      let value: Val = virtual ? virtual.v : spill.out[ref] !== undefined ? spill.out[ref] : cell ? (cell.f ? (spill.blocked.has(ref) ? "#SPILL!" : evaluateCell(doc, sheet, ref)) : cell.v ?? null) : null;
+      const value: Val = virtual ? virtual.v : spill.out[ref] !== undefined ? spill.out[ref] : cell ? (cell.f ? (spill.blocked.has(ref) ? "#SPILL!" : evaluateCell(doc, sheet, ref)) : cell.v ?? null) : null;
       const geo = typeof value === "string" && isLinkedGeography(doc, sheet, ref);
       // Center Across Selection: the text in the first cell is centered over the whole range.
       const cas = typeof value === "string" || typeof value === "number" ? casRanges.find((rc) => r >= rc.r1 && r <= rc.r2 && c >= rc.c1 && c <= rc.c2) : undefined;
       const pivotFilterField = sheet.pivot && virtual && c === parseRef(sheet.pivot.at ?? "A3")!.c + 1 && sheet.pivot.filters.includes(String(pivotCells[refOf(c - 1, r)]?.v ?? "")) ? String(pivotCells[refOf(c - 1, r)]?.v) : null;
       // Show Formulas: formulas as typed (left-aligned), and numbers as stored, without their number format.
       const showF = Boolean(sheet.showFormulas && cell?.f && !formulaHidden(ref));
-      let text = showF ? cell!.f! : sheet.showFormulas && typeof value === "number" && !cell?.f ? formatValue(value, undefined) : formatValue(value as Val, fmt);
+      const text = showF ? cell!.f! : sheet.showFormulas && typeof value === "number" && !cell?.f ? formatValue(value, undefined) : formatValue(value as Val, fmt);
       const isNum = typeof value === "number";
       const isErr = typeof value === "string" && value.startsWith("#");
       // Header/banding for tables

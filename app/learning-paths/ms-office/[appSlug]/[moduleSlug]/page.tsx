@@ -13,9 +13,9 @@ export default async function ModulePage({
 
   if (!modules) return notFound();
 
-  const module = modules.find((m) => m.moduleSlug === moduleSlug);
+  const currentModule = modules.find((m) => m.moduleSlug === moduleSlug);
 
-  if (!module) return notFound();
+  if (!currentModule) return notFound();
 
   const currentIndex = modules.findIndex((m) => m.moduleSlug === moduleSlug);
 
@@ -27,13 +27,13 @@ export default async function ModulePage({
       courseId={`ms-office/${appSlug}`}
       courseSlug={appSlug}
       courseTitle={officeAppTitles[appSlug] ?? appSlug}
-      moduleNumber={module.moduleNumber}
-      title={module.title}
-      emoji={module.emoji}
-      description={module.description}
-      lessons={module.lessons}
-      level={module.level}
-      estimatedMinutes={module.estimatedMinutes}
+      moduleNumber={currentModule.moduleNumber}
+      title={currentModule.title}
+      emoji={currentModule.emoji}
+      description={currentModule.description}
+      lessons={currentModule.lessons}
+      level={currentModule.level}
+      estimatedMinutes={currentModule.estimatedMinutes}
       nextModuleHref={
         nextModule
           ? `/learning-paths/ms-office/${appSlug}/${nextModule.moduleSlug}`

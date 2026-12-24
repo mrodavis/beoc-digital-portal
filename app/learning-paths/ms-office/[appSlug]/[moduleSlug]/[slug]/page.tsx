@@ -13,37 +13,37 @@ export default async function LessonPage({
 
   if (!modules) return notFound();
 
-  const module = modules.find((m) => m.moduleSlug === moduleSlug);
+  const currentModule = modules.find((m) => m.moduleSlug === moduleSlug);
 
-  if (!module) return notFound();
+  if (!currentModule) return notFound();
 
-  const lessonIndex = module.lessons.findIndex((l) => l.slug === slug);
+  const lessonIndex = currentModule.lessons.findIndex((l) => l.slug === slug);
 
   if (lessonIndex === -1) return notFound();
 
-  const lesson = module.lessons[lessonIndex];
+  const lesson = currentModule.lessons[lessonIndex];
 
   const prevLesson =
-    lessonIndex > 0 ? module.lessons[lessonIndex - 1] : undefined;
+    lessonIndex > 0 ? currentModule.lessons[lessonIndex - 1] : undefined;
 
   const nextLesson =
-    lessonIndex < module.lessons.length - 1
-      ? module.lessons[lessonIndex + 1]
+    lessonIndex < currentModule.lessons.length - 1
+      ? currentModule.lessons[lessonIndex + 1]
       : undefined;
 
   const moduleIndex = modules.findIndex((m) => m.moduleSlug === moduleSlug);
   const nextModule =
-    lessonIndex === module.lessons.length - 1 && moduleIndex < modules.length - 1
+    lessonIndex === currentModule.lessons.length - 1 && moduleIndex < modules.length - 1
       ? modules[moduleIndex + 1]
       : undefined;
 
   return (
     <ModuleTemplate
       appSlug={appSlug}
-      moduleSlug={module.moduleSlug}
+      moduleSlug={currentModule.moduleSlug}
       lessonSlug={lesson.slug}
       courseId={`ms-office/${appSlug}`}
-      lessonId={`${module.moduleSlug}::${lesson.slug}`}
+      lessonId={`${currentModule.moduleSlug}::${lesson.slug}`}
       title={lesson.title}
       objectives={lesson.objectives}
       duration={lesson.duration}
@@ -58,8 +58,8 @@ export default async function LessonPage({
       nextLesson={nextLesson}
       nextModuleHref={nextModule ? `/learning-paths/ms-office/${appSlug}/${nextModule.moduleSlug}` : undefined}
       nextModuleLabel={nextModule ? `Module ${nextModule.moduleNumber}: ${nextModule.title}` : undefined}
-      backHref={`/learning-paths/ms-office/${appSlug}/${module.moduleSlug}`}
-      backLabel={`Module ${module.moduleNumber}`}
+      backHref={`/learning-paths/ms-office/${appSlug}/${currentModule.moduleSlug}`}
+      backLabel={`Module ${currentModule.moduleNumber}`}
     />
   );
 }

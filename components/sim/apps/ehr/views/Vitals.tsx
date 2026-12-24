@@ -59,7 +59,7 @@ export function VitalsTab({ p }: { p: EhrPatient }) {
               <span className="font-semibold">Out of range:</span> {preview.join(" · ")}. File the values, then report them.
             </div>
           )}
-          <p className="mt-1.5 text-[10.5px] text-slate-500">Type each value and press Enter. Training flag ranges for adults; your facility's policy decides when to report.</p>
+          <p className="mt-1.5 text-[10.5px] text-slate-500">Type each value and press Enter. Training flag ranges for adults; your facility&apos;s policy decides when to report.</p>
         </Panel>
 
         <Panel title="Flowsheet" bodyClass="p-0">

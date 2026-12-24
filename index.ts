@@ -27,7 +27,7 @@ export interface SectionHeaderProps {
   description?: string;
 }
 
-export interface ModuleTemplateProps extends ModuleContent {}
+export type ModuleTemplateProps = ModuleContent;
 
 // Future types for database integration
 

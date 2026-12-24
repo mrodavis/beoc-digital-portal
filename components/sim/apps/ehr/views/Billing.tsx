@@ -437,7 +437,7 @@ function Era() {
             })}
           </Table>
           <p className="border-t border-slate-200 px-2.5 py-1.5 text-[11px] text-slate-500">
-            Post three things for each line: the payment, the contractual adjustment (billed minus allowed, never billed to the patient), and the patient's share. Reason codes: CO-45 contractual; PR-1 deductible, PR-2 coinsurance, PR-3 copay.
+            Post three things for each line: the payment, the contractual adjustment (billed minus allowed, never billed to the patient), and the patient&apos;s share. Reason codes: CO-45 contractual; PR-1 deductible, PR-2 coinsurance, PR-3 copay.
           </p>
         </Panel>
       ))}

@@ -1130,7 +1130,7 @@ function ConfidentialDialog({ current, onClose, onSave }: { current?: string; on
   const [code, setCode] = useState(current?.split(";")[1]?.trim() || "No SMS passcode");
   return (
     <Modal title="Confidential mode" onClose={onClose} width={480} footer={<><Btn kind="text" onClick={onClose}>Cancel</Btn><Btn onClick={() => onSave(`${exp}; ${code}`)}>Save</Btn></>}>
-      <p className="mb-4 text-[13px] leading-5 text-[#444746]">Recipients won't have the option to forward, copy, print, or download this email.</p>
+      <p className="mb-4 text-[13px] leading-5 text-[#444746]">Recipients won&apos;t have the option to forward, copy, print, or download this email.</p>
       <div className="mb-1 text-[13px] font-medium">SET EXPIRATION</div>
       <Select label="Set expiration" hideLabel value={exp} options={EXPIRES} onChange={setExp} className="mb-4" />
       <div className="mb-1 text-[13px] font-medium">REQUIRE PASSCODE</div>
@@ -1165,7 +1165,7 @@ function AccessDialog({ files, onClose, onSend }: { files: string[]; onClose: ()
   );
   return (
     <Modal title="Change sharing settings before sending?" onClose={onClose} width={520} footer={<><Btn kind="text" onClick={onClose}>Cancel</Btn><Btn onClick={() => onSend(who === "link" ? `Anyone with the link, ${role}` : role)}>Send</Btn></>}>
-      <p className="mb-3 text-[14px] leading-5">The recipients don't have access to {files.length === 1 ? "this Google Drive file" : "these Google Drive files"}:</p>
+      <p className="mb-3 text-[14px] leading-5">The recipients don&apos;t have access to {files.length === 1 ? "this Google Drive file" : "these Google Drive files"}:</p>
       <ul className="mb-3 list-disc pl-6 text-[14px]">{files.map((f) => <li key={f}>{f}</li>)}</ul>
       {more ? option("recipients", "Recipients of this email") : null}
       {option("link", "Anyone with the link")}
@@ -1381,7 +1381,7 @@ function SettingsPage() {
         ))}
       </div>
       <div className="min-h-0 flex-1 overflow-y-auto px-6 py-4 text-[14px]">
-        {tab === "General" ? <GeneralSettings /> : tab === "Inbox" ? <InboxSettings /> : tab === "Filters and Blocked Addresses" ? <FilterSettings /> : tab === "Labels" ? <LabelSettings /> : <p className="py-8 text-[#5f6368]">These settings aren't part of this practice. Use General, Labels, Inbox, or Filters and Blocked Addresses.</p>}
+        {tab === "General" ? <GeneralSettings /> : tab === "Inbox" ? <InboxSettings /> : tab === "Filters and Blocked Addresses" ? <FilterSettings /> : tab === "Labels" ? <LabelSettings /> : <p className="py-8 text-[#5f6368]">These settings aren&apos;t part of this practice. Use General, Labels, Inbox, or Filters and Blocked Addresses.</p>}
       </div>
     </div>
   );

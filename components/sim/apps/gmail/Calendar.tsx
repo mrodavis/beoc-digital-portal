@@ -689,7 +689,7 @@ function EventPage({ draft, onClose }: { draft: Draft; onClose: () => void }) {
         </Modal>
       )}
       {ask && (
-        <Modal title="Would you like to send invitation emails to Google Calendar guests?" onClose={() => setAsk(false)} width={480} footer={<><Btn kind="text" onClick={() => setAsk(false)}>Back to editing</Btn><Btn kind="text" onClick={() => { setAsk(false); commit("Don't send"); }} label="Don't send">Don't send</Btn><Btn onClick={() => { setAsk(false); commit("Send"); }} label="Send">Send</Btn></>}>
+        <Modal title="Would you like to send invitation emails to Google Calendar guests?" onClose={() => setAsk(false)} width={480} footer={<><Btn kind="text" onClick={() => setAsk(false)}>Back to editing</Btn><Btn kind="text" onClick={() => { setAsk(false); commit("Don't send"); }} label="Don't send">Don&apos;t send</Btn><Btn onClick={() => { setAsk(false); commit("Send"); }} label="Send">Send</Btn></>}>
           <p className="text-[14px]">Guests get an email with the event details and can answer Yes, No or Maybe.</p>
         </Modal>
       )}
@@ -774,7 +774,7 @@ function AppointmentPage({ onClose }: { onClose: () => void }) {
               <div><div className="mb-1 font-medium">Appointment duration</div><Select label="Appointment duration" hideLabel value={duration} options={DURATIONS} onChange={setDuration} className="w-[200px]" /></div>
               <div>
                 <div className="mb-1 font-medium">General availability</div>
-                <p className="mb-2 text-[12px] text-[#5f6368]">Set when you're regularly available for appointments. Repeat weekly.</p>
+                <p className="mb-2 text-[12px] text-[#5f6368]">Set when you&apos;re regularly available for appointments. Repeat weekly.</p>
                 {DAY_SHORT.map((d) => (
                   <div key={d} className="flex h-10 items-center gap-2">
                     <Check label={d} checked={days[d].on} onChange={(v) => setDays((s) => ({ ...s, [d]: { ...s[d], on: v } }))} className="w-16" />

@@ -15,9 +15,9 @@ export default async function ModulePage({
   const { moduleSlug } = await params;
 
   const modules = techFoundationsModules;
-  const module = modules.find((m) => m.moduleSlug === moduleSlug);
+  const currentModule = modules.find((m) => m.moduleSlug === moduleSlug);
 
-  if (!module) return notFound();
+  if (!currentModule) return notFound();
 
   const classExercises = techFoundationsExercisesForModule(moduleSlug);
 
@@ -34,13 +34,13 @@ export default async function ModulePage({
       basePath="office-assistant"
       breadcrumbRootLabel="Technology Foundations"
       breadcrumbRootHref="/learning-paths/office-assistant"
-      moduleNumber={module.moduleNumber}
-      title={module.title}
-      emoji={module.emoji}
-      description={module.description}
-      lessons={module.lessons}
-      level={module.level}
-      estimatedMinutes={module.estimatedMinutes}
+      moduleNumber={currentModule.moduleNumber}
+      title={currentModule.title}
+      emoji={currentModule.emoji}
+      description={currentModule.description}
+      lessons={currentModule.lessons}
+      level={currentModule.level}
+      estimatedMinutes={currentModule.estimatedMinutes}
       prevModuleHref={
         prevModule
           ? `/learning-paths/office-assistant/tech-foundations/${prevModule.moduleSlug}`
@@ -68,7 +68,7 @@ export default async function ModulePage({
               What You&apos;ll Learn
             </h3>
             <ul className="list-disc pl-6 text-gray-700 space-y-1">
-              {module.whatYoullLearn.map((item, i) => (
+              {currentModule.whatYoullLearn.map((item, i) => (
                 <li key={i}>{item}</li>
               ))}
             </ul>
@@ -77,7 +77,7 @@ export default async function ModulePage({
             <h3 className="text-lg font-semibold text-gray-900 mb-2">
               Real-World Scenario
             </h3>
-            <p className="text-gray-700">{module.scenario}</p>
+            <p className="text-gray-700">{currentModule.scenario}</p>
           </div>
           {classExercises.length > 0 && (
             <div className="bg-primary-50 border border-primary-200 p-6 rounded-xl">

@@ -20,7 +20,7 @@ export default async function ProgramModulePage({
   const index = program.modules.findIndex((m) => m.moduleSlug === moduleSlug);
   if (index === -1) return notFound();
 
-  const module = program.modules[index];
+  const currentModule = program.modules[index];
   const prev = index > 0 ? program.modules[index - 1] : undefined;
   const next =
     index < program.modules.length - 1 ? program.modules[index + 1] : undefined;
@@ -34,13 +34,13 @@ export default async function ProgramModulePage({
       basePath="programs"
       breadcrumbRootLabel={program.shortTitle}
       breadcrumbRootHref={base}
-      moduleNumber={module.moduleNumber}
-      title={module.title}
-      emoji={module.emoji}
-      description={module.description}
-      lessons={module.lessons}
-      level={module.level}
-      estimatedMinutes={module.estimatedMinutes}
+      moduleNumber={currentModule.moduleNumber}
+      title={currentModule.title}
+      emoji={currentModule.emoji}
+      description={currentModule.description}
+      lessons={currentModule.lessons}
+      level={currentModule.level}
+      estimatedMinutes={currentModule.estimatedMinutes}
       prevModuleHref={prev ? `${base}/${prev.moduleSlug}` : undefined}
       prevModuleLabel={
         prev ? `Module ${prev.moduleNumber}: ${prev.title}` : undefined
@@ -56,7 +56,7 @@ export default async function ProgramModulePage({
               What You&apos;ll Learn
             </h3>
             <ul className="list-disc pl-6 text-gray-700 space-y-1">
-              {module.whatYoullLearn.map((item, i) => (
+              {currentModule.whatYoullLearn.map((item, i) => (
                 <li key={i}>{item}</li>
               ))}
             </ul>
@@ -65,7 +65,7 @@ export default async function ProgramModulePage({
             <h3 className="text-lg font-semibold text-gray-900 mb-2">
               Real-World Scenario
             </h3>
-            <p className="text-gray-700">{module.scenario}</p>
+            <p className="text-gray-700">{currentModule.scenario}</p>
           </div>
         </div>
       }

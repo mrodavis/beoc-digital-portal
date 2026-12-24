@@ -1855,7 +1855,7 @@ function RestrictPane({ doc, onCommit }: { doc: WordDoc; onCommit: CanvasProps<W
                 <span>Reenter password to confirm:</span>
                 <input type="password" aria-label="Reenter password to confirm" value={pw2} onChange={(e) => setPw2(e.target.value)} className="w-28 border border-gray-400 px-1 py-0.5" />
               </label>
-              {mismatch && pw2 && <p className="text-red-700">The passwords don't match.</p>}
+              {mismatch && pw2 && <p className="text-red-700">The passwords don&apos;t match.</p>}
             </div>
             <div className="flex justify-end gap-2 border-t border-gray-300 px-3 py-2">
               <button

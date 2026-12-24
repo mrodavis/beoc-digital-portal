@@ -27,20 +27,20 @@ export default async function ProgramLessonPage({
     (m) => m.moduleSlug === moduleSlug
   );
   if (moduleIndex === -1) return notFound();
-  const module = program.modules[moduleIndex];
+  const currentModule = program.modules[moduleIndex];
 
-  const lessonIndex = module.lessons.findIndex((l) => l.slug === slug);
+  const lessonIndex = currentModule.lessons.findIndex((l) => l.slug === slug);
   if (lessonIndex === -1) return notFound();
-  const lesson = module.lessons[lessonIndex];
+  const lesson = currentModule.lessons[lessonIndex];
 
   const prevLesson =
-    lessonIndex > 0 ? module.lessons[lessonIndex - 1] : undefined;
+    lessonIndex > 0 ? currentModule.lessons[lessonIndex - 1] : undefined;
   const nextLesson =
-    lessonIndex < module.lessons.length - 1
-      ? module.lessons[lessonIndex + 1]
+    lessonIndex < currentModule.lessons.length - 1
+      ? currentModule.lessons[lessonIndex + 1]
       : undefined;
   const nextModule =
-    lessonIndex === module.lessons.length - 1 &&
+    lessonIndex === currentModule.lessons.length - 1 &&
     moduleIndex < program.modules.length - 1
       ? program.modules[moduleIndex + 1]
       : undefined;
@@ -51,10 +51,10 @@ export default async function ProgramLessonPage({
     <ModuleTemplate
       basePath="learning-paths/programs"
       appSlug={program.slug}
-      moduleSlug={module.moduleSlug}
+      moduleSlug={currentModule.moduleSlug}
       lessonSlug={lesson.slug}
       courseId={`programs/${program.slug}`}
-      lessonId={`${module.moduleSlug}::${lesson.slug}`}
+      lessonId={`${currentModule.moduleSlug}::${lesson.slug}`}
       title={lesson.title}
       description={lesson.description}
       objectives={lesson.objectives}
@@ -73,8 +73,8 @@ export default async function ProgramLessonPage({
           ? `Module ${nextModule.moduleNumber}: ${nextModule.title}`
           : undefined
       }
-      backHref={`${base}/${module.moduleSlug}`}
-      backLabel={`Module ${module.moduleNumber}`}
+      backHref={`${base}/${currentModule.moduleSlug}`}
+      backLabel={`Module ${currentModule.moduleNumber}`}
     />
   );
 }

@@ -31,11 +31,11 @@ export default async function GoogleWorkspaceModulePage({
   const index = modules.findIndex((m) => m.moduleSlug === moduleSlug);
   if (index === -1) return notFound();
 
-  const module = modules[index];
+  const currentModule = modules[index];
   const prev = index > 0 ? modules[index - 1] : undefined;
   const next = index < modules.length - 1 ? modules[index + 1] : undefined;
-  const simTotal = module.lessons.reduce(
-    (n, l) => n + simsFor("google-workspace", `${module.moduleSlug}::${l.slug}`).length,
+  const simTotal = currentModule.lessons.reduce(
+    (n, l) => n + simsFor("google-workspace", `${currentModule.moduleSlug}::${l.slug}`).length,
     0,
   );
 
@@ -51,18 +51,18 @@ export default async function GoogleWorkspaceModulePage({
           Google Workspace
         </Link>
         <span className="mx-2">/</span>
-        <span className="text-gray-900 font-medium">Module {module.moduleNumber}</span>
+        <span className="text-gray-900 font-medium">Module {currentModule.moduleNumber}</span>
       </nav>
 
       {/* Header */}
       <div className="mb-12">
         <div className="flex items-start gap-4 mb-4">
-          <Monogram text={`M${module.moduleNumber}`} tone="green" size="lg" />
+          <Monogram text={`M${currentModule.moduleNumber}`} tone="green" size="lg" />
           <div>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-              Module {module.moduleNumber}: {module.title}
+              Module {currentModule.moduleNumber}: {currentModule.title}
             </h1>
-            <p className="text-xl text-gray-600 leading-relaxed max-w-3xl">{module.description}</p>
+            <p className="text-xl text-gray-600 leading-relaxed max-w-3xl">{currentModule.description}</p>
           </div>
         </div>
       </div>
@@ -71,11 +71,11 @@ export default async function GoogleWorkspaceModulePage({
       <div className="bg-white rounded-xl shadow-lg border border-gray-100 p-6 mb-12">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <div className="text-2xl font-bold text-primary-600">{module.lessons.length}</div>
+            <div className="text-2xl font-bold text-primary-600">{currentModule.lessons.length}</div>
             <div className="text-sm text-gray-600">Lessons</div>
           </div>
           <div>
-            <div className="text-2xl font-bold text-primary-600">{module.estimatedMinutes}</div>
+            <div className="text-2xl font-bold text-primary-600">{currentModule.estimatedMinutes}</div>
             <div className="text-sm text-gray-600">Minutes</div>
           </div>
           <div>
@@ -83,7 +83,7 @@ export default async function GoogleWorkspaceModulePage({
             <div className="text-sm text-gray-600">Practice simulations</div>
           </div>
           <div>
-            <div className="text-2xl font-bold text-primary-600">{module.level}</div>
+            <div className="text-2xl font-bold text-primary-600">{currentModule.level}</div>
             <div className="text-sm text-gray-600">Level</div>
           </div>
         </div>
@@ -93,14 +93,14 @@ export default async function GoogleWorkspaceModulePage({
         <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
           <h3 className="text-xl font-semibold text-gray-900 mb-3">What You&apos;ll Learn</h3>
           <ul className="list-disc pl-6 text-gray-700 space-y-1">
-            {module.whatYoullLearn.map((item, i) => (
+            {currentModule.whatYoullLearn.map((item, i) => (
               <li key={i}>{item}</li>
             ))}
           </ul>
         </div>
         <div className="bg-yellow-50 border-l-4 border-yellow-400 p-6 rounded-xl">
           <h3 className="text-lg font-semibold text-gray-900 mb-2">Real-World Scenario</h3>
-          <p className="text-gray-700">{module.scenario}</p>
+          <p className="text-gray-700">{currentModule.scenario}</p>
         </div>
       </div>
 
@@ -112,13 +112,13 @@ export default async function GoogleWorkspaceModulePage({
 
       <ModuleLessonProgress
         courseId="google-workspace"
-        lessonIds={module.lessons.map((l) => `${module.moduleSlug}::${l.slug}`)}
-        titles={module.lessons.map((l) => l.title)}
+        lessonIds={currentModule.lessons.map((l) => `${currentModule.moduleSlug}::${l.slug}`)}
+        titles={currentModule.lessons.map((l) => l.title)}
       />
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
-        {module.lessons.map((lesson, i) => (
-          <Link key={lesson.slug} href={`${COURSE}/${module.moduleSlug}/${lesson.slug}`} className="block h-full">
+        {currentModule.lessons.map((lesson, i) => (
+          <Link key={lesson.slug} href={`${COURSE}/${currentModule.moduleSlug}/${lesson.slug}`} className="block h-full">
             <div className="flex h-full cursor-pointer flex-col rounded-[22px] border border-ink-line bg-white p-6 card-hover">
               <div className="flex items-center justify-between gap-3">
                 <Monogram text={`L${i + 1}`} tone={LESSON_TONES[i % LESSON_TONES.length]} />
