@@ -241,6 +241,73 @@ export const module9Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Before you leave: your one-page reference sheet",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Working coders and billers keep references open all day. Build yours now, while every workflow is fresh, and take it with you. Keep it to one page so you can actually find things on it."
+          },
+          {
+            type: "table",
+            caption: "What to put on your reference sheet",
+            columns: [
+              "Section",
+              "What to write",
+              "Example"
+            ],
+            rows: [
+              [
+                "Identity",
+                "The two identifiers you always check, and where they appear on screen",
+                "Name and date of birth, in the patient header"
+              ],
+              [
+                "Registration",
+                "The fields that cause denials when they are wrong",
+                "Subscriber ID, date of birth, coverage dates, authorization number"
+              ],
+              [
+                "Claim must-haves",
+                "What every service line needs before you submit",
+                "A code, a diagnosis pointer, units, and a date of service that matches the visit"
+              ],
+              [
+                "Denials you have seen",
+                "The reason, what caused it, and the fix",
+                "CO-16: missing or invalid information, so check the claim scrub before submitting"
+              ],
+              [
+                "Orders",
+                "The order entry sequence",
+                "Search, configure, review, sign"
+              ],
+              [
+                "Privacy",
+                "The question to ask before you open or share anything",
+                "Do I need this to do my job right now?"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Employers will ask what EHR experience you have. Describe it honestly and specifically: you completed graded simulations in a training EHR, working as front desk, billing and coding, medical assistant and provider. Name the tasks: registration, insurance review, coding an outpatient visit, posting a payment, order entry, and medication reconciliation. Specific tasks are more convincing than a product name, and every EHR has the same workflows behind its screens."
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "Your My Performance history is the evidence behind that answer. Before the course ends, note your best score on each graded simulation so you can talk about it in an interview."
+          },
+          {
+            type: "list",
+            items: [
+              "Save or print your reference sheet.",
+              "Write down your best score on each graded simulation.",
+              "Practice saying, in two sentences, what you can do in an EHR."
+            ]
+          }
+        ]
+      },
+      {
         heading: "Self-check: can you do all seven?",
         blocks: [
           {

@@ -292,7 +292,7 @@ export const onedriveModule5Lessons: Lesson[] = [
       "Explain what happens when you stop backing up a folder",
       "Recognize when your organization manages folder backup for you",
     ],
-    duration: "12 min",
+    duration: "17 min",
     videoUrl: "https://www.youtube.com/embed/Z7CQTK9hPbQ",
     slides: slides("backing-up-pc-folders", [
       "The desktop is the riskiest place to keep files",
@@ -363,6 +363,85 @@ export const onedriveModule5Lessons: Lesson[] = [
             text: "Backing up the desktop doesn't make it the right place for patient information. Patient files still belong in the approved location your office uses.",
           },
         ],
+      },
+      {
+        heading: "After it is on: reading the icons and getting files back",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Once folder backup is on, your Desktop and Documents live inside your OneDrive folder, for example C:\\Users\\yourname\\OneDrive\\Desktop on a personal account. Shortcuts and saved locations keep working, and the icons in the Status column of File Explorer tell you where each file actually is."
+          },
+          {
+            type: "table",
+            caption: "OneDrive status icons",
+            columns: [
+              "Icon",
+              "Means",
+              "What it is good for"
+            ],
+            rows: [
+              [
+                "Blue cloud",
+                "Online-only; the file is not stored on this PC",
+                "Saves space, but you need internet to open it"
+              ],
+              [
+                "Green check mark on white",
+                "Available on this PC, because you opened it",
+                "Opens offline; OneDrive may free the space later"
+              ],
+              [
+                "White check mark in a solid green circle",
+                "Always kept on this device",
+                "Files you must have offline, such as forms used at check-in"
+              ],
+              [
+                "Two curved arrows",
+                "Syncing now",
+                "Wait before you shut down the computer"
+              ],
+              [
+                "Red circle with an X",
+                "The file cannot sync",
+                "Select the OneDrive icon to see why"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "To control a file, right-click it in File Explorer: Always keep on this device stores it on the PC, and Free up space makes it online-only again."
+          },
+          {
+            type: "worked-example",
+            title: "The holiday signup sheet disappeared",
+            task: "Maria tells you the holiday signup sheet is gone from the check-in PC's desktop. Folder backup was turned on last month.",
+            steps: [
+              {
+                move: "Open OneDrive on the web and look in the Recycle bin.",
+                why: "A file deleted on the PC is deleted in OneDrive too, and it goes to the Recycle bin there."
+              },
+              {
+                move: "Select the file and choose Restore.",
+                why: "It comes back to the desktop on the PC, and to every other device that syncs this OneDrive."
+              },
+              {
+                move: "If the file is still there but someone saved over it, open its Version history in OneDrive on the web and restore an earlier version.",
+                why: "OneDrive keeps earlier versions of a file, so overwriting is not permanent."
+              },
+              {
+                move: "If you find two copies with a computer name added to one, keep the right one and delete the other.",
+                why: "OneDrive keeps both copies when the same file was changed on two devices before they synced."
+              }
+            ],
+            result: "The signup sheet is back where Maria expects it.",
+            takeaway: "Before you call IT, check the Recycle bin and the version history."
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "The OneDrive Recycle bin keeps deleted files for 30 days on a personal account, and usually 93 days on a work or school account, unless your organization changes it. Restore what you need before then."
+          }
+        ]
       },
       {
         heading: "Knowledge Check",

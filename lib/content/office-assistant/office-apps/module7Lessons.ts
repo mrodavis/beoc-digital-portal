@@ -398,7 +398,7 @@ export const module7Lessons: Lesson[] = [
     title: "Google Slides Essentials",
     description:
       "Build and deliver presentations in Google Slides, and apply the same design discipline that governs any presentation tool.",
-    duration: "20 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/zGrr203nK3k",
     objectives: [
       "Create a presentation using layouts and the theme system",
@@ -462,6 +462,81 @@ export const module7Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Building together and presenting from any computer",
+        blocks: [
+          {
+            type: "table",
+            caption: "Three people, one deck: who does what",
+            columns: [
+              "Step",
+              "How",
+              "Why"
+            ],
+            rows: [
+              [
+                "Share it",
+                "Share, then add each contributor as Editor",
+                "Everyone works in the same file, so there is never a newer copy somewhere else"
+              ],
+              [
+                "Set the look first",
+                "One person sets the theme in Slide › Edit theme before anyone adds slides",
+                "Slides built on the theme's layouts stay consistent; slides formatted by hand do not"
+              ],
+              [
+                "Review with comments",
+                "Comment on a slide, and type @ with a name to assign it",
+                "Feedback stays attached to the slide it is about"
+              ],
+              [
+                "Freeze a version",
+                "File › Version history › Name current version, for example \"Ready for in-service\"",
+                "If someone edits the deck the night before, you can go back to the version you approved"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "On the morning of the presentation, the deck is already in Drive, so any computer with a browser will do. Sign in, open the deck, and present from it. If the room's internet is unreliable, prepare the night before: turn on offline access in Google Drive settings in Chrome and make the deck available offline."
+          },
+          {
+            type: "list",
+            items: [
+              "Open the deck in Chrome and select Slideshow, or use the arrow next to it for Presenter view.",
+              "In Presenter view you see your speaker notes, a timer, and the next slide; the audience sees only the slide.",
+              "To take questions from phones and laptops, open Audience tools in Presenter view and start a Q&A session; the audience sees a link at the top of the slides.",
+              "Sign out of your Google account on a shared computer when you finish."
+            ],
+            ordered: true
+          },
+          {
+            type: "worked-example",
+            title: "Handing the deck to someone who uses PowerPoint",
+            task: "The practice manager wants a PowerPoint copy of the in-service deck for the staff training folder.",
+            steps: [
+              {
+                move: "Select File › Download › Microsoft PowerPoint (.pptx).",
+                why: "This creates a copy; the Google deck stays as it was."
+              },
+              {
+                move: "Open the .pptx in PowerPoint and page through every slide.",
+                why: "Conversion handles text, layouts and pictures well, but fonts, animations and video can change."
+              },
+              {
+                move: "Fix anything that moved, and replace any font PowerPoint substituted.",
+                why: "Problems are cheap to fix now and embarrassing to fix in front of an audience."
+              },
+              {
+                move: "Name the file by the office convention and save it to the training folder.",
+                why: "A clear name makes the right copy findable next year."
+              }
+            ],
+            result: "A checked PowerPoint copy, while the Google deck remains the version everyone edits.",
+            takeaway: "After any conversion, check the copy before you send it."
+          }
+        ]
       },
       {
         heading: "Practice",

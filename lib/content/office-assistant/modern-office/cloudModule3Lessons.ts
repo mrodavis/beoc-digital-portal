@@ -119,7 +119,7 @@ export const cloudModule3Lessons: Lesson[] = [
     title: "File Explorer and Folder Organization",
     description:
       "Master File Explorer and design a folder structure and naming convention that stays findable as it grows.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/eUyBa2TvZpc",
     objectives: [
       "Navigate File Explorer and use its view options",
@@ -216,6 +216,109 @@ export const cloudModule3Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Working fast in File Explorer",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A good folder structure only helps if you can move around it quickly. File Explorer's views and a handful of keyboard shortcuts cover most of the work you will do in a shared drive."
+          },
+          {
+            type: "table",
+            caption: "Views and panes",
+            columns: [
+              "Feature",
+              "Where",
+              "Use it for"
+            ],
+            rows: [
+              [
+                "Details view",
+                "View › Details",
+                "Columns you can sort by Name, Date modified, Type and Size; the best view for a shared drive"
+              ],
+              [
+                "Preview pane",
+                "View › Show › Preview pane, or Alt+P",
+                "Reading a file without opening it"
+              ],
+              [
+                "Details pane",
+                "View › Show › Details pane, or Alt+Shift+P",
+                "Seeing who changed a file and when"
+              ],
+              [
+                "Pinning",
+                "Right-click a folder › Pin to Quick access",
+                "One-click access to the folders you use every day"
+              ]
+            ]
+          },
+          {
+            type: "table",
+            caption: "Shortcuts worth learning first",
+            columns: [
+              "Press",
+              "To"
+            ],
+            rows: [
+              [
+                "Ctrl+Shift+N",
+                "Create a new folder"
+              ],
+              [
+                "F2",
+                "Rename the selected file or folder"
+              ],
+              [
+                "Alt+Up arrow",
+                "Go up one folder level"
+              ],
+              [
+                "Ctrl+E",
+                "Jump to the search box"
+              ],
+              [
+                "Ctrl+T",
+                "Open a new tab (Windows 11)"
+              ],
+              [
+                "Alt+Enter",
+                "Open Properties for the selected item"
+              ]
+            ]
+          },
+          {
+            type: "paragraph",
+            text: "Dragging a file to another folder on the same drive moves it. Dragging it to a different drive, such as a USB stick, copies it. Hold Shift while dragging to force a move, or Ctrl to force a copy. File names cannot contain any of these characters: \\ / : * ? \" < > |"
+          },
+          {
+            type: "worked-example",
+            title: "Cleaning up the 'letter final' files",
+            task: "In the Billing folder there are four versions of the same insurance appeal letter: 'letter final.docx', 'letter final v2.docx', 'letter FINAL USE THIS.docx' and 'Copy of letter.docx'.",
+            steps: [
+              {
+                move: "Switch to Details view and sort by Date modified.",
+                why: "The newest file is usually the real one, but you confirm by opening it, not by trusting the name."
+              },
+              {
+                move: "Open the newest file with the Preview pane and check it is the version that was sent.",
+                why: "Renaming the wrong file just moves the confusion."
+              },
+              {
+                move: "Rename it with F2 to the convention: 2026-09-01_Insurance-Appeal_Ramirez_v3.docx.",
+                why: "The date and description make it findable; the version number replaces 'final'."
+              },
+              {
+                move: "Make a folder named Archive with Ctrl+Shift+N and move the older drafts into it.",
+                why: "Archiving instead of deleting means nothing is lost if someone needs an old draft."
+              }
+            ],
+            result: "One clearly named current letter, with the old drafts out of the way but still available.",
+            takeaway: "Confirm the content before you trust the name."
+          }
+        ]
       },
       {
         heading: "Practice",

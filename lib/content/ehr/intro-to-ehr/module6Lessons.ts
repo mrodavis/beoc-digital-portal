@@ -12,7 +12,7 @@ export const module6Lessons: Lesson[] = [
       "Handle verbal and telephone orders correctly",
       "Track an order through to its result",
     ],
-    duration: "20 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/IijiuQYM3ZA",
     sections: [
       {
@@ -95,6 +95,107 @@ export const module6Lessons: Lesson[] = [
             text: "CPOE reduces medication errors compared with handwritten orders, because there is no handwriting to misread and no transcription step.",
           },
         ],
+      },
+      {
+        heading: "Following an order to its result",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "An order passes through several hands before anyone acts on the result. Each handoff is a place where it can stall, and the EHR shows where it is if you know what each status means."
+          },
+          {
+            type: "table",
+            caption: "An order's life, step by step",
+            columns: [
+              "Status",
+              "What it means",
+              "Who usually acts next"
+            ],
+            rows: [
+              [
+                "Entered, not signed",
+                "Written but not yet placed",
+                "The provider, who must review and sign"
+              ],
+              [
+                "Signed and sent",
+                "Placed and sent to the department",
+                "The lab, imaging center, pharmacy or referral office"
+              ],
+              [
+                "Collected or scheduled",
+                "The specimen was taken, or the study or visit is booked",
+                "The patient, who has to show up"
+              ],
+              [
+                "Resulted",
+                "The result is back in the chart",
+                "The provider, who must review it"
+              ],
+              [
+                "Reviewed",
+                "The provider has seen and acknowledged the result",
+                "Staff, who tell the patient and book any follow-up"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Working the pending orders list on a Monday",
+            task: "Your clinic's pending orders view shows three items older than a week, all for fictional patients.",
+            steps: [
+              {
+                move: "Sort the list by age and look at the oldest first.",
+                why: "The longer an order sits, the more likely it has been forgotten by everyone, including the patient."
+              },
+              {
+                move: "Order 1: blood work for Luis Ortega, signed nine days ago, never collected. Call him, and document the call and the new collection date.",
+                why: "Nobody acts on an order the patient does not know is waiting."
+              },
+              {
+                move: "Order 2: an X-ray for Grace Kim, scheduled, but she did not come. Rebook it and tell the provider about the missed appointment.",
+                why: "A no-show is clinical information, not just a scheduling problem."
+              },
+              {
+                move: "Order 3: a cardiology referral for Daniel Wu, sent with no appointment booked. Call the specialist's office and confirm they received it.",
+                why: "Referrals are where orders most often disappear, between two offices."
+              }
+            ],
+            result: "Three stalled orders moving again, each with a documented next step.",
+            takeaway: "An order is finished when the result is reviewed and acted on, not when it is signed."
+          },
+          {
+            type: "table",
+            caption: "Decision support alerts and the right response",
+            columns: [
+              "Alert",
+              "Example",
+              "The right response"
+            ],
+            rows: [
+              [
+                "Allergy",
+                "Penicillin ordered for a patient with a recorded penicillin allergy",
+                "The provider changes the order or documents why it is safe"
+              ],
+              [
+                "Drug interaction",
+                "Two medicines that increase each other's effects",
+                "The provider weighs the risk and decides"
+              ],
+              [
+                "Duplicate order",
+                "The same lab ordered twice this week",
+                "Cancel the duplicate, or note why both are needed"
+              ],
+              [
+                "Dose range",
+                "A dose far above the usual amount",
+                "Check the dose and the units; this often catches a typing error"
+              ]
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

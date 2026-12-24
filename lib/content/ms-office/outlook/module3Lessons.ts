@@ -616,7 +616,7 @@ export const outlookModule3Lessons: Lesson[] = [
       "Turn Focused Inbox on or off",
       "Move senders between Focused and Other for good",
     ],
-    duration: "14 min",
+    duration: "18 min",
     videoUrl: "https://www.youtube.com/embed/f4cnZONKKXc",
     slides: outlookSlides["module-3/quick-steps-focused"],
     sections: [
@@ -684,6 +684,101 @@ export const outlookModule3Lessons: Lesson[] = [
             explanation: "Anything that affects patients, claims or the schedule belongs in Focused. Marketing and newsletters belong in Other.",
           },
         ],
+      },
+      {
+        heading: "Quick steps, rules or Focused Inbox?",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Outlook has three ways to deal with mail you handle the same way every time. They are easy to mix up, and picking the wrong one causes the classic problem: mail that disappears into a folder nobody checks."
+          },
+          {
+            type: "table",
+            caption: "Which tool for which job",
+            columns: [
+              "Tool",
+              "Runs when",
+              "Best for",
+              "Watch out"
+            ],
+            rows: [
+              [
+                "Quick step",
+                "Only when you click it, on the messages you select",
+                "Several actions you do by hand after reading a message",
+                "It cannot be undone with Ctrl+Z, so test it on one message first"
+              ],
+              [
+                "Rule",
+                "Automatically, as messages arrive",
+                "Mail you never need to read first, such as automatic notices",
+                "Mail moved by a rule may never be seen unless someone checks the folder"
+              ],
+              [
+                "Focused Inbox",
+                "Automatically, based on what you read and act on",
+                "Separating newsletters from mail that needs you",
+                "Only two piles, and it can misfile mail until it learns"
+              ]
+            ]
+          },
+          {
+            type: "table",
+            caption: "Quick steps for a front desk",
+            columns: [
+              "Name",
+              "Actions, in order",
+              "Use it when"
+            ],
+            rows: [
+              [
+                "Billing done",
+                "Mark as read, Move to Insurance & Billing",
+                "You have finished with a billing message"
+              ],
+              [
+                "Needs follow-up",
+                "Flag, Move to Follow Up",
+                "You must come back to a message later in the week"
+              ],
+              [
+                "Provider review",
+                "Categorize as Provider Review, Pin",
+                "A message needs a provider's decision before you can answer it"
+              ],
+              [
+                "Read later",
+                "Mark as unread, Pin",
+                "You opened something you cannot deal with right now"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Testing a new quick step safely",
+            task: "You have built the Billing done quick step and want to use it on thirty messages.",
+            steps: [
+              {
+                move: "Run it on one message first.",
+                why: "A quick step acts on everything you have selected, and Ctrl+Z will not undo it."
+              },
+              {
+                move: "Open the Insurance & Billing folder and confirm the message is there and marked as read.",
+                why: "This proves the folder choice is right before you move thirty messages."
+              },
+              {
+                move: "Check that nothing else happened, such as a delete or a forward.",
+                why: "An action added by mistake would repeat on every message."
+              },
+              {
+                move: "Then select the rest and run it once.",
+                why: "One click for thirty messages is the payoff for the minute you spent testing."
+              }
+            ],
+            result: "Thirty billing messages filed correctly, with no surprises.",
+            takeaway: "Test any automation on one item before you run it on many."
+          }
+        ]
       },
       {
         heading: "Knowledge Check",

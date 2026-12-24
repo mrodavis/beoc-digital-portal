@@ -206,6 +206,86 @@ export const module5Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "What makes an order complete",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "An order is a message to someone who was not in the room. The lab tech, the pharmacist, or the scheduler acts on exactly what it says, so every part has to be there. The order details also follow the visit to the billing office."
+          },
+          {
+            type: "table",
+            caption: "The parts of an order",
+            columns: [
+              "Part",
+              "Why it matters",
+              "Example (fictional)"
+            ],
+            rows: [
+              [
+                "The right patient",
+                "Everything else is wasted, or harmful, on the wrong chart",
+                "Two identifiers checked in the header before you open Orders"
+              ],
+              [
+                "What is ordered",
+                "The receiving department acts on the catalog item, not on what you meant",
+                "Complete Blood Count, chosen from the catalog rather than typed as free text"
+              ],
+              [
+                "Priority",
+                "Tells the department how fast to act",
+                "Routine for a yearly check; STAT only when it truly cannot wait"
+              ],
+              [
+                "Reason for the order",
+                "Tells the next person why, and supports medical necessity on the claim",
+                "Fatigue for three weeks; follow-up of a low hemoglobin"
+              ],
+              [
+                "Details",
+                "Anything the person carrying it out needs",
+                "Fasting required; collect in the morning"
+              ],
+              [
+                "Signature",
+                "An unsigned order has not been placed",
+                "Signed, with the date and time recorded automatically"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Two charts open, one order",
+            task: "You review Tamika Sorensen's chart for the class exercise, then go to order a Complete Blood Count for your practice patient. Both charts are open in adjacent tabs.",
+            steps: [
+              {
+                move: "Close Tamika's chart before you open Orders.",
+                why: "The simplest way to avoid ordering on the wrong patient is to have only one patient open."
+              },
+              {
+                move: "In your practice patient's header, compare name and date of birth with the patient you meant to open.",
+                why: "Two identifiers catch the case where two patients have similar names."
+              },
+              {
+                move: "Search the catalog, choose the item, set a priority, and add a reason.",
+                why: "A reason written now saves a phone call from the lab and a denial later."
+              },
+              {
+                move: "Review the summary before you sign.",
+                why: "The review screen is the last moment when a mistake costs nothing."
+              }
+            ],
+            result: "One signed, complete order on the right patient.",
+            takeaway: "Verify, then order. Close each chart when you are finished with it."
+          },
+          {
+            type: "callout",
+            variant: "warning",
+            text: "STAT is not a way to be noticed. When every order is marked STAT, the receiving department can no longer tell which ones are urgent, and the patient who really needs the fast result waits behind everyone else."
+          }
+        ]
+      },
+      {
         heading: "Practice",
         blocks: [
           {

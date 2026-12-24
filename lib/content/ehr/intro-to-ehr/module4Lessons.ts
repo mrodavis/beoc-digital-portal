@@ -12,7 +12,7 @@ export const module4Lessons: Lesson[] = [
       "Determine when both a CPT and a HCPCS code are needed",
       "Describe how HCPCS Level II is maintained",
     ],
-    duration: "20 min",
+    duration: "25 min",
     videoUrl: "https://www.youtube.com/embed/QGRc-t-6ERk",
     sections: [
       {
@@ -124,6 +124,105 @@ export const module4Lessons: Lesson[] = [
             text: "Medicare and Medicaid require HCPCS Level II codes for many services that CPT does not cover. Knowing when to use HCPCS vs. CPT is a key billing skill.",
           },
         ],
+      },
+      {
+        heading: "Coding a drug: units, modifiers and the claim line",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "A J code describes a drug and an amount, and the amount is part of the code. Read the descriptor before you count units. The code for ceftriaxone, J0696, is described as \"Injection, ceftriaxone sodium, per 250 mg,\" so one unit means 250 mg."
+          },
+          {
+            type: "table",
+            caption: "Reading the amount in a drug code",
+            columns: [
+              "The descriptor says",
+              "It means",
+              "Example"
+            ],
+            rows: [
+              [
+                "per 250 mg",
+                "One unit for each 250 mg given",
+                "1 g (1,000 mg) given = 4 units"
+              ],
+              [
+                "up to 250 mg",
+                "One unit covers any amount up to 250 mg",
+                "200 mg given = 1 unit"
+              ],
+              [
+                "1 gm",
+                "One unit is 1 gram",
+                "2 g given = 2 units"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "An injection, coded completely",
+            task: "A fictional patient, Marcus Bell, receives 1 g of ceftriaxone by intramuscular injection in the office.",
+            steps: [
+              {
+                move: "Code the administration with CPT 96372, the code for a therapeutic, prophylactic, or diagnostic injection given subcutaneously or intramuscularly.",
+                why: "CPT pays for the work of giving the injection. It does not pay for the drug."
+              },
+              {
+                move: "Code the drug with J0696.",
+                why: "HCPCS Level II pays for the drug the practice bought."
+              },
+              {
+                move: "Divide the dose by the descriptor amount: 1,000 mg ÷ 250 mg = 4 units.",
+                why: "Billing 1 unit would claim only 250 mg and underpay the practice by three quarters."
+              },
+              {
+                move: "If the payer asks for it, add the drug's National Drug Code (NDC) to the line.",
+                why: "Many payers, Medicaid in particular, use the NDC to identify the exact product given."
+              }
+            ],
+            result: "Two lines on the claim: 96372 × 1, and J0696 × 4.",
+            takeaway: "Units come from the descriptor, not from the number of shots."
+          },
+          {
+            type: "paragraph",
+            text: "When the dose does not divide evenly, count up to cover what was given: 625 mg of a per-250 mg drug is 3 units. For drugs from single-dose vials, Medicare asks for a modifier on the line: JW reports an amount that was discarded, and JZ states that none was. Check each payer's policy, because the rules differ."
+          },
+          {
+            type: "table",
+            caption: "Level II modifiers you will see often",
+            columns: [
+              "Modifier",
+              "Means"
+            ],
+            rows: [
+              [
+                "RT / LT",
+                "Right side / left side of the body"
+              ],
+              [
+                "NU",
+                "New equipment, purchased"
+              ],
+              [
+                "RR",
+                "Rental equipment"
+              ],
+              [
+                "JW",
+                "Drug amount discarded from a single-dose container"
+              ],
+              [
+                "JZ",
+                "No drug discarded from a single-dose container"
+              ]
+            ]
+          },
+          {
+            type: "callout",
+            variant: "version",
+            text: "CMS updates HCPCS Level II every quarter. Codes are added, deleted and revised, so always code from the current code set rather than an old cheat sheet."
+          }
+        ]
       },
       {
         heading: "Practice",
@@ -385,6 +484,84 @@ export const module4Lessons: Lesson[] = [
             done: "Your second attempt's debrief has fewer missed steps than the first.",
           },
         ],
+      },
+      {
+        heading: "Turn your run into a study plan",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Your score tells you how the run went. The list of places where you stopped tells you what to study, and it is the more useful of the two a week before the midterm. Sort each item on your list into one of the rows below."
+          },
+          {
+            type: "table",
+            caption: "Where you hesitated, and where to review it",
+            columns: [
+              "You hesitated on",
+              "It usually means",
+              "Review"
+            ],
+            rows: [
+              [
+                "Finding the patient or confirming identity",
+                "The patient search and the header are not automatic yet",
+                "Module 1 lab: Orientation & Navigation"
+              ],
+              [
+                "Insurance, eligibility, or which fields to update at registration",
+                "Registration is still a sequence you read rather than one you know",
+                "Module 2 lab: Patient Registration & Insurance Review"
+              ],
+              [
+                "Choosing a code, or linking a diagnosis to a service line",
+                "Code selection or diagnosis pointers need more practice",
+                "Module 3 lessons on ICD and CPT, then the Module 3 coding lab"
+              ],
+              [
+                "Where a claim is in the revenue work queue",
+                "The revenue cycle phases are not yet connected to the screens",
+                "Module 2: Revenue Cycle Management & Clinical Preauthorization"
+              ],
+              [
+                "Which code set covers a supply or an injected drug",
+                "The CPT and HCPCS boundary is still fuzzy",
+                "Module 4: Introduction to HCPCS"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Reading a debrief",
+            task: "Your first attempt at a graded simulation scored 72 with two critical errors: a claim submitted with a service line that had no diagnosis pointer, and a follow-up booked for the wrong patient.",
+            steps: [
+              {
+                move: "Deal with the critical errors before the missed points.",
+                why: "A critical error is one that would reach a payer or a patient in real work. Fixing those raises your score the most and protects people the most."
+              },
+              {
+                move: "For each one, find the exact step where it happened and redo only that step in your practice patient.",
+                why: "Rerunning the whole simulation hides the problem inside a lot of steps you already know."
+              },
+              {
+                move: "Ask why it happened, not just what. The wrong-patient booking happened because two charts were open.",
+                why: "The fix for that is a habit: close a chart when you finish with it."
+              },
+              {
+                move: "Retake the graded simulation once, with no notes, and compare the two attempts in My Performance.",
+                why: "The second debrief tells you whether the fix held under the same conditions."
+              }
+            ],
+            result: "A short list of steps you have practiced on purpose, and a second attempt with fewer critical errors.",
+            takeaway: "Practice the step you missed, not the whole workflow."
+          },
+          {
+            type: "list",
+            items: [
+              "Bring your hesitation list to the review session and ask about the top item by name.",
+              "Redo the steps you missed in your practice patient, not in a graded attempt.",
+              "Keep your notes to one page. If it does not fit on one page, you are copying the lessons instead of noting your gaps."
+            ]
+          }
+        ]
       },
       {
         heading: "Practice",

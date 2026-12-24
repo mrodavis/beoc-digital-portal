@@ -396,6 +396,85 @@ export const module8Lessons: Lesson[] = [
         ],
       },
       {
+        heading: "Working the case: what to check at each step",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The graded case scores you on decisions, not clicks. Most lost points come from a few habits that look harmless when you are working quickly. Use this table before you start, then again when you read your debrief."
+          },
+          {
+            type: "table",
+            caption: "The case step by step",
+            columns: [
+              "Step",
+              "Check",
+              "The miss that costs points"
+            ],
+            rows: [
+              [
+                "Confirm identity",
+                "Name and date of birth against the header of the chart you are actually in",
+                "Confirming with a room number, or with the patient you expected instead of the one on screen"
+              ],
+              [
+                "Chief complaint",
+                "Read it in the patient's own words before rooming",
+                "Rewriting it as a diagnosis, which is the provider's call"
+              ],
+              [
+                "Allergies",
+                "Review the list before any medication work, and confirm that \"no known allergies\" is actually recorded",
+                "Treating a blank list as \"none\""
+              ],
+              [
+                "Vital signs",
+                "Record exactly what you measure, with units",
+                "Rounding an elevated blood pressure down, or retaking it until it looks normal without documenting both readings"
+              ],
+              [
+                "Medication reconciliation",
+                "Ask about each medication: still taking it, how, and anything that is not on the list",
+                "Marking the whole list reviewed without asking about each one"
+              ],
+              [
+                "Note",
+                "Document what you did and what you found, then sign",
+                "Leaving the note unsigned, so it never reaches the provider"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "Reconciling one medication list",
+            task: "The list for your fictional patient, Ana Petrov, shows lisinopril 10 mg once daily and atorvastatin 20 mg at night. She tells you she stopped the atorvastatin two weeks ago because of leg cramps, and that she takes ibuprofen from the drugstore most days for knee pain.",
+            steps: [
+              {
+                move: "Go through the list one medication at a time and ask about each.",
+                why: "The list is a record of what was prescribed. Reconciliation finds out what she actually takes."
+              },
+              {
+                move: "Record that she reports she stopped atorvastatin, when, and why, and flag it for the provider.",
+                why: "Deciding whether to discontinue a medication is the provider's decision. Your job is to make the discrepancy impossible to miss."
+              },
+              {
+                move: "Add the ibuprofen as an over-the-counter medication she takes most days.",
+                why: "Over-the-counter drugs count. The provider decides whether it matters, but only if it is on the list."
+              },
+              {
+                move: "Confirm the lisinopril dose and how often she takes it, in her words.",
+                why: "\"Once daily\" on the list and \"when I remember\" from the patient are different facts, and both belong in the record."
+              }
+            ],
+            result: "A medication list that matches what the patient really takes, with every difference flagged for the provider.",
+            takeaway: "Reconciliation records reality. The provider decides what to change."
+          },
+          {
+            type: "tip",
+            text: "After the debrief, put a mark next to every row in the table above where you hesitated. Those marks are your study list for the final."
+          }
+        ]
+      },
+      {
         heading: "Practice",
         blocks: [
           {
