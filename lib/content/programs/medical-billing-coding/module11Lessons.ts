@@ -18,6 +18,7 @@ export const module11Lessons: Lesson[] = [
       "Use a test-day routine for timing, flagging and guessing"
     ],
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/5uvqGJgzomE",
     sections: [
       {
         heading: "Know the exam before you study for it",
@@ -218,6 +219,7 @@ export const module11Lessons: Lesson[] = [
       "Explain when an ABN is used and what it protects"
     ],
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/869IF3Hfe2w",
     sections: [
       {
         heading: "What this domain asks you to do",
@@ -546,6 +548,7 @@ export const module11Lessons: Lesson[] = [
       "Tell a referral from a prior authorization"
     ],
     duration: "30 min",
+    videoUrl: "https://www.youtube.com/embed/VXln6L5cxCY",
     sections: [
       {
         heading: "What this domain asks you to do",
@@ -820,6 +823,7 @@ export const module11Lessons: Lesson[] = [
       "Select an office E/M level by medical decision making or time, and tell new from established patients"
     ],
     duration: "35 min",
+    videoUrl: "https://www.youtube.com/embed/nRNj7WEtFVU",
     sections: [
       {
         heading: "What this domain asks you to do",
@@ -1164,6 +1168,7 @@ export const module11Lessons: Lesson[] = [
       "Read an aging report and calculate days in A/R"
     ],
     duration: "35 min",
+    videoUrl: "https://www.youtube.com/embed/xRezq8yQu9M",
     sections: [
       {
         heading: "What this domain asks you to do",
@@ -1478,6 +1483,7 @@ export const module11Lessons: Lesson[] = [
       "Read the explanation for every question you miss, and review the matching domain"
     ],
     duration: "2 hr 30 min",
+    videoUrl: "https://www.youtube.com/embed/5CKXXSNCO3w",
     sections: [
       {
         heading: "Before you start",
