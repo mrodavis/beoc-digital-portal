@@ -13,6 +13,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Trace the internet from a research network to global infrastructure, and understand why its original design decisions still shape how it behaves today.",
     duration: "22 min",
+    videoUrl: "https://www.youtube.com/embed/Psl_cnj3LGY",
     objectives: [
       "Outline the major stages in the internet's development",
       "Explain what packet switching is and why it was chosen",
@@ -194,6 +195,7 @@ export const module9Lessons: Lesson[] = [
     description:
       "Follow computing from room-sized machines to devices worn on the wrist, and understand the trend that explains where technology is heading next.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/HCFP2-YaiKM",
     objectives: [
       "Describe the major generations of computing hardware",
       "Explain the trend toward smaller, cheaper, more connected devices",

@@ -516,6 +516,7 @@ export const teamsModule5Lessons: Lesson[] = [
       "Post a follow-up with clear action items in the meeting chat",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/MN4EPknT4_M",
     slides: slides("captions-recordings-and-follow-up", [
       "Captions, transcripts, and recordings",
       "Turn on live captions",

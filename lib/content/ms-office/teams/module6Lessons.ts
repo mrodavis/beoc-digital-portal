@@ -17,6 +17,7 @@ export const teamsModule6Lessons: Lesson[] = [
       "Explain that calls between Teams users at work are built in, while calling phone numbers needs Teams Phone",
     ],
     duration: "12 min",
+    videoUrl: "https://www.youtube.com/embed/BPMEDsVTn_4",
     slides: slides("calls", [
       "A quick call can save ten messages",
       "Call from a chat: Video call or Audio call",
@@ -331,6 +332,7 @@ export const teamsModule6Lessons: Lesson[] = [
       "Decide when a Loop component works better than a string of replies",
     ],
     duration: "12 min",
+    videoUrl: "https://www.youtube.com/embed/Rm0YonVrKAs",
     slides: slides("loop-components", [
       "One list everyone edits, right in the chat",
       "Send a Loop component",
@@ -455,6 +457,7 @@ export const teamsModule6Lessons: Lesson[] = [
       "Use the Teams mobile app safely, keeping patient information private",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/6TBztNv2JaQ",
     slides: slides("accessibility-and-mobile", [
       "Teams has accessibility tools built in",
       "Immersive Reader",

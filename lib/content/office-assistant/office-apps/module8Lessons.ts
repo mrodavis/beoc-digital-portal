@@ -351,6 +351,7 @@ export const module8Lessons: Lesson[] = [
     description:
       "Build the three core objects of a working database: a table with proper data types, a form for entry, and a report for output.",
     duration: "25 min",
+    videoUrl: "https://www.youtube.com/embed/pGKVJpfT6ZA",
     objectives: [
       "Create a table in Design view and choose appropriate data types",
       "Set a primary key and basic field properties",

@@ -386,6 +386,7 @@ export const teamsModule1Lessons: Lesson[] = [
       "Write a status message that is useful to coworkers and does not include patient information",
     ],
     duration: "12 min",
+    videoUrl: "https://www.youtube.com/embed/I5ZSRcGOmhg",
     slides: slides("status-and-presence", [
       "Your status tells coworkers when to expect an answer",
       "The six statuses you can choose",
@@ -550,6 +551,7 @@ export const teamsModule1Lessons: Lesson[] = [
       "Choose a speaker and microphone in Settings › Devices and make a test call",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/WUDDM28yQjw",
     slides: slides("notifications-and-settings", [
       "Notifications: keep the alerts that matter, quiet the rest",
       "The Activity feed is your to-do list",

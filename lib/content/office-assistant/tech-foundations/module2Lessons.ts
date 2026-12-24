@@ -7,6 +7,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Understand how a computer organizes data into files, folders, and drives — and how that structure maps to the real-world filing systems you already know.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/vitsVm0OKqg",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -160,6 +161,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Master the hands-on file operations — create, rename, copy, move, and safely delete files and folders — that office professionals perform dozens of times every day.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/seKhafPbeYg",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -309,6 +311,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Find any file in seconds using Windows Search and File Explorer, and build the naming habits that make an office's filing system reliable for everyone.",
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/cUD7IAnllCo",
     sections: [
       {
         heading: "Real-World Scenario",
@@ -464,6 +467,7 @@ export const module2Lessons: Lesson[] = [
     description:
       "Bring together file organization, naming, search, and version control into a complete professional file management system for a real office environment.",
     duration: "20 min",
+    videoUrl: "https://www.youtube.com/embed/W03e4pSPBX4",
     sections: [
       {
         heading: "Real-World Scenario",

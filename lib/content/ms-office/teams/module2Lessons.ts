@@ -17,6 +17,7 @@ export const teamsModule2Lessons: Lesson[] = [
       "Organize your chat list with Pin, Mute, and Hide",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/d938ctK9mpc",
     slides: slides("start-a-chat", [
       "Chats: private conversations with one person or a small group",
       "Start a one-on-one chat with New message",
@@ -180,6 +181,7 @@ export const teamsModule2Lessons: Lesson[] = [
       "Apply the minimum necessary rule to messages about patients",
     ],
     duration: "18 min",
+    videoUrl: "https://www.youtube.com/embed/13npbhxT954",
     slides: slides("write-clear-messages", [
       "Messages people can act on",
       "Format: bold, lists, and new lines",
@@ -372,6 +374,7 @@ export const teamsModule2Lessons: Lesson[] = [
       "Keep track of messages with Pin for everyone, Save this message, Mark as unread, and Search",
     ],
     duration: "18 min",
+    videoUrl: "https://www.youtube.com/embed/wA6s3EL6x_4",
     slides: slides("react-reply-and-manage", [
       "Fewer messages, clearer chats",
       "Reactions: acknowledge without adding a message",
@@ -531,6 +534,7 @@ export const teamsModule2Lessons: Lesson[] = [
       "Forward a message and copy a link to a message",
     ],
     duration: "15 min",
+    videoUrl: "https://www.youtube.com/embed/D32DUiKffvw",
     slides: slides("share-files-in-chat", [
       "Share the one real file, not copies",
       "Attach file: cloud files or upload from this device",
