@@ -11,7 +11,7 @@ export const module7Lessons: Lesson[] = [
       "Trace a denial back to the phase that caused it",
       "Connect CPOE to the documentation that supports a claim",
     ],
-    duration: "30 min",
+    duration: "35 min",
     videoUrl: "https://www.youtube.com/embed/j3BqPeBKJgw",
     sections: [
       {
@@ -53,6 +53,93 @@ export const module7Lessons: Lesson[] = [
             text: "Denials surface at the back end, and many start at the front. When you group a month's denials by the phase that caused them rather than by the department that received them, the picture can change, and so can what you would fix.",
           },
         ],
+      },
+      {
+        heading: "Trace a denial back to where it started",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Payers explain a denial with a Claim Adjustment Reason Code (CARC). The code tells you what went wrong, but not where. To prevent the next one, you have to work backward to the phase where the mistake was made."
+          },
+          {
+            type: "table",
+            caption: "Common denials and the phase that caused them",
+            columns: [
+              "Denial",
+              "What the payer is saying",
+              "Where it usually starts",
+              "The fix for next time"
+            ],
+            rows: [
+              [
+                "CO-27",
+                "Expenses incurred after coverage terminated",
+                "Front end",
+                "Verify eligibility at every visit, not only the first"
+              ],
+              [
+                "CO-197",
+                "Precertification or authorization absent",
+                "Front end",
+                "Check authorization rules when the visit is scheduled"
+              ],
+              [
+                "CO-16",
+                "Claim lacks information or has a billing error",
+                "Front end or middle",
+                "Fix the registration data, and use the claim scrub before submitting"
+              ],
+              [
+                "CO-11",
+                "Diagnosis inconsistent with the procedure",
+                "Middle",
+                "Code from the documentation and link the right diagnosis to each line"
+              ],
+              [
+                "CO-50",
+                "Not deemed a medical necessity by the payer",
+                "Middle",
+                "Make sure the documentation, and the order's reason, support the service"
+              ],
+              [
+                "CO-29",
+                "The time limit for filing has expired",
+                "Back end",
+                "Work rejections and unbilled claims every day, not once a month"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "A month of denials, grouped two ways",
+            task: "A fictional clinic received 40 denials in March. Grouped by the department that received them, all 40 belong to billing, so billing gets the blame.",
+            steps: [
+              {
+                move: "Regroup the 40 denials by the phase that caused them.",
+                why: "The department that receives a denial is rarely the one that caused it."
+              },
+              {
+                move: "Count: 22 front end (12 eligibility, 10 authorization), 12 middle, 6 back end.",
+                why: "More than half started before the patient was seen."
+              },
+              {
+                move: "Pick the biggest single cause, eligibility, and find the step: insurance was checked only at a patient's first visit.",
+                why: "One process gap explains 12 denials."
+              },
+              {
+                move: "Propose one change: verify eligibility at every check-in.",
+                why: "A fix at the front end prevents the denial instead of reworking it."
+              }
+            ],
+            result: "A change at registration that could prevent 12 denials a month, found by grouping the same data differently.",
+            takeaway: "Group denials by cause, not by who received them."
+          },
+          {
+            type: "callout",
+            variant: "info",
+            text: "CPOE connects to this cycle too. The reason entered with an order becomes evidence for medical necessity, which is what a CO-50 denial says is missing."
+          }
+        ]
       },
       {
         heading: "Practice: place it in the cycle",

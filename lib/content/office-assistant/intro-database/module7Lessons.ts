@@ -172,7 +172,7 @@ export const module7Lessons: Lesson[] = [
     title: "Designing Reports with Grouping and Sorting",
     description:
       "Build reports that organize data into meaningful groups, with headers, footers, page numbering, and totals that print correctly.",
-    duration: "22 min",
+    duration: "27 min",
     videoUrl: "https://www.youtube.com/embed/wRX8sepGcZw",
     objectives: [
       "Create a report with grouping and sorting",
@@ -238,6 +238,87 @@ export const module7Lessons: Lesson[] = [
             ],
           },
         ],
+      },
+      {
+        heading: "Building it: grouping, sorting and totals",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "You can add grouping with the Report Wizard, but the Group, Sort, and Total pane lets you change it afterward without rebuilding the report. Open the report in Layout view, where you see real data while you design, then turn the pane on with Group & Sort on the Report Layout Design tab."
+          },
+          {
+            type: "list",
+            items: [
+              "Select Add a group and choose Category. A Category header appears above each group.",
+              "Select Add a sort and choose Item Name, so items are in alphabetical order inside each category.",
+              "On the group row, select More. Under Totals, choose Total Cost, Sum, and check Show subtotal in group footer and Show Grand Total.",
+              "Still under More, choose keep whole group together on one page, so a category is not split across pages.",
+              "On the Report Layout Design tab (Report Design in Design view), select Page Numbers, then choose Page N of M and Bottom of Page.",
+              "Switch to Print Preview and page through the whole report."
+            ],
+            ordered: true
+          },
+          {
+            type: "table",
+            caption: "Expressions you will use in reports",
+            columns: [
+              "Expression",
+              "Put it in",
+              "Shows"
+            ],
+            rows: [
+              [
+                "=Sum([TotalCost])",
+                "Group Footer",
+                "The total for that group"
+              ],
+              [
+                "=Sum([TotalCost])",
+                "Report Footer",
+                "The grand total"
+              ],
+              [
+                "=Count(*)",
+                "Group Footer",
+                "How many records are in the group"
+              ],
+              [
+                "=\"Page \" & [Page] & \" of \" & [Pages]",
+                "Page Footer",
+                "Page 2 of 5"
+              ]
+            ]
+          },
+          {
+            type: "worked-example",
+            title: "The quarterly supply report, fixed",
+            task: "The 340-row, eleven-page report from the opening scenario needs to answer one question for the practice manager: what did each supply category cost this quarter?",
+            steps: [
+              {
+                move: "Group by Category, with a header and a footer.",
+                why: "The manager's question is about categories, so the report is organized by category."
+              },
+              {
+                move: "Sort by Item Name within each group.",
+                why: "Alphabetical order lets someone find one item without reading the whole group."
+              },
+              {
+                move: "Put =Sum([TotalCost]) in the Category footer and in the Report Footer.",
+                why: "The same expression gives a subtotal in one place and the grand total in the other."
+              },
+              {
+                move: "Group a date field by Quarter if the report covers more than one quarter.",
+                why: "Access can group dates by month, quarter or year, so you do not need an extra field."
+              },
+              {
+                move: "Check Print Preview for blank pages.",
+                why: "A report wider than the page minus its margins prints every second page blank. Narrow the report, reduce the margins, or switch to landscape."
+              }
+            ],
+            result: "A report the manager can read in two minutes: each category, its items, and its total, with a grand total at the end.",
+            takeaway: "A report is designed for the reader's question, not for the table's layout."
+          }
+        ]
       },
       {
         heading: "Practice",
