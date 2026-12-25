@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" data-site="beoc" data-theme="light" data-home="/paper-trading" data-home-name="BEOC Digital">
+<html lang="en" data-site="beoc" data-theme="light" data-home="/paper-trading" data-home-name="BEOC Digital" data-lang-key="beoc:paper-trading-lang">
 <head>
 <meta charset="utf-8">
 <title>Paper Trading Lab · BEOC Digital</title>
 <meta name="description" content="Practice investing with pretend money: stocks, funds, and, after the basics, shorting and options.">
 <link rel="icon" href="/icon.svg">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Marcellus&family=Space+Grotesk:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cinzel:wght@700&family=DM+Sans:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0a1220);--panel:light-dark(#f5f6f8,#142036);--ink:light-dark(#0b1b33,#eef2fb);--soft:light-dark(#475467,#b3bfd4);--line:light-dark(#d9dee6,#2b3a55);--top:light-dark(#0b1b33,#10203c);--main:light-dark(#2f5bff,#9db2ff);--onmain:light-dark(#fff,#0b1b33);--gold:#ffb020;--up:light-dark(#0a7346,#64d6a0);--down:light-dark(#b93219,#ff9a84);--hd:"Space Grotesk","Inter",system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-:root[data-brand=lotus]{color-scheme:dark;--bg:#0f0e10;--panel:#1c1a1e;--ink:#f3eee3;--soft:#b9b0a1;--line:#3b363d;--top:#19171b;--main:#d9b45f;--onmain:#17130a;--gold:#d9b45f;--up:#7fd6a3;--down:#ff9d88;--hd:Marcellus,Georgia,serif}
+:root[data-brand=lotus]{color-scheme:dark;--bg:#0a090c;--panel:#1a1820;--ink:#f4f1ea;--soft:#b8b3a8;--line:#3a3642;--top:#15131a;--main:#e0b453;--onmain:#0a090c;--gold:#e0b453;--hsoft:#cfc9bc;--up:#7fd6a3;--down:#ff9d88;--hd:Cinzel,Georgia,serif;--bd:"DM Sans",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Inter",system-ui,sans-serif;overflow-x:clip;padding-bottom:92px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--bd,"Inter",system-ui,sans-serif);overflow-x:clip;padding-bottom:92px}
 h1,h2,h3{font-family:var(--hd);line-height:1.15;margin:0}h2{font-size:26px}h3{font-size:19px}p{margin:0 0 10px;max-width:68ch}
 .w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}.n{font-variant-numeric:tabular-nums}.up{color:var(--up)}.down{color:var(--down)}.soft{color:var(--soft)}small,.small{font-size:14px}
 button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);padding:8px 14px}
@@ -22,28 +22,29 @@ input,select,textarea{width:100%;min-height:44px;border:1px solid var(--line);bo
 .panel{background:var(--panel);border-radius:14px;padding:18px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .seg{display:flex;gap:4px;overflow-x:auto;padding:3px}.seg button{flex:1 0 auto;border-color:transparent;background:none}.seg button[aria-pressed=true]{background:var(--main);color:var(--onmain);font-weight:700}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:9px 6px;border-bottom:1px solid var(--line)}th{font-size:14px;color:var(--soft);font-weight:600}th:first-child,td:first-child{text-align:left}
-svg{display:block;width:100%}svg text{fill:var(--soft);font:13px "Inter",sans-serif}
+svg{display:block;width:100%}svg text{fill:var(--soft);font:13px var(--bd,"Inter",sans-serif)}
 @media(max-width:600px){.stack table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--soft);font-size:14px}.stack td:first-child::before{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-header{background:var(--top);color:#fff}header .w{padding-block:18px 0}header h1{font-size:22px}#back{display:inline-block;color:#dbe3f2;padding:10px 0;margin-top:-10px;font-size:15px}#back[hidden]{display:none}
-.acct{display:flex;flex-wrap:wrap;gap:6px 34px;align-items:end;margin:12px 0 14px}.acct b{display:block;font-size:clamp(34px,7vw,50px);line-height:1.05;font-family:var(--hd)}.acct div{font-size:14px;color:#c9d3e6}.acct .k strong{display:block;font-size:19px;color:#fff}
-nav{display:flex;overflow-x:auto}nav button{flex:none;background:none;color:#dbe3f2;border:0;border-bottom:4px solid transparent;border-radius:0;font-weight:600;padding:10px 14px}nav button[aria-current=page]{color:#fff;border-color:var(--gold)}
+header{background:var(--top);color:#fff}header .w{padding-block:18px 0}header h1{font-size:22px}#back{display:inline-block;color:var(--hsoft,#dbe3f2);padding:10px 0;margin-top:-10px;font-size:15px}#back[hidden],#lang[hidden]{display:none}#lang{float:right;background:none;border:1px solid #ffffff55;border-radius:22px;color:#fff;font-size:14px;font-weight:700}
+.acct{display:flex;flex-wrap:wrap;gap:6px 34px;align-items:end;margin:12px 0 14px}.acct b{display:block;font-size:clamp(34px,7vw,50px);line-height:1.05;font-family:var(--hd)}.acct div{font-size:14px;color:var(--hsoft,#c9d3e6)}.acct .k strong{display:block;font-size:19px;color:#fff}
+nav{display:flex;overflow-x:auto}nav button{flex:none;background:none;color:var(--hsoft,#dbe3f2);border:0;border-bottom:4px solid transparent;border-radius:0;font-weight:600;padding:10px 14px}nav button[aria-current=page]{color:#fff;border-color:var(--gold)}
 main{padding-block:22px}
 #bar{position:fixed;inset:auto 0 0;background:var(--panel);border-top:1px solid var(--line);padding:9px 0 max(9px,env(safe-area-inset-bottom,0px));z-index:5}#bar .w{display:flex;gap:7px;align-items:center}#bar span{margin-right:auto;font-weight:700;white-space:nowrap}#bar button{padding-inline:12px;white-space:nowrap}
 #msg{position:fixed;left:16px;right:16px;bottom:78px;max-width:560px;margin:auto;background:var(--ink);color:var(--bg);border-radius:10px;padding:13px 16px;z-index:6}#msg[hidden]{display:none}
 </style>
-<header><div class="w"><a id="back" hidden></a><h1>Paper trading lab</h1><div class="acct n" id="acct"></div><nav id="nav" aria-label="Sections"></nav></div></header>
+<header><div class="w"><button id="lang" hidden aria-label="Ver en español" data-a="lang">EN / ES</button><a id="back" hidden></a><h1>Paper trading lab</h1><div class="acct n" id="acct"></div><nav id="nav" aria-label="Sections"></nav></div></header>
+<div id="test" hidden style="background:#ffb020;color:#0b1b33;font-weight:700;padding:10px 16px;text-align:center">Test prices. The company names are real, but these prices are random and did not happen.</div>
 <div id="bar"><div class="w"><span id="dayno">Day 0</span><button data-a="adv" data-v="1">+1 day</button><button data-a="adv" data-v="5">+1 week</button><button class="go" data-a="adv" data-v="21">+1 month</button></div></div>
 <div id="msg" role="status" hidden></div>
 <style>
 .trade{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.trade{grid-template-columns:260px minmax(0,1fr) 350px}.trade .list{order:-1}}
 .list button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 8px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:9px 8px;background:none}.list button[aria-pressed=true]{background:var(--panel);box-shadow:inset 0 0 0 2px var(--main);border-radius:8px}.list small{color:var(--soft)}.list .r{text-align:right}
 .quote{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;margin:8px 0}.quote b{font-size:36px;line-height:1.1}
-.acct b{color:#fff}.panel .seg{gap:1px;padding:3px 0}.panel .seg button{padding-inline:8px;font-size:15px}.pick{margin-bottom:16px}@media(min-width:900px){.pick{display:none}}.panel form{display:grid;gap:12px;margin-top:12px}.facts{margin:0;display:grid;gap:5px}.facts div{display:flex;justify-content:space-between;gap:14px}.facts dt{color:var(--soft)}.facts dd{margin:0;font-weight:700;text-align:right}
+:root[data-brand=lotus] .acct b{font-family:var(--bd)}.acct b{color:#fff}.panel .seg{gap:1px;padding:3px 0}.panel .seg button{padding-inline:8px;font-size:15px}:lang(es) .panel .seg{flex-wrap:wrap}:lang(es) .panel .seg button{flex:1 1 auto}@media(max-width:480px){:lang(es) nav button{padding-inline:6px;font-size:15px}}.pick{margin-bottom:16px}@media(min-width:900px){.pick{display:none}}.panel form{display:grid;gap:12px;margin-top:12px}.facts{margin:0;display:grid;gap:5px}.facts div{display:flex;justify-content:space-between;gap:14px}.facts dt{color:var(--soft)}.facts dd{margin:0;font-weight:700;text-align:right}
 .chain td,.chain th{padding:0 6px;height:44px}.chain tr[aria-selected=true]{background:var(--main);color:var(--onmain)}.chain tbody tr{cursor:pointer}.chain button{border:0;background:none;color:inherit;padding:0 4px;font-weight:700;min-width:54px;text-align:left}
 .err{color:var(--down);font-weight:700}.news{list-style:none;margin:10px 0 0;padding:0}.news li{padding:9px 0;border-bottom:1px solid var(--line)}.news b{margin-right:8px}
 section{margin-bottom:34px}.les{border-bottom:1px solid var(--line)}.les summary{cursor:pointer;padding:15px 0;display:flex;gap:12px;align-items:center;font-weight:700;font-size:18px;list-style:none}.les summary::-webkit-details-marker{display:none}.les summary span{margin-left:auto;font-size:14px;font-weight:600;white-space:nowrap}.les .in{display:grid;gap:18px;padding-bottom:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}.les dt{font-weight:700}.les dd{margin:0 0 10px}
@@ -53,7 +54,7 @@ section{margin-bottom:34px}.les{border-bottom:1px solid var(--line)}.les summary
 textarea{min-height:190px}
 </style>
 <main class="w" id="main"></main>
-<footer class="w small soft"><p>Pretend money, invented companies and computer-made prices. Nothing here is a real trade, a prediction or investment advice.</p></footer>
+<footer class="w small soft"><p id="foot">Pretend money, invented companies and computer-made prices. Nothing here is a real trade, a prediction or investment advice.</p></footer>
 
 <script id="engine">
 /* Engine: no page code in here. Same class code = same market for everyone. */
@@ -73,14 +74,38 @@ const I=[
 ["CHIPX","Technology Sector Fund","Only technology companies. Yearly fee 0.35%.",90,1.4,.12,.004,0,.0035],
 ["GROWX","Star Manager Growth Fund","Managers pick the stocks. Yearly fee 1.05%.",60,1.15,.05,.004,0,.0105]
 ].map(([sym,name,about,p0,beta,vol,yld,borrow,fee],i)=>({sym,name,about,p0,beta,vol,yld,borrow,fee:fee||0,fund:fee!=null,i}));
-const BY=Object.fromEntries(I.map(x=>[x.sym,x])),SCN=["Steady growth","Choppy and sideways","Crash and recovery","Boom, then bust"];
+// Real companies, used only when the page is given a price file (data-prices on <html>).
+const REAL_LIST=[
+["WMT","Walmart","Discount stores and groceries."],
+["ED","Consolidated Edison","Electric and gas utility serving New York City."],
+["CVS","CVS Health","Drugstores, clinics and health insurance."],
+["JPM","JPMorgan Chase","One of the largest U.S. banks."],
+["UPS","United Parcel Service","Package delivery and freight."],
+["AAPL","Apple","Phones, computers and services."],
+["NVDA","Nvidia","Computer chips for games, data centers and AI."],
+["NFLX","Netflix","Streaming service."],
+["TSLA","Tesla","Electric vehicles and batteries."],
+["F","Ford Motor","Cars and trucks. The lowest share price on this list, so it is handy for options practice."],
+["VTI","Total Stock Market Fund","Vanguard fund that owns nearly the whole U.S. stock market.",1],
+["BND","Total Bond Market Fund","Vanguard fund of loans to the U.S. government and companies.",1],
+["AOA","80/20 Mix Fund","iShares fund that is mostly stocks with some bonds.",1],
+["XLK","Technology Sector Fund","Only large technology companies.",1],
+["ARKK","Star Manager Growth Fund","ARK Innovation. A manager picks the stocks, and the fee is higher than an index fund's.",1]
+].map(([sym,name,about,fund],i)=>({sym,name,about,fund:!!fund,i,real:1,yld:0,borrow:.01}));
+// Two years of trading from each start date. A class code ending picks the period.
+const PERIODS=[["2018 to 2019","2018-01-02"],["2020 crash","2019-12-02"],["2022 slide","2021-12-01"],["2023 to 2024","2023-01-03"]],RN=500;
+let REAL=null;const R0=code=>{const i=REAL.dates.findIndex(d=>d>=PERIODS[code%4][1]);return i};
+const BY=Object.fromEntries([...I,...REAL_LIST].map(x=>[x.sym,x])),uni=S=>S.mk?REAL_LIST:I,last=S=>S.mk?RN:N,IDX=S=>S.mk?"VTI":"TOTAL";
+const realDate=(S,d=S.day)=>new Date(REAL.dates[R0(S.code)+d]+"T12:00").toLocaleDateString(lang=="es"?"es-US":"en-US",{month:"long",day:"numeric",year:"numeric"});
+function realMarket(code){const a=R0(code)-H,P={},V={};for(const x of REAL_LIST){const y=REAL.symbols[x.sym];P[x.sym]=y.c.slice(a,a+H+RN+1);V[x.sym]=Object.fromEntries(Object.entries(y.d).map(([k,v])=>[k-a-H,v]))}return{P,V,news:{}}}
+const SCN=["Steady growth","Choppy and sideways","Crash and recovery","Boom, then bust"];
 function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 function phase(sc,d){ // yearly drift, volatility
   if(d<1)return[.09,.15];
   if(sc==0)return[.12,.13];if(sc==1)return[.01,.2];
   if(sc==2)return d<45?[.1,.13]:d<95?[-1.9,.34]:d<330?[.42,.21]:[.1,.15];
   return d<170?[.34,.15]:d<250?[-1.25,.31]:[.11,.17]}
-const earnDay=(x,d)=>!x.fund&&d>0&&(d-10-x.i*7)%63==0,earnJ=x=>x.vol*.2;
+const earnDay=(x,d)=>!x.fund&&!x.real&&d>0&&(d-10-x.i*7)%63==0,earnJ=x=>x.vol*.2;
 const GOOD=["wins a big new contract","raises its sales forecast","announces a popular new service"],BAD=["loses a major customer","cuts its sales forecast","faces a safety investigation"];
 function makeMarket(code){
   const r=rng(code*7919+13),z=()=>Math.sqrt(-2*Math.log(1-r()))*Math.cos(2*Math.PI*r()),sc=code%4,P={},news={},add=(d,t)=>(news[d]=news[d]||[]).push(t);
@@ -99,19 +124,22 @@ function makeMarket(code){
 // does a code's market really look like its type? used when making instructor codes
 const fits=c=>{const t=makeMarket(c).P.TOTAL,a=d=>t[H+d]/t[H],y=t.slice(H,H+253),lo=Math.min(...y)/t[H],hi=Math.max(...y)/t[H];
   return[a(252)>1.07&&lo>.93,Math.abs(a(252)-1)<.07&&lo>.8&&hi<1.17&&hi-lo>.12,a(95)<.8&&a(45)>.95&&a(330)>.95,a(170)>1.18&&a(250)<.88*a(170)][c%4]};
-let M=null,Mc=null;const market=c=>Mc===c?M:(Mc=c,M=makeMarket(c));
-const px=(S,s,d=S.day)=>market(S.code).P[s][H+d];
+let M=null,Mc=null;const market=S=>{const k=S.mk+S.code;return Mc===k?M:(Mc=k,M=S.mk?realMarket(S.code):makeMarket(S.code))};
+const px=(S,s,d=S.day)=>market(S).P[s][H+d];
 const ncdf=x=>{const t=1/(1+.2316419*Math.abs(x)),q=.3989422804*Math.exp(-x*x/2)*t*(.31938153+t*(-.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return x>0?1-q:q};
+// how much a real stock has been moving lately, from the last 63 days only, a little above that as sellers usually charge
+function recentVol(S,s){const a=market(S).P[s],e=H+S.day;let t=0;for(let k=e-62;k<=e;k++)t+=Math.log(a[k]/a[k-1])**2;return Math.max(.12,Math.sqrt(t/63*252)*1.1)}
+const payout=(S,x)=>{if(!S.mk)return x.yld;const v=market(S).V[x.sym];let t=0;for(const k in v)if(k<=S.day&&k>S.day-252)t+=v[k];return t/px(S,x.sym)};
 function quote(S,sym,type,K,exp){const x=BY[sym],p=px(S,sym),T=(exp-S.day)/252;
   if(T<=0){const v=Math.max(0,type=="call"?p-K:K-p);return{mid:v,bid:v,ask:v,delta:0,iv:0}}
-  let vr=(x.beta*x.beta*MV*MV+x.vol*x.vol)*1.15*T;for(let d=S.day+1;d<=exp;d++)if(earnDay(x,d))vr+=earnJ(x)**2;
+  let vr=x.real?recentVol(S,sym)**2*T:(x.beta*x.beta*MV*MV+x.vol*x.vol)*1.15*T;for(let d=S.day+1;d<=exp;d++)if(earnDay(x,d))vr+=earnJ(x)**2;
   const s=Math.sqrt(vr),d1=(Math.log(p/K)+RF*T+vr/2)/s,d2=d1-s,D=K*Math.exp(-RF*T);
   const mid=type=="call"?p*ncdf(d1)-D*ncdf(d2):D*ncdf(-d2)-p*ncdf(-d1),h=Math.max(.02,mid*.015),c=v=>Math.round(v*100)/100;
   return{mid:Math.max(0,mid),bid:Math.max(0,c(mid-h)),ask:c(mid+h),delta:type=="call"?ncdf(d1):ncdf(d1)-1,iv:Math.sqrt(vr/T)}}
 const strikes=p=>{const s=p<8?.5:p<20?1:p<50?2.5:p<150?5:10,c=Math.round(p/s)*s;return[-3,-2,-1,0,1,2,3].map(i=>c+i*s).filter(k=>k>0)};
-const exps=d=>{let e=Math.ceil((d+5)/21)*21;return[e,e+21,e+42].filter(v=>v<=N)};
+const exps=(d,n=N)=>{let e=Math.ceil((d+5)/21)*21;return[e,e+21,e+42].filter(v=>v<=n)};
 const FEE=.65;
-const newAcct=(code=1024,start=10000,name="")=>({v:1,code,adv:"",start,name,day:0,cash:start,pos:{},opts:[],orders:[],auto:null,hist:[start],log:[],feed:[],done:{},quiz:{},call:null,seq:1,divs:0,costs:0});
+const newAcct=(code=1024,start=10000,name="")=>({v:1,noted:{},mk:"",code,adv:"",start,name,day:0,cash:start,pos:{},opts:[],orders:[],auto:null,hist:[start],log:[],feed:[],done:{},quiz:{},call:null,seq:1,divs:0,costs:0});
 const held=(S,s)=>S.pos[s]?.q||0,shortVal=S=>-Object.entries(S.pos).reduce((a,[s,p])=>a+(p.q<0?p.q*px(S,s):0),0),longVal=S=>Object.entries(S.pos).reduce((a,[s,p])=>a+(p.q>0?p.q*px(S,s):0),0);
 const putHold=S=>S.opts.reduce((a,o)=>a+(o.type=="put"&&o.q<0?-o.q*100*o.K:0),0),lockd=(S,s)=>S.opts.reduce((a,o)=>a+(o.sym==s&&o.type=="call"&&o.q<0?-o.q*100:0),0);
 const avail=S=>S.cash-1.5*shortVal(S)-putHold(S);
@@ -155,10 +183,10 @@ function closeOpt(S,id){const o=S.opts.find(o=>o.id==id);if(!o)return"";const Q=
   S.cash+=o.q*100*p-n*FEE;S.costs+=n*FEE;S.opts=S.opts.filter(v=>v!==o);log(S,`Closed ${n} ${o.sym} ${m2(o.K)} ${o.type} at ${m2(p)} a share`,o.q*100*(p-o.c));return""}
 function lessons(S){const L=Object.entries(S.pos).filter(([,p])=>p.q>0).map(([s,p])=>p.q*px(S,s)),t=L.reduce((a,b)=>a+b,0);
   if(L.length>=4&&Math.max(...L)<=.4*t)S.done.mix=1;if(S.opts.some(o=>o.type=="put"&&o.q>0&&held(S,o.sym)>=100*o.q))S.done.put=1}
-function step(S){if(S.day>=N)return"end";S.day++;const d=S.day;let stop="";
+function step(S){if(S.day>=last(S))return"end";S.day++;const d=S.day;let stop="";
   for(const[s,p]of Object.entries(S.pos)){const x=BY[s],P=px(S,s);
     if(p.q<0){const f=-p.q*P*x.borrow/252;S.cash-=f;S.costs+=f}
-    if(x.yld&&d%63==20){const v=p.q*P*x.yld/4;S.cash+=v;S.divs+=v;say(S,v>0?`${s} paid you a ${m2(v)} dividend`:`You are short ${s}, so you paid its ${m2(-v)} dividend`)}}
+    const dv=S.mk?market(S).V[s][d]||0:x.yld&&d%63==20?P*x.yld/4:0;if(dv){const v=p.q*dv;S.cash+=v;S.divs+=v;say(S,v>0?`${s} paid you a ${m2(v)} dividend`:`You are short ${s}, so you paid its ${m2(-v)} dividend`)}}
   for(const o of S.opts.filter(o=>o.exp<=d)){const P=px(S,o.sym),v=Math.max(0,o.type=="call"?P-o.K:o.K-P),n=Math.abs(o.q),nm=`${n} ${o.sym} ${m2(o.K)} ${o.type}`;S.opts=S.opts.filter(y=>y!==o);
     if(o.q>0){S.cash+=v*100*n;log(S,`${nm} expired ${v?`worth ${m2(v*100*n)}`:"worthless"}`,(v-o.c)*100*n);say(S,`Your ${nm} expired ${v?`with a value of ${m2(v*100*n)}`:"worthless"}`)}
     else if(!v){log(S,`${nm} you sold expired worthless`,o.c*100*n);say(S,`The ${nm} you sold expired worthless. You keep the full premium`)}
@@ -172,7 +200,7 @@ function step(S){if(S.day>=N)return"end";S.day++;const d=S.day;let stop="";
 function liquidate(S){for(const[s,p]of Object.entries(S.pos))if(p.q<0){const n=-p.q,P=px(S,s),pl=move(S,s,n,P);log(S,`Broker forced you to cover ${n} ${s} at ${m2(P)}`,pl);say(S,`The broker bought back your ${s} short. Result: ${m2(pl)}`)}
   if(S.cash<0)for(const o of[...S.opts]){const Q=quote(S,o.sym,o.type,o.K,o.exp),p=o.q>0?Q.bid:Q.ask;S.cash+=o.q*100*p;log(S,`Broker closed ${o.sym} ${o.type}`,o.q*100*(p-o.c));S.opts=S.opts.filter(y=>y!==o)}
   if(S.cash<0)for(const[s,p]of Object.entries(S.pos)){if(S.cash>=0)break;const P=px(S,s),n=Math.min(p.q,-S.cash/P),pl=move(S,s,-n,P);log(S,`Broker sold ${qn(n)} ${s} at ${m2(P)}`,pl)}}
-const bench=(S,d=S.day)=>S.start*px(S,"TOTAL",d)/px(S,"TOTAL",0);
+const bench=(S,d=S.day)=>S.start*px(S,IDX(S),d)/px(S,IDX(S),0);
 const drawdown=h=>{let t=0,w=0;for(const v of h){t=Math.max(t,v);w=Math.max(w,1-v/t)}return w};
 </script>
 
@@ -190,22 +218,671 @@ const LES=[
 ["csp","Sell a cash-secured put","You are paid a premium to promise you will buy 100 shares at the strike. The cash for it is set aside.","If the stock crashes, you still have to pay the strike price. The loss can be large.","Sell one put on a stock you would be willing to own.",{sym:"MOONR",mode:"opt",k:"csp",q:1},"You sell a $13 put for $1 a share. The stock ends at $15. What do you make, before fees?",["$1,300","$100","$200"],1,"The put expires worthless, so you keep the premium: $1 × 100 shares = $100."]];
 </script>
 
+<script id="spanish">
+const ES={
+"# (#) today": "# (#) hoy",
+"Cornerstone Grocers": "Cornerstone Grocers",
+"Total Market Index Fund": "Fondo Indexado de Mercado Total",
+"Bond Index Fund": "Fondo Indexado de Bonos",
+"Target Date 2060 Fund": "Fondo con Fecha Objetivo 2060",
+"Technology Sector Fund": "Fondo del Sector Tecnológico",
+"Star Manager Growth Fund": "Fondo de Crecimiento Gestor Estrella",
+"Total Stock Market Fund": "Fondo del Mercado de Acciones Total",
+"Total Bond Market Fund": "Fondo del Mercado de Bonos Total",
+"80/20 Mix Fund": "Fondo Mixto 80/20",
+"# @ # call assigned": "Asignación: # call de @ a #",
+"# @ # call expired worth #": "Vencimiento: # call de @ a #, con valor de #",
+"# @ # call expired worthless": "Vencimiento: # call de @ a #, sin valor",
+"# @ # call you sold expired worthless": "Vencimiento: # call de @ a # que vendiste, sin valor",
+"# @ # put assigned": "Asignación: # put de @ a #",
+"# @ # put expired worth #": "Vencimiento: # put de @ a #, con valor de #",
+"# @ # put expired worthless": "Vencimiento: # put de @ a #, sin valor",
+"# @ # put you sold expired worthless": "Vencimiento: # put de @ a # que vendiste, sin valor",
+"# contract": "# contrato",
+"# contracts": "# contratos",
+"# crash": "Caída de #",
+"# slide": "Baja de #",
+"# to #": "# a #",
+"# day": "# día",
+"# week": "# semana",
+"# month": "# mes",
+"# months": "# meses",
+"# year": "# año",
+"# each": "# cada una",
+"# goes into @ every # trading days.": "# van a @ cada # días de mercado.",
+"# of # lessons finished": "# de # lecciones terminadas",
+"# of your shares are locked behind a covered call.": "# de tus acciones están comprometidas en una call cubierta.",
+"# shares": "# acciones",
+"# shares × # = #.": "# acciones × # = #.",
+"#, the stop price": "#, el precio stop",
+"#, what you paid": "#, lo que pagaste",
+"About #, the new price": "Cerca de #, el precio nuevo",
+"# trading days ago": "Hace # días de mercado",
+"# will go into @ every month, starting next month.": "# irán a @ cada mes, a partir del próximo mes.",
+", average price #.": ", precio promedio #.",
+"@ # call": "Call de @ a #",
+"@ # put": "Put de @ a #",
+"@ paid you a # dividend": "@ te pagó un dividendo de #",
+"A call gives you the right to buy # shares at a set price, called the strike, until a set date.": "Una call te da el derecho de comprar # acciones a un precio fijo, llamado precio de ejercicio (strike), hasta una fecha determinada.",
+"A code that starts with R uses real companies.": "Un código que empieza con R usa empresas reales.",
+"A fund pools money from many people and buys many investments.": "Un fondo junta el dinero de muchas personas y compra muchas inversiones.",
+"A letter at the end of the code sets the lessons: A opens everything, B keeps it to the basics.": "Una letra al final del código define las lecciones: A abre todo, B se queda en lo básico.",
+"A limit order sets the worst price you will accept.": "Una orden límite fija el peor precio que aceptas.",
+"A manager picks the stocks, and the fee is higher than an index fund's.": "Un gestor elige las acciones, y la comisión es más alta que la de un fondo indexado.",
+"A price can rise forever, so your loss has no limit.": "Un precio puede subir sin parar, así que tu pérdida no tiene límite.",
+"A put gives you the right to sell # shares at the strike.": "Una put te da el derecho de vender # acciones al precio de ejercicio (strike).",
+"A share price cannot go below zero.": "El precio de una acción no puede bajar de cero.",
+"A stop is not a promise.": "Una orden stop no es una garantía.",
+"A stop order waits, then trades once the price crosses your line.": "Una orden stop espera y se activa cuando el precio cruza tu límite.",
+"A total market fund and a bond fund": "Un fondo de mercado total y un fondo de bonos",
+"ARK Innovation.": "ARK Innovation.",
+"Account value compared with the index fund": "Valor de la cuenta comparado con el fondo indexado",
+"Account value: # (started with #)": "Valor de la cuenta: # (empezó con #)",
+"Advanced: shorting and options": "Avanzado: ventas en corto y opciones",
+"All": "Todo",
+"All your money in your employer's stock": "Todo tu dinero en acciones de la empresa donde trabajas",
+"Amount": "Cantidad",
+"An index fund simply copies a market, so its fee is low.": "Un fondo indexado solo copia un mercado, así que su comisión es baja.",
+"At expiration, what stock price lets you break even?": "Al vencimiento, ¿con qué precio de la acción no ganas ni pierdes?",
+"At half the price, the same # buys twice the shares.": "A mitad de precio, los mismos # compran el doble de acciones.",
+"Automatic investment": "Inversión automática",
+"Automatic investment skipped.": "Se omitió la inversión automática.",
+"Automatic investment: # into @": "Inversión automática: # en @",
+"Average price": "Precio promedio",
+"Back to Black Lotus Academy": "Volver a Black Lotus Academy",
+"Bad news hits and it closes at #.": "Llega una mala noticia y cierra a #.",
+"Basic lessons: # of #": "Lecciones básicas: # de #",
+"Basic lessons: # of #   Advanced lessons: # of #": "Lecciones básicas: # de #   Lecciones avanzadas: # de #",
+"Basics only, never shown": "Solo lo básico, nunca se muestran",
+"Biggest drop from a high point: #": "Mayor caída desde un punto alto: #",
+"Boom, then bust": "Auge y desplome",
+"Bought # @ # call for # a share": "Compraste # call de @ a # por # por acción",
+"Bought # @ # put for # a share": "Compraste # put de @ a # por # por acción",
+"Bought # @ at #": "Compraste # @ a #",
+"Break-even at expiration": "Punto de equilibrio al vencimiento",
+"Broker forced you to cover # @ at #": "El bróker te obligó a cubrir # @ a #",
+"Broker sold # @ at #": "El bróker vendió # @ a #",
+"Broker closed @ call": "El bróker cerró tu call de @",
+"Broker closed @ put": "El bróker cerró tu put de @",
+"Buy": "Comprar",
+"Buy # @, limit #": "Comprar # @, límite #",
+"Buy # @, stop #": "Comprar # @, stop #",
+"Sell # @, limit #": "Vender # @, límite #",
+"Sell # @, stop #": "Vender # @, stop #",
+"Short # @, limit #": "Vender en corto # @, límite #",
+"Short # @, stop #": "Vender en corto # @, stop #",
+"Cover # @, limit #": "Cubrir # @, límite #",
+"Cover # @, stop #": "Cubrir # @, stop #",
+"Buy @": "Comprar @",
+"Buy a call option": "Compra una opción call",
+"Buy a few shares of any company.": "Compra unas cuantas acciones de cualquier empresa.",
+"Buy a stock": "Compra una acción",
+"Buy at": "Compra a",
+"Buy call": "Comprar call",
+"Buy one call.": "Compra una call.",
+"Buy put": "Comprar put",
+"Buy some of the ~.": "Compra un poco del ~.",
+"Buys half as many shares": "Compran la mitad de acciones",
+"Buys the same number of shares": "Compran la misma cantidad de acciones",
+"Buys twice as many shares": "Compran el doble de acciones",
+"Cancel": "Cancelar",
+"Cars and trucks.": "Autos y camionetas.",
+"Cash": "Efectivo",
+"Cash set aside": "Efectivo reservado",
+"Central bank steps in.": "El banco central interviene.",
+"Chain of outpatient clinics.": "Cadena de clínicas ambulatorias.",
+"Checked at the end of each day.": "Se revisa al final de cada día.",
+"Choose an investment": "Elige una inversión",
+"Choppy and sideways": "Irregular y sin rumbo",
+"Class code": "Código de clase",
+"Class code #: Boom, then bust": "Código de clase #: Auge y desplome",
+"Class code #: Choppy and sideways": "Código de clase #: Irregular y sin rumbo",
+"Class code #: Crash and recovery": "Código de clase #: Caída y recuperación",
+"Class code #: Steady growth": "Código de clase #: Crecimiento estable",
+"Class code #A: Boom, then bust": "Código de clase #A: Auge y desplome",
+"Class code #A: Choppy and sideways": "Código de clase #A: Irregular y sin rumbo",
+"Class code #A: Crash and recovery": "Código de clase #A: Caída y recuperación",
+"Class code #A: Steady growth": "Código de clase #A: Crecimiento estable",
+"Class code #B: Boom, then bust": "Código de clase #B: Auge y desplome",
+"Class code #B: Choppy and sideways": "Código de clase #B: Irregular y sin rumbo",
+"Class code #B: Crash and recovery": "Código de clase #B: Caída y recuperación",
+"Class code #B: Steady growth": "Código de clase #B: Crecimiento estable",
+"Class code R#: # crash": "Código de clase R#: Caída de #",
+"Class code R#: # slide": "Código de clase R#: Baja de #",
+"Class code R#: # to #": "Código de clase R#: # a #",
+"Class code R#A: # crash": "Código de clase R#A: Caída de #",
+"Class code R#A: # slide": "Código de clase R#A: Baja de #",
+"Class code R#A: # to #": "Código de clase R#A: # a #",
+"Class code R#B: # crash": "Código de clase R#B: Caída de #",
+"Class code R#B: # slide": "Código de clase R#B: Baja de #",
+"Class code R#B: # to #": "Código de clase R#B: # a #",
+"Class code: #   Day: #": "Código de clase: #   Día: #",
+"Class code: #A   Day: #": "Código de clase: #A   Día: #",
+"Class code: #B   Day: #": "Código de clase: #B   Día: #",
+"Class code: R#   Day: #": "Código de clase: R#   Día: #",
+"Class code: R#A   Day: #": "Código de clase: R#A   Día: #",
+"Class code: R#B   Day: #": "Código de clase: R#B   Día: #",
+"Close": "Cerrar",
+"Close the call first.": "Primero cierra la call.",
+"Closed # @ # call at # a share": "Cerraste # call de @ a #, a # por acción",
+"Closed # @ # put at # a share": "Cerraste # put de @ a #, a # por acción",
+"Closed trades: #, with # at a profit": "Operaciones cerradas: #, con ganancia: #",
+"Companies": "Empresas",
+"Company profits disappoint.": "Las ganancias de las empresas decepcionan.",
+"Computer chip maker.": "Fabricante de chips para computadoras.",
+"Computer chips for games, data centers and AI.": "Chips para videojuegos, centros de datos e inteligencia artificial.",
+"Contracts": "Contratos",
+"Copy results": "Copiar resultados",
+"Copy save code": "Copiar código de guardado",
+"Copy the whole code and try again.": "Copia el código completo e inténtalo de nuevo.",
+"Copy your save code and paste it on the other device.": "Copia tu código de guardado y pégalo en el otro dispositivo.",
+"Copying was blocked.": "El navegador no permitió copiar.",
+"Select the text and copy it by hand.": "Selecciona el texto y cópialo a mano.",
+"Correct.": "Correcto.",
+"Cover": "Cubrir",
+"Cover @": "Cubrir @",
+"Cover some shares or sell something before the next day ends, or the broker will close your shorts.": "Cubre algunas acciones o vende algo antes de que termine el próximo día, o el bróker cerrará tus ventas en corto.",
+"Cover your short position in this stock first.": "Primero cubre tu venta en corto de esta acción.",
+"Covered # @ at #": "Cubriste # @ a #",
+"Crash and recovery": "Caída y recuperación",
+"Dashed line: the same # left alone in the ~.": "Línea punteada: los mismos # sin tocar en el ~.",
+"Day #": "Día #",
+"Day # (# trading days left)": "Día # (quedan # días de mercado)",
+"Day # was": "El día # fue el",
+". Today, day #, is": ". Hoy, día #, es el",
+"Delta": "Delta",
+"Delta is about how much the option moves when the stock moves #.": "Delta indica más o menos cuánto se mueve la opción cuando la acción se mueve #.",
+"Deposit held": "Depósito retenido",
+"Discount stores and groceries.": "Tiendas de descuento y supermercados.",
+"Dividends: #   Fees and borrowing: #": "Dividendos: #   Comisiones y préstamo de acciones: #",
+"Dollars each month": "Dólares al mes",
+"Drugstores, clinics and health insurance.": "Farmacias, clínicas y seguros de salud.",
+"EN / ES": "EN / ES",
+"Each lesson has a trade to try and one question.": "Cada lección tiene una operación para practicar y una pregunta.",
+"Electric and gas utility serving New York City.": "Compañía de electricidad y gas de la ciudad de Nueva York.",
+"Electric utility.": "Compañía eléctrica.",
+"Electric vehicle startup with no profit yet.": "Empresa nueva de vehículos eléctricos que todavía no tiene ganancias.",
+"Electric vehicles and batteries.": "Vehículos eléctricos y baterías.",
+"Enter a monthly amount.": "Escribe una cantidad mensual.",
+"Enter a trigger price.": "Escribe el precio que activa la orden.",
+"Enter a whole number of contracts.": "Escribe un número entero de contratos.",
+"Enter how many shares.": "Escribe cuántas acciones.",
+"Enter the class code exactly as your instructor wrote it, including any letters.": "Escribe el código de clase tal como te lo dio tu instructor, con sus letras.",
+"Estimated cost": "Costo estimado",
+"Every trade and your reason for it will show here.": "Aquí verás cada operación y el motivo que escribiste.",
+"Everyone who enters the same class code gets the same prices and news, so a class can compare decisions fairly.": "Todos los que usan el mismo código de clase reciben los mismos precios y noticias, así que el grupo puede comparar decisiones en igualdad de condiciones.",
+"Example: #": "Ejemplo: #",
+"Expires": "Vence",
+"Fast growth, big swings.": "Crece rápido, con grandes altibajos.",
+"Fees come out every year, good or bad.": "Las comisiones se cobran cada año, sea bueno o malo.",
+"Finish first, then look.": "Termina primero y mira después.",
+"Finished": "Terminada",
+"Finished lessons are saved in this browser.": "Las lecciones terminadas se guardan en este navegador.",
+"Finished lessons are saved to your mentoring account.": "Las lecciones terminadas se guardan en tu cuenta de mentoría.",
+"Finished lessons save to your account, where your mentor can see them.": "Las lecciones que terminas se guardan en tu cuenta, donde tu mentor puede verlas.",
+"Finished: none yet": "Terminadas: ninguna todavía",
+"First buy # shares of @, then come back to Options.": "Primero compra # acciones de @ y luego vuelve a Opciones.",
+"Five years are over.": "Pasaron los cinco años.",
+"For instructors: make a class code": "Para instructores: crea un código de clase",
+"Free to use": "Disponible",
+"Fund A yearly fee, %": "Comisión anual del Fondo A, %",
+"Fund A:": "Fondo A:",
+"Fund B yearly fee, %": "Comisión anual del Fondo B, %",
+"Fund B:": "Fondo B:",
+"Funds": "Fondos",
+"Gain or loss": "Ganancia o pérdida",
+"Get a code with real companies": "Obtener un código con empresas reales",
+"Good luck.": "Buena suerte.",
+"Half": "Mitad",
+"Heavy selling across the market": "Ventas masivas en todo el mercado",
+"How it works": "Cómo funciona",
+"How this differs from real trading": "En qué se diferencia de operar de verdad",
+"If it was you, bring it with you.": "Si eras tú, tráelo contigo.",
+"If losses grow, the broker can close your trade.": "Si las pérdidas crecen, el bróker puede cerrar tu operación.",
+"If the company does well, the piece can be worth more.": "Si a la empresa le va bien, esa parte puede valer más.",
+"If the price jumps past your line overnight, you trade at the new price.": "Si el precio salta más allá de tu límite de un día para otro, la operación se hace al precio nuevo.",
+"If the stock crashes, you still have to pay the strike price.": "Si la acción se desploma, igual tienes que pagar el precio de ejercicio.",
+"If the stock is not above the strike at the end, you lose the whole premium.": "Si al final la acción no está por encima del precio de ejercicio, pierdes toda la prima.",
+"If you own the shares, it works like insurance: it sets a floor under your loss.": "Si tienes las acciones, funciona como un seguro: le pone un tope a tu pérdida.",
+"In the mentoring program?": "¿Estás en el programa de mentoría?",
+"Index": "Índice",
+"Index #": "Índice #",
+"You": "Tú",
+"You #": "Tú #",
+"Index fund": "Fondo indexado",
+"Index fund return: #": "Rendimiento del fondo indexado: #",
+"Invented companies, computer-made prices": "Empresas inventadas, precios creados por computadora",
+"Invest every month": "Invierte cada mes",
+"Invest in a fund": "Invierte en un fondo",
+"Invest on a schedule": "Invierte cada mes",
+"Investment": "Inversión",
+"Investors begin buying again": "Los inversionistas vuelven a comprar",
+"Is this earlier work yours?": "¿Este trabajo anterior es tuyo?",
+"It cannot remove the risk of the whole market falling.": "No puede eliminar el riesgo de que caiga todo el mercado.",
+"It does not stop losses.": "No evita las pérdidas.",
+"It helps you keep going without guessing the best day.": "Te ayuda a ser constante sin adivinar cuál es el mejor día.",
+"It lowers the damage from one company.": "Reduce el daño que puede causar una sola empresa.",
+"It will wait until the price is right.": "Esperará hasta que el precio sea el indicado.",
+"Last day": "Último día",
+"Learn #/#": "Aprender #/#",
+"Lesson saved to your mentoring account.": "Lección guardada en tu cuenta de mentoría.",
+"Lessons saved to your mentoring account.": "Lecciones guardadas en tu cuenta de mentoría.",
+"Limit price": "Precio límite",
+"Limit: at this price or better": "Límite: a este precio o mejor",
+"Load it": "Cargar",
+"Account loaded.": "Cuenta cargada.",
+"Managers pick the stocks.": "Unos gestores eligen las acciones.",
+"Margin call.": "Llamada de margen.",
+"Margin call: cover shares or sell something before you move to the next day.": "Llamada de margen: cubre acciones o vende algo antes de pasar al próximo día.",
+"Market: trade now": "Mercado: operar ahora",
+"Max": "Máx.",
+"Most you can gain": "Lo máximo que puedes ganar",
+"Most you can gain from today": "Lo máximo que puedes ganar desde hoy",
+"Most you can gain on the put": "Lo máximo que puedes ganar con la put",
+"Most you can lose": "Lo máximo que puedes perder",
+"Most you can lose from today": "Lo máximo que puedes perder desde hoy",
+"Most you can lose on the put": "Lo máximo que puedes perder con la put",
+"Mostly stocks now, with some bonds.": "Sobre todo acciones por ahora, con algunos bonos.",
+"Move time forward with the buttons at the bottom.": "Adelanta el tiempo con los botones de abajo.",
+"Move to another device": "Pasar a otro dispositivo",
+"Moved to day #.": "Avanzaste al día #.",
+"Moves with the economy.": "Se mueve con la economía.",
+"Name:": "Nombre:",
+"Name: (add your name)": "Nombre: (escribe tu nombre)",
+"Neighborhood supermarkets.": "Supermercados de barrio.",
+"New investors rush in as prices keep climbing": "Llega una ola de nuevos inversionistas mientras los precios siguen subiendo",
+"New market started.": "Empezó un mercado nuevo.",
+"News": "Noticias",
+"No limit": "Sin límite",
+"No news yet.": "Todavía no hay noticias.",
+"No one is paying for this contract.": "Nadie paga por este contrato.",
+"No, not mine": "No, no es mío",
+"None": "Ninguna",
+"None held": "No tienes",
+"Not enough cash to buy the shares back.": "No tienes suficiente efectivo para recomprar las acciones.",
+"Not enough cash to buy this contract back.": "No tienes suficiente efectivo para recomprar este contrato.",
+"Sell something first.": "Vende algo primero.",
+"Not yet.": "Todavía no.",
+"Nothing here is a real trade, a prediction or investment advice.": "Nada aquí es una operación real, una predicción ni un consejo de inversión.",
+"Nothing here is investment advice.": "Nada aquí es un consejo de inversión.",
+"One charges # a year and one charges #.": "Uno cobra # al año y el otro cobra #.",
+"One contract covers # shares and costs a # fee.": "Un contrato cubre # acciones y cuesta una comisión de #.",
+"One of the largest U.S. banks.": "Uno de los bancos más grandes de Estados Unidos.",
+"One share is a small piece of a company.": "Una acción es una pequeña parte de una empresa.",
+"Only large technology companies.": "Solo grandes empresas de tecnología.",
+"Only technology companies.": "Solo empresas de tecnología.",
+"Only the fee is different.": "Lo único distinto es la comisión.",
+"Open from the start": "Abiertas desde el principio",
+"Option prices and the # short borrowing fee are worked out by this lab, not taken from the market.": "Este laboratorio calcula los precios de las opciones y el cargo de # por pedir acciones prestadas; no vienen del mercado.",
+"Optional, saved in your journal": "Opcional, se guarda en tu diario",
+"Options": "Opciones",
+"Options you bought are paid out in cash at expiration instead of turning into shares, and options you sold are only assigned on the last day.": "Las opciones que compraste se pagan en efectivo al vencimiento en vez de convertirse en acciones, y las que vendiste solo se asignan el último día.",
+"Order placed.": "Orden enviada.",
+"Order type": "Tipo de orden",
+"Owed on shorts": "Deuda por ventas en corto",
+"Own # shares and sell one call against them.": "Ten # acciones y vende una call sobre ellas.",
+"Own # shares of a stock and buy one put on it.": "Ten # acciones de una empresa y compra una put sobre ellas.",
+"Own at least four investments, with none bigger than # of what you have invested.": "Ten al menos cuatro inversiones, sin que ninguna pase del # de lo que has invertido.",
+"Owns a small piece of the whole market.": "Tiene una pequeña parte de todo el mercado.",
+"Package delivery and freight.": "Entrega de paquetes y transporte de carga.",
+"Paid # in dividends over the last year.": "Pagó # en dividendos durante el último año.",
+"Paid no dividend in the last year.": "No pagó dividendos en el último año.",
+"Paper trading lab": "Laboratorio de inversión simulada",
+"Paper trading lab results": "Resultados del laboratorio de inversión simulada",
+"Paste a save code": "Pega un código de guardado",
+"Pays about # a year in dividends.": "Paga cerca de # al año en dividendos.",
+"Pays no dividend.": "No paga dividendos.",
+"People use stops to cut a loss.": "La gente usa las órdenes stop para limitar una pérdida.",
+"Phones, computers and services.": "Teléfonos, computadoras y servicios.",
+"Pick a market to make the code": "Elige un mercado para crear el código",
+"Pick a strike and an expiration.": "Elige un precio de ejercicio y un vencimiento.",
+"Pick another strike.": "Elige otro precio de ejercicio.",
+"Place a limit or stop order, then move time forward.": "Envía una orden límite o stop y luego adelanta el tiempo.",
+"Place a pretend trade": "Haz una operación ficticia",
+"Portfolio": "Cartera",
+"Practicing on your own?": "¿Practicas por tu cuenta?",
+"Press Start new market to use it.": "Presiona Empezar un mercado nuevo para usarlo.",
+"Pretend account": "Cuenta ficticia",
+"Pretend money, invented companies and computer-made prices.": "Dinero ficticio, empresas inventadas y precios creados por computadora.",
+"Pretend money.": "Dinero ficticio.",
+"Price data from Marketstack.": "Datos de precios de Marketstack.",
+"Price now": "Precio actual",
+"Prices are per share.": "Los precios son por acción.",
+"Prices change once a day and every order fills at that day's closing price.": "Los precios cambian una vez al día y cada orden se completa al precio de cierre de ese día.",
+"Profit or loss at each price": "Ganancia o pérdida en cada precio",
+"Profit or loss locked in": "Ganancia o pérdida que aseguras",
+"Progress is saved in this browser only.": "Tu progreso se guarda solo en este navegador.",
+"Protect shares with a put": "Protege tus acciones con una put",
+"Putting in the same amount every month is called dollar cost averaging.": "Poner la misma cantidad cada mes se llama promediar el costo en dólares (dollar cost averaging).",
+"Question done": "Pregunta lista",
+"Read the lesson again and pick another answer.": "Lee la lección otra vez y elige otra respuesta.",
+"Real brokers set their own rules.": "Los brókers reales ponen sus propias reglas.",
+"Real companies (test prices).": "Empresas reales (precios de prueba).",
+"Real companies.": "Empresas reales.",
+"Real companies are not available right now.": "Las empresas reales no están disponibles en este momento.",
+"Reload the page and try again.": "Recarga la página e inténtalo de nuevo.",
+"Real companies with random test prices.": "Empresas reales con precios de prueba al azar.",
+"Real companies with real past closing prices, adjusted for stock splits.": "Empresas reales con precios de cierre reales del pasado, ajustados por divisiones de acciones.",
+"Real companies, real past prices": "Empresas reales, precios reales del pasado",
+"Real-company prices did not load, so this is a practice account.": "Los precios de las empresas reales no cargaron, así que esta es una cuenta de práctica.",
+"Your saved account is safe.": "Tu cuenta guardada está a salvo.",
+"Reload the page to get it back.": "Recarga la página para recuperarla.",
+"Real dates not shown yet": "Todavía no se han mostrado las fechas reales",
+"Real headlines are left out so they do not give away the year.": "No incluimos titulares reales para no revelar el año.",
+"Real returns go up and down.": "Los rendimientos reales suben y bajan.",
+"Recession fears spread and markets start to slide": "Crece el miedo a una recesión y los mercados empiezan a caer",
+"Regional bank.": "Banco regional.",
+"Result: #": "Resultado: #",
+"Results": "Resultados",
+"Results copied.": "Resultados copiados.",
+"Results to copy": "Resultados para copiar",
+"Save code copied.": "Código de guardado copiado.",
+"Sections": "Secciones",
+"See how you did under Results, then start a new market.": "Mira cómo te fue en Resultados y luego empieza un mercado nuevo.",
+"Sell": "Vender",
+"Sell @": "Vender @",
+"Sell a cash-secured put": "Vende una put con efectivo reservado",
+"Sell a covered call": "Vende una call cubierta",
+"Sell at": "Vende a",
+"Sell cash-secured put": "Vender put con efectivo reservado",
+"Sell covered call": "Vender call cubierta",
+"Sell one put on a stock you would be willing to own.": "Vende una put sobre una acción que estarías dispuesto a tener.",
+"Sell your shares before you short it.": "Vende tus acciones antes de venderla en corto.",
+"Set an automatic monthly investment on any fund page.": "Programa una inversión automática mensual en la página de cualquier fondo.",
+"Set up this trade": "Preparar esta operación",
+"Shares": "Acciones",
+"Shares may be sold at": "Tus acciones pueden venderse a",
+"Short": "En corto",
+"Short @": "Vender en corto @",
+"Short a stock": "Vende en corto",
+"Short a stock, move time forward, then cover it.": "Vende una acción en corto, adelanta el tiempo y luego cúbrela.",
+"Short sales hold # of the position's value, and a margin call comes when your cushion falls below #, counting three quarters of the value of what you own.": "Las ventas en corto retienen el # del valor de la posición, y la llamada de margen llega cuando tu colchón baja del #, contando tres cuartas partes del valor de lo que tienes.",
+"Short sales use whole shares.": "Las ventas en corto usan acciones enteras.",
+"Short selling is for single stocks here.": "Aquí solo se pueden vender en corto acciones de una empresa, no fondos.",
+"Shorted # @ at #": "Vendiste en corto # @ a #",
+"Shorting and options": "Ventas en corto y opciones",
+"Show the real dates": "Mostrar las fechas reales",
+"Sign in again, then reopen the lab.": "Inicia sesión otra vez y vuelve a abrir el laboratorio.",
+"Sign in first": "Inicia sesión primero",
+"Since start": "Desde el inicio",
+"Site default: open from the start": "Según el sitio: abiertas desde el principio",
+"Slow growth, regular dividends.": "Crece despacio y paga dividendos con regularidad.",
+"Sold # @ # call for # a share": "Vendiste # call de @ a # por # por acción",
+"Sold # @ # put for # a share": "Vendiste # put de @ a # por # por acción",
+"Sold # @ at #": "Vendiste # @ a #",
+"Solid line: your account.": "Línea continua: tu cuenta.",
+"Some companies also pay you cash, called a dividend.": "Algunas empresas también te pagan en efectivo; eso se llama dividendo.",
+"Someone used the lab in this browser before you signed in.": "Alguien usó el laboratorio en este navegador antes de que iniciaras sesión.",
+"Spread your risk": "Reparte el riesgo",
+"Start a new market": "Empezar un mercado nuevo",
+"Start new market": "Empezar un mercado nuevo",
+"Start with @": "Empezar con @",
+"Start with lesson one": "Empezar con la primera lección",
+"Starting money": "Dinero inicial",
+"Steady growth": "Crecimiento estable",
+"Steady sales in good times and bad.": "Ventas estables en las buenas y en las malas.",
+"Stocks and funds": "Acciones y fondos",
+"Stop automatic investing": "Detener la inversión automática",
+"Stop price": "Precio stop",
+"Stop: once the price crosses a line": "Stop: cuando el precio cruza un límite",
+"Strategy": "Estrategia",
+"Streaming service fighting for subscribers.": "Servicio de streaming que compite por suscriptores.",
+"Streaming service.": "Servicio de streaming.",
+"Strike": "Ejercicio",
+"Strike # plus the # premium is #, before fees.": "El precio de ejercicio de # más la prima de # da #, antes de comisiones.",
+"Students do not see the market type.": "Los estudiantes no ven el tipo de mercado.",
+"Take them one at a time.": "Hazlas una por una.",
+"Taxes are not included.": "No se incluyen los impuestos.",
+"Test prices.": "Precios de prueba.",
+"That costs #.": "Eso cuesta #.",
+"That is # lost on each of # shares.": "Son # de pérdida en cada una de las # acciones.",
+"That save code did not work.": "Ese código de guardado no funcionó.",
+"That earlier work could not be opened.": "No se pudo abrir ese trabajo anterior.",
+"The # @ # call you sold expired worthless.": "Vencieron sin valor # call de @ a # que vendiste.",
+"The # @ # put you sold expired worthless.": "Vencieron sin valor # put de @ a # que vendiste.",
+"The # fund": "El fondo de #",
+"The basics": "Lo básico",
+"The broker bought back your @ short.": "El bróker recompró las acciones de tu venta en corto de @.",
+"The broker closed your short positions because the margin call was not met.": "El bróker cerró tus ventas en corto porque no cumpliste con la llamada de margen.",
+"The buyer uses the right to buy at #.": "El comprador usa su derecho de comprar a #.",
+"The cash for it is set aside.": "El efectivo para hacerlo queda reservado.",
+"The company names are real, but these prices are random and did not happen.": "Los nombres de las empresas son reales, pero estos precios son al azar y nunca ocurrieron.",
+"The fee difference comes to #.": "La diferencia por comisiones llega a #.",
+"The fund price drops by half.": "El precio del fondo baja a la mitad.",
+"The loss can be large.": "La pérdida puede ser grande.",
+"The lowest share price on this list, so it is handy for options practice.": "Es la acción más barata de esta lista, así que sirve para practicar con opciones.",
+"The most you can lose is what you paid.": "Lo máximo que puedes perder es lo que pagaste.",
+"The other choices depend on one industry or one company.": "Las otras respuestas dependen de una sola industria o empresa.",
+"The price can fall, even to zero.": "El precio puede bajar, incluso hasta cero.",
+"The price rises to #.": "El precio sube a #.",
+"The put expires worthless, so you keep the premium: # × # shares = #.": "La put vence sin valor, así que te quedas con la prima: # × # acciones = #.",
+"The put locks in the # strike, however low the stock goes.": "La put te asegura el precio de ejercicio de #, por mucho que baje la acción.",
+"The sale happens at the price that is there.": "La venta se hace al precio que haya en ese momento.",
+"The simulation is almost over, so no new options are listed.": "La simulación está por terminar, así que ya no hay opciones nuevas.",
+"The stock ends at #.": "La acción termina a #.",
+"The stock falls to #.": "La acción baja a #.",
+"The stop only starts the sale.": "La orden stop solo inicia la venta.",
+"There is no limit": "No hay límite",
+"These are real companies in a real stretch of the past.": "Son empresas reales en un período real del pasado.",
+"These trades can lose money faster than buying a stock or fund.": "Con estas operaciones puedes perder dinero más rápido que al comprar una acción o un fondo.",
+"They end up the same": "Terminan igual",
+"This assumes the same return every year.": "Esto supone el mismo rendimiento todos los años.",
+"This is called diversification.": "Esto se llama diversificación.",
+"This lesson did not reach your mentoring account yet.": "Esta lección todavía no llegó a tu cuenta de mentoría.",
+"The lab will try again.": "El laboratorio lo intentará de nuevo.",
+"This needs a # deposit.": "Esto requiere un depósito de #.",
+"This sets aside # in cash.": "Esto reserva # en efectivo.",
+"Those two funds hold many companies plus loans.": "Esos dos fondos tienen muchas empresas y además préstamos.",
+"Thousands of loans to governments and companies.": "Miles de préstamos a gobiernos y empresas.",
+"Three computer chip companies": "Tres empresas de chips para computadoras",
+"Time works against you.": "El tiempo juega en tu contra.",
+"To do": "Pendiente",
+"Today": "Hoy",
+"Total": "Total",
+"Trade": "Operar",
+"Trade done": "Operación lista",
+"Trade journal": "Diario de operaciones",
+"Trucking and warehouses.": "Transporte en camiones y almacenes.",
+"Try it": "Pruébalo",
+"Try it again": "Probar otra vez",
+"Two funds earn the same return before fees.": "Dos fondos ganan el mismo rendimiento antes de comisiones.",
+"Two funds hold the same stocks.": "Dos fondos tienen las mismas acciones.",
+"Two years are over.": "Pasaron los dos años.",
+"Use Cover to buy shares back.": "Usa Cubrir para recomprar acciones.",
+"Use limit and stop orders": "Usa órdenes límite y stop",
+"Value": "Valor",
+"Vanguard fund of loans to the U.S. government and companies.": "Fondo de Vanguard con préstamos al gobierno y a empresas de Estados Unidos.",
+"Vanguard fund that owns nearly the whole U.S. stock market.": "Fondo de Vanguard que tiene casi todo el mercado de acciones de Estados Unidos.",
+"Very risky.": "Muy arriesgada.",
+"Waiting orders": "Órdenes en espera",
+"What a fund fee costs over time": "Lo que cuesta la comisión de un fondo con el tiempo",
+"What can go wrong": "Qué puede salir mal",
+"What can you sell your shares for?": "¿A cuánto puedes vender tus acciones?",
+"What do you make, before fees?": "¿Cuánto ganas, antes de comisiones?",
+"What does your next # do?": "¿Qué pasa con tus próximos #?",
+"What happens at expiration?": "¿Qué pasa al vencimiento?",
+"What is the most you can lose?": "¿Qué es lo máximo que puedes perder?",
+"What is your result?": "¿Cuál es tu resultado?",
+"What price do you get here?": "¿Qué precio recibes en este caso?",
+"What you hold": "Lo que tienes",
+"When did this really happen?": "¿Cuándo pasó esto de verdad?",
+"When you own different kinds of investments, one bad company cannot sink you.": "Cuando tienes distintos tipos de inversiones, una sola empresa mala no puede hundirte.",
+"Where your money is": "Dónde está tu dinero",
+"Which leaves you with more?": "¿Con cuál te queda más dinero?",
+"Which mix is spread out the most?": "¿Qué combinación reparte más el riesgo?",
+"Why are you making this trade?": "¿Por qué haces esta operación?",
+"With the same holdings, the lower fee always leaves more in your account.": "Con las mismas inversiones, la comisión más baja siempre deja más en tu cuenta.",
+"Yearly borrowing fee": "Cargo anual por préstamo de acciones",
+"Yearly fee #.": "Comisión anual de #.",
+"Yearly return before fees, %": "Rendimiento anual antes de comisiones, %",
+"Years": "Años",
+"Yes, bring it in": "Sí, traerlo",
+"Yes, erase this account and start over": "Sí, borrar esta cuenta y empezar de nuevo",
+"You against the index fund": "Tú contra el fondo indexado",
+"You also pay a borrowing fee and any dividends.": "También pagas un cargo por el préstamo y los dividendos que haya.",
+"You are paid a premium to promise you will buy # shares at the strike.": "Te pagan una prima por prometer que comprarás # acciones al precio de ejercicio.",
+"You are paid the premium right away.": "Recibes la prima de inmediato.",
+"You are short # shares": "Tienes # acciones en corto",
+"You are short # shares.": "Tienes # acciones en corto.",
+"You are short @, so you paid its # dividend": "Tienes @ en corto, así que pagaste su dividendo de #",
+"You are short this stock.": "Tienes esta acción en corto.",
+"You are signed in to mentoring.": "Iniciaste sesión en mentoría.",
+"You are signed out of mentoring, so this lesson did not reach your account.": "Tu sesión de mentoría está cerrada, así que esta lección no llegó a tu cuenta.",
+"You borrow shares, sell them now and must buy them back later.": "Pides acciones prestadas, las vendes ahora y tienes que recomprarlas después.",
+"You buy # shares at #.": "Compras # acciones a #.",
+"You buy more shares when prices are low and fewer when they are high.": "Compras más acciones cuando los precios están bajos y menos cuando están altos.",
+"You do not own any shares to sell.": "No tienes acciones para vender.",
+"You finish it when both are done.": "La terminas cuando completas las dos cosas.",
+"You gain #": "Ganas #",
+"You had to buy # @ shares at # because of the put you sold": "Tuviste que comprar # acciones de @ a # por la put que vendiste",
+"You have # free to use.": "Tienes # disponibles.",
+"You have #.": "Tienes #.",
+"You have no short position in this stock.": "No tienes esta acción en corto.",
+"You have not bought anything yet.": "Todavía no has comprado nada.",
+"All # is in cash.": "Tienes los # en efectivo.",
+"You invest # every month.": "Inviertes # cada mes.",
+"You keep the full premium": "Te quedas con toda la prima",
+"You keep the premium but miss the rest of the rise.": "Te quedas con la prima, pero te pierdes el resto de la subida.",
+"You keep the risk of the stock falling, and you give up gains above the strike.": "Sigues con el riesgo de que la acción baje y renuncias a las ganancias por encima del precio de ejercicio.",
+"You keep the shares and the gain": "Te quedas con las acciones y la ganancia",
+"You lose #": "Pierdes #",
+"You lose #, the most possible": "Pierdes #, lo máximo posible",
+"You need # unlocked shares of @.": "Necesitas # acciones libres de @.",
+"You own # shares": "Tienes # acciones",
+"You own # shares and sell someone the right to buy them at the strike.": "Tienes # acciones y le vendes a alguien el derecho de comprarlas al precio de ejercicio.",
+"You own # shares at # and hold a # put.": "Tienes # acciones a # y una put de #.",
+"You own # shares.": "Tienes # acciones.",
+"You own a stock at # with a stop at #.": "Tienes una acción a # con una orden stop a #.",
+"You own this stock.": "Tienes esta acción.",
+"You pay": "Pagas",
+"You pay # a share for a # call.": "Pagas # por acción por una call de #.",
+"You pay a premium for that right.": "Pagas una prima por ese derecho.",
+"You pay the premium even if nothing goes wrong, the same as car insurance.": "Pagas la prima aunque nada salga mal, igual que con el seguro del auto.",
+"You profit if the price falls.": "Ganas si el precio baja.",
+"You put in #.": "Pusiste #.",
+"You receive": "Recibes",
+"You sell a # covered call and the stock jumps to #.": "Vendes una call cubierta de # y la acción salta a #.",
+"You sell a # put for # a share.": "Vendes una put de # por # por acción.",
+"You short # shares at #.": "Vendes en corto # acciones a #.",
+"You sold at # and must buy back at #.": "Vendiste a # y tienes que recomprar a #.",
+"You still lose money when the whole market falls.": "Igual pierdes dinero cuando cae todo el mercado.",
+"Your # @ # call expired with a value of #": "Vencimiento de # call de @ a #: valor de #",
+"Your # @ # call expired worthless": "Vencimiento de # call de @ a #: sin valor",
+"Your # @ # put expired with a value of #": "Vencimiento de # put de @ a #: valor de #",
+"Your # @ # put expired worthless": "Vencimiento de # put de @ a #: sin valor",
+"Your # @ shares were sold at # because of your covered call": "Tus # acciones de @ se vendieron a # por tu call cubierta",
+"Your average price": "Tu precio promedio",
+"Your code is R#.": "Tu código es R#.",
+"Your dividends, orders and option results show here.": "Aquí verás tus dividendos, órdenes y resultados de opciones.",
+"Your earlier work is here.": "Tu trabajo anterior está aquí.",
+"Your limit order filled: buy # @ at #": "Orden límite completada: compra de # @ a #",
+"Your limit order filled: cover # @ at #": "Orden límite completada: # @ cubiertas a #",
+"Your limit order filled: sell # @ at #": "Orden límite completada: venta de # @ a #",
+"Your limit order filled: short # @ at #": "Orden límite completada: venta en corto de # @ a #",
+"Your stop order filled: buy # @ at #": "Orden stop completada: compra de # @ a #",
+"Your stop order filled: cover # @ at #": "Orden stop completada: # @ cubiertas a #",
+"Your stop order filled: sell # @ at #": "Orden stop completada: venta de # @ a #",
+"Your stop order filled: short # @ at #": "Orden stop completada: venta en corto de # @ a #",
+"Your limit order to buy @ was canceled.": "Se canceló tu orden límite para comprar @.",
+"Your limit order to cover @ was canceled.": "Se canceló tu orden límite para cubrir @.",
+"Your limit order to sell @ was canceled.": "Se canceló tu orden límite para vender @.",
+"Your limit order to short @ was canceled.": "Se canceló tu orden límite para vender en corto @.",
+"Your stop order to buy @ was canceled.": "Se canceló tu orden stop para comprar @.",
+"Your stop order to cover @ was canceled.": "Se canceló tu orden stop para cubrir @.",
+"Your stop order to sell @ was canceled.": "Se canceló tu orden stop para vender @.",
+"Your stop order to short @ was canceled.": "Se canceló tu orden stop para vender en corto @.",
+"Your mentor does not see your trades.": "Tu mentor no ve tus operaciones.",
+"Your name": "Tu nombre",
+"Your pretend money and trades are saved in this browser only.": "Tu dinero ficticio y tus operaciones se guardan solo en este navegador.",
+"Your profit (green) or loss (red) at each future price.": "Tu ganancia (verde) o pérdida (rojo) en cada precio futuro.",
+"Your profit (green) or loss (red) at each stock price at expiration, shares and call together.": "Tu ganancia (verde) o pérdida (rojo) en cada precio de la acción al vencimiento, contando las acciones y la call.",
+"Your profit (green) or loss (red) at each stock price at expiration.": "Tu ganancia (verde) o pérdida (rojo) en cada precio de la acción al vencimiento.",
+"Your results": "Tus resultados",
+"Your results will say which day you looked.": "Tus resultados dirán qué día las miraste.",
+"Your return: #": "Tu rendimiento: #",
+"Your shares are sold at #": "Tus acciones se venden a #",
+"bought, expires day #": "comprada, vence el día #",
+"fund": "fondo",
+"iShares fund that is mostly stocks with some bonds.": "Fondo de iShares con sobre todo acciones y algunos bonos.",
+"now #": "ahora #",
+"short": "en corto",
+"so your mentor can see them.": "para que tu mentor pueda verlas.",
+"sold, expires day #": "vendida, vence el día #",
+"stock": "acción",
+"~ announces a popular new service": "~ anuncia un nuevo servicio muy popular",
+"~ cuts its sales forecast": "~ recorta su pronóstico de ventas",
+"~ faces a safety investigation": "~ enfrenta una investigación de seguridad",
+"~ is the cheapest to try.": "~ es la más barata para probar.",
+"~ loses a major customer": "~ pierde a un cliente importante",
+"~ price history": "Historial de precios: ~",
+"~ raises its sales forecast": "~ sube su pronóstico de ventas",
+"~ reports earnings above expectations (# on the report)": "~ reporta ganancias por encima de lo esperado (# tras el informe)",
+"~ reports earnings below expectations (# on the report)": "~ reporta ganancias por debajo de lo esperado (# tras el informe)",
+"~ wins a big new contract": "~ gana un contrato nuevo e importante",
+"Opens when you finish the basics.": "Se abre cuando termines lo básico.",
+"You finished the basics.": "Terminaste lo básico.",
+"Shorting and options are now open.": "Las ventas en corto y las opciones ya están abiertas.",
+"Site default: open after the basics": "Según el sitio: abiertas después de lo básico",
+"You will learn to short a stock, buy a call, protect shares with a put, sell a covered call, sell a cash-secured put.": "Aprenderás a vender en corto, comprar una call, proteger tus acciones con una put, vender una call cubierta y vender una put con efectivo reservado.",
+"Back to BEOC Digital": "Volver a BEOC Digital"
+};
+
+/* Spanish. Only where <html data-lang-key> names the saved language choice (Black Lotus Academy).
+   The lab is written in English; this swaps each phrase as it reaches the page. In a phrase,
+   # is a number, @ a ticker and ~ a company or fund name, put back in order (#2 means the second). */
+const LK=document.documentElement.dataset.langKey,lang=(()=>{if(!LK)return"en";let q=new URLSearchParams(location.search).get("lang");try{if(q=="es"||q=="en")localStorage.setItem(LK,q);else q=localStorage.getItem(LK)}catch{}return q=="es"?"es":"en"})();
+const NAMES=[...I,...REAL_LIST].map(x=>x.name).sort((a,b)=>b.length-a.length),RN_=new RegExp(NAMES.map(n=>n.replace(/[/]/g,"\\$&")).join("|"),"g"),RS_=new RegExp("\\b("+[...I,...REAL_LIST].map(x=>x.sym).join("|")+")\\b","g"),missing=new Set();
+function phrase(t){const v={"~":[],"@":[],"#":[]},put=c=>m=>(v[c].push(m),c);const k=t.replace(RN_,put("~")).replace(RS_,put("@")).replace(/[−+]?\$?\d+(?:,\d{3})*(?:\.\d+)?%?/g,put("#"));
+  if(!/[a-z]{2}/i.test(k))return v["~"].length?t.replace(RN_,m=>ES[m]||m):t;const o=ES[k];if(o==null)return null;const at={"~":0,"@":0,"#":0};
+  return o.replace(/([~@#])(\d)?/g,(m,c,i)=>{const x=v[c][i?i-1:at[c]++];return c=="~"?ES[x]||x:x})}
+function tx(t){if(lang!="es")return t;const [,a,b,c]=/^(\s*)([\s\S]*?)(\s*)$/.exec(t);if(!b)return t;if(b.startsWith("Reason: "))return a+"Motivo: "+(b=="Reason: Automatic investment"?ES[b.slice(8)]:b.slice(8))+c;
+  const fl=/^Finished: (?!none yet$)(.+)$/.exec(b);if(fl)return a+"Terminadas: "+fl[1].split("; ").map(x=>ES[x]||x).join("; ")+c;
+  const td=/^Still to do: (.+)\.$/.exec(b);if(td)return a+"Te falta: "+LES.map(l=>l[1]).filter(x=>td[1].includes(x)).map(x=>ES[x]||x).join("; ")+"."+c;
+  const rd=/^(.*\. )Real dates shown on day (\d+): (.+) to (.+)$/.exec(b);if(rd)return a+tx(rd[1])+`Fechas reales vistas el día ${rd[2]}: del ${rd[3]} al ${rd[4]}`+c;
+  let o=phrase(b);if(o==null){const p=b.split(/(?<=[.?!]) (?=[A-Z$0-9])/);o=p.map(x=>{const y=phrase(x);if(y==null)missing.add(x);return y??x}).join(" ")}return a+o+c}
+if(lang=="es"){document.documentElement.lang="es";document.title=document.title.replace(/^[^|·]*[^ |·]/,ES["Paper trading lab"]);const seen=new WeakMap(),one=n=>{if(n.nodeType==3){if(seen.get(n)===n.data||/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentNode?.nodeName))return;const o=tx(n.data);seen.set(n,o);if(o!==n.data)n.data=o}
+    else if(n.nodeType==1){for(const k of["aria-label","placeholder"])if(n.hasAttribute(k)){const w=n.getAttribute(k),o=tx(w);if(o!==w)n.setAttribute(k,o)}n.childNodes.forEach(one)}};
+  one(document.body);new MutationObserver(l=>l.forEach(m=>m.type=="characterData"?one(m.target):m.addedNodes.forEach(one))).observe(document.body,{childList:true,subtree:true,characterData:true})}
+</script>
+
 <script>
 {
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),pc=n=>(n>=0?"+":"−")+Math.abs(n*100).toFixed(1)+"%",cl=n=>n>=0?"up":"down",sg=n=>(n>=0?"+":"")+m2(n);
-const KEY="paper-trading-lab",blank=()=>({tab:"trade",sym:"GROCR",mode:"buy",kind:"market",at:"",q:10,range:63,k:"bc",K:null,exp:null,note:"",brand:"beoc",lvl:"",teach:0,open:"",sc:"",code:"",bal:10000,c:{m:100,y:30,r:7,a:.04,b:1.05}});
-let S,U,armed=false,mt;
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({S,U}))}catch{}};
+const KEY="paper-trading-lab",blank=()=>({tab:"trade",sym:"GROCR",mode:"buy",kind:"market",at:"",q:10,range:63,k:"bc",K:null,exp:null,note:"",brand:"beoc",lvl:"",src:"",teach:0,open:"",sc:"",code:"",bal:10000,c:{m:100,y:30,r:7,a:.04,b:1.05}});
+let S,U,armed=false,mt,hold=false;
+const FIX={GROCR:"WMT",BRDGE:"UPS",TOTAL:"VTI",BONDS:"BND",LOOPC:"NFLX",MOONR:"F"},tr=t=>S.mk?t.replace("Moonrise Motors is","Ford Motor is").replace("Total Market Index Fund","Total Stock Market Fund"):t;
+const fitSym=()=>{if(!BY[U.sym]||!!BY[U.sym].real!=!!S.mk){U.sym=S.mk?"WMT":"GROCR";U.K=null;U.at=""}};
+/* Mentoring accounts. Only where <html data-account> names the save address (Black Lotus Academy).
+   Signed in: finished lessons go to the mentee's account, and the lab keeps a separate pretend account per person.
+   Not signed in: finished lessons join the browser's own course list, as every Academy lesson does.
+   The two storage names and the course and lesson ids match academy/lib/progress. */
+const ACC=document.documentElement.dataset.account,BK="bla:course-progress:v1",AK="bla:account-progress:v1",CID="paper-trading";
+let who=null,have=[],tried=new Set(),sending=Promise.resolve();
+const jget=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},jset=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const skey=()=>KEY+(who?":"+who:""),LID=l=>(LES.indexOf(l)<5?"basics":"advanced")+"::"+l[0],list=v=>Array.isArray(v)?v.filter(x=>typeof x=="string"):[];
+async function findWho(){if(!ACC)return;const a=jget(AK);if(typeof a?.id!="string")return;
+  try{const r=await fetch(ACC,{cache:"no-store",signal:AbortSignal.timeout(6000)});if(r.status==401)return jset(AK,null);
+    if(r.ok){const j=await r.json();who=j.id;have=list(j.map?.[CID]);return jset(AK,{id:j.id,map:j.map||{}})}}catch{}
+  who=a.id;have=list(a.map?.[CID])}
+function sync(){if(!ACC||hold)return;const ids=LES.filter(passed).map(LID);
+  if(!who){const add=ids.filter(i=>!S.noted[i]);if(!add.length)return;const m=jget(BK)||{};m[CID]=[...new Set([...list(m[CID]),...add])];jset(BK,m);add.forEach(i=>S.noted[i]=1);return}
+  if(!ids.some(i=>!have.includes(i)&&!tried.has(i)))return;ids.forEach(i=>tried.add(i));
+  sending=sending.then(async()=>{const go=ids.filter(i=>!have.includes(i));if(!go.length)return;let st=0;
+    try{st=(await fetch(ACC,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:who,lessons:go.map(i=>[CID,i]),done:true})})).status}catch{}
+    if(st==200){have=[...have,...go];const a=jget(AK);if(a?.id==who)jset(AK,{id:who,map:{...a.map,[CID]:have}});return msg(go.length>1?"Lessons saved to your mentoring account.":"Lesson saved to your mentoring account.")}
+    if(st==401){if(jget(AK)?.id==who)jset(AK,null);return msg("You are signed out of mentoring, so this lesson did not reach your account. Sign in again, then reopen the lab.")}
+    msg("This lesson did not reach your mentoring account yet. The lab will try again.")})}
+const save=()=>{if(!hold)try{localStorage.setItem(skey(),JSON.stringify({S,U}))}catch{}};
 function load(o){ // accept only a well-formed account
   const a=o?.S,n=v=>typeof v=="number"&&isFinite(v);
-  if(!a||!Number.isInteger(a.code)||a.code<0||!Number.isInteger(a.day)||a.day<0||a.day>N||!n(a.cash)||!n(a.start)||a.start<=0||!Array.isArray(a.hist)||a.hist.length!=a.day+1||!a.hist.every(n))return false;
-  const b=newAcct(a.code,a.start,String(a.name||"").slice(0,60));
+  if(!a||!Number.isInteger(a.code)||a.code<0||!Number.isInteger(a.day)||a.day<0||(a.mk&&!REAL)||a.day>(a.mk?RN:N)||!n(a.cash)||!n(a.start)||a.start<=0||!Array.isArray(a.hist)||a.hist.length!=a.day+1||!a.hist.every(n))return false;
+  const b=newAcct(a.code,a.start,String(a.name||"").slice(0,60));if(a.mk)b.mk="R";const BY=Object.fromEntries(uni(b).map(x=>[x.sym,x]));if(n(a.shown))b.shown=a.shown;
   for(const k of["day","cash","hist","call","divs","costs","seq"])if(a[k]!=null)b[k]=a[k];
   for(const[s,p]of Object.entries(a.pos||{}))if(BY[s]&&n(p.q)&&n(p.c))b.pos[s]={q:p.q,c:p.c};
   b.opts=(a.opts||[]).filter(o=>BY[o.sym]&&["call","put"].includes(o.type)&&[o.id,o.K,o.exp,o.q,o.c].every(n));
   b.orders=(a.orders||[]).filter(o=>BY[o.s]&&["buy","sell","short","cover"].includes(o.side)&&["limit","stop"].includes(o.kind)&&[o.id,o.q,o.at].every(n));
   if(a.auto&&BY[a.auto.s]&&n(a.auto.amt)&&n(a.auto.from))b.auto=a.auto;
-  b.log=(a.log||[]).filter(l=>n(l.d)&&(l.pl==null||n(l.pl)));b.feed=(a.feed||[]).filter(l=>n(l.d));b.done=a.done||{};b.quiz=a.quiz||{};if(["a","b"].includes(a.adv))b.adv=a.adv;S=b;return true}
+  b.log=(a.log||[]).filter(l=>n(l.d)&&(l.pl==null||n(l.pl)));b.feed=(a.feed||[]).filter(l=>n(l.d));b.done=a.done||{};b.quiz=a.quiz||{};b.noted=a.noted&&typeof a.noted=="object"?a.noted:{};if(["a","b"].includes(a.adv))b.adv=a.adv;S=b;return true}
 function msg(t){$("msg").textContent=t;$("msg").hidden=false;clearTimeout(mt);mt=setTimeout(()=>$("msg").hidden=true,Math.max(4000,t.length*70))}
 
 function chart(id,ser,o={}){const el=$(id);if(!el)return;const W=el.clientWidth||320,Hh=o.h||250,all=ser.flatMap(s=>s.v),lo0=Math.min(...all),hi0=Math.max(...all),pad=(hi0-lo0||hi0*.05||1)*.1,lo=lo0-pad,hi=hi0+pad,L=ser[0].v.length,x=i=>58+(W-70)*(L>1?i/(L-1):0),y=v=>10+(Hh-38)*(1-(v-lo)/(hi-lo)),f=v=>"$"+(hi>=1000?Math.round(v).toLocaleString("en-US"):v.toFixed(hi<60?2:0));
@@ -217,7 +894,7 @@ function chart(id,ser,o={}){const el=$(id);if(!el)return;const W=el.clientWidth|
   el.onpointermove=e=>{const i=Math.max(0,Math.min(L-1,Math.round((e.clientX-el.getBoundingClientRect().left-58)/(W-70)*(L-1)))),X=x(i),right=X>W/2;el.querySelector(".cur").innerHTML=`<line x1="${X}" x2="${X}" y1="10" y2="${Hh-28}" stroke="var(--soft)"/>`+ser.map((s,k)=>`<circle cx="${X}" cy="${y(s.v[i])}" r="4" fill="${s.c}"/><text x="${X+(right?-8:8)}" y="${22+k*17}" text-anchor="${right?"end":"start"}" style="fill:var(--ink);font-weight:700">${s.n?s.n+" ":""}${m2(s.v[i])}</text>`).join("")};
   el.onpointerleave=()=>el.querySelector(".cur").innerHTML=""}
 
-function pick(){const E=exps(S.day);if(!E.includes(U.exp))U.exp=E[1]||E[0];const p=px(S,U.sym),K=strikes(p);if(!K.includes(U.K))U.K=K.reduce((a,b)=>Math.abs(b-p)<Math.abs(a-p)?b:a);return{E,K}}
+function pick(){const E=exps(S.day,last(S));if(!E.includes(U.exp))U.exp=E[1]||E[0];const p=px(S,U.sym),K=strikes(p);if(!K.includes(U.K))U.K=K.reduce((a,b)=>Math.abs(b-p)<Math.abs(a-p)?b:a);return{E,K}}
 function plan(){ // what the ticket means, in plain words, plus profit at each ending price
   const p=px(S,U.sym),q=+U.q||0;
   if(U.mode=="opt"){pick();const t=U.k=="bc"||U.k=="cc"?"call":"put",Q=quote(S,U.sym,t,U.K,U.exp),n=100*q,K=U.K,b=U.k[0]=="b",pr=b?Q.ask:Q.bid,fee=q*FEE,prem=pr*n;
@@ -240,10 +917,10 @@ function preview(){const P=plan();$("facts").innerHTML=P.rows.map(r=>`<div><dt>$
 function vTrade(){const x=BY[U.sym],p=px(S,U.sym),y=px(S,U.sym,S.day-1),h=held(S,U.sym);if((x.fund||!adv())&&(U.mode=="short"||U.mode=="cover"||U.mode=="opt")){if(U.mode=="opt")U.q=10;U.mode="buy"}
   const modes=x.fund||!adv()?[["buy","Buy"],["sell","Sell"]]:[["buy","Buy"],["sell","Sell"],["short","Short"],["cover","Cover"],["opt","Options"]],o=U.mode=="opt"?pick():null,t=U.k=="bc"||U.k=="cc"?"call":"put";
   const quick=U.mode=="buy"?[["$500","d500"],["$1,000","d1000"],["Max","max"]]:U.mode=="opt"?[]:U.mode=="short"?[["10","n10"],["50","n50"],["100","n100"]]:[["Half","half"],["All","all"]];
-  const list=(ti,f)=>`<h3 style="margin:14px 0 4px">${ti}</h3>`+I.filter(f).map(i=>{const a=px(S,i.sym),c=a/px(S,i.sym,S.day-1)-1;return`<button data-a="sym" data-v="${i.sym}" aria-pressed="${i.sym==U.sym}"><b>${i.sym}</b><span class="r n">${m2(a)}</span><small>${i.name}</small><small class="r n ${cl(c)}">${pc(c)}</small></button>`}).join("");
-  return`<div class="trade"><div><label class="pick">Choose an investment<select id="psym">${I.map(i=>`<option value="${i.sym}"${i.sym==U.sym?" selected":""}>${i.name} (${i.sym}) ${m2(px(S,i.sym))}</option>`).join("")}</select></label><h2>${x.name}</h2><div class="quote n"><b>${m2(p)}</b><span class="${cl(p-y)}">${sg(p-y)} (${pc(p/y-1)}) today</span></div><svg id="pc" role="img" aria-label="${x.name} price history"></svg>
+  const list=(ti,f)=>`<h3 style="margin:14px 0 4px">${ti}</h3>`+uni(S).filter(f).map(i=>{const a=px(S,i.sym),c=a/px(S,i.sym,S.day-1)-1;return`<button data-a="sym" data-v="${i.sym}" aria-pressed="${i.sym==U.sym}"><b>${i.sym}</b><span class="r n">${m2(a)}</span><small>${i.name}</small><small class="r n ${cl(c)}">${pc(c)}</small></button>`}).join("");
+  return`<div class="trade"><div><label class="pick">Choose an investment<select id="psym">${uni(S).map(i=>`<option value="${i.sym}"${i.sym==U.sym?" selected":""}>${i.name} (${i.sym}) ${m2(px(S,i.sym))}</option>`).join("")}</select></label><h2>${x.name}</h2><div class="quote n"><b>${m2(p)}</b><span class="${cl(p-y)}">${sg(p-y)} (${pc(p/y-1)}) today</span></div><svg id="pc" role="img" aria-label="${x.name} price history"></svg>
   <div class="seg" style="max-width:380px">${[[21,"1 month"],[63,"3 months"],[252,"1 year"],[0,"All"]].map(r=>`<button data-a="range" data-v="${r[0]}" aria-pressed="${U.range==r[0]}">${r[1]}</button>`).join("")}</div>
-  <p style="margin-top:12px">${x.about}${x.yld?` Pays about ${(x.yld*100).toFixed(1)}% a year in dividends.`:" Pays no dividend."}${h?` <b>${h>0?"You own":"You are short"} ${qn(Math.abs(h))} shares</b>, average price ${m2(S.pos[U.sym].c)}.`:""}</p>
+  <p style="margin-top:12px">${x.about}${(y=>y?` ${S.mk?"Paid":"Pays about"} ${(y*100).toFixed(1)}% ${S.mk?"in dividends over the last year":"a year in dividends"}.`:S.mk?" Paid no dividend in the last year.":" Pays no dividend.")(payout(S,x))}${h?` <b>${h>0?"You own":"You are short"} ${qn(Math.abs(h))} shares</b>, average price ${m2(S.pos[U.sym].c)}.`:""}</p>
   ${x.fund?`<div class="panel"><h3>Invest every month</h3>${S.auto?`<p style="margin-top:8px">${m2(S.auto.amt)} goes into ${S.auto.s} every 21 trading days.</p><button data-a="autoff">Stop automatic investing</button>`:`<div class="row" style="margin-top:10px;align-items:end"><label style="flex:1 1 140px">Dollars each month<input id="amt" type="number" min="1" inputmode="decimal" value="250"></label><button class="go" data-a="auto">Start with ${x.sym}</button></div>`}</div>`:""}
   <h3 style="margin-top:20px">News</h3>${news()}</div>
   <div class="panel"><h3>Place a pretend trade</h3><div class="seg" style="margin-top:8px">${modes.map(m=>`<button data-a="mode" data-v="${m[0]}" aria-pressed="${U.mode==m[0]}">${m[1]}</button>`).join("")}</div>
@@ -255,35 +932,36 @@ function vTrade(){const x=BY[U.sym],p=px(S,U.sym),y=px(S,U.sym,S.day-1),h=held(S
   <label>Why are you making this trade?<input id="note" maxlength="200" value="${esc(U.note)}" placeholder="Optional, saved in your journal"></label><div class="err" id="terr" role="alert"></div>
   <button class="go" ${o&&!o.E.length?"disabled":""}>${o?ON[U.k]:({buy:"Buy",sell:"Sell",short:"Short",cover:"Cover"})[U.mode]+" "+U.sym}</button></form></div>
   <div class="list">${list("Companies",i=>!i.fund)}${list("Funds",i=>i.fund)}</div></div>`}
-function news(){const Nn=market(S.code).news,a=S.feed.slice(0,12).map(f=>({d:f.d,t:f.t,me:1}));for(let d=S.day;d>0&&d>S.day-64&&a.length<20;d--)for(const t of Nn[d]||[])a.push({d,t});
-  a.sort((x,y)=>y.d-x.d||(y.me||0)-(x.me||0));return a.length?`<ul class="news">${a.slice(0,9).map(n=>`<li><b class="n">Day ${n.d}</b>${esc(n.t)}</li>`).join("")}</ul>`:`<p class="soft" style="margin-top:8px">No news yet. Move time forward with the buttons at the bottom.</p>`}
+function news(){const Nn=market(S).news,a=S.feed.slice(0,12).map(f=>({d:f.d,t:f.t,me:1}));for(let d=S.day;d>0&&d>S.day-64&&a.length<20;d--)for(const t of Nn[d]||[])a.push({d,t});
+  a.sort((x,y)=>y.d-x.d||(y.me||0)-(x.me||0));return a.length?`<ul class="news">${a.slice(0,9).map(n=>`<li><b class="n">Day ${n.d}</b>${esc(n.t)}</li>`).join("")}</ul>`:S.mk?`<p class="soft" style="margin-top:8px">Your dividends, orders and option results show here. Real headlines are left out so they do not give away the year.</p>`:`<p class="soft" style="margin-top:8px">No news yet. Move time forward with the buttons at the bottom.</p>`}
 
 function vPort(){const P=Object.entries(S.pos),v=value(S),td=(l,c,k="")=>`<td data-l="${l}" class="${k}">${c}</td>`;
-  return`<section><h2>You against the index fund</h2><p class="soft" style="margin-top:6px">Solid line: your account. Dashed line: the same ${m2(S.start)} left alone in the Total Market Index Fund.</p><svg id="ec" role="img" aria-label="Account value compared with the index fund"></svg></section>
+  return`<section><h2>You against the index fund</h2><p class="soft" style="margin-top:6px">Solid line: your account. Dashed line: the same ${m2(S.start)} left alone in the ${BY[IDX(S)].name}.</p><svg id="ec" role="img" aria-label="Account value compared with the index fund"></svg></section>
   ${S.call!=null?`<p class="err">Margin call: cover shares or sell something before you move to the next day.</p>`:""}
   <section><h2>What you hold</h2>${P.length||S.opts.length?`<div class="stack"><table><thead><tr><th>Investment</th><th>Amount</th><th>Average price</th><th>Price now</th><th>Value</th><th>Gain or loss</th><th></th></tr></thead><tbody>${P.map(([s,p])=>{const n=px(S,s),g=p.q*(n-p.c);return`<tr>${td("","<b>"+s+"</b> "+(p.q<0?"short":BY[s].fund?"fund":"stock"))}${td("Amount",qn(Math.abs(p.q))+" shares")}${td("Average price",m2(p.c))}${td("Price now",m2(n))}${td("Value",m2(p.q*n))}${td("Gain or loss",sg(g),cl(g))}${td("",`<button data-a="out" data-v="${s}">${p.q>0?"Sell":"Cover"}</button>`)}</tr>`}).join("")}${S.opts.map(o=>{const m=quote(S,o.sym,o.type,o.K,o.exp).mid,g=o.q*100*(m-o.c);return`<tr>${td("",`<b>${o.sym} ${m2(o.K).replace(".00","")} ${o.type}</b> ${o.q>0?"bought":"sold"}, expires day ${o.exp}`)}${td("Amount",Math.abs(o.q)+" contract"+(Math.abs(o.q)>1?"s":""))}${td("Average price",m2(o.c))}${td("Price now",m2(m))}${td("Value",m2(o.q*100*m))}${td("Gain or loss",sg(g),cl(g))}${td("",`<button data-a="copt" data-v="${o.id}">Close</button>`)}</tr>`}).join("")}</tbody></table></div>`:`<p style="margin-top:8px">You have not bought anything yet. All ${m2(S.cash)} is in cash.</p><button class="go" data-a="tab" data-v="learn">Start with lesson one</button>`}</section>
   ${S.orders.length?`<section><h2>Waiting orders</h2><ul class="news">${S.orders.map(o=>`<li class="row"><span style="margin-right:auto">${o.side[0].toUpperCase()+o.side.slice(1)} ${qn(o.q)} ${o.s}, ${o.kind} ${m2(o.at)}</span><button data-a="cxl" data-v="${o.id}">Cancel</button></li>`).join("")}</ul></section>`:""}
   <section><h2>Where your money is</h2><dl class="facts" style="max-width:520px;margin-top:12px">${[["Cash",S.cash],["Free to use",Math.max(0,avail(S))],["Stocks and funds",longVal(S)],["Owed on shorts",-shortVal(S)],["Options",optVal(S)],["Total",v]].map(r=>`<div><dt>${r[0]}</dt><dd class="n">${m2(r[1]||0)}</dd></div>`).join("")}</dl></section>
   <section><h2>Trade journal</h2>${S.log.length?`<ul class="news">${S.log.slice(0,60).map(l=>`<li><b class="n">Day ${l.d}</b>${esc(l.t)}${l.pl!=null?` <b class="n ${cl(l.pl)}">${sg(l.pl)}</b>`:""}${l.note?`<br><span class="soft">Reason: ${esc(l.note)}</span>`:""}</li>`).join("")}</ul>`:`<p style="margin-top:8px">Every trade and your reason for it will show here.</p>`}</section>`}
 
-const passed=l=>S.done[l[0]]&&S.quiz[l[0]]===l[8],BASIC=LES.slice(0,5),MORE=LES.slice(5),cnt=L=>L.filter(passed).length;
+const passed=l=>have.includes(LID(l))||!!S.done[l[0]]&&S.quiz[l[0]]===l[8],BASIC=LES.slice(0,5),MORE=LES.slice(5),cnt=L=>L.filter(passed).length;
 // SITE sets what a class code with no letter does on each site: "after" = opens after the basics, "open" = open from the start
 const FIXED=document.documentElement.dataset.site||"";
 const SITE={beoc:"after",lotus:"open"},access=()=>S.adv=="a"?"open":S.adv=="b"?"off":SITE[U.brand]||"after";
 const adv=()=>access()=="open"||cnt(BASIC)==5&&access()!="off"||S.opts.length>0||Object.values(S.pos).some(p=>p.q<0)||MORE.some(l=>S.done[l[0]]);
-const LS=()=>adv()?LES:BASIC,nDone=()=>cnt(LS()),codeText=()=>S.code+S.adv.toUpperCase();
-function vLearn(){const nx=LS().find(l=>!passed(l)),op=U.open||nx?.[0],T=LS().length,left=BASIC.filter(l=>!passed(l)),card=l=>{const a=S.quiz[l[0]];return`<details class="les" data-l="${l[0]}"${op==l[0]?" open":""}><summary>${l[1]}<span class="${passed(l)?"up":"soft"}">${passed(l)?"Finished":S.done[l[0]]?"Trade done":a===l[8]?"Question done":"To do"}</span></summary><div class="in"><div><dl style="margin:0"><dt>How it works</dt><dd>${l[2]}</dd><dt>What can go wrong</dt><dd>${l[3]}</dd><dt>Try it</dt><dd>${l[4]}</dd></dl><button class="go" data-a="try" data-v="${l[0]}">${S.done[l[0]]?"Try it again":"Set up this trade"}</button></div><div class="q panel"><b>${l[6]}</b>${l[7].map((o,i)=>`<button data-a="ans" data-v="${l[0]}:${i}" class="${a===i?(i==l[8]?"ok":"no"):""}">${o}</button>`).join("")}<p style="margin:10px 0 0" role="status">${a==null?"":a===l[8]?"Correct. "+l[9]:"Not yet. Read the lesson again and pick another answer."}</p></div></div></details>`};
-  return`<section><h2>The basics</h2><p style="margin-top:8px">Each lesson has a trade to try and one question. You finish it when both are done.</p><div class="meter" role="img" aria-label="${nDone()} of ${T} lessons finished"><i style="width:${nDone()/T*100}%"></i></div>${BASIC.map(card).join("")}</section>
+const LS=()=>adv()?LES:BASIC,nDone=()=>cnt(LS()),codeText=()=>S.mk+S.code+S.adv.toUpperCase();
+function vLearn(){const nx=LS().find(l=>!passed(l)),op=U.open||nx?.[0],T=LS().length,left=BASIC.filter(l=>!passed(l)),card=l=>{const a=S.quiz[l[0]];return`<details class="les" data-l="${l[0]}"${op==l[0]?" open":""}><summary>${l[1]}<span class="${passed(l)?"up":"soft"}">${passed(l)?"Finished":S.done[l[0]]?"Trade done":a===l[8]?"Question done":"To do"}</span></summary><div class="in"><div><dl style="margin:0"><dt>How it works</dt><dd>${l[2]}</dd><dt>What can go wrong</dt><dd>${l[3]}</dd><dt>Try it</dt><dd>${tr(l[4])}</dd></dl><button class="go" data-a="try" data-v="${l[0]}">${S.done[l[0]]?"Try it again":"Set up this trade"}</button></div><div class="q panel"><b>${l[6]}</b>${l[7].map((o,i)=>`<button data-a="ans" data-v="${l[0]}:${i}" class="${a===i?(i==l[8]?"ok":"no"):""}">${o}</button>`).join("")}<p style="margin:10px 0 0" role="status">${a==null?"":a===l[8]?"Correct. "+l[9]:"Not yet. Read the lesson again and pick another answer."}</p></div></div></details>`};
+  return`<section><h2>The basics</h2><p style="margin-top:8px">Each lesson has a trade to try and one question. You finish it when both are done.</p>${!ACC?"":who?'<p class="soft">You are signed in to mentoring. Finished lessons save to your account, where your mentor can see them. Your mentor does not see your trades.</p>':'<p class="soft">Finished lessons are saved in this browser. In the mentoring program? <a href="/mentoring/login" style="color:var(--main)">Sign in first</a> so your mentor can see them.</p>'}<div class="meter" role="img" aria-label="${nDone()} of ${T} lessons finished"><i style="width:${nDone()/T*100}%"></i></div>${BASIC.map(card).join("")}</section>
   ${adv()?`<section><h2>Advanced: shorting and options</h2><p style="margin-top:8px">These trades can lose money faster than buying a stock or fund. Take them one at a time.</p>${MORE.map(card).join("")}</section>`:access()=="off"?"":`<section class="panel"><h2>Advanced: shorting and options</h2><p style="margin-top:8px"><b>Opens when you finish the basics.</b> Still to do: ${left.map(l=>l[1]).join(", ")}.</p><p style="margin:0">You will learn to ${["short a stock","buy a call","protect shares with a put","sell a covered call","sell a cash-secured put"].join(", ")}.</p></section>`}
   <section><h2>What a fund fee costs over time</h2><p style="margin-top:8px">Two funds earn the same return before fees. Only the fee is different.</p><div class="two" style="max-width:760px">${[["m","Dollars each month",1],["y","Years",1],["r","Yearly return before fees, %",.1],["a","Fund A yearly fee, %",.01],["b","Fund B yearly fee, %",.01]].map(c=>`<label>${c[1]}<input id="c_${c[0]}" type="number" min="0" step="${c[2]}" inputmode="decimal" value="${esc(U.c[c[0]])}"></label>`).join("")}</div><div class="bars n" id="bars"></div><p class="soft small">This assumes the same return every year. Real returns go up and down.</p></section>`}
 function calc(){const el=$("bars");if(!el)return;const c=U.c,yrs=Math.min(60,Math.max(0,+c.y||0)),g=f=>{const i=Math.pow(1+Math.max(-.9,((+c.r||0)-(+f||0))/100),1/12)-1;let v=0;for(let k=0;k<yrs*12;k++)v=(v+(+c.m||0))*(1+i);return v},A=g(c.a),B=g(c.b),mx=Math.max(A,B)||1,w=v=>"$"+Math.round(v).toLocaleString("en-US");
   el.innerHTML=`<div>Fund A: <b>${w(A)}</b><i style="width:${A/mx*100}%"></i></div><div>Fund B: <b>${w(B)}</b><i style="width:${B/mx*100}%"></i></div>`;el.insertAdjacentHTML("afterbegin",`<p><b>The fee difference comes to ${w(Math.abs(A-B))}.</b> You put in ${w((+c.m||0)*Math.floor(yrs*12))}.</p>`)}
 
-const report=()=>{const v=value(S),r=S.log.filter(l=>l.pl!=null);return`Paper trading lab results
+const report=()=>reportEn().split("\n").map(l=>l.startsWith("Name: ")&&S.name?tx("Name:")+" "+S.name:tx(l)).join("\n"),reportEn=()=>{const v=value(S),r=S.log.filter(l=>l.pl!=null);return`Paper trading lab results
 Name: ${S.name||"(add your name)"}
 Class code: ${codeText()}   Day: ${S.day}
 Account value: ${m2(v)} (started with ${m2(S.start)})
-Your return: ${pc(v/S.start-1)}
+${S.mk?`Real companies${REAL.source=="test"?" (test prices)":""}. Real dates ${S.shown!=null?`shown on day ${S.shown}: ${realDate(S,0)} to ${realDate(S)}`:"not shown yet"}
+`:""}Your return: ${pc(v/S.start-1)}
 Index fund return: ${pc(bench(S)/S.start-1)}
 Biggest drop from a high point: ${(drawdown(S.hist)*100).toFixed(1)}%
 Closed trades: ${r.length}, with ${r.filter(l=>l.pl>0).length} at a profit
@@ -291,45 +969,56 @@ Dividends: ${m2(S.divs)}   Fees and borrowing: ${m2(S.costs)}
 Basic lessons: ${cnt(BASIC)} of 5${adv()?`   Advanced lessons: ${cnt(MORE)} of 5`:""}
 Finished: ${LES.filter(passed).map(l=>l[1]).join("; ")||"none yet"}`};
 function vRes(){return`<section><h2>Your results</h2><div class="two" style="margin:12px 0;max-width:760px"><label>Your name<input id="name" maxlength="60" value="${esc(S.name)}"></label></div><textarea id="rep" readonly aria-label="Results to copy">${esc(report())}</textarea><div class="row" style="margin-top:10px"><button class="go" data-a="copy" data-v="rep">Copy results</button></div></section>
-  <section><h2>Start a new market</h2><p style="margin-top:8px">Everyone who enters the same class code gets the same prices and news, so a class can compare decisions fairly.</p><div class="two" style="max-width:760px"><label>Class code<input id="code" maxlength="6" autocomplete="off" autocapitalize="characters" value="${esc(U.code)}" placeholder="Example: 1024"></label><label>Starting money<select id="bal">${[10000,25000,100000].map(b=>`<option value="${b}"${U.bal==b?" selected":""}>$${b.toLocaleString("en-US")}</option>`).join("")}</select></label></div>
-  <details id="teach" style="margin:14px 0"${U.teach?" open":""}><summary style="cursor:pointer;padding:10px 0;font-weight:700">For instructors: make a class code</summary><label style="max-width:480px">Shorting and options<select id="lvl">${[["","Site default: "+(SITE[U.brand]=="open"?"open from the start":"open after the basics")],["b","Basics only, never shown"],["a","Open from the start"]].map(o=>`<option value="${o[0]}"${U.lvl==o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label><p style="margin:12px 0 6px;font-weight:600">Pick a market to make the code</p><div class="row">${SCN.map((s,i)=>`<button data-a="scn" data-v="${i}">${s}</button>`).join("")}</div><p class="small soft" style="margin-top:8px">Students do not see the market type. A letter at the end of the code sets the lessons: A opens everything, B keeps it to the basics.</p>${FIXED?"":`
+  ${S.mk?`<section><h2>When did this really happen?</h2>${S.shown!=null?`<p style="margin-top:8px">Day 0 was <b>${realDate(S,0)}</b>. Today, day ${S.day}, is <b>${realDate(S)}</b>.</p>`:`<p style="margin-top:8px">These are real companies in a real stretch of the past. Finish first, then look. Your results will say which day you looked.</p><button data-a="dates">Show the real dates</button>`}</section>`:""}
+  <section><h2>Start a new market</h2><p style="margin-top:8px">Everyone who enters the same class code gets the same prices and news, so a class can compare decisions fairly.</p><div class="two" style="max-width:760px"><label>Class code<input id="code" maxlength="7" autocomplete="off" autocapitalize="characters" value="${esc(U.code)}" placeholder="Example: 1024"></label><label>Starting money<select id="bal">${[10000,25000,100000].map(b=>`<option value="${b}"${U.bal==b?" selected":""}>$${b.toLocaleString("en-US")}</option>`).join("")}</select></label></div>
+  ${REAL?`<p style="margin:14px 0 8px">Practicing on your own?</p><button data-a="real">Get a code with real companies</button>`:""}
+  <details id="teach" style="margin:14px 0"${U.teach?" open":""}><summary style="cursor:pointer;padding:10px 0;font-weight:700">For instructors: make a class code</summary><label style="max-width:480px">Shorting and options<select id="lvl">${[["","Site default: "+(SITE[U.brand]=="open"?"open from the start":"open after the basics")],["b","Basics only, never shown"],["a","Open from the start"]].map(o=>`<option value="${o[0]}"${U.lvl==o[0]?" selected":""}>${o[1]}</option>`).join("")}</select></label>${REAL?`<label style="max-width:480px;margin-top:12px">Companies<select id="src"><option value="">Invented companies, computer-made prices</option><option value="R"${U.src?" selected":""}>Real companies, real past prices</option></select></label>`:""}<p style="margin:12px 0 6px;font-weight:600">Pick a market to make the code</p><div class="row">${(U.src&&REAL?PERIODS.map(p=>p[0]):SCN).map((s,i)=>`<button data-a="scn" data-v="${i}">${s}</button>`).join("")}</div><p class="small soft" style="margin-top:8px">Students do not see the market type. A code that starts with R uses real companies. A letter at the end of the code sets the lessons: A opens everything, B keeps it to the basics.</p>${FIXED?"":`
   <p style="margin:12px 0 6px;font-weight:600">Site version</p><div class="seg" style="max-width:380px"><button data-a="brand" data-v="beoc" aria-pressed="${U.brand=="beoc"}">BEOC Digital</button><button data-a="brand" data-v="lotus" aria-pressed="${U.brand=="lotus"}">Black Lotus</button></div>`}</details>
   <button class="${armed?"go":""}" data-a="new">${armed?"Yes, erase this account and start over":"Start new market"}</button></section>
-  <section><h2>Move to another device</h2><p style="margin-top:8px">Progress is saved in this browser only. Copy your save code and paste it on the other device.</p><div class="row"><button data-a="copysave">Copy save code</button></div><label style="margin-top:12px;max-width:760px">Paste a save code<input id="imp" autocomplete="off"></label><button style="margin-top:8px" data-a="imp">Load it</button></section>
+  <section><h2>Move to another device</h2><p style="margin-top:8px">${who?"Finished lessons are saved to your mentoring account. Your pretend money and trades are saved in this browser only.":"Progress is saved in this browser only."} Copy your save code and paste it on the other device.</p><div class="row"><button data-a="copysave">Copy save code</button></div><label style="margin-top:12px;max-width:760px">Paste a save code<input id="imp" autocomplete="off"></label><button style="margin-top:8px" data-a="imp">Load it</button></section>
   <section><h2>How this differs from real trading</h2><p style="margin-top:8px">Prices change once a day and every order fills at that day's closing price. Taxes are not included.${adv()?` Options you bought are paid out in cash at expiration instead of turning into shares, and options you sold are only assigned on the last day. Short sales hold 150% of the position's value, and a margin call comes when your cushion falls below 130%, counting three quarters of the value of what you own.`:""} Real brokers set their own rules.</p></section>`}
 
-function draw(){const c1="var(--main)";if(U.tab=="trade"){const e=H+S.day+1,a=U.range?Math.max(0,e-U.range-1):0,v=market(S.code).P[U.sym].slice(a,e);chart("pc",[{v,c:c1}],{fill:1,a:`${v.length-1} trading days ago`,b:"Today",mark:null});preview()}
+function draw(){const c1="var(--main)";if(U.tab=="trade"){const e=H+S.day+1,a=U.range?Math.max(0,e-U.range-1):0,v=market(S).P[U.sym].slice(a,e);chart("pc",[{v,c:c1}],{fill:1,a:`${v.length-1} trading days ago`,b:"Today",mark:null});preview()}
   if(U.tab=="port")chart("ec",[{v:S.hist,c:c1,n:"You"},{v:S.hist.map((_,d)=>bench(S,d)),c:"var(--soft)",n:"Index"}],{a:"Day 0",b:S.day?"Day "+S.day:"",h:270});if(U.tab=="learn")calc()}
 function top(){const v=value(S),r=v/S.start-1,b=bench(S)/S.start-1,d=S.day?v-S.hist[S.day-1]:0;
   $("acct").innerHTML=`<div>Pretend account<b>${m2(v)}</b></div><div class="k">Since start<strong>${pc(r)}</strong></div><div class="k">Index fund<strong>${pc(b)}</strong></div><div class="k">Last day<strong>${sg(d)}</strong></div><div class="k">Free to use<strong>${m2(Math.max(0,avail(S)))}</strong></div>`;
   $("nav").innerHTML=[["trade","Trade"],["port","Portfolio"],["learn",`Learn ${nDone()}/${LS().length}`],["res","Results"]].map(t=>`<button data-a="tab" data-v="${t[0]}"${U.tab==t[0]?' aria-current="page"':""}>${t[1]}</button>`).join("");$("dayno").textContent="Day "+S.day;document.documentElement.dataset.brand=U.brand}
-let was=null;function render(){const o=adv();if(was===false&&o&&access()=="after")setTimeout(()=>msg("You finished the basics. Shorting and options are now open."),60);was=o;top();$("main").innerHTML=({trade:vTrade,port:vPort,learn:vLearn,res:vRes}[U.tab]||vTrade)();draw();save()}
+let was=null;function render(){const o=adv();if(was===false&&o&&access()=="after")setTimeout(()=>msg("You finished the basics. Shorting and options are now open."),60);was=o;top();$("main").innerHTML=({trade:vTrade,port:vPort,learn:vLearn,res:vRes}[U.tab]||vTrade)();if(U.offer)$("main").insertAdjacentHTML("afterbegin",`<section class="panel"><h3>Is this earlier work yours?</h3><p style="margin-top:8px">Someone used the lab in this browser before you signed in. If it was you, bring it with you.</p><div class="row"><button class="go" data-a="mine">Yes, bring it in</button><button data-a="notmine">No, not mine</button></div></section>`);sync();draw();save()}
 const go=t=>{U.tab=t;render();scrollTo(0,0)};
 async function copy(t,ok){try{await navigator.clipboard.writeText(t);msg(ok)}catch{msg("Copying was blocked. Select the text and copy it by hand.")}}
 const A={
  tab:v=>go(v),sym:v=>{U.sym=v;U.K=null;U.at="";render();if(innerWidth<900)scrollTo({top:$("main").offsetTop-8})},range:v=>{U.range=+v;render()},
  mode:v=>{if((v=="opt")!=(U.mode=="opt"))U.q=v=="opt"?1:10;U.mode=v;if((v=="sell"||v=="cover")&&held(S,U.sym))U.q=qn(Math.abs(held(S,U.sym)));render()},K:v=>{U.K=+v;render()},
  quick:v=>{const p=px(S,U.sym),h=Math.abs(held(S,U.sym)),f=n=>Math.floor(n*1000)/1000;U.q=v[0]=="d"?f(+v.slice(1)/p):v[0]=="n"?+v.slice(1):v=="max"?f(Math.max(0,avail(S))/p):v=="all"?h:held(S,U.sym)<0?Math.floor(h/2):f(h/2);$("q").value=U.q;preview();save()},
- adv:v=>{let s="",n=0;for(;n<+v&&!s;n++)s=step(S);if(s=="end")msg("Five years are over. See how you did under Results, then start a new market.");else msg(s||S.feed.find(f=>f.d==S.day)?.t||`Moved to day ${S.day}.`);render()},
+ adv:v=>{let s="",n=0;for(;n<+v&&!s;n++)s=step(S);if(s=="end")msg((S.mk?"Two years":"Five years")+" are over. See how you did under Results, then start a new market.");else msg(s||S.feed.find(f=>f.d==S.day)?.t||`Moved to day ${S.day}.`);render()},
  auto:()=>{const a=+$("amt").value;if(!(a>0))return msg("Enter a monthly amount.");S.auto={s:U.sym,amt:a,from:S.day};S.done.auto=1;render();msg(`${m2(a)} will go into ${U.sym} every month, starting next month.`)},autoff:()=>{S.auto=null;render()},
  out:v=>{U.sym=v;U.K=null;U.mode=held(S,v)>0?"sell":"cover";U.kind="market";U.q=qn(Math.abs(held(S,v)));go("trade")},
  copt:v=>{const e=closeOpt(S,+v);render();msg(e||S.log[0].t)},cxl:v=>{S.orders=S.orders.filter(o=>o.id!=v);render()},
- try:v=>{const l=LES.find(l=>l[0]==v);Object.assign(U,{kind:"market",at:"",K:null,exp:null},l[5]);if(U.kind=="limit")U.at=(px(S,U.sym)*.98).toFixed(2);const h=held(S,U.sym);go("trade");if((v=="put"||v=="cc")&&h<100)msg(`First buy 100 shares of ${U.sym}, then come back to Options.`)},
+ try:v=>{const l=LES.find(l=>l[0]==v);Object.assign(U,{kind:"market",at:"",K:null,exp:null},l[5]);if(S.mk)U.sym=U.mode=="opt"?"F":FIX[U.sym];if(U.kind=="limit")U.at=(px(S,U.sym)*.98).toFixed(2);const h=held(S,U.sym);go("trade");if((v=="put"||v=="cc")&&h<100)msg(`First buy 100 shares of ${U.sym}, then come back to Options.`)},
  ans:v=>{const[k,i]=v.split(":");U.open=k;S.quiz[k]=+i;render()},copy:()=>copy(report(),"Results copied."),
- copysave:()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify({S})))),"Save code copied."),imp:()=>{let ok=false;try{ok=load(JSON.parse(decodeURIComponent(escape(atob($("imp").value.trim())))))}catch{}if(ok)go("port");msg(ok?"Account loaded.":"That save code did not work. Copy the whole code and try again.")},
- scn:v=>{for(let i=0;i<80;i++){U.code=1000+Math.floor(Math.random()*2200)*4+ +v;if(fits(U.code))break}U.code+=U.lvl.toUpperCase();render();msg(`Class code ${U.code}: ${SCN[v]}`)},
- new:()=>{const cm=/^(\d{1,5})([ab]?)$/i.exec(String(U.code).trim()),c=cm?+cm[1]:0;if(!c)return msg("Enter a class code: up to 5 digits, with A or B at the end if your instructor gave you one.");if(!armed){armed=true;return render()}armed=false;was=null;S=newAcct(c,+U.bal,S.name);S.adv=cm[2].toLowerCase();U.open="";U.mode="buy";U.q=10;U.code="";go("trade");msg("New market started. Good luck.")},
+ copysave:()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify({S})))),"Save code copied."),imp:()=>{let ok=false;try{ok=load(JSON.parse(decodeURIComponent(escape(atob($("imp").value.trim())))))}catch{}if(ok){hold=false;fitSym();foot();go("port")}msg(ok?"Account loaded.":"That save code did not work. Copy the whole code and try again.")},
+ scn:v=>{const R=U.src&&REAL;if(R)U.code="R"+(100+Math.floor(Math.random()*224)*4+ +v);else for(let i=0;i<80;i++){U.code=1000+Math.floor(Math.random()*2200)*4+ +v;if(fits(U.code))break}U.code+=U.lvl.toUpperCase();render();msg(`Class code ${U.code}: ${R?PERIODS[v][0]:SCN[v]}`)},
+ new:()=>{const cm=/^(R?)(\d{1,5})([ab]?)$/i.exec(String(U.code).trim()),c=cm?+cm[2]:0;if(!c)return msg("Enter the class code exactly as your instructor wrote it, including any letters.");if(cm[1]&&!REAL)return msg("Real companies are not available right now. Reload the page and try again.");if(!armed){armed=true;return render()}armed=false;was=null;S=newAcct(c,+U.bal,S.name);S.adv=cm[3].toLowerCase();S.mk=cm[1].toUpperCase();hold=false;fitSym();foot();U.open="";U.mode="buy";U.q=10;U.code="";go("trade");msg("New market started. Good luck.")},
+ mine:()=>{const o=jget(KEY);U.offer=0;if(!load(o)){render();return msg("That earlier work could not be opened.")}jset(KEY,null);const m=jget(BK);if(m){delete m[CID];jset(BK,m)}fitSym();foot();render();msg("Your earlier work is here.")},notmine:()=>{U.offer=0;render()},
+ lang:()=>{save();try{localStorage.setItem(LK,lang=="es"?"en":"es")}catch{}location.replace(location.pathname+"?lang="+(lang=="es"?"en":"es"))},
+ real:()=>{U.code="R"+(100+Math.floor(Math.random()*896));render();msg(`Your code is ${U.code}. Press Start new market to use it.`)},dates:()=>{S.shown=S.day;render()},
  brand:v=>{U.brand=v;U.teach=1;render()}};
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;e.preventDefault();if(b.dataset.a!="new")armed=false;A[b.dataset.a]?.(b.dataset.v)});
 document.addEventListener("submit",e=>{e.preventDefault();const q=+U.q,er=U.mode=="opt"?optTrade(S,U.k,U.sym,U.K,U.exp,q,U.note):place(S,U.sym,U.mode,q,U.kind,+U.at,U.note);if(er){$("terr").textContent=er;return}const w=U.mode!="opt"&&U.kind!="market";S.hist[S.day]=value(S);U.note="";render();msg(w?"Order placed. It will wait until the price is right.":S.log[0].t)});
 document.addEventListener("input",e=>{const i=e.target.id,v=e.target.value;if(["q","at","note"].includes(i)){U[i]=v;if(i!="note")preview()}else if(i.startsWith("c_")){U.c[i[2]]=v;calc()}else if(i=="name"){S.name=v;$("rep").value=report()}else if(i=="code")U.code=v;else return;save()});
-document.addEventListener("change",e=>{const i=e.target.id,v=e.target.value;if(i=="psym")A.sym(v);else if(i=="k"||i=="kind"){U[i]=v;if(i=="kind"&&v!="market"&&!U.at)U.at=px(S,U.sym).toFixed(2);render()}else if(i=="exp"){U.exp=+v;render()}else if(i=="lvl"){U.lvl=v;U.code="";$("code").value="";save()}else if(i=="bal"){U.bal=+v;save()}});
+document.addEventListener("change",e=>{const i=e.target.id,v=e.target.value;if(i=="psym")A.sym(v);else if(i=="k"||i=="kind"){U[i]=v;if(i=="kind"&&v!="market"&&!U.at)U.at=px(S,U.sym).toFixed(2);render()}else if(i=="exp"){U.exp=+v;render()}else if(i=="lvl"){U.lvl=v;U.code="";$("code").value="";save()}else if(i=="src"){U.src=v;U.code="";render()}else if(i=="bal"){U.bal=+v;save()}});
 document.addEventListener("toggle",e=>{if(e.target.id=="teach")U.teach=e.target.open?1:0;if(e.target.matches?.(".les")&&e.target.open){U.open=e.target.dataset.l;document.querySelectorAll(".les[open]").forEach(d=>{if(d!==e.target)d.open=false})}},true);
 let rw=0;const ro=new ResizeObserver(()=>{if(innerWidth!=rw){rw=innerWidth;if(S)draw()}});ro.observe(document.body);
 {const r=document.documentElement.dataset;if(r.home){$("back").href=r.home;$("back").textContent="Back to "+r.homeName;$("back").hidden=false}}
-const hot=window.claude?.hot;hot?.snapshot?.(()=>({S,U}));
-const site=()=>{const h=FIXED||location.hash.slice(1);if(SITE[h])U.brand=h};addEventListener("hashchange",()=>{site();was=null;render()});
-const start=d=>{let o=d?.S?d:null;if(!o)try{o=JSON.parse(localStorage.getItem(KEY))}catch{}U=Object.assign(blank(),o?.U);if(!BY[U.sym])U.sym="GROCR";if(!load(o))S=newAcct();site();render()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>hold?null:({S,U}));
+const site=()=>{const h=FIXED||location.hash.slice(1);if(SITE[h])U.brand=h};addEventListener("hashchange",()=>{site();deep();was=null;render()});
+if(LK){$("lang").hidden=false;if(lang=="es")$("lang").setAttribute("aria-label","View in English")}
+const FOOT=$("foot").textContent,foot=()=>{$("foot").textContent=S.mk?`Pretend money. Real companies${REAL.source=="test"?" with random test prices":" with real past closing prices, adjusted for stock splits"}. Option prices and the 1% short borrowing fee are worked out by this lab, not taken from the market. Nothing here is investment advice.${REAL.source=="marketstack"?" Price data from Marketstack.":""}`:FOOT;$("test").hidden=!(S.mk&&REAL.source=="test")};
+// Real prices load only where the page names a file. Test prices never show on the live site.
+const getReal=async()=>{const f=document.documentElement.dataset.prices;if(!f)return;try{const r=await fetch(f);if(!r.ok)return;const j=await r.json();if(j.source=="test"&&/(^|\.)(beocdigital|theblacklotusfoundation)\.org$/.test(location.hostname))return;if(REAL_LIST.every(x=>j.symbols?.[x.sym]?.c?.length==j.dates.length))REAL=j;if(REAL&&PERIODS.some((_,i)=>R0(i)<H||R0(i)+RN>=j.dates.length))REAL=null}catch{}};
+// #learn or #learn-short opens a lesson; progress pages link here
+const deep=()=>{const m=/^#learn(?:-(\w+))?$/.exec(location.hash);if(!m)return;U.tab="learn";if(LES.some(l=>l[0]==m[1]))U.open=m[1];history.replaceState(null,"",location.pathname)};
+const start=async d=>{await Promise.all([getReal(),findWho()]);let o=d?.S?d:null;if(!o)o=jget(skey());const old=who&&!o?jget(KEY)?.S:null;U=Object.assign(blank(),o?.U);if(old&&(old.day>0||old.log?.length||Object.keys(old.quiz||{}).length))U.offer=1;deep();if(!load(o)){S=newAcct();if(o?.S?.mk&&!REAL){hold=true;setTimeout(()=>msg("Real-company prices did not load, so this is a practice account. Your saved account is safe. Reload the page to get it back."),100)}}fitSym();site();foot();render()};
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>
