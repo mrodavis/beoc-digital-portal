@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PAPER_TRADING_LAB_URL } from "@/lib/paper-trading";
@@ -30,11 +32,24 @@ const STEPS = [
   ["Move time forward", "Jump ahead a day, a week or a month to see what your choices did."],
 ];
 
+// Written before the build only when the lab has a price source.
+const REAL = existsSync(join(process.cwd(), "public/paper-trading/real-prices.json"));
+
 const FAQ = [
   [
     "Is any of this real?",
-    "No. The money is pretend, the companies are invented and a computer makes the prices. Nothing in the lab is investment advice.",
+    REAL
+      ? "The money is always pretend. The lab opens with invented companies and prices made by a computer. A class code that starts with R switches to real companies and their real past prices, over about two years. Nothing in the lab is investment advice."
+      : "No. The money is pretend, the companies are invented and a computer makes the prices. Nothing in the lab is investment advice.",
   ],
+  ...(REAL
+    ? [
+        [
+          "Which year am I trading in?",
+          "With real companies, the lab hides the dates so nobody trades on what they remember. When you are done, open Results and press Show the real dates.",
+        ],
+      ]
+    : []),
   [
     "My instructor gave me a class code. Where does it go?",
     "Open Results, find Start a new market, and type the code. Include the letter at the end if there is one. Starting a new market erases the account you have now.",
@@ -151,6 +166,12 @@ export default function PaperTradingPage() {
             basics, and a code with no letter opens the advanced lessons after the basics.
           </li>
           <li>Pick a type of market: steady, choppy, a crash, or a boom that goes bust. Students are not told which.</li>
+          {REAL && (
+            <li>
+              To use real companies, change Companies to real past prices first, then pick a period: 2018 to 2019, the
+              2020 crash, the 2022 slide, or 2023 to 2024. The code will start with R.
+            </li>
+          )}
           <li>Give the class the code. Everyone who enters it gets the same prices and news.</li>
           <li>
             Collect the results summary from each student. It shows the class code, so you can check that everyone used
