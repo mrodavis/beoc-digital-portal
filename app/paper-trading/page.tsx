@@ -36,6 +36,10 @@ const FAQ = [
     "No. The money is pretend, the companies are invented and a computer makes the prices. Nothing in the lab is investment advice.",
   ],
   [
+    "Is the lab in Spanish?",
+    "Yes. Press Abrir en español on this page, or use the EN / ES button at the top of the lab. You can switch at any time without losing your work.",
+  ],
+  [
     "My instructor gave me a class code. Where does it go?",
     "Open Results, find Start a new market, and type the code. Include the letter at the end if there is one. Starting a new market erases the account you have now.",
   ],
@@ -89,6 +93,13 @@ export default function PaperTradingPage() {
           className="mt-8 inline-block rounded-[14px] bg-white px-6 py-4 font-semibold text-ink transition-colors hover:bg-slate-100"
         >
           Open the lab
+        </a>
+        <a
+          href={`${PAPER_TRADING_LAB_URL}?lang=es`}
+          lang="es"
+          className="ml-0 mt-3 block w-fit rounded-[14px] border border-white/50 px-6 py-4 font-semibold text-white transition-colors hover:bg-white/10 sm:ml-3 sm:mt-0 sm:inline-block"
+        >
+          Abrir en español
         </a>
       </section>
 
